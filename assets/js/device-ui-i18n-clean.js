@@ -132,6 +132,10 @@ function strings(code){
   };
   if(extraFallback[n])out=Object.assign(out,extraFallback[n]);
   out.compareSelect=out.compareSelect||"Select AIs to compare";
+  // The website uses a literal, non-personal example username in every locale.
+  var intro=String(out.promptIntro||"");
+  out.promptIntro=/[!！]/.test(intro)?intro.replace(/\s*([!！])/," <Username>$1"):"<Username> · "+intro;
+  out.promptIntroHtml=out.promptIntro.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
   return out;
 }
 function current(){return norm(window._pgI18n&&window._pgI18n.curLang?window._pgI18n.curLang():"EN")}
@@ -248,7 +252,7 @@ function composed(root,S){
    if(l[2])l[2].textContent="🌐 "+S.outputLang+" ⬇️ "+S.responds;
    if(l[3])l[3].textContent="🔀 "+S.compare+": "+S.compareHelp;
  });
- root.querySelectorAll(".pg-phone-prompt-box>div,.ipad-native-prompt-box>div,.mac-native-prompt-box>div").forEach(function(el){el.innerHTML=S.promptIntro+"<br><br>"+S.promptExample});
+ root.querySelectorAll(".pg-phone-prompt-box>div,.ipad-native-prompt-box>div,.mac-native-prompt-box>div").forEach(function(el){el.innerHTML=S.promptIntroHtml+"<br><br>"+S.promptExample});
 }
 
 function badge(root,M){root.querySelectorAll(".pgdsl-badge,.duo-lang-badge,.pg-phone-lang-badge,.ipad-native-lang-badge").forEach(function(el){el.textContent=M.flag+" "+M.code.replace("_","-")})}
@@ -419,7 +423,7 @@ function macOverlay(S,M,c){
    var kids=body.children;
    if(kids[3]){
      var prompt=kids[3].querySelector("div")||kids[3];
-     prompt.innerHTML=(S.promptIntro||"")+"<br><br>"+(S.promptExample||"");
+     prompt.innerHTML=(S.promptIntroHtml||"")+"<br><br>"+(S.promptExample||"");
    }
    if(kids[4]){
      var actions=kids[4].children;
@@ -579,7 +583,7 @@ function duo(S,M,c){
     '<span class="duo-loc tab history">🕐 '+S.history+'</span>'+
     '<span class="duo-loc compare-title">🔀 '+S.compare+'</span>'+
     '<span class="duo-loc compare-sub">'+S.compareHelp+'</span>'+
-    '<span class="duo-loc prompt-label">'+(S.promptIntro||S.ask)+'</span>'+
+    '<span class="duo-loc prompt-label">'+(S.promptIntroHtml||S.ask)+'</span>'+
     '<span class="duo-loc prompt">'+prompt+'</span>'+
     '<span class="duo-loc select-label">'+(S.compareSelect||S.compare)+'</span>'+
     '<span class="duo-loc send">✈ '+selected+' (2)</span>'+
@@ -617,7 +621,7 @@ function heroMacTextOverlay(S,M,c){
     '<span class="pg-hm help h4">🔀 '+S.compare+': '+S.compareHelp+'</span>'+
     '<span class="pg-hm output">🌐 '+S.outputLabel+'</span>'+
     '<span class="pg-hm select">'+M.flag+' '+(localizedLanguageName(M))+'　▼</span>'+
-    '<span class="pg-hm prompt">'+S.promptIntro+'<br><br>'+S.promptExample+'</span>'+
+    '<span class="pg-hm prompt">'+S.promptIntroHtml+'<br><br>'+S.promptExample+'</span>'+
     '<span class="pg-hm action paste">📋 '+S.paste+'</span>'+
     '<span class="pg-hm action imp">📄 '+S.import+'</span>'+
     '<span class="pg-hm talk">🎤 '+S.talk+'</span>'+
