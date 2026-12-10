@@ -98,3 +98,28 @@ html[data-device-ui-lang="AR"] .pg-phone-output-row,html[data-device-ui-lang="HE
  .pg-phone-ask-body .pg-phone-output-row,#demo .pg-phone-ask-body .pg-phone-output-row,#gallery-iphone .pg-phone-ask-body .pg-phone-output-row{grid-template-columns:minmax(0,1fr)!important}
  .hero-device-stack .hero-phone-mock .pg-phone-prompt-box{min-height:110px!important}
 }
+
+/* The first gallery card is an HTML preview, not a fixed-size screenshot.
+   Let translated instructions and the Clear All footer determine its height. */
+#gallery-iphone .iphone-screen:has(>.iphone-ask-preview),
+#pgLightboxClone .iphone-screen:has(>.iphone-ask-preview){
+ height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;
+}
+#gallery-iphone .iphone-screen>.iphone-ask-preview,
+#pgLightboxClone .iphone-screen>.iphone-ask-preview{
+ position:relative!important;inset:auto!important;height:auto!important;min-height:0!important;overflow:visible!important;
+ display:flex!important;flex-direction:column!important;
+}
+#gallery-iphone .iphone-ask-preview .pg-phone-ask-body,
+#pgLightboxClone .iphone-ask-preview .pg-phone-ask-body{flex:0 0 auto!important;height:auto!important;overflow:visible!important;min-height:0!important}
+#gallery-iphone .iphone-ask-preview .pg-phone-prompt-box{min-height:120px!important;flex:0 0 auto!important;height:auto!important}
+#gallery-iphone .iphone-ask-preview .pg-phone-clear{align-self:flex-end!important;flex-shrink:0!important}
+#gallery-iphone .iphone-ask-preview .pg-phone-action-row,#pgLightboxClone .iphone-ask-preview .pg-phone-action-row{display:none!important}
+@media(max-width:768px){
+ main table,.mcp-tool-table,#connect table{display:block;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+ .nav .nav-inner{min-width:0!important;max-width:100%!important}
+ .hero-inner,.hero-content,.hero-visual,.gallery-grid,.demo-device-card{min-width:0!important}
+ .hero-content h1{overflow-wrap:break-word}
+ #knowledge-center .container,#knowledge-center .wrap{padding-inline:0!important}
+ .pg-compact-panel>summary{overflow-wrap:break-word;min-height:44px}
+}
