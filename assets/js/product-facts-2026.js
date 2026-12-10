@@ -62,6 +62,7 @@ function pageGuide(){
 function demos(){
  const l=lang(),v=current();
  d.querySelectorAll("[data-pg-guide-label]").forEach(el=>{const r=routes.find(x=>x[0]===el.dataset.pgGuideLabel);if(r)put(el,routeLabel(r));});
+ d.querySelectorAll("[data-pg-catalog-label]").forEach(el=>put(el,label("_templates","Templates")));
  d.querySelectorAll("[data-pg-catalog]").forEach(el=>{const topic=label("_templates","Templates");put(el,el.dataset.pgCatalog==="mcp"?"MCP · "+topic:"iPhone · iPad · Mac · "+topic);});
  const links={compare:"./#apps",live:"compare-ai-tools.html#live-compare",templates:"./#template-categories",language:"./#demo",pricing:"./#pricing",mcp:"./#connect",support:"support.html"};
  d.querySelectorAll("[data-pg-demo-topic]").forEach(root=>{
