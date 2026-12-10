@@ -10,7 +10,57 @@ entry["live compare"]=live.join("\n\n");entry.differ=v.join("\n\n");
 if(api.TOPICS[k])api.TOPICS[k]._live=live[0];
 });
 }
-w.PGProductFacts={facts,lang,current,apply};
+function label(key,fallback){const l=lang(),api=w._pgChatI18n,dict=w._pgI18n?.dictionary?.[l]||{};return api?.getTopics?.(l)?.[key]||dict[key]||fallback;}
+function normalizeCount(v){return String(v).replace(/1([,.\u00a0\u202f ])000/g,"2$1000").replace(/\b1000(?=\+|\s)/g,"2000");}
+const routes=[
+["compare","_compare","Compare Mode","compare-ai-tools.html","sc2H"],
+["live","_live","Live Compare","compare-ai-tools.html#live-compare",""],
+["magic","_magic","Magic Studio","./#magic-studio",""],
+["templates","_templates","Templates","prompt-templates.html","f1"],
+["language","_languages","Languages","multilingual-ai-workspace.html","f5"],
+["pricing","_pricing","Pricing","privacy-and-pricing.html","prH"],
+["mcp","_mcp","MCP","mcp-integrations.html",""],
+["support","_support","Support","support.html",""]
+];
+function routeLabel(r){return r[0]==="live"?current().live[0]:r[0]==="magic"?"Magic Studio":label(r[1],r[2]);}
+function routeAnswer(r){
+ const l=lang(),v=current(),dict=w._pgI18n?.dictionary?.[l]||{},c=w._pgChatI18n?.KBL?.[l==="ZH_TW"?"ZH-TW":l]||{};
+ if(r[0]==="live")return v.live.join("\n\n");
+ if(r[0]==="compare")return v.value.join("\n\n");
+ if(r[0]==="magic")return v.value[0];
+ if(r[0]==="templates")return normalizeCount(dict.f1||"2,000+ templates")+"\n\n"+v.value[0];
+ if(r[0]==="language")return (dict.f5||"38 languages")+"\n\n"+(dict.f5p||"");
+ if(r[0]==="pricing")return v.value[1]+"\n\n"+(dict.prSub||"");
+ if(r[0]==="mcp")return c.mcp||dict.fq10a||"MCP";
+ return dict.fq3a||"Poly-Glot AI Workspace";
+}
+function localURL(h){const url=new URL(h,d.baseURI);url.searchParams.set("lang",lang());return url.href;}
+function put(el,value){if(el.textContent!==value)el.textContent=value;}
+function pageGuide(){
+ const root=d.getElementById("pg-page-guide");if(!root)return;
+ const active=routes.find(r=>r[0]===root.dataset.topic)||routes[0];
+ root.querySelectorAll("[data-pg-guide-label]").forEach(el=>{const key=el.dataset.pgGuideLabel;const route=routes.find(r=>r[0]===key);put(el,route?routeLabel(route):label(key,el.dataset.pgFallback||el.textContent));});
+ root.querySelectorAll("a[data-pg-guide-href]").forEach(el=>{el.href=localURL(el.dataset.pgGuideHref);});
+ const widget=d.getElementById("pg-page-assistant");
+ if(!widget)return;
+ const topic=widget.querySelector("[data-pg-assistant-topic]"),answer=widget.querySelector("[data-pg-assistant-answer]"),link=widget.querySelector("[data-pg-assistant-link]"),input=widget.querySelector("input"),chips=widget.querySelector("[data-pg-assistant-chips]");
+ if(!widget.dataset.initialized){
+  widget.dataset.initialized="true";
+  function show(r){widget.dataset.selected=r[0];put(topic,routeLabel(r));put(answer,routeAnswer(r));link.href=localURL(r[3]);put(link,routeLabel(r)+" →");}
+  widget.showTopic=show;
+  routes.forEach(r=>{const b=d.createElement("button");b.type="button";b.dataset.route=r[0];b.addEventListener("click",()=>show(r));chips.appendChild(b);});
+  widget.querySelector("form").addEventListener("submit",e=>{e.preventDefault();const q=input.value.trim().toLowerCase();if(!q)return;const r=routes.find(x=>q.includes(routeLabel(x).toLowerCase())||q.includes(x[2].toLowerCase())||q===x[0]);if(r){show(r);}else{put(topic,label("_browse","Browse topics"));put(answer,label("_support","Support"));link.href=localURL("support.html");put(link,label("_support","Support")+" →");}input.value="";});
+  show(active);
+ }
+ chips.querySelectorAll("button").forEach(b=>{const r=routes.find(x=>x[0]===b.dataset.route);put(b,routeLabel(r));});
+ const selected=routes.find(r=>r[0]===widget.dataset.selected)||active;widget.showTopic(selected);
+ input.placeholder=label("chatPh","Ask a question...");
+ put(widget.querySelector("[data-pg-assistant-send]"),label("chatSend","Send"));
+}
+w.PGProductFacts={facts,lang,current,apply,normalizeCount};
+w.addEventListener("pg:languagechange",pageGuide);w.addEventListener("pageshow",pageGuide);
+if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",pageGuide,{once:true});else pageGuide();
+
 w.addEventListener("pg:languagechange",()=>{apply();requestAnimationFrame(apply);});
 w.addEventListener("pageshow",apply);
 if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",apply,{once:true});else apply();
