@@ -123,3 +123,20 @@ html[data-device-ui-lang="AR"] .pg-phone-output-row,html[data-device-ui-lang="HE
  #knowledge-center .container,#knowledge-center .wrap{padding-inline:0!important}
  .pg-compact-panel>summary{overflow-wrap:break-word;min-height:44px}
 }
+
+/* Shared, scan-friendly Live Compare guide on the homepage and compare page. */
+.pg-live-chunked{margin-block:24px 28px!important;padding:clamp(16px,3vw,24px)!important;border:1px solid rgba(167,139,250,.35)!important;border-radius:16px!important;background:#171b30!important;text-align:start!important;min-width:0!important}
+.pg-live-chunked>h4,.pg-live-chunked>h2{font-size:clamp(19px,2.4vw,24px)!important;color:#f4f2ff!important;line-height:1.3!important;margin:0 0 8px!important}
+.pg-live-chunked>.pg-live-status{font-size:.83rem!important;line-height:1.5!important;color:#c4b5fd!important;margin:0 0 16px!important;overflow-wrap:break-word}
+.pg-live-chunked .pg-live-chunks{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px!important;min-width:0!important}
+.pg-live-chunked .pg-live-chunk{padding:14px 16px!important;border:1px solid rgba(167,139,250,.22);border-radius:12px;background:#101526;min-width:0!important}
+.pg-live-chunked .pg-live-chunk:first-child{grid-column:1/-1}
+.pg-live-chunked .pg-live-chunk h3,.pg-live-chunked .pg-live-chunk h5{font-size:.98rem!important;font-weight:750!important;line-height:1.4!important;color:#e1d6ff!important;margin:0 0 7px!important;overflow-wrap:break-word}
+.pg-live-chunked .pg-live-chunk p{font-size:.94rem!important;line-height:1.6!important;margin:0!important;color:#c9d2e1!important;overflow-wrap:break-word!important;word-break:normal!important}
+.pg-live-chunked:dir(rtl){direction:rtl;text-align:start!important}
+@media(max-width:640px){
+ .pg-live-chunked{padding:14px!important;margin-block:18px 22px!important}
+ .pg-live-chunked .pg-live-chunks{grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+ .pg-live-chunked .pg-live-chunk{padding:12px 13px!important}
+ .pg-live-chunked .pg-live-chunk p{font-size:.91rem!important}
+}
