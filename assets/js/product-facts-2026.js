@@ -59,7 +59,23 @@ function pageGuide(){
  input.placeholder=label("chatPh","Ask a question...");
  put(widget.querySelector("[data-pg-assistant-send]"),label("chatSend","Send"));
 }
+function demos(){
+ const l=lang(),v=current();
+ d.querySelectorAll("[data-pg-guide-label]").forEach(el=>{const r=routes.find(x=>x[0]===el.dataset.pgGuideLabel);if(r)put(el,routeLabel(r));});
+ d.querySelectorAll("[data-pg-catalog]").forEach(el=>{const topic=label("_templates","Templates");put(el,el.dataset.pgCatalog==="mcp"?"MCP · "+topic:"iPhone · iPad · Mac · "+topic);});
+ const links={compare:"./#apps",live:"compare-ai-tools.html#live-compare",templates:"./#template-categories",language:"./#demo",pricing:"./#pricing",mcp:"./#connect",support:"support.html"};
+ d.querySelectorAll("[data-pg-demo-topic]").forEach(root=>{
+  const buttons=Array.from(root.querySelectorAll("[data-pg-demo-choice]"));
+  const body=root.querySelector("[data-pg-demo-body]"),a=root.querySelector("[data-pg-demo-link]");
+  function draw(key){root.dataset.selected=key;buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.pgDemoChoice===key)));const route=routes.find(x=>x[0]===key);if(!route)return;put(body,key==="compare"?(facts.standard[l]||facts.standard.EN):key==="live"?v.live[2]:routeAnswer(route));a.href=localURL(links[key]);a.dataset.pgGuideHref=links[key];put(a,routeLabel(route)+" →");}
+  const heading=root.querySelector("[data-pg-demo-label=heading]");if(heading)put(heading,label("navDemo","Demo"));
+  if(!root.dataset.bound){root.dataset.bound="true";buttons.forEach(b=>b.addEventListener("click",()=>{root.dataset.selected=b.dataset.pgDemoChoice;demos();}));}
+  draw(root.dataset.selected||buttons[0]?.dataset.pgDemoChoice);
+ });
+}
 w.PGProductFacts={facts,lang,current,apply,normalizeCount,liveAnswer};
+w.addEventListener("pg:languagechange",demos);w.addEventListener("pageshow",demos);
+if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",demos,{once:true});else demos();
 w.addEventListener("pg:languagechange",pageGuide);w.addEventListener("pageshow",pageGuide);
 if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",pageGuide,{once:true});else pageGuide();
 
