@@ -100,8 +100,9 @@ function apply(){
     if(first)first.setAttribute("aria-label",p[0]);
   }
   // Value proposition: replace the retired recurring-free-send claim on the third feature chunk.
-  var chunks=document.querySelectorAll(".pg-sc1-chunk p");
-  if(chunks.length>=3){update(chunks[2],isProductHome?p[0]+" "+p[1]:p[2]);}
+  // Scope legacy trial updates to the explicit trial element, not positional paragraphs.
+  var trialChunk=document.querySelector('[data-pg-sc1="trial"]');
+  if(trialChunk)update(trialChunk,p[0]+" "+p[1]);
   // Subpages remain localized by their existing selector; replace only the corrected subscription paragraphs.
   document.querySelectorAll("[data-pg-funnel]").forEach(function(el){
     var kind=el.getAttribute("data-pg-funnel");
