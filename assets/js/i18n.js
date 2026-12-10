@@ -2031,10 +2031,8 @@ if(sel){
 var tops=window._pgChatI18n.getTopics(lang);
 var opts=sel.querySelectorAll('option');
 // Map option index to topic key (same order as HTML)
-var topicKeys=['_browse','_whatIs','_pricing','_whichAIs','_howWorks','_freePlan','_trial','_afterTrial','_compare','_templates','_categories','_languages','_appLang','_outputLang','_voice','_devices','_crossDevice','_privacy','_download','_cancel','_mcp','_mcpSetup','_features','_sending','_history','_custom','_offline','_web','_whoMade','_children','_api','_autoFill','_payment','_promptStudio','_support','_different','_disclaimer'];
-for(var i=0;i<opts.length&&i<topicKeys.length;i++){
-var topicText=tops[topicKeys[i]]||(window._pgChatI18n.TOPICS.EN&&window._pgChatI18n.TOPICS.EN[topicKeys[i]]);if(topicText)opts[i].textContent=topicText;
-}
+var topicKeys={"":"_browse","What is Poly-Glot?":"_whatIs","How much does it cost?":"_pricing","Which AI providers?":"_whichAIs","How does it work?":"_howWorks","Free plan":"_freePlan","Free trial":"_trial","After trial ends":"_afterTrial","Compare Mode":"_compare","Templates":"_templates","Template categories":"_categories","Languages":"_languages","App language":"_appLang","Output language":"_outputLang","Voice input":"_voice","Devices":"_devices","All devices + MCP":"_crossDevice","Privacy":"_privacy","Download":"_download","Cancel subscription":"_cancel","MCP":"_mcp","MCP setup":"_mcpSetup","Features":"_features","How to send":"_sending","History":"_history","Custom prompts":"_custom","Offline":"_offline","Web version":"_web","Who made it?":"_whoMade","Safe for children?":"_children","API access":"_api","Auto fill":"_autoFill","Payment methods":"_payment","Prompt Studio":"_promptStudio","Support":"_support","How is it different?":"_different","Disclaimer":"_disclaimer","Live Compare":"_live"};
+for(var i=0;i<opts.length;i++){var key=topicKeys[opts[i].value];if(!key)continue;var topicText=tops[key]||(window._pgChatI18n.TOPICS.EN&&window._pgChatI18n.TOPICS.EN[key]);if(topicText)opts[i].textContent=topicText;}
 }
 // === LOCALIZE BUBBLE + CLEAR TITLES ===
 var titles=window._pgChatI18n.getTitles(lang);

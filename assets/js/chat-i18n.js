@@ -216,6 +216,14 @@ Object.keys(CROSS_DEVICE_LABELS).forEach(function(code){
   KBL[code]=Object.assign({},KBL[code]||{},{"cross device":CROSS_DEVICE_ANSWERS[code],"device":CROSS_DEVICE_ANSWERS[code]});
 });
 // Global site code uses ZH_TW; chat historically uses ZH-TW.
+// Normalize retired marketing counts in localized chat prose, without touching prices.
+function currentProductCopy(v){
+ if(typeof v!=="string")return v;
+ return v.replace(/1([,.\u00a0\u202f ])000/g,"2$1000")
+ .replace(/\b1000(?=\+|\s)/g,"2000")
+ .replace(/\b9(?=\s*AI\b|\s*AI[sS]\b|个AI|大AI|つのAI|개의 AI|種AI)/g,"8");
+}
+[CHAT_RESPONSES,KBL].forEach(function(group){Object.keys(group).forEach(function(code){Object.keys(group[code]||{}).forEach(function(key){group[code][key]=currentProductCopy(group[code][key]);});});});
 TOPICS.ZH_TW=TOPICS["ZH-TW"];
 KBL.ZH_TW=KBL["ZH-TW"];
 })();

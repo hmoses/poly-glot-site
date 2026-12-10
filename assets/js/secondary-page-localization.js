@@ -100,6 +100,14 @@ var pgFinalReviewedCorrections={
 /* The App Store brand stays intact; translate its navigation action text. */
 var pgAppStoreNavCopy={"ES":"Ver en App Store","FR":"Voir sur l’App Store","DE":"Im App Store ansehen","IT":"Vedi su App Store","PT":"Ver na App Store","NL":"Bekijk in de App Store","RU":"Открыть в App Store","ZH":"前往 App Store","ZH_TW":"前往 App Store","JA":"App Storeで入手","KO":"App Store에서 보기","AR":"عرض في App Store","HI":"App Store पर देखें","BN":"App Store-এ দেখুন","TR":"App Store’da görüntüle","PL":"Zobacz w App Store","SV":"Visa i App Store","NO":"Se i App Store","DA":"Se i App Store","FI":"Näytä App Storessa","EL":"Προβολή στο App Store","HE":"הצגה ב-App Store","ID":"Lihat di App Store","MS":"Lihat di App Store","TH":"ดูใน App Store","VI":"Xem trên App Store","UK":"Переглянути в App Store","CS":"Zobrazit v App Store","RO":"Vezi în App Store","HU":"Megtekintés az App Store-ban","SK":"Zobraziť v App Store","HR":"Prikaži u App Storeu","CA":"Veure a l’App Store","AF":"Bekyk in die App Store","SW":"Tazama kwenye App Store","HA":"Duba a App Store","AM":"በApp Store ውስጥ ይመልከቱ"};
 function translate(term,lang){
+ /* Map revised native template counts back to reviewed catalog keys, then
+    update the count in the translated result. MCP catalog sizes are separate. */
+ if(/\b2,000\b/.test(term)&&/\/(?:prompt-templates|terms)\.html$/.test(location.pathname)){
+   if(lang==="EN")return term;
+   var oldTerm=term.replace(/\b2,000\b/g,"1,000"),translated=translate(oldTerm,lang);
+   if(translated)return translated.replace(/1([,.\u00a0\u202f ])000/g,"2$1000").replace(/\b1000(?=\+|\s)/g,"2000");
+ }
+
  if(term==="Run"&&lang!=="EN"&&pgRunActionLocales[lang])return pgRunActionLocales[lang];
  /* Terms disclaimer: reviewed Japanese legal copy; never translate "Disclaimer" as "解答". */
  if(/\/terms\.html$/.test(location.pathname)&&lang==="JA"){
