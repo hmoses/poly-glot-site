@@ -3206,6 +3206,26 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
 #value .pg-value-trial{margin-bottom:0}
 @media(max-width:640px){.pg-compact-panel{margin:10px 16px}.pg-compact-panel>summary{padding:14px 16px}}
 </style>
+<style id="pg-native-preview-refresh">
+.hero-phone-mock .phone-screen,.iphone-live-preview,.demo-phone-screen-ask{background:#101319!important}
+.hero-phone-mock .phone-screen>div:nth-child(3)>span:first-child,.iphone-ask-tabs .active,.demo-ask-tabs .active{color:#a78bfa!important;border-color:#a78bfa!important}
+.pg-phone-live-hint,.pg-phone-live-detail{color:#9ba4b2;line-height:1.35;overflow-wrap:anywhere;font-size:clamp(7px,1.6vw,10px);text-align:start}
+.pg-phone-live-hint{margin:3px 0 7px}
+.pg-phone-live-card{display:grid;gap:4px;margin:3px 0 5px;flex-shrink:0}
+.pg-phone-live-button{border:1px solid #9679ff;background:#241f38;color:#e8e9f0;text-align:center;border-radius:7px;padding:7px 4px;font-size:clamp(8px,1.8vw,12px);font-weight:750;overflow-wrap:anywhere}
+.pg-phone-magic-icon{width:30px;padding:3px;text-align:center;color:#f4d67d;border:1px solid #9679ff;border-radius:6px;margin:3px 0;font-size:11px}
+.hero-phone-mock .pg-phone-action-row,#gallery-iphone .pg-phone-action-row{display:none!important}
+.hero-phone-mock .pg-phone-output-select,#gallery-iphone .pg-phone-output-select{width:64%!important;min-width:0!important;border-color:#a78bfa!important}
+.hero-phone-mock .pg-phone-output-select strong,#gallery-iphone .pg-phone-output-select strong{white-space:normal!important;overflow-wrap:anywhere!important}
+.hero-phone-mock .pg-phone-prompt-box{min-height:90px!important;flex:1 1 auto!important}
+.hero-phone-mock .pg-phone-ask-body{min-height:0!important}
+.hero-phone-mock .pg-phone-clear,#gallery-iphone .pg-phone-clear{align-self:flex-end!important}
+#gallery-iphone .pg-phone-live-hint,#gallery-iphone .pg-phone-live-detail,#demo .pg-phone-live-detail,#demo .pg-phone-live-hint{font-size:7px}
+#pgChat-window .pgChat-suggestions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#pgChat-window .pgChat-suggestions button{min-height:44px;text-align:start;white-space:normal;border-radius:10px;overflow-wrap:anywhere}
+#pgChat-window{max-width:calc(100vw - 24px);max-height:calc(100dvh - 110px)}
+#pgChat-window[dir="rtl"]{direction:rtl}
+</style>
 </head>
 <body>
 
@@ -3314,21 +3334,23 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
               <div class="pg-phone-ask-title" style="font-size:0.88rem;font-weight:800;margin-bottom:6px">🤔 Ask Any AI</div>
               <div class="pg-phone-tips-wrap">
                 <div class="pg-phone-tips" style="font-size:0.52rem;line-height:1.5;margin-bottom:6px">
-                  <div>✏️ Type, paste, import or talk</div>
+                  <div>✏️ Type, paste, import, scan, or dictate</div>
                   <div>🏳️ App Language ⬆️ changes menus &amp; templates</div>
                   <div>🌐 Output Language ⬇️ AI responds in this language</div>
                   <div>🔀 Compare Mode: send to multiple AIs</div>
                 </div>
                 <a class="pg-phone-how-link" href="#demo" style="font-size:0.5rem;color:#7dd3fc;text-decoration:none;font-weight:600">How it works</a>
               </div>
-              <div class="pg-phone-output-row">
+              <div class="pg-phone-live-hint"><span aria-hidden="true">⚡ </span><span data-pg-fact="live-title">Live Compare</span> — <span data-pg-fact="live-flow">Stream text from two or more models. Choose a connection and models, start, then save completed responses. Images are not sent.</span></div>
+<div class="pg-phone-output-row">
                 <span class="pg-phone-output-label">🌐 AI will respond in:</span>
                 <span class="pg-phone-output-select"><span>🇺🇸</span><strong>English</strong><span class="pg-phone-output-caret">⌄</span></span>
               </div>
               <div class="pg-phone-prompt-box">
-                <div>Hi ARCHITECT! Ask Any AI anything — in your language.<br><br>Example: Write a polite email to my landlord asking to fix the heater</div>
+                <div>Hi &lt;Username&gt;! Ask Any AI anything — in your language.<br><br>Example: Write a polite email to my landlord asking to fix the heater</div>
               </div>
-              <div class="pg-phone-action-row">
+              <div class="pg-phone-magic-icon" aria-label="Magic Studio">✨</div>
+<div class="pg-phone-action-row">
                 <div>📋 <strong>Paste</strong></div>
                 <div>📁 <strong>Import</strong></div>
                 <div class="pg-photo-action-btn" data-pg-photo-native-preview>📷 <strong data-pg-photo-preview-action>Photo to AI</strong></div>
@@ -3337,7 +3359,8 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
                 <div class="pg-phone-talk"><span class="pg-phone-mic">🎤</span><span>Talk</span></div>
                 <div class="pg-phone-send">Send</div>
               </div>
-              <div class="pg-phone-clear">🗑 Clear All</div>
+              <div class="pg-phone-live-card"><div class="pg-phone-live-button">⚡ <span data-pg-fact="live-title">Live Compare</span></div><div class="pg-phone-live-detail" data-pg-fact="live-flow">Stream text from two or more models. Choose a connection and models, start, then save completed responses. Images are not sent.</div></div>
+<div class="pg-phone-clear">🗑 Clear All</div>
             </div>
           </div>
         </div>
@@ -3599,19 +3622,21 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
                 <div class="pg-phone-ask-body pg-phone-ask-body-gallery">
                   <div class="pg-phone-ask-title">🤔 Ask Any AI</div>
                   <div class="pg-phone-tips">
-                    <div>✏️ Type, paste, import or talk</div>
+                    <div>✏️ Type, paste, import, scan, or dictate</div>
                     <div>🏳️ App Language ⬆️ changes menus &amp; templates</div>
                     <div>🌐 Output Language ⬇️ AI responds in this language</div>
                     <div>🔀 Compare Mode: send to multiple AIs</div>
                   </div>
-                  <div class="pg-phone-output-row">
+                  <div class="pg-phone-live-hint"><span aria-hidden="true">⚡ </span><span data-pg-fact="live-title">Live Compare</span> — <span data-pg-fact="live-flow">Stream text from two or more models. Choose a connection and models, start, then save completed responses. Images are not sent.</span></div>
+<div class="pg-phone-output-row">
                     <span class="pg-phone-output-label">🌐 AI will respond in:</span>
                     <span class="pg-phone-output-select"><span>🇺🇸</span><strong>English</strong><span class="pg-phone-output-caret">⌄</span></span>
                   </div>
                   <div class="pg-phone-prompt-box">
-                    <div>Hi ARCHITECT! Ask Any AI anything — in your language.<br><br>Example: Write a polite email to my landlord asking to fix the heater</div>
+                    <div>Hi &lt;Username&gt;! Ask Any AI anything — in your language.<br><br>Example: Write a polite email to my landlord asking to fix the heater</div>
                   </div>
-                  <div class="pg-phone-action-row">
+                  <div class="pg-phone-magic-icon" aria-label="Magic Studio">✨</div>
+<div class="pg-phone-action-row">
                     <div>📋 <strong>Paste</strong></div>
                     <div>📄 <strong>Import</strong></div>
                     <div class="pg-photo-action-btn" data-pg-photo-native-preview>📷 <strong data-pg-photo-preview-action>Photo to AI</strong></div>
@@ -3620,7 +3645,8 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
                     <div class="pg-phone-talk"><span class="pg-phone-mic">🎤</span><span>Talk</span></div>
                     <div class="pg-phone-send">Send</div>
                   </div>
-                  <div class="pg-phone-clear">🗑 Clear All</div>
+                  <div class="pg-phone-live-card"><div class="pg-phone-live-button">⚡ <span data-pg-fact="live-title">Live Compare</span></div><div class="pg-phone-live-detail" data-pg-fact="live-flow">Stream text from two or more models. Choose a connection and models, start, then save completed responses. Images are not sent.</div></div>
+<div class="pg-phone-clear">🗑 Clear All</div>
                 </div>
               </div>
               <div class="iphone-home-indicator"></div>
@@ -3733,7 +3759,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
                   <div class="ipad-native-ask-title">🤔 Ask Any AI</div>
                   <div class="ipad-native-help">
                     <div class="ipad-native-help-lines">
-                      <div>✏️ Type, paste, import or talk</div>
+                      <div>✏️ Type, paste, import, scan, or dictate</div>
                       <div>🏳️ App Language ⬆️ changes menus &amp; templates</div>
                       <div>🌐 Output Language ⬇️ AI responds in this language</div>
                       <div>🔀 Compare Mode: send to multiple AIs</div>
@@ -3746,7 +3772,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
                   <span class="ipad-native-output-select"><span>🇺🇸</span><strong>English</strong><span class="ipad-native-output-caret">⌄</span></span>
                 </div>
                 <div style="margin:4px 14px;border:2px solid #10b981;border-radius:8px;padding:8px 10px;min-height:60px;background:#0d1117;box-shadow:0 0 8px rgba(16,185,129,0.3)">
-                  <div style="font-size:0.4rem;color:rgba(255,255,255,0.4);line-height:1.5">Hi ARCHITECT! Ask Any AI anything — in your language.<br><br>Example: Write a polite email to my landlord asking to fix the heater</div>
+                  <div style="font-size:0.4rem;color:rgba(255,255,255,0.4);line-height:1.5">Hi &lt;Username&gt;! Ask Any AI anything — in your language.<br><br>Example: Write a polite email to my landlord asking to fix the heater</div>
                 </div>
                 <div class="ipad-redesign-actions">
                   <div class="ipad-redesign-action-btn">📋 <strong>Paste</strong></div>
@@ -3849,7 +3875,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
                 <div class="mac-native-ask-title" style="font-size:1.1rem;font-weight:800;color:#fff;margin-bottom:8px">&#129300; Ask Any AI</div>
                 <div class="mac-native-help mac-native-help-gallery">
                   <div class="mac-native-help-lines">
-                    <div>✏️ Type, paste, import or talk</div>
+                    <div>✏️ Type, paste, import, scan, or dictate</div>
                     <div>🏳️ App Language ⬆️ changes menus &amp; templates</div>
                     <div>🌐 Output Language ⬇️ AI responds in this language</div>
                     <div>🔀 Compare Mode: send to multiple AIs</div>
@@ -3866,7 +3892,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
                 </div>
                 <!-- Textarea -->
                 <div style="background:#0d1117;border:2px solid #10b981;border-radius:10px;padding:16px 18px;min-height:160px;margin-bottom:12px;box-shadow:0 0 12px rgba(16,185,129,0.3)">
-                  <div style="font-size:0.78rem;color:rgba(255,255,255,0.45);line-height:1.6">Hi ARCHITECT! Ask Any AI anything — in your language.<br><br>Example: Write a polite email to my landlord asking to fix the heater</div>
+                  <div style="font-size:0.78rem;color:rgba(255,255,255,0.45);line-height:1.6">Hi &lt;Username&gt;! Ask Any AI anything — in your language.<br><br>Example: Write a polite email to my landlord asking to fix the heater</div>
                 </div>
                 <!-- Action buttons: same three equal-width controls as macOS build 845, at every locale and preview scale. -->
                 <div class="pg-mac-photo-actions" role="group" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px">
@@ -4657,7 +4683,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
             <div class="demo-ask-heading pg-phone-ask-title">🤔 Ask Any AI</div>
             <div class="pg-phone-tips-wrap">
               <div class="demo-ask-description pg-phone-tips">
-                <div>✏️ Type, paste, import or talk</div>
+                <div>✏️ Type, paste, import, scan, or dictate</div>
                 <div>🏳️ App Language ⬆️ changes menus &amp; templates</div>
                 <div>🌐 Output Language ⬇️ AI responds in this language</div>
                 <div>🔀 Compare Mode: send to multiple AIs</div>
@@ -4669,7 +4695,8 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
               <span class="pg-phone-output-select"><span>🇺🇸</span><strong>English</strong><span class="pg-phone-output-caret">⌄</span></span>
             </div>
             <div id="demoTextarea" class="pg-phone-prompt-box" style="white-space:pre-wrap;word-break:break-word"></div>
-            <div class="pg-phone-action-row">
+            <div class="pg-phone-magic-icon" aria-label="Magic Studio">✨</div>
+<div class="pg-phone-action-row">
               <div>📋 <strong>Paste</strong></div>
               <div>📁 <strong>Import</strong></div>
               <div class="pg-photo-action-btn" data-pg-photo-native-preview>📷 <strong data-pg-photo-preview-action>Photo to AI</strong></div>
@@ -4678,7 +4705,8 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
               <div class="pg-phone-talk"><span class="pg-phone-mic">🎤</span><span>Talk</span></div>
               <div id="demoSendBtn" class="pg-phone-send" style="opacity:0.4;transition:opacity 0.3s,transform 0.15s">Send</div>
             </div>
-            <div class="pg-phone-clear pg-phone-demo-clear">🗑 Clear All</div>
+            <div class="pg-phone-live-card"><div class="pg-phone-live-button">⚡ <span data-pg-fact="live-title">Live Compare</span></div><div class="pg-phone-live-detail" data-pg-fact="live-flow">Stream text from two or more models. Choose a connection and models, start, then save completed responses. Images are not sent.</div></div>
+<div class="pg-phone-clear pg-phone-demo-clear">🗑 Clear All</div>
           </div>
           <!-- AI Menu overlay (slides up) -->
           <div id="demoAIMenu" style="position:absolute;bottom:0;left:0;right:0;background:#161b22;border-radius:16px 16px 0 0;padding:12px 14px;transform:translateY(100%);transition:transform 0.35s ease-out;z-index:20;border-top:1px solid rgba(255,255,255,0.08)">
@@ -6242,7 +6270,7 @@ function _demoStart() {
       <option value="Free plan">Subscription after trial</option>
       <option value="Free trial">Start your 3-day free trial</option>
       <option value="After trial ends">Paid renewal after trial</option>
-      <option value="Compare Mode">Compare Mode</option>
+      <option value="Compare Mode">Compare Mode</option><option value="Live Compare" data-pg-fact="live-title">Live Compare</option>
       <option value="Templates">Templates</option>
       <option value="Template categories">Template categories</option>
       <option value="Languages">Languages</option>
@@ -6629,7 +6657,7 @@ function _demoStart() {
     'what is poly-glot': ['compare', 'templates'],
     'how much': ['pricing'], 'free plan': ['pricing'], trial: ['pricing'],
     'after trial': ['pricing'], cancel: ['pricing', 'support'], payment: ['pricing'],
-    'which ai': ['compare'], compare: ['compare'], differ: ['compare'],
+    'which ai': ['compare'], compare: ['compare'], 'live compare': ['compare','pricing'], differ: ['compare','pricing'],
     template: ['templates'], 'template categories': ['templates'], custom: ['templates'],
     language: ['languages'], 'app language': ['languages'], 'output language': ['languages'],
     private: ['privacy'], safe: ['privacy'], children: ['privacy', 'terms'],
@@ -6678,6 +6706,7 @@ function _demoStart() {
     // SECURITY: Sanitize input before processing
     if (typeof q !== 'string') return answerWithGuides('what is poly-glot');
     q = q.toLowerCase().trim().slice(0, 500);
+    var f=window.PGProductFacts;if(f){var localLive=f.current().live[0].toLowerCase();if(q.includes("live compare")||q.includes(localLive)||/\bbyom\b|openrouter|custom relay/.test(q))return answerWithGuides("live compare");}
     // Magic Studio intent must precede generic image, provider and pricing queries.
     if (window._pgMagicStudioChatLookup) {
       var magicAnswer = window._pgMagicStudioChatLookup(q);
@@ -6790,24 +6819,13 @@ function _demoStart() {
   }
 
   function getSuggestionsHTML() {
-    var lang = (window._pgI18n) ? window._pgI18n.curLang() : 'EN';
-    var g = function(k) { return (window._pgI18n) ? window._pgI18n.gt(k, lang) : k; };
-    var magicTopic = window._pgMagicStudioChatTopic ? window._pgMagicStudioChatTopic() : '✨ Magic Studio';
-    return '<div class="pgChat-suggestions">'
-      + '<button data-ms-chat-topic="true" onclick="pgChat.ask(this.textContent)">' + magicTopic + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs1') + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs2') + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs3') + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs4') + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs5') + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs6') + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs7') + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs8') + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs9') + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs10') + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs11') + '</button>'
-      + '<button onclick="pgChat.ask(this.textContent)">' + g('cs12') + '</button>'
-      + '</div>';
+    var lang=_chatLang(),labels=window._pgChatI18n?window._pgChatI18n.getTopics(lang):{};
+    var live=window.PGProductFacts?window.PGProductFacts.current().live[0]:"Live Compare";
+    var magic=window._pgMagicStudioChatTopic?window._pgMagicStudioChatTopic():"Magic Studio";
+    var topics=[["compare",labels._compare||"Compare Mode"],["live compare",live],["magic studio",magic],["template",labels._templates||"Templates"],["language",labels._languages||"Languages"],["how much",labels._pricing||"Pricing"],["mcp",labels._mcp||"MCP"],["support",labels._support||"Support"]];
+    var div=document.createElement("div");div.className="pgChat-suggestions";
+    topics.forEach(function(row){var b=document.createElement("button");b.type="button";b.dataset.topic=row[0];b.textContent=row[1];b.setAttribute("onclick","pgChat.ask(this.textContent)");div.appendChild(b);});
+    return div.outerHTML;
   }
 
   function renderWelcome() {
@@ -7896,7 +7914,7 @@ function _demoStart() {
 <script src="assets/js/site-accuracy-all-languages.js?v=2026-10-08-complete"></script>
 <script src="assets/js/site-accuracy-final-languages.js?v=2026-10-08-complete"></script>
 <script src="assets/js/mac-preview-tab-cta.js?v=20261010-tabcta1"></script>
-<script src="assets/js/device-ui-i18n-clean.js?v=20261010-tabcta1"></script>
+<script src="assets/js/device-ui-i18n-clean.js?v=20261210-username"></script>
 <script src="assets/js/mac-demo-responses-locales.js?v=20261008-all38-email-examples1"></script>
 <!-- Native 38-language template catalog translations; run after site i18n -->
 <script src="assets/js/catalog-locales-1.js?v=2026-10-08-catalog"></script>
@@ -14963,5 +14981,6 @@ function init(){apply();setTimeout(apply,300);reveal(location.hash);if(location.
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
 })();
 </script>
+<script defer src="assets/js/product-facts-2026.js?v=20261210-1"></script>
 </body>
 </html>
