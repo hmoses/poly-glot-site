@@ -4152,13 +4152,15 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
         </ol>
       </section>
 
-      <div class="pg-compare-guide pg-live-site-guide" aria-labelledby="pg-live-site-title">
-        <h4 id="pg-live-site-title" data-pg-live-copy="0">Live Compare</h4>
-        <p data-pg-live-copy="1">Coming soon · Requires an app version with Live Compare.</p>
-        <p data-pg-live-copy="2">Stream text from two or more models. Choose a connection and models, start, then save completed responses. Images are not sent.</p>
-        <p data-pg-live-copy="3">Enter your OpenRouter API key and choose models. Your prompt goes to OpenRouter and selected providers; they may charge you. Poly-Glot supplies no API credits.</p>
-        <p data-pg-live-copy="4">Connect your own HTTPS relay that supports streaming. Set a model ID for each selected AI. Prompts go to your relay; its provider may charge you. No Poly-Glot API account is used.</p>
-      </div>
+      <section class="pg-compare-guide pg-live-site-guide pg-live-chunked" aria-labelledby="pg-live-site-title" data-no-translate>
+<h4 id="pg-live-site-title" data-pg-live-copy="0">Live Compare</h4>
+<p class="pg-live-status" data-pg-live-copy="1">Coming soon · Requires an app version with Live Compare.</p>
+<div class="pg-live-chunks">
+<div class="pg-live-chunk"><h5 data-pg-live-heading="0">How it works</h5><p data-pg-live-copy="2">Stream text from two or more models. Choose a connection and models, start, then save completed responses. Images are not sent.</p></div>
+<div class="pg-live-chunk"><h5 data-pg-live-heading="1">Option 1 · OpenRouter</h5><p data-pg-live-copy="3">Enter your OpenRouter API key and choose models. Your prompt goes to OpenRouter and selected providers; they may charge you. Poly-Glot supplies no API credits.</p></div>
+<div class="pg-live-chunk"><h5 data-pg-live-heading="2">Option 2 · Your own relay</h5><p data-pg-live-copy="4">Connect your own HTTPS relay that supports streaming. Set a model ID for each selected AI. Prompts go to your relay; its provider may charge you. No Poly-Glot API account is used.</p></div>
+</div>
+</section>
 
       <div class="inline-provider-row" aria-label="Supported AI providers">
         <span class="ai-provider-badge" style="--ai:#10a37f"><span class="ai-dot"></span>ChatGPT</span>
@@ -14969,7 +14971,7 @@ function apply(){
  if(sys&&sys.dictionary)Object.keys(copy).forEach(function(k){const d=sys.dictionary[k];if(d){d.featSub=copy[k][0];d.showcaseBody=copy[k][0];d.fq9a=copy[k].join(" ");d.sc1Compare=copy[k][1];}});
  document.querySelectorAll("[data-pg-conversion]").forEach(function(el){const t=el.dataset.pgConversion;const val=t==="value"?v[0]:t==="answer"?v.join(" "):v[1];if(el.textContent!==val)el.textContent=val;});
  const chat=window._pgChatI18n;
- if(chat&&chat.KBL)Object.keys(copy).forEach(function(k){const entry=chat.KBL[k==="ZH_TW"?"ZH-TW":k];if(entry){["differ","why","subscription"].forEach(function(t){if(t in entry)entry[t]=copy[k].join("\n\n");});if("api" in entry)entry.api=copy[k][1]+"\n\n"+liveCopy[k].slice(0,2).join(" · ")+"\n"+liveCopy[k].slice(3).join("\n\n");entry["live compare"]=liveCopy[k].join("\n\n");}});
+ if(chat&&chat.KBL)Object.keys(copy).forEach(function(k){const entry=chat.KBL[k==="ZH_TW"?"ZH-TW":k];if(entry){["differ","why","subscription"].forEach(function(t){if(t in entry)entry[t]=copy[k].join("\n\n");});if("api" in entry)entry.api=copy[k][1]+"\n\n"+liveCopy[k].slice(0,2).join(" · ")+"\n"+liveCopy[k].slice(3).join("\n\n");entry["live compare"]=window.PGProductFacts.liveAnswer(k);}});
 }
 function reveal(hash){if(!hash||hash==="#")return;let id;try{id=decodeURIComponent(hash.slice(1));}catch(e){return;}const target=document.getElementById(id);if(!target)return;let p=target.closest("details.pg-compact-panel");if(p)p.open=true;}
 document.addEventListener("click",function(e){const a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)reveal(a.getAttribute("href"));},true);
@@ -14981,7 +14983,7 @@ function init(){apply();setTimeout(apply,300);reveal(location.hash);if(location.
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
 })();
 </script>
-<script defer src="assets/js/product-facts-2026.js?v=20261210-1"></script>
-<link rel="stylesheet" href="assets/css/mobile-layout-2026.css?v=20261210-2">
+<script defer src="assets/js/product-facts-2026.js?v=20261210-live-chunks"></script>
+<link rel="stylesheet" href="assets/css/mobile-layout-2026.css?v=20261210-live-chunks">
 </body>
 </html>
