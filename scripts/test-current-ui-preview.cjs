@@ -13,21 +13,26 @@ for(const engine of [webkit,chromium]){const b=await engine.launch();try{
  const n=await page.evaluate(async ({devices,tabs,labels})=>{
  const root=document.getElementById('pg-current-preview'),image=document.getElementById('pg-current-image'),stage=root.querySelector('.pg-current-stage');document.getElementById('screenshots').closest('details').open=true;
  const check=(v,m)=>{if(!v)throw Error(m);};let count=0;
- const fixed=stage.getBoundingClientRect().height;
- check(fixed<=340,'compact preview');check(document.getElementById('pg-current-hero-img').getBoundingClientRect().height<=210,'compact hero');
+ check(stage.getBoundingClientRect().height<=540,'compact phone preview');check(document.getElementById('pg-current-hero-img').getBoundingClientRect().height<=210,'compact hero');
  root.scrollIntoView({block:'center'});
  for(const code of Object.keys(labels.iphone)){
   window._pgI18n.setLang(code,'');
   for(const device of devices){
-   root.querySelector('[data-device="'+device+'"]').click();
+   root.querySelector('button[data-device="'+device+'"]').click();
+   const fixed=stage.getBoundingClientRect().height;
+   const frame=document.getElementById('pg-current-full-preview');
+   const box=frame.getBoundingClientRect();
+   check(device==='iphone'?box.height>box.width:box.width>box.height,'device-specific aspect ratio '+device);
+   check(box.width>=stage.clientWidth*(device==='iphone'?.55:.85),'uses available width '+device);
    for(const [i,tab] of tabs.entries()){
     const btn=root.querySelector('[data-screen="'+tab+'"]');btn.click();
     await Promise.race([image.decode(),new Promise((_,reject)=>setTimeout(()=>reject(Error('image decode timeout '+code+' '+device+' '+tab)),4000))]);
     check(btn.textContent===labels[device][code][i],code+' localized tab '+tab);
-    check(image.src.endsWith(device+'-'+code+'-'+tab+'.webp')&&image.naturalWidth>0,code+' image');
+    check(new URL(image.src).pathname.endsWith(device+'-'+code+'-'+tab+'.webp')&&image.naturalWidth>0,code+' image');
     check(Math.abs(stage.getBoundingClientRect().height-fixed)<1,'stable height');
     check(root.scrollWidth<=root.clientWidth+2,'horizontal overflow '+code);
     check(btn.getBoundingClientRect().height>=44,'touch target');
+    if(tab==='askanyai'){check(frame.scrollHeight>frame.clientHeight,'full captured controls can be reached');frame.scrollTop=frame.scrollHeight;check(frame.scrollTop>0,'scrollable preview');}
     count+=5;
    }
   }
@@ -35,6 +40,11 @@ for(const engine of [webkit,chromium]){const b=await engine.launch();try{
  check([...document.querySelectorAll('.pg-legacy-device-preview')].every(e=>getComputedStyle(e).display==='none'),'legacy hidden');
  return count;
  },{devices,tabs,labels});
- console.log('PASS',engine.name(),n,'localized screen switches, fixed frame, compact hero, no overflow');
+ await page.setViewportSize({width:1440,height:960});
+ await page.evaluate(()=>{window._pgI18n.setLang('EN','');document.querySelector('button[data-device="mac"]').click();document.querySelector('button[data-screen="askanyai"]').click();});
+ await page.locator('#pg-current-image').evaluate(img=>img.decode());
+ const desktop=await page.evaluate(()=>{const f=document.getElementById('pg-current-full-preview'),s=document.querySelector('.pg-current-stage'),r=f.getBoundingClientRect();return {width:r.width,height:r.height,stage:s.clientWidth};});
+ assert(desktop.width>=700&&desktop.width>desktop.height&&desktop.width>=desktop.stage*.8,JSON.stringify(desktop));
+ console.log('PASS',engine.name(),n,'localized screen switches, fixed per-device frame, mobile and desktop geometry',desktop);
  }finally{await b.close();}}
 })().catch(e=>{console.error(e);process.exitCode=1}).finally(()=>server.close());

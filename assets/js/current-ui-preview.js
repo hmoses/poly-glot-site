@@ -2,21 +2,23 @@
 'use strict';
 const root=document.getElementById('pg-current-preview');if(!root)return;
 const base='assets/img/current-ui/',screens=['askanyai','templates','howtouse','history'],devices=['mac','iphone','ipad'];
-const sizes={mac:[1000,1000],iphone:[390,900],ipad:[820,900]};
+const sizes={mac:[1200,850],iphone:[390,844],ipad:[1024,768]};
 let device=matchMedia('(max-width:768px)').matches?'iphone':'mac',screen='askanyai',labels=null;
 const code=()=>String(window._pgI18n?.curLang?.()||'EN').toUpperCase().replace(/-/g,'_');
 const byId=id=>document.getElementById(id);
-const filename=(d,l,s)=>base+d+'-'+l+'-'+s+'.webp';
+const filename=(d,l,s)=>base+d+'-'+l+'-'+s+'.webp?v=device-fit-20261213';
 function render(){
  const lang=labels?.[device]?.[code()]?code():'EN',names=labels?.[device]?.[lang]||['Ask Any AI','Templates','How to Use','History'];
+ root.dataset.device=device;
  root.dir=['AR','HE'].includes(lang)?'rtl':'ltr';
  root.lang=lang.replace('_','-').toLowerCase();
- root.querySelectorAll('[data-device]').forEach(b=>{const active=b.dataset.device===device;b.setAttribute('aria-selected',String(active));b.setAttribute('aria-controls','pg-current-panel');b.tabIndex=active?0:-1;});
+ root.querySelectorAll('button[data-device]').forEach(b=>{const active=b.dataset.device===device;b.setAttribute('aria-selected',String(active));b.setAttribute('aria-controls','pg-current-panel');b.tabIndex=active?0:-1;});
  root.querySelectorAll('[data-screen]').forEach((b,i)=>{b.textContent=names[i];const active=b.dataset.screen===screen;b.setAttribute('aria-selected',String(active));b.setAttribute('aria-controls','pg-current-panel');b.tabIndex=active?0:-1;});
  const path=filename(device,lang,screen),image=byId('pg-current-image'),alt='Poly-Glot AI Workspace — '+names[screens.indexOf(screen)];
  if(image.getAttribute('src')!==path)image.src=path;
- image.width=sizes[device][0];image.height=sizes[device][1];image.alt=alt;
- byId('pg-current-full-preview').href=path;byId('pg-current-zoom').href=path;
+ byId('pg-current-full-preview').scrollTop=0;
+ image.width=sizes[device][0];image.height=sizes[device][1]+(screen==='askanyai'?400:0);image.alt=alt;
+ byId('pg-current-full-preview').setAttribute('aria-label',names[screens.indexOf(screen)]);byId('pg-current-zoom').href=path;
  byId('pg-current-caption').textContent=names[screens.indexOf(screen)];
  const previewLabel=window._pgI18n?.gt?.('ssH',lang)||'App Preview';
  byId('pg-current-zoom-text').textContent=previewLabel;

@@ -14,7 +14,7 @@ const server=http.createServer((req,res)=>{
  if(!f.startsWith(root+path.sep)){res.writeHead(403).end();return;}
  fs.readFile(f,(err,bytes)=>{if(err){res.writeHead(404).end();return;}res.writeHead(200,{'Content-Type':mime[path.extname(f)]||'application/octet-stream'});res.end(bytes);});
 });
-const targets=[['iphone','ios',390,900],['ipad','ios',820,900],['mac','mac',1000,1000]];
+const targets=[['iphone','ios',390,844],['ipad','ios',1024,768],['mac','mac',1200,850]];
 const tabs=[['askanyai','s3'],['templates','s0'],['howtouse','s1'],['history','s2']];
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;
  const b=await webkit.launch();
@@ -35,6 +35,9 @@ const tabs=[['askanyai','s3'],['templates','s0'],['howtouse','s1'],['history','s
  assert.equal(labels.length,4,device+' '+lang);
  manifest[lang]=labels;
  for(const [tab,id] of tabs){
+ if(process.env.PG_CAPTURE_ASK_ONLY&&tab!=='askanyai')continue;
+ const captureHeight=tab==='askanyai'?height+400:height;
+ await page.setViewportSize({width,height:captureHeight});
  await page.evaluate(({id,tab})=>{
  const all=['s3','s0','s1','s2'];
  document.querySelectorAll('.screen').forEach(x=>{x.classList.toggle('active',x.id===id);x.scrollTop=0;});
@@ -50,6 +53,7 @@ const tabs=[['askanyai','s3'],['templates','s0'],['howtouse','s1'],['history','s
  document.querySelectorAll('#s1 details').forEach(d=>d.open=false);
  window.scrollTo(0,0);document.getElementById('app').scrollTop=0;
  },{id,tab});
+ if(tab==='askanyai'){const visible=await page.evaluate(()=>{const btn=document.querySelector('#createActionRow button[onclick*="_createSend"]');return !!btn&&btn.getBoundingClientRect().bottom<=innerHeight;});assert(visible,device+' '+lang+' Send control must be captured');}
  const f=path.join(dest,device+'-'+lang+'-'+tab);await page.screenshot({path:f+'.jpg',type:'jpeg',quality:90,animations:'disabled'});execFileSync('cwebp',['-quiet','-q','84',f+'.jpg','-o',f+'.webp']);fs.unlinkSync(f+'.jpg');
  }
  if(lang==='EN'||lang==='AM')console.log('CAPTURE',device,lang);

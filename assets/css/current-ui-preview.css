@@ -23,3 +23,37 @@
  #pg-compact-hero{margin-block:8px!important}
 }
 @media(max-width:360px){#pg-current-preview .pg-current-stage{height:300px}}
+
+/* Device-specific proportions. Only a deliberate device switch changes the frame.
+   Feature switches keep the selected device's dimensions unchanged. */
+#pg-current-preview{max-width:960px}
+#pg-current-preview .pg-current-stage{height:auto;min-height:0;display:flex;justify-content:center;align-items:flex-start;overflow:visible;background:transparent;border:0;padding:14px 0 8px}
+#pg-current-preview .pg-device-shell{position:relative;box-sizing:border-box;min-width:0;width:100%;padding:10px;background:linear-gradient(145deg,#555d6b,#151821 24%,#080a0e 65%,#434954);border:1px solid #737984;border-radius:15px;box-shadow:0 12px 35px #0006}
+#pg-current-preview .pg-device-shell>#pg-current-full-preview{display:block!important;width:100%;height:auto;aspect-ratio:var(--screen-ratio);overflow:auto!important;overscroll-behavior:contain;background:#101319;border-radius:5px;scrollbar-width:thin;box-sizing:border-box}
+#pg-current-preview #pg-current-image{display:block;width:100%;height:auto;max-width:100%;max-height:none;object-fit:initial;border-radius:0}
+#pg-current-preview[data-device="mac"]{--screen-ratio:1200/850}
+#pg-current-preview[data-device="mac"] .pg-device-shell{width:min(94%,860px);border-radius:14px 14px 5px 5px;margin-bottom:12px;padding:12px 10px 9px}
+#pg-current-preview[data-device="mac"] .pg-device-base{position:absolute;height:12px;width:105%;left:-2.5%;bottom:-12px;border-radius:0 0 50% 50% / 0 0 100% 100%;background:linear-gradient(#b9c0cb,#666d79 40%,#343841 90%);box-shadow:0 6px 10px #0007}
+#pg-current-preview[data-device="mac"] .pg-device-base::after{content:"";position:absolute;left:43%;width:14%;height:4px;top:0;border-radius:0 0 5px 5px;background:#646a75}
+#pg-current-preview[data-device="ipad"]{--screen-ratio:1024/768}
+#pg-current-preview[data-device="ipad"] .pg-device-shell{width:min(100%,740px);border-radius:22px;padding:12px}
+#pg-current-preview[data-device="ipad"] .pg-device-shell>#pg-current-full-preview{border-radius:11px}
+#pg-current-preview[data-device="iphone"]{--screen-ratio:390/844}
+#pg-current-preview[data-device="iphone"] .pg-device-shell{width:min(100%,310px);padding:10px 8px;border-radius:33px}
+#pg-current-preview[data-device="iphone"] .pg-device-shell>#pg-current-full-preview{border-radius:24px;aspect-ratio:390/700}
+#pg-current-preview[data-device="iphone"] .pg-device-shell::before{content:"";display:block;width:28%;height:5px;border-radius:5px;background:#666b77;margin:0 auto 6px}
+#pg-current-preview[data-device="iphone"] .pg-device-shell::after{content:"";display:block;width:30%;height:4px;border-radius:4px;background:#a1a4ad;margin:6px auto 0}
+#pg-current-preview .pg-current-app-tabs button{font-weight:600}
+@media(max-width:768px){
+ #pg-current-preview{margin-top:12px}
+ #pg-current-preview .pg-current-stage{padding:8px 0 4px}
+ #pg-current-preview[data-device="mac"] .pg-device-shell{width:94%;padding:7px 5px 5px;border-radius:8px 8px 3px 3px}
+ #pg-current-preview[data-device="mac"] .pg-device-base{height:7px;bottom:-7px}
+ #pg-current-preview[data-device="ipad"] .pg-device-shell{padding:7px;border-radius:13px}
+ #pg-current-preview[data-device="iphone"] .pg-device-shell{width:min(100%,270px)}
+ #pg-current-preview[data-device="iphone"] .pg-device-shell>#pg-current-full-preview{aspect-ratio:390/650}
+}
+
+#pg-current-full-preview:focus-visible{outline:2px solid #c4b5fd;outline-offset:2px}
+#pg-current-hero-img{width:160px;object-fit:cover;object-position:center top}
+@media(max-width:768px){#pg-current-hero-img{width:105px}}
