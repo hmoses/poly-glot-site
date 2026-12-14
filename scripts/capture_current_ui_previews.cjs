@@ -19,7 +19,7 @@ const tabs=[['askanyai','s3'],['templates','s0'],['magicstudio','s3'],['howtouse
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;
  const b=await webkit.launch();
  try{
- const manifests=await Promise.all(targets.map(async([device,platform,width,height])=>{
+ const manifests=await Promise.all((process.env.PG_CAPTURE_HERO_ONLY?targets.filter(x=>x[0]==='iphone'):targets).map(async([device,platform,width,height])=>{
  const page=await b.newPage({viewport:{width,height},deviceScaleFactor:1,reducedMotion:'reduce'});
  await page.route('**/*',r=>r.request().url().startsWith(origin+'/')?r.continue():r.abort());
  await page.goto(origin+'/'+platform+'/index.html',{waitUntil:'domcontentloaded'});
@@ -34,6 +34,20 @@ const tabs=[['askanyai','s3'],['templates','s0'],['magicstudio','s3'],['howtouse
  const labels=await page.evaluate(()=>[...document.querySelectorAll('.tabs .tab')].map(x=>x.innerText.trim()));
  assert.equal(labels.length,4,device+' '+lang);
  manifest[lang]=[labels[0],labels[1],(await page.locator('#pg-magic-launch').getAttribute('title'))||'Magic Studio',labels[2],labels[3]];
+ if(device==='iphone'){
+  await page.setViewportSize({width:430,height:932});
+  await page.evaluate(()=>{
+   document.querySelectorAll('.screen').forEach(x=>{x.classList.toggle('active',x.id==='s3');x.scrollTop=0;});
+   document.querySelectorAll('.tabs .tab').forEach((x,i)=>x.classList.toggle('active',i===0));
+   document.getElementById('polyglotGreeting')?.style.setProperty('display','none','important');
+   document.getElementById('createPromptArea').value='';
+   document.getElementById('app').scrollTop=0;window.scrollTo(0,0);
+  });
+  const f=path.join(dest,'iphone-'+lang+'-hero');
+  await page.screenshot({path:f+'.jpg',type:'jpeg',quality:92,animations:'disabled'});
+  execFileSync('cwebp',['-quiet','-q','88',f+'.jpg','-o',f+'.webp']);fs.unlinkSync(f+'.jpg');
+ }
+ if(process.env.PG_CAPTURE_HERO_ONLY)continue;
  for(const [tab,id] of tabs){
  if(process.env.PG_CAPTURE_ASK_ONLY&&tab!=='askanyai')continue;
  const captureHeight=(tab==='askanyai'||tab==='magicstudio')?height+400:height;
@@ -72,7 +86,7 @@ const tabs=[['askanyai','s3'],['templates','s0'],['magicstudio','s3'],['howtouse
  await page.close();return [device,manifest];
  }));
  const labels=Object.fromEntries(manifests);
- fs.writeFileSync(path.join(dest,'labels.json'),JSON.stringify(labels));
- console.log('CAPTURED',3*38*5,'current UI views');
+ if(!process.env.PG_CAPTURE_HERO_ONLY)fs.writeFileSync(path.join(dest,'labels.json'),JSON.stringify(labels));
+ console.log('CAPTURED',process.env.PG_CAPTURE_HERO_ONLY?38:3*38*5+38,'current UI views');
  }finally{await b.close();server.close();}
 })().catch(e=>{console.error(e);server.close();process.exitCode=1;});

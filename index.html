@@ -3292,9 +3292,13 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
           <span class="trust-item"><span class="check">&#10003;</span> <span data-i18n="f5">Fully Localized in 38 Languages</span></span>
         </div>
       </div>
-      <div id="pg-compact-hero" data-no-translate hidden>
+      <div id="pg-compact-hero" data-no-translate>
   <a href="#screenshots" class="pg-current-hero-link">
-    <img id="pg-current-hero-img" src="assets/img/current-ui/iphone-EN-askanyai.webp" width="390" height="900" alt="Poly-Glot AI Workspace — Ask Any AI">
+    <div class="pg-hero-phone-shell">
+      <div class="pg-hero-phone-island" aria-hidden="true"></div>
+      <img id="pg-current-hero-img" src="assets/img/current-ui/iphone-EN-hero.webp?v=20261213-proportional" width="430" height="932" alt="Poly-Glot AI Workspace — Ask Any AI">
+      <div class="pg-hero-phone-home" aria-hidden="true"></div>
+    </div>
     <span id="pg-current-hero-label">App Preview</span>
   </a>
 </div>
@@ -3609,12 +3613,14 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
       <div class="pg-current-device-tabs" role="tablist" aria-label="Device">
         <button type="button" role="tab" data-device="mac">💻 Mac</button>
         <button type="button" role="tab" data-device="iphone">📱 iPhone</button>
-        <button type="button" role="tab" data-device="ipad">▣ iPad</button>
+        <button type="button" role="tab" data-device="ipad">📱 iPad</button>
       </div>
       <p id="pg-current-tap-hint" class="pg-current-tap-hint">👇 Click the tabs to view:</p>
       <div class="pg-current-stage">
         <div class="pg-device-shell">
+          <div class="pg-tablet-camera" aria-hidden="true"></div>
           <div class="pg-device-display">
+            <div class="pg-device-status" aria-hidden="true"><span>9:41</span><span>▮▮▮ ◒ ▰</span></div>
             <div class="pg-preview-brand"><img src="assets/img/icon-128.png" alt="" width="22" height="22"><strong>Poly-Glot AI Workspace</strong><span id="pg-current-lang">EN</span></div>
             <div class="pg-current-app-tabs" role="tablist" aria-label="App Preview">
               <button type="button" role="tab" data-screen="askanyai">Ask Any AI</button>
@@ -3626,6 +3632,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
             <div id="pg-current-panel" role="tabpanel"><div id="pg-current-full-preview" role="region" tabindex="0" aria-label="Ask Any AI">
               <img id="pg-current-image" src="assets/img/current-ui/iphone-EN-askanyai.webp" width="390" alt="Poly-Glot AI Workspace — Ask Any AI" loading="lazy">
             </div></div>
+            <div class="pg-device-home" aria-hidden="true"><span></span></div>
           </div>
           <div class="pg-device-base" aria-hidden="true"></div>
         </div>
@@ -7939,7 +7946,7 @@ function _demoStart() {
   document.addEventListener('click',function(event){
     if (box.contains(event.target)) return;
     var target=event.target;
-    if (target.closest && target.closest('#gallery-mac')) return;
+    if (target.closest && target.closest('#gallery-mac,#pg-compact-hero')) return;
     var device=target.closest && target.closest('.iphone-device,.ipad-device,.demo-iphone-frame,[data-device-frame]');
     var img=target.closest && target.closest('img');
     if (!device && !img) return;
@@ -15036,7 +15043,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script defer src="assets/js/product-facts-2026.js?v=20261210-conversion"></script>
 <link rel="stylesheet" href="assets/css/mobile-layout-2026.css?v=20261210-conversion">
 <script defer src="assets/js/workspace-recovery-copy.js?v=20261213"></script>
-<link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261213-original-magic">
-<script defer src="assets/js/current-ui-preview.js?v=20261213-original-magic"></script>
+<link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261213-proportional">
+<script defer src="assets/js/current-ui-preview.js?v=20261213-proportional"></script>
 </body>
 </html>
