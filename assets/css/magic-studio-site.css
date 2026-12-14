@@ -83,3 +83,20 @@
 #magic-studio .ms-compare-bullets li{display:list-item;list-style:inherit;padding-inline-start:3px;margin-block-end:10px;overflow-wrap:anywhere}
 #magic-studio .ms-compare-bullets li:last-child{margin-block-end:0}
 #magic-studio .ms-compare-bullets li::marker{color:#a78bfa}
+
+/* Fixed visual frame: only paint/opacity/transform changes, never layout. */
+.pg-parrot-transform{position:relative;display:block;width:100%;aspect-ratio:2/1;min-height:108px;max-height:220px;overflow:hidden;isolation:isolate;box-sizing:border-box;border:1px solid #66529a;border-radius:12px;background:#141b30}
+.pg-parrot-transform>img{position:absolute!important;inset:0!important;display:block!important;margin:auto!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;border-radius:0!important;animation:none!important}
+.pg-parrot-transform>img.pg-parrot-source{width:38%!important;height:84%!important;z-index:2;opacity:0}
+.pg-parrot-transform>img.pg-parrot-result{z-index:1;opacity:1}
+.pg-parrot-transform.pg-parrot-playing>img.pg-parrot-source{animation:pgParrotSource 8s linear infinite!important}
+.pg-parrot-transform.pg-parrot-playing>img.pg-parrot-result{animation:pgParrotResult 8s linear infinite!important}
+@keyframes pgParrotSource{0%,19%{opacity:1;transform:scale(1)}33%{opacity:0;transform:scale(1.12)}92%{opacity:0;transform:scale(1)}100%{opacity:1}}
+@keyframes pgParrotResult{0%,19%{opacity:0;transform:scale(.97)}33%,92%{opacity:1;transform:scale(1)}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.pg-parrot-transform>img{animation:none!important}.pg-parrot-transform>img.pg-parrot-source{opacity:0!important}.pg-parrot-transform>img.pg-parrot-result{opacity:1!important}}
+
+#magic-studio .ms-stage{height:clamp(360px,72vw,470px);min-height:0;box-sizing:border-box;display:block;overflow:hidden}
+#magic-studio .ms-scene{height:100%;box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;align-content:safe center;gap:10px}
+#magic-studio .ms-scene .ms-example{width:100%;box-sizing:border-box}
+#magic-studio .ms-caption{height:11em;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+#magic-studio[data-playing="false"] .ms-cursor{animation:none}
