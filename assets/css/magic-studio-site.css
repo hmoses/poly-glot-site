@@ -73,3 +73,13 @@
 #magic-studio .ms-cityline i:nth-child(2n){height:85%}#magic-studio .ms-cityline i:nth-child(3n){height:40%}
 #magic-studio .ms-city-card img,#magic-studio .ms-city-card strong{position:relative;z-index:1}#magic-studio .ms-city-card strong{background:#111827bf;padding:5px 9px;border-radius:8px}
 #magic-studio .ms-city-card img{animation:ms-fly 3s ease-in-out infinite}
+
+/* Scannable compare overview: semantic headings and lists, including RTL. */
+#magic-studio .ms-compare-overview{text-align:start;overflow-wrap:anywhere}
+#magic-studio .ms-compare-intro{margin:8px 0 16px}
+#magic-studio .ms-compare-group{border-top:1px solid rgba(167,139,250,.25);padding-block:14px 0;margin-block:14px 0;min-width:0}
+#magic-studio .ms-compare-group h4{color:#f4efff;font-size:1rem;font-weight:700;line-height:1.5;margin:0 0 10px;text-align:start}
+#magic-studio .ms-compare-bullets{display:block;list-style:disc outside;padding:0;padding-inline-start:1.3em;margin:0;color:#c7d0e3;line-height:1.6;font-size:inherit}
+#magic-studio .ms-compare-bullets li{display:list-item;list-style:inherit;padding-inline-start:3px;margin-block-end:10px;overflow-wrap:anywhere}
+#magic-studio .ms-compare-bullets li:last-child{margin-block-end:0}
+#magic-studio .ms-compare-bullets li::marker{color:#a78bfa}

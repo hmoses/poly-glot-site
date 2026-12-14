@@ -21,6 +21,17 @@ async def main():
             await page.wait_for_function("(c)=>document.querySelector('#magic-studio').lang===(c==='ZH_TW'?'zh-Hant':c.toLowerCase())",arg=code)
             result=await page.evaluate("""()=>{const r=document.querySelector('#magic-studio');return {steps:[...r.querySelectorAll('.ms-step strong')].map(x=>x.textContent),styles:[...r.querySelectorAll('.ms-feature-overview [data-ms-theme]')].map(x=>x.textContent),actions:[...r.querySelectorAll('.ms-feature-overview [data-ms-action]')].map(x=>x.textContent),dir:r.dir,chat:window._pgMagicStudioChatLookup('Magic Studio'),overflow:[...r.querySelectorAll('.ms-style,.ms-action,.ms-step,.ms-provider-grid')].filter(x=>x.clientWidth&&x.scrollWidth>x.clientWidth+3).length}}""")
             assert result['steps']==[x[0] for x in t['steps']],(code,'steps')
+            card=await page.locator('#magic-studio .ms-compare-overview').evaluate("""el=>({
+              headings:[...el.querySelectorAll('h4')].map(x=>x.textContent),
+              groups:[...el.querySelectorAll('ul')].map(u=>[...u.children].map(x=>x.textContent)),
+              intro:el.querySelector('.ms-compare-intro').textContent,
+              overflow:[...el.querySelectorAll('li,h4')].some(x=>x.clientWidth&&x.scrollWidth>x.clientWidth+3),
+              markers:[...el.querySelectorAll('li')].every(x=>getComputedStyle(x).display==='list-item'&&getComputedStyle(x).listStyleType==='disc')
+            })""")
+            assert card['headings']==[t['extra'][12],t['i'][2]],(code,'compare headings')
+            assert card['groups']==t['compareCard'] and all(len(g)==3 for g in card['groups']),(code,'six localized bullets')
+            assert card['intro']==t['extra'][10] and card['markers'] and not card['overflow'],(code,'compare layout')
+
             assert result['styles']==t['themes'][:9],(code,'styles')
             assert result['actions']==t['actions'][:10],(code,'actions')
             assert result['dir']==('rtl' if code in ['AR','HE'] else 'ltr'),(code,'direction')
