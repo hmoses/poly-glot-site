@@ -3292,7 +3292,13 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
           <span class="trust-item"><span class="check">&#10003;</span> <span data-i18n="f5">Fully Localized in 38 Languages</span></span>
         </div>
       </div>
-      <div class="hero-visual hero-device-stack">
+      <div id="pg-compact-hero" data-no-translate>
+  <a href="#screenshots" class="pg-current-hero-link">
+    <img id="pg-current-hero-img" src="assets/img/current-ui/iphone-EN-askanyai.webp" width="390" height="900" alt="Poly-Glot AI Workspace — Ask Any AI">
+    <span id="pg-current-hero-label">App Preview</span>
+  </a>
+</div>
+<div class="hero-visual hero-device-stack pg-legacy-device-preview" inert aria-hidden="true">
         <div class="hero-phone-mock">
           <!-- Dynamic Island -->
           <div style="position:relative;z-index:10;display:flex;justify-content:center;padding-top:4px;margin-bottom:-26px">
@@ -3602,6 +3608,26 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
     <h2 class="section-title" data-i18n="ssH">App Preview</h2>
     <p class="section-sub" data-i18n="ssSub">Poly-Glot AI Workspace runs natively on Mac, iPhone &amp; iPad. Available now on the App Store.</p>
 
+    <div id="pg-current-preview" data-no-translate>
+      <div class="pg-current-device-tabs" role="tablist" aria-label="Device">
+        <button type="button" role="tab" data-device="mac">Mac</button>
+        <button type="button" role="tab" data-device="iphone">iPhone</button>
+        <button type="button" role="tab" data-device="ipad">iPad</button>
+      </div>
+      <div class="pg-current-app-tabs" role="tablist" aria-label="App Preview">
+        <button type="button" role="tab" data-screen="askanyai">Ask Any AI</button>
+        <button type="button" role="tab" data-screen="templates">Templates</button>
+        <button type="button" role="tab" data-screen="howtouse">How to Use</button>
+        <button type="button" role="tab" data-screen="history">History</button>
+      </div>
+      <div class="pg-current-stage" role="tabpanel" id="pg-current-panel">
+        <a id="pg-current-full-preview" href="assets/img/current-ui/iphone-EN-askanyai.webp" target="_blank" rel="noopener">
+          <img id="pg-current-image" src="assets/img/current-ui/iphone-EN-askanyai.webp" width="390" height="900" alt="Poly-Glot AI Workspace — Ask Any AI" loading="eager">
+        </a>
+      </div>
+      <div class="pg-current-caption"><span id="pg-current-caption"></span><a id="pg-current-zoom" href="assets/img/current-ui/iphone-EN-askanyai.webp" target="_blank" rel="noopener"><span id="pg-current-zoom-text">App Preview</span> ↗</a></div>
+    </div>
+    <div class="pg-legacy-device-preview" inert aria-hidden="true">
     <div class="gallery-tabs" role="tablist" aria-label="App Preview device">
       <div class="gallery-tab active" role="tab" aria-selected="true" aria-controls="gallery-mac" tabindex="0" onclick="switchGallery('mac')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();switchGallery('mac')}">💻 Mac</div>
       <div class="gallery-tab" role="tab" aria-selected="false" aria-controls="gallery-iphone" tabindex="-1" onclick="switchGallery('iphone')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();switchGallery('iphone')}">📱 iPhone</div>
@@ -4099,6 +4125,8 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
 
       <div id="macTabLabel" style="text-align:center;margin-top:16px;font-size:0.82rem;color:rgba(255,255,255,0.42);font-family:'Fira Code',monospace">Ask Any AI — Type or speak, choose your AI</div>
     </div>
+
+</div>
 
 
   </div>
@@ -15004,5 +15032,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script defer src="assets/js/product-facts-2026.js?v=20261210-conversion"></script>
 <link rel="stylesheet" href="assets/css/mobile-layout-2026.css?v=20261210-conversion">
 <script defer src="assets/js/workspace-recovery-copy.js?v=20261213"></script>
+<link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261213-compact">
+<script defer src="assets/js/current-ui-preview.js?v=20261213-compact"></script>
 </body>
 </html>

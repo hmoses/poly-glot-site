@@ -1,0 +1,34 @@
+name: Current localized app previews
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'assets/img/current-ui/**'
+      - 'assets/js/current-ui-preview.js'
+      - 'assets/css/current-ui-preview.css'
+      - 'scripts/test-current-ui-preview.cjs'
+      - '.github/workflows/current-ui-preview.yml'
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'assets/img/current-ui/**'
+      - 'assets/js/current-ui-preview.js'
+      - 'assets/css/current-ui-preview.css'
+      - 'scripts/test-current-ui-preview.cjs'
+      - '.github/workflows/current-ui-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  localized-previews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.55.0
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node scripts/test-current-ui-preview.cjs
