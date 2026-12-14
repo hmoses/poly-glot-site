@@ -31,4 +31,4 @@ Yes. Eligible customers can start a 3-day trial by authorizing an Apple subscrip
 - [App Store](https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12)
 - [MCP setup](https://hmoses.github.io/poly-glot-site/#connect)
 
-The hosted MCP catalog is separate: the current production endpoint advertises 1,022 templates, with access controlled by verified subscription entitlement.
+The hosted MCP shares the corrected native catalog: the current production endpoint advertises 2,075 unique templates, with access controlled by verified subscription entitlement.
