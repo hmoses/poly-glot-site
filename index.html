@@ -3292,7 +3292,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
           <span class="trust-item"><span class="check">&#10003;</span> <span data-i18n="f5">Fully Localized in 38 Languages</span></span>
         </div>
       </div>
-      <div id="pg-compact-hero" data-no-translate>
+      <div id="pg-compact-hero" data-no-translate hidden>
   <a href="#screenshots" class="pg-current-hero-link">
     <img id="pg-current-hero-img" src="assets/img/current-ui/iphone-EN-askanyai.webp" width="390" height="900" alt="Poly-Glot AI Workspace — Ask Any AI">
     <span id="pg-current-hero-label">App Preview</span>
@@ -3605,27 +3605,31 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
 <details class="pg-compact-panel" data-pg-panel="screenshots"><summary><span data-i18n="ssH">App Preview</span></summary>
 <section class="section screenshot-gallery" id="screenshots">
   <div class="container">
-    <h2 class="section-title" data-i18n="ssH">App Preview</h2>
-    <p class="section-sub" data-i18n="ssSub">Poly-Glot AI Workspace runs natively on Mac, iPhone &amp; iPad. Available now on the App Store.</p>
-
     <div id="pg-current-preview" data-no-translate data-device="iphone">
       <div class="pg-current-device-tabs" role="tablist" aria-label="Device">
         <button type="button" role="tab" data-device="mac">💻 Mac</button>
         <button type="button" role="tab" data-device="iphone">📱 iPhone</button>
         <button type="button" role="tab" data-device="ipad">▣ iPad</button>
       </div>
-      <div class="pg-current-app-tabs" role="tablist" aria-label="App Preview">
-        <button type="button" role="tab" data-screen="askanyai">Ask Any AI</button>
-        <button type="button" role="tab" data-screen="templates">Templates</button>
-        <button type="button" role="tab" data-screen="howtouse">How to Use</button>
-        <button type="button" role="tab" data-screen="history">History</button>
+      <p id="pg-current-tap-hint" class="pg-current-tap-hint">👇 Click the tabs to view:</p>
+      <div class="pg-current-stage">
+        <div class="pg-device-shell">
+          <div class="pg-device-display">
+            <div class="pg-preview-brand"><img src="assets/img/icon-128.png" alt="" width="22" height="22"><strong>Poly-Glot AI Workspace</strong><span id="pg-current-lang">EN</span></div>
+            <div class="pg-current-app-tabs" role="tablist" aria-label="App Preview">
+              <button type="button" role="tab" data-screen="askanyai">Ask Any AI</button>
+              <button type="button" role="tab" data-screen="templates">Templates</button>
+              <button type="button" role="tab" data-screen="magicstudio">Magic Studio</button>
+              <button type="button" role="tab" data-screen="howtouse">How to Use</button>
+              <button type="button" role="tab" data-screen="history">History</button>
+            </div>
+            <div id="pg-current-panel" role="tabpanel"><div id="pg-current-full-preview" role="region" tabindex="0" aria-label="Ask Any AI">
+              <img id="pg-current-image" src="assets/img/current-ui/iphone-EN-askanyai.webp" width="390" alt="Poly-Glot AI Workspace — Ask Any AI" loading="lazy">
+            </div></div>
+          </div>
+          <div class="pg-device-base" aria-hidden="true"></div>
+        </div>
       </div>
-      <div class="pg-current-stage" role="tabpanel" id="pg-current-panel">
-        <div class="pg-device-shell"><div id="pg-current-full-preview" role="region" tabindex="0" aria-label="Ask Any AI">
-          <img id="pg-current-image" src="assets/img/current-ui/iphone-EN-askanyai.webp" width="390" height="900" alt="Poly-Glot AI Workspace — Ask Any AI" loading="eager">
-        </div><div class="pg-device-base" aria-hidden="true"></div></div>
-      </div>
-      <div class="pg-current-caption"><span id="pg-current-caption"></span><a id="pg-current-zoom" href="assets/img/current-ui/iphone-EN-askanyai.webp" target="_blank" rel="noopener"><span id="pg-current-zoom-text">App Preview</span> ↗</a></div>
     </div>
     <div class="pg-legacy-device-preview" inert aria-hidden="true">
     <div class="gallery-tabs" role="tablist" aria-label="App Preview device">
@@ -15032,7 +15036,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script defer src="assets/js/product-facts-2026.js?v=20261210-conversion"></script>
 <link rel="stylesheet" href="assets/css/mobile-layout-2026.css?v=20261210-conversion">
 <script defer src="assets/js/workspace-recovery-copy.js?v=20261213"></script>
-<link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261213-device-fit">
-<script defer src="assets/js/current-ui-preview.js?v=20261213-device-fit"></script>
+<link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261213-original-magic">
+<script defer src="assets/js/current-ui-preview.js?v=20261213-original-magic"></script>
 </body>
 </html>

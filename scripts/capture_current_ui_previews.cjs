@@ -15,7 +15,7 @@ const server=http.createServer((req,res)=>{
  fs.readFile(f,(err,bytes)=>{if(err){res.writeHead(404).end();return;}res.writeHead(200,{'Content-Type':mime[path.extname(f)]||'application/octet-stream'});res.end(bytes);});
 });
 const targets=[['iphone','ios',390,844],['ipad','ios',1024,768],['mac','mac',1200,850]];
-const tabs=[['askanyai','s3'],['templates','s0'],['howtouse','s1'],['history','s2']];
+const tabs=[['askanyai','s3'],['templates','s0'],['magicstudio','s3'],['howtouse','s1'],['history','s2']];
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;
  const b=await webkit.launch();
  try{
@@ -33,10 +33,10 @@ const tabs=[['askanyai','s3'],['templates','s0'],['howtouse','s1'],['history','s
  await page.waitForTimeout(160);
  const labels=await page.evaluate(()=>[...document.querySelectorAll('.tabs .tab')].map(x=>x.innerText.trim()));
  assert.equal(labels.length,4,device+' '+lang);
- manifest[lang]=labels;
+ manifest[lang]=[labels[0],labels[1],(await page.locator('#pg-magic-launch').getAttribute('title'))||'Magic Studio',labels[2],labels[3]];
  for(const [tab,id] of tabs){
  if(process.env.PG_CAPTURE_ASK_ONLY&&tab!=='askanyai')continue;
- const captureHeight=tab==='askanyai'?height+400:height;
+ const captureHeight=(tab==='askanyai'||tab==='magicstudio')?height+400:height;
  await page.setViewportSize({width,height:captureHeight});
  await page.evaluate(({id,tab})=>{
  const all=['s3','s0','s1','s2'];
@@ -54,7 +54,18 @@ const tabs=[['askanyai','s3'],['templates','s0'],['howtouse','s1'],['history','s
  window.scrollTo(0,0);document.getElementById('app').scrollTop=0;
  },{id,tab});
  if(tab==='askanyai'){const visible=await page.evaluate(()=>{const btn=document.querySelector('#createActionRow button[onclick*="_createSend"]');return !!btn&&btn.getBoundingClientRect().bottom<=innerHeight;});assert(visible,device+' '+lang+' Send control must be captured');}
- const f=path.join(dest,device+'-'+lang+'-'+tab);await page.screenshot({path:f+'.jpg',type:'jpeg',quality:90,animations:'disabled'});execFileSync('cwebp',['-quiet','-q','84',f+'.jpg','-o',f+'.webp']);fs.unlinkSync(f+'.jpg');
+ const f=path.join(dest,device+'-'+lang+'-'+tab);
+ if(tab==='magicstudio'){
+  // Static, offline marketing fixture: render the real editor without initiating
+  // a purchase or external AI request. No production code or entitlement changes.
+  await page.evaluate(async()=>{const verify=window._pgVerifyPremium,has=window._hasPremiumAccess;try{window._pgVerifyPremium=async()=>true;window._hasPremiumAccess=()=>true;await document.getElementById('pg-magic-launch').onclick();}finally{window._pgVerifyPremium=verify;window._hasPremiumAccess=has;}});
+  const panel=page.locator('#pg-magic-overlay > section');await panel.waitFor({state:'visible'});
+  await panel.screenshot({path:f+'.jpg',type:'jpeg',quality:90,animations:'disabled'});
+  await page.evaluate(()=>document.getElementById('pg-magic-close').click());
+ }else{
+  const top=await page.locator('.tabs').evaluate(el=>Math.ceil(el.getBoundingClientRect().bottom));
+  await page.screenshot({path:f+'.jpg',type:'jpeg',quality:90,animations:'disabled',clip:{x:0,y:top,width,height:captureHeight-top}});
+ }execFileSync('cwebp',['-quiet','-q','84',f+'.jpg','-o',f+'.webp']);fs.unlinkSync(f+'.jpg');
  }
  if(lang==='EN'||lang==='AM')console.log('CAPTURE',device,lang);
  }
@@ -62,6 +73,6 @@ const tabs=[['askanyai','s3'],['templates','s0'],['howtouse','s1'],['history','s
  }));
  const labels=Object.fromEntries(manifests);
  fs.writeFileSync(path.join(dest,'labels.json'),JSON.stringify(labels));
- console.log('CAPTURED',3*38*4,'current UI views');
+ console.log('CAPTURED',3*38*5,'current UI views');
  }finally{await b.close();server.close();}
 })().catch(e=>{console.error(e);server.close();process.exitCode=1;});
