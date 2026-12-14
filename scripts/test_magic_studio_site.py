@@ -41,13 +41,18 @@ async def main():
             assert 'Coming Soon' not in result['chat'],(code,'stale availability')
             assert await page.locator('#magic-studio [data-ms-scene="3"] [data-ms-recording-prompt]').text_content()==t['recordingPrompt'],(code,'demo prompt')
             assert not result['overflow'],(code,'overflow',result['overflow'])
+            stage_height=await page.locator("#magic-studio .ms-stage").evaluate("el=>el.getBoundingClientRect().height")
+            caption_height=await page.locator("#magic-studio .ms-caption").evaluate("el=>el.getBoundingClientRect().height")
             for n in range(8):
                 await page.evaluate('(n)=>document.querySelectorAll("#magic-studio .ms-step")[n].click()',n)
                 assert await page.locator('#ms-count').text_content()==f'{n+1} / 8'
                 assert await page.locator('#magic-studio .ms-scene:not([hidden])').count()==1
+                assert abs(await page.locator("#magic-studio .ms-stage").evaluate("el=>el.getBoundingClientRect().height")-stage_height)<=1
+                assert abs(await page.locator("#magic-studio .ms-caption").evaluate("el=>el.getBoundingClientRect().height")-caption_height)<=1
                 if n==5:
+                    assert await page.locator("#magic-studio .pg-parrot-source").evaluate("(img)=>img.complete && img.naturalWidth>0")
                     assert await page.locator('#magic-studio [data-ms-scene="5"] [data-ms-recording-sample]').text_content()==t['recordingSample']
-                    assert await page.locator('#magic-studio [data-ms-scene="5"] img').evaluate('(img)=>img.complete && img.naturalWidth===224')
+                    assert await page.locator('#magic-studio [data-ms-scene="5"] .pg-parrot-result').evaluate('(img)=>img.complete && img.naturalWidth===224')
             print('PASS',code,'8 stages, 8 themes, 10 actions, chat, mobile layout',flush=True)
         await page.evaluate("window._pgI18n.setLang('EN','🇺🇸')")
         await page.evaluate("document.getElementById('magic-studio').closest('details').open=true")
