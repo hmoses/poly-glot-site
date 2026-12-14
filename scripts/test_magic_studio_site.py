@@ -15,6 +15,7 @@ async def main():
         page=await browser.new_page(viewport={'width':390,'height':844},reduced_motion='reduce')
         await page.goto('http://127.0.0.1:'+str(server.server_port)+'/?lang=EN',wait_until='domcontentloaded')
         await page.wait_for_function('window._pgMagicStudioChatLookup && window._pgI18n')
+        await page.evaluate("document.getElementById('magic-studio').closest('details').open=true")
         for code,t in catalog.items():
             await page.evaluate('(c)=>window._pgI18n.setLang(c,window._pgI18n.LANGS.find(x=>x.code===c)?.flag)',code)
             await page.wait_for_function("(c)=>document.querySelector('#magic-studio').lang===(c==='ZH_TW'?'zh-Hant':c.toLowerCase())",arg=code)
@@ -27,14 +28,18 @@ async def main():
             badge=await page.locator('#ms-available-badge').text_content()
             assert badge in result['chat'] and 'Poly-Glot AI Workspace' in badge,(code,'availability')
             assert 'Coming Soon' not in result['chat'],(code,'stale availability')
-            assert await page.locator('#magic-studio [data-ms-scene="3"] [data-ms-sd="3"]').text_content()==t['steps'][3][1],(code,'demo prompt')
+            assert await page.locator('#magic-studio [data-ms-scene="3"] [data-ms-recording-prompt]').text_content()==t['recordingPrompt'],(code,'demo prompt')
             assert not result['overflow'],(code,'overflow',result['overflow'])
             for n in range(8):
                 await page.evaluate('(n)=>document.querySelectorAll("#magic-studio .ms-step")[n].click()',n)
                 assert await page.locator('#ms-count').text_content()==f'{n+1} / 8'
                 assert await page.locator('#magic-studio .ms-scene:not([hidden])').count()==1
+                if n==5:
+                    assert await page.locator('#magic-studio [data-ms-scene="5"] [data-ms-recording-sample]').text_content()==t['recordingSample']
+                    assert await page.locator('#magic-studio [data-ms-scene="5"] img').evaluate('(img)=>img.complete && img.naturalWidth===224')
             print('PASS',code,'8 stages, 8 themes, 10 actions, chat, mobile layout',flush=True)
         await page.evaluate("window._pgI18n.setLang('EN','🇺🇸')")
+        await page.evaluate("document.getElementById('magic-studio').closest('details').open=true")
         await page.locator('#magic-studio').scroll_into_view_if_needed()
         await page.evaluate("document.querySelectorAll('#magic-studio .ms-step')[2].click()")
         await page.locator('#magic-studio .ms-demo').first.screenshot(path='/tmp/magic-site-preview.png')

@@ -1,0 +1,32 @@
+name: Localized Magic Studio walkthrough
+on:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'assets/js/magic-studio-site.js'
+      - 'assets/img/magic-recording-example.webp'
+      - 'scripts/test_magic_studio_site.py'
+      - '.github/workflows/magic-recording-demo.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'assets/js/magic-studio-site.js'
+      - 'assets/img/magic-recording-example.webp'
+      - 'scripts/test_magic_studio_site.py'
+      - '.github/workflows/magic-recording-demo.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  localized-demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.55.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/test_magic_studio_site.py
