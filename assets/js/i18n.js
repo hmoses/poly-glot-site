@@ -6,6 +6,10 @@
 (function(){
 "use strict";
 
+// Runtime localization controller: owns language selection, page translation,
+// directionality, and synchronization with embedded workspace/chat surfaces.
+// Keep translation dictionaries and runtime behavior separate from app entitlement logic.
+
 // ===== 38 LANGUAGES — same codes, flags, order as the app =====
 var LANGS=[
 {code:"EN",flag:"🇺🇸",name:"English"},
