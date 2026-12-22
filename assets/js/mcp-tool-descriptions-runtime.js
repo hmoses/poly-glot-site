@@ -6,7 +6,7 @@
 (function(w,d){'use strict';
 var TOOLS=['search_templates','get_template','build_prompt','prepare_compare','get_language_options','get_subscription_status','open_workspace','transcribe_audio','detect_language','translate_text','localize_text','get_custom_model_capabilities','validate_custom_model','run_custom_model','prepare_custom_compare'];
 var EN=[
-'Search 1,000+ templates','View template details','Fill & generate prompts','Compare across 2–8 AIs',
+'Search 2,000+ templates','View template details','Fill & generate prompts','Compare across 2–8 AIs',
 '38 supported languages','Check your plan','Launch full workspace',
 'Transcribe audio for Poly-Glot workflows','Detect text language and map it to a supported language',
 'Translate text while preserving meaning and formatting',

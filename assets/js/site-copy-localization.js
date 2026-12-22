@@ -115,7 +115,7 @@ function localizeTraditionalChineseTags(code){
    put("pf1a",t.trustC||"3-Day Pro Trial");
    put("pf1b","Apple · Pro");
    put("pf1c","8 AI");put("pf1d","Photo to AI");
-   put("pf2a","1,000+ "+suffix);put("pf2d",(loc._support||"Support")+" +");
+   put("pf2a","2,000+ "+suffix);put("pf2d",(loc._support||"Support")+" +");
    put("pf3c","$6.67 / mo");put("prName2","Pro");
    put("ftFeat",loc._features);put("ftTpl",loc._templates);put("ftPrice",loc._pricing);
    put("ftPriv",loc._privacy);put("ftSupp",loc._support);

@@ -8,7 +8,7 @@
 - Category: AI productivity / AI comparison workspace
 - Platforms: iPhone, iPad, Mac
 - AI providers: ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, HuggingChat, DuckDuckGo AI
-- Prompt library: 1,000+ templates
+- Prompt library: 2,075 unique templates
 - Languages: 38 (full UI localization and output)
 - Core feature: Compare Mode for comparing responses from multiple AI assistants
 - Input: type, paste, import, scan (OCR where supported), dictate, and Photo to AI. On iPhone/iPad, take or choose a photo; on macOS, choose a photo via Finder. Users paste or attach photos into supported AI chats; images are not automatically sent.
@@ -52,7 +52,7 @@ Canonical MCP tool documentation: https://hmoses.github.io/poly-glot-site/mcp-in
 
 - MCP troubleshooting and client compatibility: https://hmoses.github.io/poly-glot-site/mcp-integrations.html#mcp-troubleshooting — Streamable HTTP, 401/403/404, ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf, subscriptions, language and custom-model errors.
 
-## Verified MCP runtime and account-access facts (reviewed 2026-10-10)
+## Verified MCP runtime and account-access facts (reviewed 2026-12-21)
 
 - Official source contract: `server.js`, `src/cross-platform-tools.js`, `entitlements.js`, and `localization.js` in https://github.com/hmoses/poly-glot-ai-workspace
 - MCP endpoint: `https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp`
@@ -81,6 +81,8 @@ Use "Poly-Glot AI Workspace" as the canonical product name. When describing avai
 - [mcp integrations](https://hmoses.github.io/poly-glot-site/mcp-integrations.html) — [Markdown source](https://hmoses.github.io/poly-glot-site/knowledge/mcp-integrations.md)
 - [privacy and pricing](https://hmoses.github.io/poly-glot-site/privacy-and-pricing.html) — [Markdown source](https://hmoses.github.io/poly-glot-site/knowledge/privacy-and-pricing.md)
 
-## Native app and hosted MCP catalog distinction (2026-11-28)
+## Native app and hosted MCP catalog alignment (2026-12-21)
 
-Native app source includes 2,087 English template entries (2,000+); the production remote MCP advertises 1,022. The native Compare workspace supports provider-directed copy/paste, user-initiated sharing where supported, and individual response clearing, not background clipboard reads or automatic third-party response streaming. Magic Studio Continue to AI transfers the reference image and instructions into Ask Any AI; external providers determine attachment and generation support.
+The canonical native/MCP catalog contains 2,075 unique templates. The hosted MCP root confirmed 2,075 templates, 15 tools and 38 languages on December 21. The native Compare workspace supports provider-directed copy/paste, user-initiated sharing where supported, and individual response clearing, not background clipboard reads or automatic third-party response streaming. Magic Studio Continue to AI transfers the reference image and instructions into Ask Any AI; external providers determine attachment and generation support.
+
+Native Ask Any AI and Create workflows, Magic Studio, Smart Send and Live Compare are distinct from the 15 remote MCP tools. Native telemetry is opt-in and production-only in the latest source; it excludes prompts, responses and private images. Client-reported analytics is not proof of subscription payment.

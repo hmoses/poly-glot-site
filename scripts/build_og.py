@@ -71,7 +71,7 @@ d.text((75,354),"One prompt. Multiple perspectives. Better decisions.",font=font
 # Feature row with icon-led labels.
 grad_text(76,428,"38 languages",23)
 d.text((308,428),"|",font=font(25),fill=(127,133,164,255))
-grad_text(333,428,"1,000+ templates",23,start=(75,200,255),end=(77,150,255))
+grad_text(333,428,"2,000+ templates",23,start=(75,200,255),end=(77,150,255))
 d.text((587,428),"|",font=font(25),fill=(127,133,164,255))
 grad_text(620,428,"MCP",23,start=(206,131,245),end=(138,115,255))
 # Apple device availability: symbols are graphic indicators, not hyperlinks.

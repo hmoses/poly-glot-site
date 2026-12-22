@@ -12,7 +12,7 @@ function apply(){
   var v=policy[code],d=dict[code]||(dict[code]={});
   d.prH=v[0];d.prSub=v[3];d.prTier1=d.trustC||'3-Day Pro Trial';d.prName1='Pro';d.prDesc1=v[0];
   // Use existing locale-specific short feature labels; full billing disclosures belong below the title, not inside checkmark rows.
-  d.pf1a=d.pf2a||'1,000+ Templates';
+  d.pf1a=d.pf2a||'2,000+ Templates';
   d.pf1b=d.pf2b||'Compare Mode';
   d.pf1c=d.pf2c||'Unlimited Sends';
   d.pf1d=d.f5||'38 Languages';
@@ -31,7 +31,7 @@ function apply(){
      responses.thanks=v[0]+' '+v[3];
    }
    if(responses.fallback&&/free:|9 AI|24.hour|24.hours|free templates|24 horas/i.test(responses.fallback)){
-     responses.fallback='Poly-Glot AI Workspace · 8 AI · 1,000+ templates · 38 languages.\n\n'+answer;
+     responses.fallback='Poly-Glot AI Workspace · 8 AI · 2,000+ templates · 38 languages.\n\n'+answer;
    }
    if(responses.greeting&&/9 AI/.test(responses.greeting))responses.greeting=responses.greeting.replace(/9 AI/g,'8 AI');
   }

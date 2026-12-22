@@ -139,3 +139,7 @@ The production MCP endpoint and live server/tool catalog determine runtime behav
 ## Current pricing contract (verified October 23, 2026)
 
 The hosted MCP integrates with Poly-Glot's verified Apple subscription entitlements. Eligible customers explicitly authorize the 3-day introductory Pro trial in the native iOS/macOS app, followed by paid renewal unless canceled. US reference prices are $9.99 per month and $79.99 per year; the Apple purchase sheet determines storefront price and eligibility. **There is no post-trial recurring free Send, free-template allowance, or MCP-initiated billing.** Read-only discovery may remain available. Premium prompt-building, comparison and language/BYOM execution require verified access. MCP.so/Glama cached listings can display superseded descriptions; this document and the live entitlement response are more authoritative than those caches.
+
+## December 21 catalog and release alignment
+
+The shared canonical catalog contains 2,075 unique templates, and the hosted MCP root confirms 15 tools, 38 languages and no recurring free allowances. Native Ask Any AI, Create, Magic Studio, Smart Send and Live Compare are not additional hosted MCP tools. Native production-only opt-in analytics is separate from MCP operational reporting and does not grant entitlements. App Store review candidates do not advance the public minimum build.
