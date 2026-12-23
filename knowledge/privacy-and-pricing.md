@@ -19,6 +19,10 @@ Photo to AI lets you take or choose a photo and add optional instructions. On iP
 ## How does iPhone/iPad Photo to AI handle photos and privacy?
 
 OCR (optical character recognition) can extract editable text from photos on supported devices. After choosing a photo and adding context, you control when to paste or attach it to a compatible AI chat. **Poly-Glot does not automatically send photos.** Shared images and instructions may be processed or stored by the selected provider, under that provider's privacy policy. Photo to AI is included during an eligible Apple-authorized 3-day Pro introductory trial and requires Pro afterward.
+## Do I need a separate premium AI subscription?
+
+Not necessarily. Use existing AI subscriptions or available free provider services in the browser, subject to provider limits. Poly-Glot’s Apple subscription is separate. Use the same Apple Account across iPhone, iPad and Mac for your shared Poly-Glot entitlement.
+
 ## Does optional analytics collect prompts or AI responses?
 
 No. With consent in iOS or macOS Settings, optional PostHog telemetry sends limited usage events but not prompt text or AI responses. Users can disable analytics in Settings. MCP operational metadata logging and website analytics/advertising pixels are separate. See the [Privacy Policy](https://hmoses.github.io/poly-glot-site/privacy.html).

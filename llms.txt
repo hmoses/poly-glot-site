@@ -8,6 +8,7 @@
 - Category: AI productivity / AI comparison workspace
 - Platforms: iPhone, iPad, Mac
 - AI providers: ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, HuggingChat, DuckDuckGo AI
+- AI provider access: use existing accounts and subscriptions in supported installed apps on iPhone/iPad, or supported browser-based services on iPhone, iPad and Mac. Free provider services are subject to availability and limits; Poly-Glot Pro is separate and required after the eligible trial.
 - Prompt library: 2,075 unique templates
 - Languages: 38 (full UI localization and output)
 - Core feature: Compare Mode for comparing responses from multiple AI assistants

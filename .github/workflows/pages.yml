@@ -28,6 +28,10 @@ jobs:
           node scripts/verify-mac-photo-preview.mjs
           node scripts/verify-ios-photo-preview-v870.mjs
           node scripts/test-provider-access-copy.cjs
+          node scripts/test-chatbot-provider-updates.cjs
+          node scripts/test-preview-release-assets.cjs
+          node --check assets/js/actual-site-demo.js
+          node --check assets/js/current-ui-preview.js
       - name: Check Photo-to-AI, MCP and parallax JavaScript syntax
         run: |
           node --check assets/js/photo-to-ai-site.js
@@ -37,6 +41,16 @@ jobs:
           node --check assets/js/mcp-tool-descriptions-1.js
           node --check assets/js/mcp-tool-descriptions-2.js
           node --check assets/js/zh-tw-page-polish.js
+      - name: Test localized actual-device previews and chatbot
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium webkit
+          node scripts/test-current-ui-preview.cjs
+          python3 -m http.server 8897 --bind 127.0.0.1 > /tmp/polyglot-site-test.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
+          node scripts/test-chatbot-live-preview.cjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

@@ -17,6 +17,10 @@ Poly-Glot prepares one consistent prompt for the providers you select. The app s
 
 Poly-Glot lists ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, HuggingChat, and DuckDuckGo AI. Provider availability and capabilities may change.
 
+## Can I use my existing AI subscriptions or free AI services?
+
+Yes. Use supported installed AI apps on iPhone or iPad, or supported AI services in the browser on iPhone, iPad and Mac. Your existing AI accounts and paid plans remain separate from Poly-Glot. Free provider services depend on availability and provider limits; active Poly-Glot Pro is required after the eligible Apple trial.
+
 ## Does Poly-Glot automatically send to every provider?
 
 No. You choose which AI providers to use. In an MCP client, `prepare_compare` generates a comparison plan rather than executing provider requests. Sending, displaying, and comparing actual answers depend on the chosen app or client and each provider.
