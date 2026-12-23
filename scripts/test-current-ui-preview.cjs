@@ -31,6 +31,15 @@ for(const engine of [webkit,chromium]){const b=await engine.launch();try{
    check(shell.classList.contains(device==='ipad'?'pg-tablet-shell':device==='iphone'?'pg-phone-shell':'pg-laptop-shell'),'device identity');
    check((device==='mac')===getComputedStyle(shell).backgroundImage.includes('original-mac-frame'),'Mac art only on Mac');
    check((device==='ipad')===(getComputedStyle(shell.querySelector('.pg-tablet-camera')).display!=='none'),'iPad camera only on tablet');
+   if(device!=='mac'){
+    const a=shell.getBoundingClientRect(),r=display.getBoundingClientRect(),style=getComputedStyle(shell);
+    const inset=[r.left-a.left,r.top-a.top,a.right-r.right,a.bottom-r.bottom];
+    check(Math.max(...inset)-Math.min(...inset)<1,'even bezel '+device+' '+code);
+    check(Math.abs(inset[0]-(device==='iphone'?5:7))<1,'thin mobile bezel '+device+' '+code);
+    check(style.backgroundImage==='none'&&style.backgroundColor==='rgb(8, 9, 12)','dark neutral bezel '+device);
+    check(Math.abs(parseFloat(getComputedStyle(display).borderTopLeftRadius)-(parseFloat(style.borderTopLeftRadius)-inset[0]))<1,'concentric device corners');
+    if(device==='iphone')check(getComputedStyle(shell,'::before').display==='none'&&getComputedStyle(shell,'::after').display==='none','no artificial top/bottom chin');
+   }
    check(getComputedStyle(shell.querySelector('.pg-device-home')).display==='none','no duplicate native chrome');
    check([...root.querySelectorAll('[data-screen]')].every(b=>{const t=b.getBoundingClientRect(),r=root.getBoundingClientRect();return t.left>=r.left-1&&t.right<=r.right+1&&t.top>=r.top-1&&t.bottom<=display.getBoundingClientRect().top+1;}),'all tabs fit display '+device+' '+code);
    check(device==='iphone'?box.height>box.width:box.width>box.height,'device-specific aspect ratio '+device);
@@ -67,6 +76,16 @@ for(const engine of [webkit,chromium]){const b=await engine.launch();try{
  await page.evaluate(()=>document.querySelector('button[data-device="mac"]').click());
  const desktop=await page.evaluate(()=>{const f=document.getElementById('pg-current-full-preview'),s=document.querySelector('.pg-current-stage'),r=f.getBoundingClientRect();return {width:r.width,height:r.height,stage:s.clientWidth};});
  assert(desktop.width>=700&&desktop.width>desktop.height&&desktop.width>=desktop.stage*.75,JSON.stringify(desktop));
+ for(const width of [320,390,768,1024,1440]){
+  await page.setViewportSize({width,height:960});
+  for(const device of ['iphone','ipad']){
+   await page.evaluate(device=>document.querySelector('#pg-current-preview [data-device="'+device+'"]').click(),device);
+   const g=await page.evaluate(()=>{const shell=document.querySelector('#pg-current-preview .pg-device-shell'),display=shell.querySelector('.pg-device-display'),s=shell.getBoundingClientRect(),d=display.getBoundingClientRect();return {insets:[d.left-s.left,d.top-s.top,s.right-d.right,s.bottom-d.bottom],ratio:d.width/d.height,overflow:document.querySelector('#pg-current-preview').scrollWidth>document.querySelector('#pg-current-preview').clientWidth+2};});
+   const inset=device==='iphone'?(width<=768?5:6):(width<=768?7:11),ratio=device==='iphone'?390/844:4/3;
+   assert(g.insets.every(x=>Math.abs(x-inset)<1)&&Math.abs(g.ratio-ratio)<.005&&!g.overflow,JSON.stringify({width,device,g}));
+  }
+ }
+ console.log('PASS',engine.name(),'even, thin device bezels at 5 viewport widths');
  await page.waitForFunction(()=>window.PGActualSiteDemo?.state.ready);
  const demoCount=await page.evaluate(async({devices,workflow,dims,demoSteps})=>{
  const root=document.getElementById('pg-actual-site-demo'),disclosure=root.closest('details');disclosure.open=true;
