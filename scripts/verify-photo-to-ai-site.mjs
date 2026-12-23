@@ -66,7 +66,9 @@ assert(hRows.EN[0].includes('does not copy instructions or attach photos') && hR
 assert(feature.includes('renderMacSteps(handoff,lang,t)'),'Mac numbered steps must use the localized handoff catalog');
 
 assert(page.includes('id="demo"'),'Interactive workspace demo must remain present');
-assert(page.indexOf('id="screenshots"')<page.indexOf('id="value"'),'App Preview must sit directly before Value section');
+// The owner-approved conversion layout (e7d0cbf, retained by 8732791) places Value under the hero before App Preview.
+assert.equal(count(/id="value"/g,page),1,"Value section cannot be duplicated");
+assert(page.indexOf('id="value"')<page.indexOf('id="screenshots"'),'Value must precede App Preview in the conversion layout');
 assert.equal(count(/id="screenshots"/g,page),1,'App Preview cannot be duplicated');
 assert(page.includes('apple-card-parallax.js?v='),'Page must load scroll parallax');
 assert(motionCSS.includes('prefers-reduced-motion: reduce'),'Parallax must honor reduced motion');
