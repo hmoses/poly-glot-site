@@ -1,0 +1,21 @@
+
+/* Concise mobile-first marketing. Match the current workspace aesthetic. */
+.pg-compact-metrics{display:flex;flex-wrap:wrap;gap:.5rem 1rem;justify-content:center;color:var(--text-muted,#aab6cc);font-size:.86rem;line-height:1.45;margin:12px 0}
+.hero .pg-compact-metrics{justify-content:flex-start}
+.pg-compact-details{margin:12px auto;max-width:100%;text-align:start;min-width:0}
+.pg-compact-details>summary{cursor:pointer;min-height:44px;padding:10px 12px;font-weight:650;line-height:1.45;border:1px solid rgba(125,211,252,.2);border-radius:10px;overflow-wrap:anywhere}
+.pg-compact-details>summary:focus-visible{outline:2px solid #9ccaff;outline-offset:3px}
+#pg-provider-access{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;text-align:start!important}
+#pg-provider-access>strong{grid-column:1/-1}
+#pg-provider-access>p{min-width:0;padding:10px 12px;border-radius:10px;background:rgba(125,211,252,.06);overflow-wrap:anywhere}
+#pg-provider-access>p[data-pg-provider-access="1"]{border-inline-start:3px solid #60a5fa}
+#pg-provider-access>p[data-pg-provider-access="2"]{border-inline-start:3px solid #a78bfa}
+#apps .inline-response-row p{margin-block:4px;line-height:1.5}
+#apps .pg-example-caption{font-size:.78rem;color:var(--text-muted);margin:6px 0}
+#pricing .pg-trial-number{display:none!important}
+#pricing .pg-trial-details li{display:block!important;min-height:0!important;padding:3px 0!important}
+#pricing .pg-trial-details p{margin:0!important;line-height:1.45!important}
+#pricing .pg-pricing-value-intro{display:none}
+#pgGlobalFlag,#pgGlobalLangDD .gf,#pgChat-lang-flag{display:none!important}
+#pgGlobalLangDD .pgGlob-row{grid-template-columns:1fr!important}
+@media(max-width:640px){#pg-provider-access{grid-template-columns:minmax(0,1fr)}.hero .pg-compact-metrics{justify-content:center}.pg-compact-details{margin:8px 0}.pg-compact-metrics{font-size:.8rem}}
