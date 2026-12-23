@@ -89,7 +89,7 @@
   setTimeout(release, 8000);
 })();
 </script>
-<link rel="preload" href="assets/js/i18n.js?v=20261210-topic-parity" as="script" fetchpriority="low">
+<link rel="preload" href="assets/js/i18n.js?v=20261222-chatbot-provider" as="script" fetchpriority="low">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google" content="notranslate">
 <meta http-equiv="Content-Language" content="en">
@@ -3296,7 +3296,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
   <a href="#screenshots" class="pg-current-hero-link">
     <div class="pg-hero-phone-shell">
       <div class="pg-hero-phone-island" aria-hidden="true"></div>
-      <img id="pg-current-hero-img" src="assets/img/current-ui/iphone-EN-hero.webp?v=20261213-proportional" width="430" height="932" alt="Poly-Glot AI Workspace — Ask Any AI">
+      <img id="pg-current-hero-img" src="assets/img/current-ui/iphone-EN-hero.webp?v=20261222-build1224-1225" width="430" height="932" alt="Poly-Glot AI Workspace — Ask Any AI">
       <div class="pg-hero-phone-home" aria-hidden="true"></div>
     </div>
     <span id="pg-current-hero-label">App Preview</span>
@@ -3616,12 +3616,6 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
         <button type="button" role="tab" data-device="ipad">📱 iPad</button>
       </div>
       <p id="pg-current-tap-hint" class="pg-current-tap-hint">👇 Click the tabs to view:</p>
-      <div class="pg-current-stage">
-        <div class="pg-device-shell">
-          <div class="pg-tablet-camera" aria-hidden="true"></div>
-          <div class="pg-device-display">
-            <div class="pg-device-status" aria-hidden="true"><span>9:41</span><span>▮▮▮ ◒ ▰</span></div>
-            <div class="pg-preview-brand"><img src="assets/img/icon-128.png" alt="" width="22" height="22"><strong>Poly-Glot AI Workspace</strong><span id="pg-current-lang">EN</span></div>
             <div class="pg-current-app-tabs" role="tablist" aria-label="App Preview">
               <button type="button" role="tab" data-screen="askanyai">Ask Any AI</button>
               <button type="button" role="tab" data-screen="templates">Templates</button>
@@ -3629,8 +3623,14 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
               <button type="button" role="tab" data-screen="howtouse">How to Use</button>
               <button type="button" role="tab" data-screen="history">History</button>
             </div>
+      <div class="pg-current-stage">
+        <div class="pg-device-shell">
+          <div class="pg-tablet-camera" aria-hidden="true"></div>
+          <div class="pg-device-display">
+            <div class="pg-device-status" aria-hidden="true"><span>9:41</span><span>▮▮▮ ◒ ▰</span></div>
+            <div class="pg-preview-brand"><img src="assets/img/icon-128.png" alt="" width="22" height="22"><strong>Poly-Glot AI Workspace</strong><span id="pg-current-lang">EN</span></div>
             <div id="pg-current-panel" role="tabpanel"><div id="pg-current-full-preview" role="region" tabindex="0" aria-label="Ask Any AI">
-              <img id="pg-current-image" src="assets/img/current-ui/iphone-EN-askanyai.webp" width="390" alt="Poly-Glot AI Workspace — Ask Any AI" loading="lazy">
+              <img id="pg-current-image" src="assets/img/current-ui/iphone-EN-askanyai.webp" width="390" alt="Poly-Glot AI Workspace — Ask Any AI" loading="eager">
             </div></div>
             <div class="pg-device-home" aria-hidden="true"><span></span></div>
           </div>
@@ -4692,6 +4692,28 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
     <h2 class="section-title" style="text-align:center" data-i18n="demoH">Compare AIs. Work in Your Language.</h2>
     <p class="section-sub" style="text-align:center;margin:0 auto 48px" data-i18n="demoSub">See Ask Any AI, Compare Mode, and Poly-Glot’s fully localized interface working together in one live demo.</p>
 
+    <div id="pg-actual-site-demo" data-device="iphone" data-no-translate>
+      <div class="pg-demo-devices" role="tablist" aria-label="Device">
+        <button type="button" data-demo-device="mac" role="tab">💻 Mac</button>
+        <button type="button" data-demo-device="iphone" role="tab">📱 iPhone</button>
+        <button type="button" data-demo-device="ipad" role="tab">📱 iPad</button>
+      </div>
+      <p id="pg-actual-demo-note" data-pg-recovery="4">Example — no AI request</p>
+      <div class="pg-demo-steps" role="tablist" aria-label="Workflow">
+        <button type="button" data-demo-step="0" role="tab">Create</button>
+        <button type="button" data-demo-step="1" role="tab">Send</button>
+        <button type="button" data-demo-step="2" role="tab">Collect</button>
+        <button type="button" data-demo-step="3" role="tab">Compare</button>
+      </div>
+      <div class="pg-demo-stage"><div class="pg-demo-hardware">
+        <div class="pg-demo-screen">
+          <img id="pg-actual-demo-image" src="assets/img/current-ui/iphone-EN-demo-prompt.webp?v=20261222-build1224-1225" width="390" height="844" alt="Poly-Glot AI Workspace — Ask Any AI" loading="eager">
+          <span id="pg-actual-demo-cursor" aria-hidden="true" hidden></span>
+        </div>
+      </div></div>
+      <button type="button" id="pg-actual-demo-play" aria-label="See a Step-by-Step Demo">▶ <span>See a Step-by-Step Demo</span></button>
+    </div>
+    <div id="pg-legacy-site-demo" hidden inert aria-hidden="true">
     <div style="display:flex;gap:40px;justify-content:center;align-items:flex-start;flex-wrap:wrap">
 
     <!-- ===== ORIGINAL ASK ANY AI DEMO ===== -->
@@ -4929,6 +4951,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
 
     <div class="demo-controls">
       <button class="demo-replay-btn" onclick="demoReplay()">&#8634; Replay Demo</button>
+    </div>
     </div>
   </div>
 </section>
@@ -6326,6 +6349,8 @@ function _demoStart() {
       <option value="What is Poly-Glot?">What is Poly-Glot?</option>
       <option value="How much does it cost?">Pricing</option>
       <option value="Which AI providers?">Which AIs?</option>
+      <option value="AI provider access">Use your favorite AIs — free or paid</option>
+      <option value="Latest workflow updates">Latest workflow updates</option>
       <option value="How does it work?">How it works</option>
       <option value="Free plan">Subscription after trial</option>
       <option value="Free trial">Start your 3-day free trial</option>
@@ -6717,6 +6742,7 @@ function _demoStart() {
     'what is poly-glot': ['compare', 'templates'],
     'how much': ['pricing'], 'free plan': ['pricing'], trial: ['pricing'],
     'after trial': ['pricing'], cancel: ['pricing', 'support'], payment: ['pricing'],
+    'provider access': ['pricing','compare'], 'latest workflow updates': ['compare','support'],
     'which ai': ['compare'], compare: ['compare'], 'live compare': ['compare','pricing'], differ: ['compare','pricing'],
     template: ['templates'], 'template categories': ['templates'], custom: ['templates'],
     language: ['languages'], 'app language': ['languages'], 'output language': ['languages'],
@@ -6751,6 +6777,7 @@ function _demoStart() {
       }
     }
     if (topic === 'feature' && window._pgMagicStudioChatSummary) answer += window._pgMagicStudioChatSummary();
+    if (window.PGChatUpdates) answer = window.PGChatUpdates.answerTopic(topic,lang,answer);
     var labels = chat && chat.getTopics ? chat.getTopics(lang) : {};
     var links = (chatTopicGuides[topic] || []).map(function(key) {
       var guide = chatGuidePages[key];
@@ -6766,6 +6793,7 @@ function _demoStart() {
     // SECURITY: Sanitize input before processing
     if (typeof q !== 'string') return answerWithGuides('what is poly-glot');
     q = q.toLowerCase().trim().slice(0, 500);
+    if (window.PGChatUpdates) { var updatedTopic=window.PGChatUpdates.lookup(q,_chatLang()); if(updatedTopic)return answerWithGuides(updatedTopic); }
     var f=window.PGProductFacts;if(f){var localLive=f.current().live[0].toLowerCase();if(q.includes("live compare")||q.includes(localLive)||/\bbyom\b|openrouter|custom relay/.test(q))return answerWithGuides("live compare");}
     // Magic Studio intent must precede generic image, provider and pricing queries.
     if (window._pgMagicStudioChatLookup) {
@@ -6882,7 +6910,7 @@ function _demoStart() {
     var lang=_chatLang(),labels=window._pgChatI18n?window._pgChatI18n.getTopics(lang):{};
     var live=window.PGProductFacts?window.PGProductFacts.current().live[0]:"Live Compare";
     var magic=window._pgMagicStudioChatTopic?window._pgMagicStudioChatTopic():"Magic Studio";
-    var topics=[["compare",labels._compare||"Compare Mode"],["live compare",live],["magic studio",magic],["template",labels._templates||"Templates"],["language",labels._languages||"Languages"],["how much",labels._pricing||"Pricing"],["mcp",labels._mcp||"MCP"],["support",labels._support||"Support"]];
+    var topics=[["provider access",labels._providerAccess||"AI provider access"],["latest workflow updates",labels._latestWorkflow||"Latest workflow updates"],["compare",labels._compare||"Compare Mode"],["live compare",live],["magic studio",magic],["template",labels._templates||"Templates"],["language",labels._languages||"Languages"],["how much",labels._pricing||"Pricing"],["mcp",labels._mcp||"MCP"],["support",labels._support||"Support"]];
     var div=document.createElement("div");div.className="pgChat-suggestions";
     topics.forEach(function(row){var b=document.createElement("button");b.type="button";b.dataset.topic=row[0];b.textContent=row[1];b.setAttribute("onclick","pgChat.ask(this.textContent)");div.appendChild(b);});
     return div.outerHTML;
@@ -7968,7 +7996,7 @@ function _demoStart() {
 <!-- ===== END GLOBAL IMAGE + DEVICE LIGHTBOX ===== -->
 
 <!-- Global i18n — 38 languages, same flags as the app -->
-<script src="assets/js/i18n.js?v=20261210-topic-parity"></script>
+<script src="assets/js/i18n.js?v=20261222-chatbot-provider"></script>
 <script src="assets/js/homepage-core-locales-extra.js?v=2026-10-08-all38"></script>
 <script src="assets/js/site-accuracy-locale-overrides.js?v=2026-10-08-facts"></script>
 <script src="assets/js/site-accuracy-all-languages.js?v=2026-10-08-complete"></script>
@@ -15045,7 +15073,9 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <link rel="stylesheet" href="assets/css/mobile-layout-2026.css?v=20261210-conversion">
 <script defer src="assets/js/workspace-recovery-copy.js?v=20261213"></script>
 <script defer src="assets/js/provider-access-copy.js?v=20261222"></script>
-<link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261213-proportional">
-<script defer src="assets/js/current-ui-preview.js?v=20261213-proportional"></script>
+<script defer src="assets/js/chatbot-provider-updates.js?v=20261222"></script>
+<link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261222-build1224-1225">
+<script defer src="assets/js/current-ui-preview.js?v=20261222-build1224-1225"></script>
+<script defer src="assets/js/actual-site-demo.js?v=20261222-build1224-1225"></script>
 </body>
 </html>

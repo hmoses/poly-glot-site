@@ -6,7 +6,7 @@ const sizes={mac:[1200,850],iphone:[390,844],ipad:[1024,768]};
 let device=matchMedia('(max-width:768px)').matches?'iphone':'mac',screen='askanyai',labels=null;
 const code=()=>String(window._pgI18n?.curLang?.()||'EN').toUpperCase().replace(/-/g,'_');
 const byId=id=>document.getElementById(id);
-const filename=(d,l,s)=>base+d+'-'+l+'-'+s+'.webp?v=20261213-proportional';
+const filename=(d,l,s)=>base+d+'-'+l+'-'+s+'.webp?v=20261222-build1224-1225';
 function render(){
  const lang=labels?.[device]?.[code()]?code():'EN',names=labels?.[device]?.[lang]||['Ask Any AI','Templates','Magic Studio','How to Use','History'];
  root.dataset.device=device;
@@ -14,13 +14,13 @@ function render(){
  root.dir=['AR','HE'].includes(lang)?'rtl':'ltr';
  root.lang=lang.replace('_','-').toLowerCase();
  root.querySelectorAll('button[data-device]').forEach(b=>{const active=b.dataset.device===device;b.setAttribute('aria-selected',String(active));b.setAttribute('aria-controls','pg-current-panel');b.tabIndex=active?0:-1;});
- root.querySelectorAll('[data-screen]').forEach((b,i)=>{b.textContent=i===2?'Magic Studio':names[i];const active=b.dataset.screen===screen;b.setAttribute('aria-selected',String(active));b.setAttribute('aria-controls','pg-current-panel');b.tabIndex=active?0:-1;});
+ root.querySelectorAll('[data-screen]').forEach((b,i)=>{b.textContent=names[i];const active=b.dataset.screen===screen;b.setAttribute('aria-selected',String(active));b.setAttribute('aria-controls','pg-current-panel');b.tabIndex=active?0:-1;});
  const path=filename(device,lang,screen),image=byId('pg-current-image'),alt='Poly-Glot AI Workspace — '+names[screens.indexOf(screen)];
  if(image.getAttribute('src')!==path)image.src=path;
  byId('pg-current-full-preview').scrollTop=0;
  image.removeAttribute('height');image.removeAttribute('width');image.alt=alt;
  root.dataset.screen=screen;
- byId('pg-current-full-preview').setAttribute('aria-label',({mac:'Mac',iphone:'iPhone',ipad:'iPad'})[device]+' · '+(screen==='magicstudio'?'Magic Studio':names[screens.indexOf(screen)]));
+ byId('pg-current-full-preview').setAttribute('aria-label',({mac:'Mac',iphone:'iPhone',ipad:'iPad'})[device]+' · '+names[screens.indexOf(screen)]);
  byId('pg-current-lang').textContent=lang.replace('_','-');
  const invitation=window._pgMacPreviewTabCTA?.invitations?.[lang]||'Click the tabs to view:';
  byId('pg-current-tap-hint').textContent='👇 '+invitation;
