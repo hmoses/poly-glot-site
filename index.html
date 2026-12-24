@@ -54,7 +54,7 @@
   }, { once: true });
 })();
 </script>
-<link rel="preload" href="assets/js/i18n.js?v=20261222-chatbot-provider" as="script" fetchpriority="low">
+<link rel="preload" href="assets/js/i18n.js?v=20261224-flags" as="script" fetchpriority="low">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google" content="notranslate">
 <meta http-equiv="Content-Language" content="en">
@@ -1316,7 +1316,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
 #pgChat-window{max-width:calc(100vw - 24px);max-height:calc(100dvh - 110px)}
 #pgChat-window[dir="rtl"]{direction:rtl}
 </style>
-<link rel="stylesheet" href="assets/css/compact-marketing.css?v=20261222">
+<link rel="stylesheet" href="assets/css/compact-marketing.css?v=20261224-flags">
 </head>
 <body class="pg-premium-home pg-story-home">
 
@@ -1366,8 +1366,8 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
     <div class="hero-inner">
       <div class="hero-content">
         <div class="hero-badge" data-i18n="heroBadge"><span class="dot"></span> Available Now on Mac, iPhone &amp; iPad</div>
-        <h1 data-no-translate><span data-no-translate data-pg-story="0" class="gradient-text">AI changes. Your workflow doesn’t have to.</span></h1>
-        <p data-no-translate data-pg-story="1" class="hero-sub">Create a prompt once. Choose the AI that fits your task. Compare results in your language.</p>
+        <h1 data-no-translate><span data-no-translate data-pg-story="0" class="gradient-text">8 AIs. 38 Languages. One Workspace.</span></h1>
+        <p data-no-translate data-pg-story="1" class="hero-sub">Create once. Send to multiple AIs. Compare answers.</p>
 
         <div class="hero-actions hero-actions-conversion">
           <a class="btn-coming-soon hero-primary-download" data-pg-cta="hero" data-no-translate href="https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285" data-app-store-auto="true" style="text-decoration:none;color:inherit">
@@ -1378,7 +1378,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
         </div>
         <p class="hero-trial-note pg-hero-provider-note" data-no-translate data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p>
         <div class="hero-trial-note" data-no-translate data-pg-compact-trial>Start your 3-day free trial. Apple checkout confirms trial availability and subscription terms. Unless canceled, Apple charges the displayed plan price after the trial and renews automatically.</div>
-        <p class="pg-story-hero-proof" data-no-translate data-pg-acquisition="0">8 AIs. 38 Languages. One Workspace.</p><div class="pg-compact-metrics"><span data-i18n="f1">2,000+ Prompt Templates</span></div>
+        <div class="pg-compact-metrics"><span data-i18n="f1">2,000+ Prompt Templates</span></div>
       </div>
       <div id="pg-compact-hero" data-no-translate>
   <a href="#screenshots" class="pg-current-hero-link">
@@ -1494,7 +1494,6 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
         <div class="pg-live-iphone-intro">
           <p class="pg-live-iphone-headline" data-pg-compact="9" data-no-translate>Same question. Different answers. Better decisions.</p>
           <p class="pg-example-caption" data-no-translate data-pg-recovery="4">Example — no AI request</p>
-          <label class="pg-live-iphone-language"><span data-pg-acquisition="4" data-no-translate>Languages</span><select id="pg-live-iphone-language" disabled><option value="EN">English</option></select></label>
           <button class="pg-demo-replay" type="button" data-pg-premium="1" data-no-translate disabled>Replay demo</button>
           <div class="pg-live-iphone-stage" aria-live="off">Live Compare</div>
           <div class="pg-live-iphone-progress" aria-hidden="true"><span></span></div>
@@ -1568,6 +1567,19 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
       </div></div>
       <div class="pg-demo-progress" aria-hidden="true"><span></span></div><button type="button" id="pg-actual-demo-play" aria-label="See a Step-by-Step Demo"><b aria-hidden="true">▶</b> <span>See a Step-by-Step Demo</span></button>
     </div>
+    <section id="pg-localization-demo" aria-labelledby="pg-localization-heading" data-pg-localization="ready" data-pg-locale="EN">
+      <div class="pg-localization-intro">
+        <h3 id="pg-localization-heading" data-i18n="f5">Fully Localized in 38 Languages</h3>
+        <label class="pg-live-iphone-language" data-no-translate><span data-pg-acquisition="4">Languages</span><select id="pg-localization-language" disabled><option value="EN">English</option></select></label>
+        <button type="button" class="pg-localization-replay" data-no-translate disabled>Replay demo</button>
+        <div class="pg-live-iphone-progress" aria-hidden="true"><span></span></div>
+      </div>
+      <div class="pg-live-iphone-hardware">
+        <div class="pg-localization-screen" data-no-translate>
+          <img id="pg-localization-image" src="assets/img/live-iphone/EN-prompt.webp" width="430" height="932" loading="lazy" decoding="async" alt="Poly-Glot AI Workspace — English">
+        </div>
+      </div>
+    </section>
     <div id="pg-legacy-site-demo" hidden inert aria-hidden="true">
     <div style="display:flex;gap:40px;justify-content:center;align-items:flex-start;flex-wrap:wrap">
 
@@ -6052,7 +6064,7 @@ function _demoStart() {
 <!-- ===== END GLOBAL IMAGE + DEVICE LIGHTBOX ===== -->
 
 <!-- Global i18n — 38 languages, same flags as the app -->
-<script src="assets/js/i18n.js?v=20261222-chatbot-provider"></script>
+<script src="assets/js/i18n.js?v=20261224-flags"></script>
 <script src="assets/js/homepage-core-locales-extra.js?v=2026-10-08-all38"></script>
 <script src="assets/js/site-accuracy-locale-overrides.js?v=2026-10-08-facts"></script>
 <script src="assets/js/site-accuracy-all-languages.js?v=2026-10-08-complete"></script>
@@ -13132,15 +13144,16 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script defer src="assets/js/chatbot-provider-updates.js?v=20261222"></script>
 <link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261222-workflow-bezel">
 <script defer src="assets/js/current-ui-preview.js?v=20261222-build1224-1225"></script>
-<script defer src="assets/js/actual-site-demo.js?v=20261224-animated"></script>
+<script defer src="assets/js/actual-site-demo.js?v=20261224-decoded"></script>
 <script defer src="assets/js/compact-marketing-copy.js?v=20261222"></script>
 <a class="pg-sticky-download" data-app-store-auto="true" data-pg-cta="sticky" data-no-translate href="https://apps.apple.com/us/app/id6804499285"><span data-pg-acquisition="1">Download on the App Store</span></a>
 <link rel="stylesheet" href="assets/css/acquisition.css?v=20261224">
 <link rel="stylesheet" href="assets/css/premium-redesign.css?v=20261224-iphone">
-<script defer src="assets/js/premium-redesign.js?v=20261224-iphone"></script>
+<script defer src="assets/js/premium-redesign.js?v=20261224-decoded"></script>
 <script defer src="assets/js/acquisition-copy.js?v=20261224-premium"></script>
 <script defer src="assets/js/release-display.js?v=20261224"></script>
-<link rel="stylesheet" href="assets/css/story-conversion.css?v=20261224">
-<script defer src="assets/js/story-conversion.js?v=20261224"></script>
+<link rel="stylesheet" href="assets/css/story-conversion.css?v=20261224-classic-hero">
+<script defer src="assets/js/story-conversion.js?v=20261224-classic-hero"></script>
+<script defer src="assets/js/localization-demo.js?v=20261224-decoded"></script>
 </body>
 </html>

@@ -29,26 +29,26 @@ for(const [c,item] of Object.entries(manifest.locales)){
   await p.goto(base+'/?lang=EN',{waitUntil:'domcontentloaded'});
   await p.waitForFunction(()=>window.PGPremiumSite?.ready);
   const root=p.locator('#pg-live-stream'),phone=p.locator('.pg-live-iphone-screen'),img=p.locator('#pg-live-iphone-frame'),replay=p.locator('.pg-demo-replay');
-  const select=p.locator('#pg-live-iphone-language');
+  assert.equal(await root.locator('select').count(),0);
   assert.equal(await root.locator('.inline-response-row').count(),0);
-  assert.equal(await select.locator('option').count(),38);
   await replay.scrollIntoViewIfNeeded();
   // Every locale has a real result loaded at the correct phone geometry.
   for(const c of Object.keys(manifest.locales)){
-   await select.selectOption(c);
+   await p.evaluate(c=>_pgI18n.setLang(c,_pgI18n.LANGS.find(l=>l.code===c)?.flag||''),c);
    await p.waitForFunction(c=>{let i=document.querySelector('#pg-live-iphone-frame');return i.src.endsWith(c+'-result.webp')&&i.complete&&i.naturalWidth===430&&i.naturalHeight===932;},c);
    assert.equal(await root.getAttribute('data-pg-locale'),c);assert.equal(await root.getAttribute('data-pg-frame'),'result');
   }
-  await select.selectOption('EN');
+  await p.evaluate(()=>_pgI18n.setLang('EN',''));
   const box=await phone.boundingBox();assert(box.width>=150&&Math.abs(box.width/box.height-430/932)<.005);
   await p.emulateMedia({reducedMotion:'no-preference'});
-  await p.evaluate(()=>{window.__pgFrames=[];const e=document.querySelector('#pg-live-stream');new MutationObserver(()=>{const key=e.dataset.pgLocale+':'+e.dataset.pgFrame;if(window.__pgFrames.at(-1)!==key)window.__pgFrames.push(key);}).observe(e,{attributes:true,attributeFilter:['data-pg-locale','data-pg-frame']});});
+  await p.evaluate(()=>{window.__pgFrames=[];window.__pgTimes=[];const e=document.querySelector('#pg-live-stream');new MutationObserver(()=>{const key=e.dataset.pgLocale+':'+e.dataset.pgFrame;if(window.__pgFrames.at(-1)!==key){window.__pgFrames.push(key);window.__pgTimes.push(performance.now());}}).observe(e,{attributes:true,attributeFilter:['data-pg-locale','data-pg-frame']});});
   await replay.click();assert.equal(await root.getAttribute('data-pg-animation'),'running');
-  await p.waitForFunction(()=>window.PGPremiumSite.animation==='complete',null,{timeout:30000});
+  await p.waitForFunction(()=>window.PGPremiumSite.animation==='complete',null,{timeout:60000});
   const seen=await p.evaluate(()=>window.__pgFrames);
-  for(const c of ['ES','JA','AR'])assert(seen.includes(c+':empty'),'automatic language preview '+c);
+  assert(seen.every(x=>x.startsWith('EN:')),'workflow must not switch languages: '+seen);
+  const times=await p.evaluate(()=>window.__pgTimes);
   let cursor=-1;
-  for(const step of steps){const next=seen.indexOf('EN:'+step,cursor+1);assert(next>cursor,'missing or out-of-order '+step+': '+seen);cursor=next;}
+  for(const step of steps){const next=seen.indexOf('EN:'+step,cursor+1);assert(next>cursor,'missing or out-of-order '+step+': '+seen);if(cursor>=0)assert(times[next]-times[cursor]>=2000,step+' advanced too fast');cursor=next;}
   assert.equal(await root.getAttribute('data-pg-frame'),'result');
   assert.equal(await img.evaluate(e=>e.naturalWidth),430);
   // Stop button stops the sequence, and reduced motion never animates.

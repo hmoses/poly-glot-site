@@ -30,8 +30,8 @@ console.log('PASS 38 complete compact copy locales, switch and RTL');
   for(const code of ['EN','DE','AR','JA','AM']){
    await page.evaluate(c=>{const l=window._pgI18n.LANGS.find(l=>l.code===c);window._pgI18n.setLang(c,l.flag)},code);
    await page.waitForTimeout(350);
-   const state=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth-innerWidth,provider:[...document.querySelectorAll('#pg-provider-access>p')].every(e=>e.scrollWidth<=e.clientWidth+2),copy:[...document.querySelectorAll('[data-pg-compact]')].filter(e=>e.getBoundingClientRect().width>0).every(e=>e.scrollWidth<=e.clientWidth+2),flag:getComputedStyle(document.querySelector('#pgGlobalFlag')).display,trial:document.querySelector('#pg-trial-details').innerText.length,closed:!document.querySelector('.pg-live-site-guide details').open}));
-   assert(state.provider&&state.copy,JSON.stringify({width,code,state}));assert.equal(state.flag,'none');assert(state.trial>60&&state.closed);
+   const state=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth-innerWidth,provider:[...document.querySelectorAll('#pg-provider-access>p')].every(e=>e.scrollWidth<=e.clientWidth+2),copy:[...document.querySelectorAll('[data-pg-compact]')].filter(e=>e.getBoundingClientRect().width>0).every(e=>e.scrollWidth<=e.clientWidth+2),flag:getComputedStyle(document.querySelector('#pgGlobalFlag')).display,flagText:document.querySelector('#pgGlobalFlag').textContent,trial:document.querySelector('#pg-trial-details').innerText.length,closed:!document.querySelector('.pg-live-site-guide details').open}));
+   assert(state.provider&&state.copy,JSON.stringify({width,code,state}));assert.notEqual(state.flag,'none');assert.equal(state.flagText,await page.evaluate(c=>_pgI18n.LANGS.find(l=>l.code===c).flag,code));assert(state.trial>60&&state.closed);
    assert(state.overflow<=3,JSON.stringify({width,code,state}));
   }
  }

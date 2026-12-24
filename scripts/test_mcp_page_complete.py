@@ -44,7 +44,9 @@ with sync_playwright() as p:
               return window._pgI18n?.curLang?.()===code &&
                  root?.dataset.mcpActiveLanguage===code &&
                  document.documentElement.dataset.pgClaudeGuideLanguage===code &&
-                 faq.length===4;
+                 faq.length===4 &&
+                 (code==='EN' || (root.dataset.mcpTranslation==='complete' &&
+                   document.documentElement.dataset.pgClaudeGuideCoverage==='complete'));
             }""",arg=code,timeout=12000)
         except Exception as e:
             diagnostic=page.evaluate("""() => ({
@@ -58,7 +60,6 @@ with sync_playwright() as p:
             })""")
             print("TIMEOUT DIAGNOSTIC",code,json.dumps(diagnostic,ensure_ascii=False)[:3500],flush=True)
             failures.append((code,"load timeout",str(e)[:90],diagnostic));continue
-        if code!='EN':page.wait_for_timeout(120)
         x=state(page)
         if code=="EN":baseline=x
         else:

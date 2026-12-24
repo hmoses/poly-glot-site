@@ -59,3 +59,5 @@ jobs:
           python3 -m http.server 8897 --bind 127.0.0.1 >/tmp/premium-site.log 2>&1 &
           node scripts/test-premium-redesign.cjs
           node scripts/test-story-animation.cjs
+          node scripts/test-separate-localization-demo.cjs
+          node scripts/test-global-language-flags.cjs

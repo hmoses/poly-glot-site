@@ -81,3 +81,35 @@
 .pg-story-home #workspace-subscription .pg-story-heading{font-size:clamp(1.75rem,4vw,3.1rem)!important;line-height:1.17!important;margin-bottom:18px!important;max-width:26ch}
 .pg-story-home #pg-actual-site-demo{scroll-margin-top:calc(var(--pg-iphone-nav-height,110px) + 12px)}
 @media(max-width:768px){.pg-story-home .pg-sticky-download.pg-story-demo-hidden{visibility:hidden!important;pointer-events:none!important}}
+
+/* Language changes have their own preview; the workflow demos stay single-language. */
+#pg-localization-demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,5vw,55px);max-width:960px;margin:clamp(48px,7vw,84px) auto 0;padding:clamp(18px,4vw,40px);min-width:0;box-sizing:border-box;border:1px solid #3b4762;background:#111827;border-radius:20px;scroll-margin-top:calc(var(--pg-iphone-nav-height,110px) + 12px)}
+.pg-localization-intro{min-width:0;text-align:start;max-width:380px;width:100%;margin-inline:auto}
+.pg-localization-intro h3{font-size:clamp(1.45rem,3vw,2.1rem);line-height:1.2;margin:0 0 20px;overflow-wrap:anywhere}
+.pg-localization-replay{display:block;width:100%;margin:12px 0;background:#263451;color:#f4f6fb;border:1px solid #53668d;border-radius:11px;padding:10px 16px;min-height:44px;cursor:pointer;font-weight:700;font-size:.95rem;overflow-wrap:anywhere}
+.pg-localization-replay:focus-visible{outline:3px solid #92d7ff;outline-offset:-3px}
+.pg-localization-screen{aspect-ratio:430/932;position:relative;overflow:hidden;background:#101319;border-radius:25px}
+.pg-localization-screen img{display:block;width:100%;height:100%;object-fit:contain;max-width:none;opacity:1}
+#pg-localization-demo .pg-live-iphone-hardware{width:min(100%,324px)}
+@media(max-width:768px){
+ .pg-story-home #pg-live-stream .pg-demo-replay{grid-column:1/-1;width:100%}
+ #pg-localization-demo{grid-template-columns:minmax(0,1fr);gap:18px;padding:16px}
+ .pg-localization-intro h3{text-align:center;margin-bottom:14px}
+ .pg-localization-screen{border-radius:20px}
+}
+/* Keep the native language selector large enough for touch and Safari focus. */
+#pg-localization-demo #pg-localization-language{min-height:44px!important;height:44px!important;box-sizing:border-box!important;padding:8px 12px!important;font-size:16px!important;line-height:1.25!important;color:#f4f6fb!important;background-color:#171f32!important;border:1px solid #53658b!important;border-radius:10px!important}
+
+
+/* Keep the real app gallery focused on the device, not stacked marketing controls. */
+.pg-story-home #screenshots>.container{display:flex!important;flex-direction:column;min-width:0}
+.pg-story-home #screenshots>.container>#pg-current-preview{order:1;width:100%;min-width:0}
+.pg-story-home #screenshots>.container>.pg-capture-version{order:2;margin:8px auto 0!important;font-size:.75rem;text-align:center;line-height:1.4}
+.pg-story-home #screenshots #pg-current-tap-hint{display:none!important;animation:none!important}
+.pg-story-home #screenshots #pg-current-preview .pg-current-device-tabs{display:flex!important;gap:5px!important;max-width:660px;margin:0 auto 8px!important;min-width:0}
+.pg-story-home #screenshots #pg-current-preview .pg-current-device-tabs button{flex:1 1 0;min-width:0;min-height:44px!important;padding:6px 8px!important;border-radius:9px!important;font-size:.84rem!important;line-height:1.25}
+.pg-story-home #screenshots #pg-current-preview .pg-current-app-tabs{display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;gap:6px!important;min-width:0;max-width:100%;width:100%;margin:0 auto 10px!important;padding:0 0 4px!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:thin;background:transparent;border-bottom:1px solid #38435a}
+.pg-story-home #screenshots #pg-current-preview .pg-current-app-tabs button{flex:0 0 auto!important;min-height:44px!important;min-width:0!important;max-width:none!important;white-space:nowrap!important;overflow-wrap:normal!important;line-height:1.25!important;font-size:.83rem!important;padding:6px 10px!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:6px 6px 0 0!important;background:transparent!important;box-shadow:none!important}
+.pg-story-home #screenshots #pg-current-preview .pg-current-app-tabs button[aria-selected="true"]{border-bottom-color:#a78bfa!important;color:#dfd5ff!important;background:#32265066!important}
+.pg-story-home #screenshots #pg-current-preview .pg-current-stage{margin-top:8px!important}
+@media(min-width:769px){.pg-story-home #screenshots #pg-current-preview .pg-current-app-tabs{width:fit-content;max-width:100%;justify-content:flex-start!important}}

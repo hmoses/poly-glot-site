@@ -25,17 +25,19 @@ async def main():
             await page.wait_for_timeout(500)
             dims=await page.evaluate("""() => {
                const rect=x=>{let r=x.getBoundingClientRect();return {left:r.left,right:r.right,top:r.top,bottom:r.bottom,width:r.width,height:r.height}};
-               let nav=document.querySelector('.nav-inner'),cta=document.querySelector('.nav-cta a'),hint=document.querySelector('#pg-current-tap-hint');
+               let nav=document.querySelector('.nav-inner'),cta=document.querySelector('.nav-cta a'),hint=document.querySelector('#pg-current-tap-hint'),tabs=document.querySelector('#pg-current-preview .pg-current-app-tabs');
                let brand=document.querySelector('.nav-brand span'),demo=document.querySelector('#demo .section-title');
-               return {viewport:innerWidth, nav:rect(nav),cta:rect(cta),brand:rect(brand),hint:rect(hint),demo:rect(demo),
+               return {viewport:innerWidth, nav:rect(nav),cta:rect(cta),brand:rect(brand),hint:rect(hint),tabs:rect(tabs),tabTops:[...tabs.querySelectorAll('button')].map(b=>rect(b).top),tabHeights:[...tabs.querySelectorAll('button')].map(b=>rect(b).height),demo:rect(demo),
                        hintText:hint.textContent,hintScroll:hint.scrollWidth,hintClient:hint.clientWidth,
                        ctaScroll:cta.scrollWidth,ctaClient:cta.clientWidth,documentScroll:document.documentElement.scrollWidth};}""")
-            for el in ('cta','hint'):
+            for el in ('cta','tabs'):
                 box=dims[el]
                 if box['left'] < -2 or box['right'] > dims['viewport']+2:
                     errors.append([locale,el,'outside viewport',box])
-            if dims['hint']['width']<=0 or dims['hintScroll']>dims['hintClient']+3:
-                errors.append([locale,'mac hint','horizontally clipped',dims])
+            if dims['hint']['width']!=0 or dims['hint']['height']!=0:
+                errors.append([locale,'redundant hint remains visible',dims])
+            if len(dims['tabTops'])!=5 or max(dims['tabTops'])-min(dims['tabTops'])>2 or min(dims['tabHeights'])<44:
+                errors.append([locale,'screen tabs not compact and touch-friendly',dims])
             if dims['ctaScroll']>dims['ctaClient']+3:
                 errors.append([locale,'nav CTA','horizontally clipped',dims])
             if dims['documentScroll']>dims['viewport']+5:

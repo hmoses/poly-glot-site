@@ -41,11 +41,11 @@ for(const engine of [webkit,chromium]){const b=await engine.launch();try{
     if(device==='iphone')check(getComputedStyle(shell,'::before').display==='none'&&getComputedStyle(shell,'::after').display==='none','no artificial top/bottom chin');
    }
    check(getComputedStyle(shell.querySelector('.pg-device-home')).display==='none','no duplicate native chrome');
-   check([...root.querySelectorAll('[data-screen]')].every(b=>{const t=b.getBoundingClientRect(),r=root.getBoundingClientRect();return t.left>=r.left-1&&t.right<=r.right+1&&t.top>=r.top-1&&t.bottom<=display.getBoundingClientRect().top+1;}),'all tabs fit display '+device+' '+code);
+   const strip=root.querySelector('.pg-current-app-tabs'),stripBox=strip.getBoundingClientRect(),outer=root.getBoundingClientRect();check(stripBox.left>=outer.left-1&&stripBox.right<=outer.right+1&&[...strip.querySelectorAll('[data-screen]')].every(b=>{const t=b.getBoundingClientRect();return t.top>=outer.top-1&&t.bottom<=display.getBoundingClientRect().top+1;}),'scrollable screen controls stay inside preview '+device+' '+code);
    check(device==='iphone'?box.height>box.width:box.width>box.height,'device-specific aspect ratio '+device);
    check(device==='iphone'?box.width<=220:box.width>=stage.clientWidth*(device==='mac'?.75:.8),'uses proportional width '+device);
    for(const [i,tab] of tabs.entries()){
-    const btn=root.querySelector('[data-screen="'+tab+'"]');btn.click();
+    const btn=root.querySelector('[data-screen="'+tab+'"]');btn.scrollIntoView({block:'nearest',inline:'nearest'});const br=btn.getBoundingClientRect(),sr=strip.getBoundingClientRect();check(br.left>=sr.left-2&&br.right<=sr.right+2,'screen tab reachable '+tab+' '+code);btn.click();
     await loaded(image);
     check(btn.textContent===labels[device][code][i],code+' localized tab '+tab);
     check(new URL(image.src).pathname.endsWith(device+'-'+code+'-'+tab+'.webp')&&image.naturalWidth===dims[device][0]&&image.naturalHeight===dims[device][1],code+' full viewport image');
@@ -53,6 +53,12 @@ for(const engine of [webkit,chromium]){const b=await engine.launch();try{
     check(root.scrollWidth<=root.clientWidth+2,'horizontal overflow '+code);
     check(btn.getBoundingClientRect().height>=44,'touch target');
     check(root.querySelector('#pg-current-tap-hint').textContent.includes(window._pgMacPreviewTabCTA.invitations[code]),code+' localized hint');
+    check(getComputedStyle(root.querySelector('#pg-current-tap-hint')).display==='none',code+' no distracting gallery instruction banner');
+    const buttons=[...strip.querySelectorAll('button')],ys=buttons.map(b=>b.getBoundingClientRect().top);
+    check(buttons.length===5&&Math.max(...ys)-Math.min(...ys)<2&&getComputedStyle(strip).overflowX==='auto',code+' compact single-row scrollable screen tabs');
+    const note=document.querySelector('#screenshots>.container>.pg-capture-version');
+    check(note&&note.getBoundingClientRect().top>=root.getBoundingClientRect().bottom-1,code+' preview version follows the device');
+
     check(!root.querySelector('.pg-device-display').contains(btn),'web controls outside device');
     if(tab==='askanyai'){check(frame.scrollHeight<=frame.clientHeight+1,'full app viewport fits without cropping or scrolling');check(getComputedStyle(image).objectFit==='contain','preserve image aspect ratio');}
     count+=7;
