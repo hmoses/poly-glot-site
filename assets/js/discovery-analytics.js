@@ -40,7 +40,14 @@
     'mcp-integrations.html':'mcp',
     'privacy-and-pricing.html':'pricing'
   }[location.pathname.split('/').pop()] || 'home');
-  var config = null;
+  var config = null, liveProductPages = {};
+  function freshProductPages(snapshot, now) {
+    const checked=Date.parse(snapshot?.checked_at);
+    if(snapshot?.schema!==1||snapshot.source!=='app_store_connect'||snapshot.appStoreId!=='6804499285'||!Number.isFinite(checked)||checked>now+300000||now-checked>48*3600000)return {};
+    const result={};
+    for(const [intent,p] of Object.entries(snapshot.approvedProductPages||{}))if(['compare','multilingual','templates','duo'].includes(intent)&&p?.approved===true&&/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(p.id||''))result[intent]=p;
+    return result;
+  }
   var base = document.querySelector('meta[name="pg-site-root"]')?.content || './';
   function locale() {
     var code = String(window._pgI18n?.curLang?.() || document.documentElement.lang || 'en').toLowerCase().replace(/_/g,'-');
@@ -54,7 +61,7 @@
     else if (a.dataset.appStoreAuto==='true') url.searchParams.delete('mt');
     // Preserve explicitly supplied URLs. Never fabricate Apple identifiers.
     var chosenIntent=a.dataset.pgIntent||intent;
-    var page = config?.approvedProductPages?.[chosenIntent];
+    var page = liveProductPages[chosenIntent];
     if (!url.searchParams.has('ppid') && url.searchParams.get('mt')!=='12' && page?.approved===true && /^[a-f0-9-]{36}$/i.test(page.id||'')) url.searchParams.set('ppid',page.id);
     var campaign = config?.campaigns?.[chosenIntent];
     if (!url.searchParams.has('ct') && /^[0-9]+$/.test(config?.providerToken||'') && /^[A-Za-z0-9_-]{1,40}$/.test(campaign||'')) {
@@ -66,6 +73,9 @@
     fetch(new URL('store-campaigns.json',new URL(base,location.href))).then(r=>r.ok?r.json():null).then(c=>{
       if(c?.schema===1&&c.appStoreId==='6804499285')config=c;
     }).catch(()=>{});
+    // The dashboard's Apple-authorized read-only workflow publishes only approved public IDs.
+    // Read directly from the public repository so a Pages deployment delay cannot create stale links.
+    fetch('https://raw.githubusercontent.com/hmoses/poly-glot-dashboard/main/data/public-product-pages.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(c=>{liveProductPages=freshProductPages(c,Date.now());}).catch(()=>{});
     var externalTag = document.querySelector('script[src*="googletagmanager.com/gtag/js?id=' + measurementId + '"]');
     if (!externalTag) {
       window.dataLayer = window.dataLayer || [];

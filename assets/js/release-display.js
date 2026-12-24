@@ -35,7 +35,7 @@ function paint(){
  });
 }
 async function refresh(){
- const [a,b,c]=await Promise.all([read(new URL('public-app-versions.json',site)),read(new URL('assets/img/current-ui/preview-release.json',site)),read('https://hmoses.github.io/poly-glot-dashboard/data/release-status.json')]);
+ const [a,b,c]=await Promise.all([read(new URL('public-app-versions.json',site)),read(new URL('assets/img/current-ui/preview-release.json',site)),read('https://raw.githubusercontent.com/hmoses/poly-glot-dashboard/main/data/release-status.json')]);
  baseline=a;preview=b;current=verified(c,baseline);paint();
 }
 root.addEventListener('pg:languagechange',paint);root.addEventListener('pageshow',refresh);refresh();

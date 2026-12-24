@@ -48,3 +48,5 @@
 .pg-locale-page a:not(.pg-locale-download){color:#b5cdff}
 .pg-locale-page footer{border-top:1px solid #34415a;margin-top:30px;padding-top:16px}
 @media(max-width:600px){.pg-locale-page .pg-locale-hero{grid-template-columns:minmax(0,1fr);gap:18px}.pg-locale-page .pg-locale-hero figure{max-width:180px;margin:0 auto}.pg-locale-page section ul{grid-template-columns:1fr}.pg-locale-page .pg-locale-download{width:100%;box-sizing:border-box}}
+
+@media(max-width:768px){body:has(#pgChat-window.open) .pg-sticky-download{display:none}.nav .nav-cta a{white-space:nowrap!important}.pg-sticky-download[hidden]{display:none!important}}
