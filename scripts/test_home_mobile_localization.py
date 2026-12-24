@@ -37,7 +37,7 @@ async def main():
             assert data['visible'] and data['overflow']<=2,(code,tab,data)
             print('PASS',code,tab,data['caption'],flush=True)
         for tab in tabs: await check('FR',tab)
-        await page.evaluate("document.getElementById('demo').closest('details').open=true")
+        assert await page.locator("#demo").is_visible(), "Primary workflow is always visible"
         heading=page.locator('#demo .section-title[data-i18n="demoH"]')
         await heading.scroll_into_view_if_needed()
         await page.screenshot(path='mobile-french-localization-check.png',full_page=False)

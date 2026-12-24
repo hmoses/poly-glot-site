@@ -6,6 +6,14 @@ on:
       - 'lang/**'
       - 'assets/css/premium-redesign.css'
       - 'assets/js/premium-*'
+      - 'assets/js/story-*'
+      - 'assets/js/actual-site-demo.js'
+      - 'assets/css/story-conversion.css'
+      - 'assets/img/standard-animation/**'
+      - 'scripts/test-story-animation.cjs'
+      - 'scripts/capture-standard-animation.cjs'
+      - 'assets/img/live-iphone/**'
+      - 'scripts/capture-live-iphone.cjs'
       - 'assets/js/acquisition-copy.js'
       - 'scripts/build-localized-landings.cjs'
       - 'scripts/test-premium-redesign.cjs'
@@ -17,6 +25,14 @@ on:
       - 'lang/**'
       - 'assets/css/premium-redesign.css'
       - 'assets/js/premium-*'
+      - 'assets/js/story-*'
+      - 'assets/js/actual-site-demo.js'
+      - 'assets/css/story-conversion.css'
+      - 'assets/img/standard-animation/**'
+      - 'scripts/test-story-animation.cjs'
+      - 'scripts/capture-standard-animation.cjs'
+      - 'assets/img/live-iphone/**'
+      - 'scripts/capture-live-iphone.cjs'
       - 'assets/js/acquisition-copy.js'
       - 'scripts/build-localized-landings.cjs'
       - 'scripts/test-premium-redesign.cjs'
@@ -42,3 +58,4 @@ jobs:
       - run: |
           python3 -m http.server 8897 --bind 127.0.0.1 >/tmp/premium-site.log 2>&1 &
           node scripts/test-premium-redesign.cjs
+          node scripts/test-story-animation.cjs

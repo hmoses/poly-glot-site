@@ -20,7 +20,7 @@ assert.deepEqual(verifiedBaseline({...newer,source:'unverified'},now),{});
 assert.deepEqual(selectPublic(null,{...newer,lastPublicReleaseSync:'2027-01-01T00:00:00Z'},now),{});
 const home=fs.readFileSync('index.html','utf8'),sitemap=fs.readFileSync('sitemap.xml','utf8');
 assert(!home.includes('pg-first-paint-pending'));assert(!home.includes('Available Now · iOS 1.1.11'));
-assert(home.indexOf('id="hero"')<home.indexOf('id="pg-actual-site-demo"'));assert(home.indexOf('id="pg-actual-site-demo"')<home.indexOf('id="workspace-subscription"'));
+assert(home.indexOf('id="hero"')<home.indexOf('id="pg-actual-site-demo"'));assert(home.indexOf('id="workspace-subscription"')<home.indexOf('id="pg-actual-site-demo"'));assert(home.indexOf('id="pg-actual-site-demo"')<home.indexOf('id="value"'));assert(home.indexOf('id="value"')<home.indexOf('id="pricing"'));assert(home.indexOf('id="pricing"')<home.indexOf('id="faq"'));
 assert(home.includes('data-pg-cta="hero"')&&home.includes('data-pg-cta="sticky"'));
 assert(home.includes('hero-primary-download')&&home.includes('assets/css/acquisition.css'));
 assert.equal((home.match(/rel="alternate" hreflang=/g)||[]).length,39);
