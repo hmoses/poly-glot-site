@@ -9,7 +9,7 @@ const manifest=require('../assets/img/live-iphone/manifest.json'),codes=Object.k
  const p=await b.newPage({viewport:{width,height:844},reducedMotion:'reduce'});const requests=[];
  p.on('request',r=>{if(/openrouter\.ai|api\.openai\.com|api\.anthropic\.com/i.test(r.url()))requests.push(r.url())});
  await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
- await p.goto(base+'/?lang=EN',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>PGLocalizationDemo?.ready&&PGActualSiteDemo?.state.ready&&PGPremiumSite?.ready);
+ await p.goto(base+'/?lang=EN',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.PGLocalizationDemo?.ready&&window.PGActualSiteDemo?.state.ready&&window.PGPremiumSite?.ready);
  const box=p.locator('#pg-localization-demo'),select=box.locator('select'),button=box.locator('button'),image=box.locator('img');
  assert.equal(await select.locator('option').count(),38);assert((await select.boundingBox()).height>=44,'mobile language selector tap target');assert.equal(await p.locator('#pg-live-stream select,#pg-actual-site-demo select').count(),0);
  for(const c of codes){

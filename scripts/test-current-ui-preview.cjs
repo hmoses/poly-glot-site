@@ -3,7 +3,7 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),path=require('n
 const {chromium,webkit}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const labels=JSON.parse(fs.readFileSync('assets/img/current-ui/labels.json'));
 const workflow=JSON.parse(fs.readFileSync('assets/img/standard-animation/manifest.json')).devices;
-const dims={mac:[1200,850],iphone:[390,844],ipad:[1024,768]},demoSteps=['prompt','providers','collect','results'];
+const dims={mac:[1200,850],iphone:[390,844],ipad:[1024,768]},demoSteps=['create-tab','providers','collect','results'];
 const devices=['mac','iphone','ipad'],tabs=['askanyai','templates','magicstudio','howtouse','history'];
 for(const device of devices){assert.equal(Object.keys(labels[device]).length,38);for(const [code,names] of Object.entries(labels[device])){assert.equal(names.length,5);for(const tab of tabs)assert(fs.statSync('assets/img/current-ui/'+device+'-'+code+'-'+tab+'.webp').size>1000);}}
 const mime={'.html':'text/html','.js':'application/javascript','.css':'text/css','.json':'application/json','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg'};
