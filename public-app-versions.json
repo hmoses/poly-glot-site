@@ -9,11 +9,11 @@
     "minimumSupportedBuild": "1232"
   },
   "macos": {
-    "version": "3.15",
+    "version": "3.18",
     "url": "https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12",
-    "minimumSupportedVersion": "3.15",
-    "latestBuild": "1105",
-    "minimumSupportedBuild": "1105"
+    "minimumSupportedVersion": "3.18",
+    "latestBuild": "1233",
+    "minimumSupportedBuild": "1233"
   },
-  "lastPublicReleaseSync": "2026-12-24T14:14:49.652Z"
+  "lastPublicReleaseSync": "2026-12-24T17:46:53.748Z"
 }
