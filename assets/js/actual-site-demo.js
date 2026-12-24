@@ -38,8 +38,9 @@ async function replay(explicit=false){
  if(motion.matches||d.hidden){render(lang(),'results',false);root.dataset.playback='complete';return;}
  manualRun=explicit;running=true;root.dataset.playback='running';label();
  const token=++generation,target=lang(),selected=device;
- const choices=[target,...['ES','JA','AR','EN'].filter(c=>c!==target).slice(0,2)];
- const queue=[...choices.map(c=>({c,f:'empty',delay:800,point:false})),...entry(target).frames.map((f,i)=>({c:target,f:f.name,delay:[650,800,1150,1050,1050,1200,1200,1450,1700][i]||1000,point:true}))];
+ // Workflow stays in the selected website language. Localization has its own demo.
+ const delays=[2200,2600,3000,3000,2500,3000,3000,3500,0];
+ const queue=entry(target).frames.map((f,i)=>({c:target,f:f.name,delay:delays[i],point:true}));
  const ready=queue.map(x=>preload(selected,x.c,x.f));
  for(let i=0;i<queue.length;i++){
   await ready[i];if(token!==generation)return;

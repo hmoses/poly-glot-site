@@ -81,3 +81,19 @@
 .pg-story-home #workspace-subscription .pg-story-heading{font-size:clamp(1.75rem,4vw,3.1rem)!important;line-height:1.17!important;margin-bottom:18px!important;max-width:26ch}
 .pg-story-home #pg-actual-site-demo{scroll-margin-top:calc(var(--pg-iphone-nav-height,110px) + 12px)}
 @media(max-width:768px){.pg-story-home .pg-sticky-download.pg-story-demo-hidden{visibility:hidden!important;pointer-events:none!important}}
+
+/* Language changes have their own preview; the workflow demos stay single-language. */
+#pg-localization-demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,5vw,55px);max-width:960px;margin:clamp(48px,7vw,84px) auto 0;padding:clamp(18px,4vw,40px);min-width:0;box-sizing:border-box;border:1px solid #3b4762;background:#111827;border-radius:20px;scroll-margin-top:calc(var(--pg-iphone-nav-height,110px) + 12px)}
+.pg-localization-intro{min-width:0;text-align:start;max-width:380px;width:100%;margin-inline:auto}
+.pg-localization-intro h3{font-size:clamp(1.45rem,3vw,2.1rem);line-height:1.2;margin:0 0 20px;overflow-wrap:anywhere}
+.pg-localization-replay{display:block;width:100%;margin:12px 0;background:#263451;color:#f4f6fb;border:1px solid #53668d;border-radius:11px;padding:10px 16px;min-height:44px;cursor:pointer;font-weight:700;font-size:.95rem;overflow-wrap:anywhere}
+.pg-localization-replay:focus-visible{outline:3px solid #92d7ff;outline-offset:-3px}
+.pg-localization-screen{aspect-ratio:430/932;position:relative;overflow:hidden;background:#101319;border-radius:25px}
+.pg-localization-screen img{display:block;width:100%;height:100%;object-fit:contain;max-width:none;opacity:1}
+#pg-localization-demo .pg-live-iphone-hardware{width:min(100%,324px)}
+@media(max-width:768px){
+ .pg-story-home #pg-live-stream .pg-demo-replay{grid-column:1/-1;width:100%}
+ #pg-localization-demo{grid-template-columns:minmax(0,1fr);gap:18px;padding:16px}
+ .pg-localization-intro h3{text-align:center;margin-bottom:14px}
+ .pg-localization-screen{border-radius:20px}
+}

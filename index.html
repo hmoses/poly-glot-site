@@ -1494,7 +1494,6 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
         <div class="pg-live-iphone-intro">
           <p class="pg-live-iphone-headline" data-pg-compact="9" data-no-translate>Same question. Different answers. Better decisions.</p>
           <p class="pg-example-caption" data-no-translate data-pg-recovery="4">Example — no AI request</p>
-          <label class="pg-live-iphone-language"><span data-pg-acquisition="4" data-no-translate>Languages</span><select id="pg-live-iphone-language" disabled><option value="EN">English</option></select></label>
           <button class="pg-demo-replay" type="button" data-pg-premium="1" data-no-translate disabled>Replay demo</button>
           <div class="pg-live-iphone-stage" aria-live="off">Live Compare</div>
           <div class="pg-live-iphone-progress" aria-hidden="true"><span></span></div>
@@ -1568,6 +1567,19 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
       </div></div>
       <div class="pg-demo-progress" aria-hidden="true"><span></span></div><button type="button" id="pg-actual-demo-play" aria-label="See a Step-by-Step Demo"><b aria-hidden="true">▶</b> <span>See a Step-by-Step Demo</span></button>
     </div>
+    <section id="pg-localization-demo" aria-labelledby="pg-localization-heading" data-pg-localization="ready" data-pg-locale="EN">
+      <div class="pg-localization-intro">
+        <h3 id="pg-localization-heading" data-i18n="f5">Fully Localized in 38 Languages</h3>
+        <label class="pg-live-iphone-language" data-no-translate><span data-pg-acquisition="4">Languages</span><select id="pg-localization-language" disabled><option value="EN">English</option></select></label>
+        <button type="button" class="pg-localization-replay" data-no-translate disabled>Replay demo</button>
+        <div class="pg-live-iphone-progress" aria-hidden="true"><span></span></div>
+      </div>
+      <div class="pg-live-iphone-hardware">
+        <div class="pg-localization-screen" data-no-translate>
+          <img id="pg-localization-image" src="assets/img/live-iphone/EN-prompt.webp" width="430" height="932" loading="lazy" decoding="async" alt="Poly-Glot AI Workspace — English">
+        </div>
+      </div>
+    </section>
     <div id="pg-legacy-site-demo" hidden inert aria-hidden="true">
     <div style="display:flex;gap:40px;justify-content:center;align-items:flex-start;flex-wrap:wrap">
 
@@ -13132,15 +13144,16 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script defer src="assets/js/chatbot-provider-updates.js?v=20261222"></script>
 <link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261222-workflow-bezel">
 <script defer src="assets/js/current-ui-preview.js?v=20261222-build1224-1225"></script>
-<script defer src="assets/js/actual-site-demo.js?v=20261224-animated"></script>
+<script defer src="assets/js/actual-site-demo.js?v=20261224-slow"></script>
 <script defer src="assets/js/compact-marketing-copy.js?v=20261222"></script>
 <a class="pg-sticky-download" data-app-store-auto="true" data-pg-cta="sticky" data-no-translate href="https://apps.apple.com/us/app/id6804499285"><span data-pg-acquisition="1">Download on the App Store</span></a>
 <link rel="stylesheet" href="assets/css/acquisition.css?v=20261224">
 <link rel="stylesheet" href="assets/css/premium-redesign.css?v=20261224-iphone">
-<script defer src="assets/js/premium-redesign.js?v=20261224-iphone"></script>
+<script defer src="assets/js/premium-redesign.js?v=20261224-slow"></script>
 <script defer src="assets/js/acquisition-copy.js?v=20261224-premium"></script>
 <script defer src="assets/js/release-display.js?v=20261224"></script>
-<link rel="stylesheet" href="assets/css/story-conversion.css?v=20261224">
-<script defer src="assets/js/story-conversion.js?v=20261224"></script>
+<link rel="stylesheet" href="assets/css/story-conversion.css?v=20261224-slow">
+<script defer src="assets/js/story-conversion.js?v=20261224-slow"></script>
+<script defer src="assets/js/localization-demo.js?v=20261224-slow"></script>
 </body>
 </html>

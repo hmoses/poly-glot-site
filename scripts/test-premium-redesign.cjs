@@ -21,7 +21,7 @@ for(const code of codes){
  const errors=[];p.on('pageerror',e=>errors.push(e.message));
  await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
  await p.goto(base+'/?lang=EN',{waitUntil:'domcontentloaded'});
- await p.waitForFunction(()=>window.PGPremiumSite?.ready&&window.PGStorySite?.ready&&window.PGCompactCopy&&window._pgSubscriptionFunnel?.policy);
+ await p.waitForFunction(()=>window.PGPremiumSite?.ready&&window.PGLocalizationDemo?.ready&&window.PGStorySite?.ready&&window.PGCompactCopy&&window._pgSubscriptionFunnel?.policy);
  for(const c of codes){
   await p.evaluate(c=>{const l=window._pgI18n.LANGS.find(l=>l.code===c);window._pgI18n.setLang(c,l.flag)},c);
   await p.waitForFunction(v=>document.querySelector('[data-pg-premium="2"]').textContent===v,copy[c][2]);
@@ -39,8 +39,8 @@ for(const code of codes){
  }
  await p.locator('.pg-demo-replay').click();assert.equal(await p.locator('#pg-live-stream').getAttribute('data-pg-animation'),'complete');
  await p.emulateMedia({reducedMotion:'no-preference'});await p.locator('.pg-demo-replay').click();assert.equal(await p.locator('#pg-live-stream').getAttribute('data-pg-animation'),'running');
- await p.waitForFunction(()=>document.querySelector('#pg-live-stream').dataset.pgAnimation==='complete',null,{timeout:30000});
- assert.equal(await p.locator('#pg-live-stream .inline-response-row').count(),0);assert.equal(await p.locator('#pg-live-iphone-language option').count(),38);
+ await p.waitForFunction(()=>document.querySelector('#pg-live-stream').dataset.pgAnimation==='complete',null,{timeout:60000});
+ assert.equal(await p.locator('#pg-live-stream .inline-response-row').count(),0);assert.equal(await p.locator('#pg-live-stream select').count(),0);assert.equal(await p.locator('#pg-localization-language option').count(),38);
  assert.equal(errors.filter(e=>/premium-redesign|PGPremiumSite/.test(e)).length,0);
  console.log('PASS '+name+' — 38 localized FAQs and headline, responsive 320–1440, replay and reduced motion');
  }finally{await b.close()}

@@ -39,12 +39,12 @@ console.log('PASS 38 localized pricing stories and 1,026 distinct real workflow 
   const dev=width===390?'iphone':'mac';
   // Autoplay also starts on device selection, not just on pressing replay.
   for(const device of width===390?['iphone','ipad']:['mac']){
-   await p.evaluate(()=>{window.__frames=[];const e=document.getElementById('pg-actual-site-demo');new MutationObserver(()=>{const key=e.dataset.language+':'+e.dataset.frame;if(window.__frames.at(-1)!==key)window.__frames.push(key)}).observe(e,{attributes:true,attributeFilter:['data-language','data-frame']});});
+   await p.evaluate(()=>{window.__frames=[];window.__times=[];const e=document.getElementById('pg-actual-site-demo');new MutationObserver(()=>{const key=e.dataset.language+':'+e.dataset.frame;if(window.__frames.at(-1)!==key){window.__frames.push(key);window.__times.push(performance.now());}}).observe(e,{attributes:true,attributeFilter:['data-language','data-frame']});});
    await root.locator('[data-demo-device='+device+']').click();
-   await p.waitForFunction(()=>PGActualSiteDemo.state.playback==='complete',null,{timeout:35000}).catch(async e=>{throw Error(e.message+' '+JSON.stringify(await p.evaluate(()=>PGActualSiteDemo.state)))});
+   await p.waitForFunction(()=>PGActualSiteDemo.state.playback==='complete',null,{timeout:60000}).catch(async e=>{throw Error(e.message+' '+JSON.stringify(await p.evaluate(()=>PGActualSiteDemo.state)))});
    const seen=await p.evaluate(()=>window.__frames);
-   assert(seen.includes('ES:empty')&&seen.includes('JA:empty'),'localized preview transitions: '+seen);
-   let prev=-1;for(const f of steps){let n=seen.indexOf('EN:'+f,prev+1);assert(n>prev,'missing '+device+' '+f+': '+seen);prev=n;}
+   assert(seen.every(x=>x.startsWith('EN:')),'workflow must stay in one language: '+seen);const times=await p.evaluate(()=>window.__times);
+   let prev=-1;for(const f of steps){let n=seen.indexOf('EN:'+f,prev+1);assert(n>prev,'missing '+device+' '+f+': '+seen);if(prev>=0)assert(times[n]-times[prev]>=2000,device+' '+f+' too fast');prev=n;}
    assert.equal(await root.getAttribute('data-frame'),'results');assert.equal(await root.getAttribute('data-device'),device);
    assert(await root.locator('img').evaluate(i=>i.complete&&i.naturalWidth>0));
   }
