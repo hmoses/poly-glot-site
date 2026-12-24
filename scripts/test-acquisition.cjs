@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
-const {verified}=require('../assets/js/release-display.js'),labels=require('../assets/js/acquisition-copy.js');
-const now=Date.parse('2026-12-24T12:00:00Z'),ts=new Date(now).toISOString(),baseline=JSON.parse(fs.readFileSync('public-app-versions.json','utf8'));
+const {verified,verifiedBaseline,selectPublic}=require('../assets/js/release-display.js'),labels=require('../assets/js/acquisition-copy.js');
+const now=Date.parse('2026-12-24T12:00:00Z'),ts=new Date(now).toISOString(),baseline={appStoreId:'6804499285',source:'Apple App Store Connect READY_FOR_SALE (verified per platform)',lastPublicReleaseSync:ts,ios:{version:'1.1.22',latestBuild:'1211'},macos:{version:'3.15',latestBuild:'1105'}};
 const snap={schema:1,source:'app_store_connect',checked_at:ts,platforms:{ios:{public:{version:'1.1.24',build:1230,state:'READY_FOR_DISTRIBUTION'},pending:{version:'1.1.25',build:1235,state:'IN_REVIEW'}},macos:{public:{version:'3.18',build:1225,state:'READY_FOR_SALE'}}}};
 assert.equal(verified(snap,baseline,now).ios.build,1230);assert.equal(verified(snap,baseline,now).macos.version,'3.18');
 assert.deepEqual(verified({...snap,checked_at:'2026-10-01T00:00:00Z'},baseline,now),{});
@@ -9,6 +9,15 @@ assert.deepEqual(verified({...snap,source:'evidence_only'},baseline,now),{});
 assert.deepEqual(verified({...snap,checked_at:'2027-01-01T00:00:00Z'},baseline,now),{});
 assert(!verified({...snap,platforms:{ios:{public:{version:'1.1.8',build:999,state:'READY_FOR_SALE'}}}},baseline,now).ios);
 assert(!verified({...snap,platforms:{ios:{public:{version:'1.1.25',build:1235,state:'IN_REVIEW'}}}},baseline,now).ios);
+// Keep this fixture independent of the constantly changing real release file.
+const newer={...baseline,ios:{version:'1.1.23',latestBuild:'1232'}};
+assert(!verified(snap,newer,now).ios);
+assert.equal(selectPublic(snap,newer,now).ios.build,1232);
+assert.equal(selectPublic(snap,baseline,now).ios.build,1230);
+assert.equal(selectPublic(null,newer,now).ios.version,'1.1.23');
+assert.deepEqual(verifiedBaseline({...newer,lastPublicReleaseSync:'2026-10-01T00:00:00Z'},now),{});
+assert.deepEqual(verifiedBaseline({...newer,source:'unverified'},now),{});
+assert.deepEqual(selectPublic(null,{...newer,lastPublicReleaseSync:'2027-01-01T00:00:00Z'},now),{});
 const home=fs.readFileSync('index.html','utf8'),sitemap=fs.readFileSync('sitemap.xml','utf8');
 assert(!home.includes('pg-first-paint-pending'));assert(!home.includes('Available Now · iOS 1.1.11'));
 assert(home.indexOf('id="hero"')<home.indexOf('id="pg-actual-site-demo"'));assert(home.indexOf('id="pg-actual-site-demo"')<home.indexOf('id="workspace-subscription"'));

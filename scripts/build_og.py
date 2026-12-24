@@ -38,10 +38,14 @@ d=ImageDraw.Draw(im)
 d.arc((-380,580,1000,1075),185,351,fill=(189,86,255,200),width=2)
 d.arc((40,585,1450,1015),181,359,fill=(72,170,255,190),width=2)
 base=Path("/usr/share/fonts/truetype/dejavu")
-regular=str(base/"DejaVuSans.ttf")
-bold=str(base/"DejaVuSans-Bold.ttf")
+regular=base/"DejaVuSans.ttf"
+bold=base/"DejaVuSans-Bold.ttf"
+if not regular.is_file() or not bold.is_file():
+    mac=Path("/System/Library/Fonts/Supplemental")
+    regular=mac/"Arial.ttf"
+    bold=mac/"Arial Bold.ttf"
 def font(px,heavy=False):
-    return ImageFont.truetype(bold if heavy else regular,px)
+    return ImageFont.truetype(str(bold if heavy else regular),px)
 def grad_text(x,y,label,size,start=(217,137,245),end=(66,172,255),heavy=True):
     f=font(size,heavy); bbox=d.textbbox((0,0),label,font=f)
     ww=bbox[2]-bbox[0]; hh=bbox[3]-bbox[1]
@@ -66,7 +70,7 @@ d.text((252,98),"Poly-Glot",font=font(78,True),fill=(255,255,255,255))
 grad_text(251,193,"AI Workspace",67)
 prefix="Compare answers from "
 d.text((73,286),prefix,font=font(38,True),fill=(255,255,255,255))
-grad_text(73+int(d.textlength(prefix,font=font(38,True))),286,"9 AIs.",38)
+grad_text(73+int(d.textlength(prefix,font=font(38,True))),286,"8 AIs.",38)
 d.text((75,354),"One prompt. Multiple perspectives. Better decisions.",font=font(24),fill=(187,193,211,255))
 # Feature row with icon-led labels.
 grad_text(76,428,"38 languages",23)

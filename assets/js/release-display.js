@@ -15,7 +15,25 @@ function verified(snapshot,baseline,now=Date.now()){
  }
  return result;
 }
-if(typeof module!=='undefined'&&module.exports)module.exports={verified};
+// The existing Apple-verified site sync can be newer than the dashboard snapshot.
+function verifiedBaseline(baseline,now=Date.now()){
+ const date=Date.parse(baseline?.lastPublicReleaseSync);
+ if(baseline?.appStoreId!=='6804499285'||baseline.source!=='Apple App Store Connect READY_FOR_SALE (verified per platform)'||!Number.isFinite(date)||date>now+300000||now-date>48*3600000)return {};
+ const result={};
+ for(const p of ['ios','macos']){
+  const v=baseline[p];
+  if(v&&validVersion(v.version)&&positiveBuild(v.latestBuild))result[p]={version:v.version,build:Number(v.latestBuild),checked_at:baseline.lastPublicReleaseSync};
+ }
+ return result;
+}
+function selectPublic(snapshot,baseline,now=Date.now()){
+ const result=verifiedBaseline(baseline,now);
+ for(const [p,v] of Object.entries(verified(snapshot,baseline,now))){
+  if(!result[p]||v.build>result[p].build||(v.build===result[p].build&&Date.parse(v.checked_at)>=Date.parse(result[p].checked_at)))result[p]=v;
+ }
+ return result;
+}
+if(typeof module!=='undefined'&&module.exports)module.exports={verified,verifiedBaseline,selectPublic};
 if(!root.document)return;
 const $=selector=>document.querySelectorAll(selector);
 const read=async url=>{try{const r=await fetch(url,{cache:'no-cache'});return r.ok?await r.json():null;}catch(e){return null;}};
@@ -36,7 +54,7 @@ function paint(){
 }
 async function refresh(){
  const [a,b,c]=await Promise.all([read(new URL('public-app-versions.json',site)),read(new URL('assets/img/current-ui/preview-release.json',site)),read('https://raw.githubusercontent.com/hmoses/poly-glot-dashboard/main/data/release-status.json')]);
- baseline=a;preview=b;current=verified(c,baseline);paint();
+ baseline=a;preview=b;current=selectPublic(c,baseline);paint();
 }
 root.addEventListener('pg:languagechange',paint);root.addEventListener('pageshow',refresh);refresh();
 })(typeof window!=='undefined'?window:globalThis);
