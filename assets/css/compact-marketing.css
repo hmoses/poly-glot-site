@@ -16,6 +16,11 @@
 #pricing .pg-trial-details li{display:block!important;min-height:0!important;padding:3px 0!important}
 #pricing .pg-trial-details p{margin:0!important;line-height:1.45!important}
 #pricing .pg-pricing-value-intro{display:none}
-#pgGlobalFlag,#pgGlobalLangDD .gf,#pgChat-lang-flag{display:none!important}
-#pgGlobalLangDD .pgGlob-row{grid-template-columns:1fr!important}
+#pgChat-lang-flag{display:none!important}
+/* Restore the same flags and locale codes used by the native app. */
+#pgGlobalFlag,#pgGlobalLangDD .gf{display:inline-flex!important;align-items:center;justify-content:center;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;flex-shrink:0}
+#pgGlobalLangDD .pgGlob-row{grid-template-columns:42px minmax(0,1fr)!important}
+@media(max-width:640px){#pgGlobalLangDD .pgGlob-row{grid-template-columns:36px minmax(0,1fr)!important}#pgGlobalLangBtn{padding-inline:9px!important;gap:5px!important;min-height:44px!important}}
 @media(max-width:640px){#pg-provider-access{grid-template-columns:minmax(0,1fr)}.hero .pg-compact-metrics{justify-content:center}.pg-compact-details{margin:8px 0}.pg-compact-metrics{font-size:.8rem}}
+/* The centered mobile menu must stay on-screen in RTL as well. */
+@media(max-width:640px){html[dir="rtl"] body #pgGlobalLangDD{left:50%!important;right:auto!important;top:50%!important;transform:translate(-50%,-50%)!important}}

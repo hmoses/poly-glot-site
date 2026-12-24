@@ -1933,7 +1933,7 @@ r.innerHTML='<span class="gf">'+L.flag+'</span><span class="gc">'+L.code+'</span
 r.onclick=function(e){e.stopPropagation();setLang(L.code,L.flag);};
 dd.appendChild(r);
 });
-btn.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var opening=!dd.classList.contains('open');dd.classList.toggle('open');if(opening){var r=btn.getBoundingClientRect();dd.style.left=Math.max(8,r.left)+'px';dd.style.top=(r.bottom+6)+'px';setTimeout(function(){var a=dd.querySelector('.pgGlob-row.active');if(a)a.scrollIntoView({block:'center'});},0);}});
+btn.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var opening=!dd.classList.contains('open');dd.classList.toggle('open');if(opening){var r=btn.getBoundingClientRect();dd.style.left=Math.max(8,Math.min(r.left,window.innerWidth-dd.offsetWidth-8))+'px';dd.style.top=(r.bottom+6)+'px';setTimeout(function(){var a=dd.querySelector('.pgGlob-row.active');if(a)a.scrollIntoView({block:'center'});},0);}});
 document.addEventListener('click',function(e){if(!wrap.contains(e.target)&&!dd.contains(e.target))dd.classList.remove('open');});
 var slot=document.getElementById('pgLangSlot');
 if(slot){slot.appendChild(wrap);}else{var navBrand=document.querySelector('.nav-brand');if(navBrand&&navBrand.parentNode){navBrand.parentNode.insertBefore(wrap,navBrand.nextSibling);}else{document.body.appendChild(wrap);}}
@@ -1941,6 +1941,7 @@ if(slot){slot.appendChild(wrap);}else{var navBrand=document.querySelector('.nav-
 
 // ===== SET LANGUAGE =====
 function setLang(code,flag){
+var selected=LANGS.find(function(l){return l.code===code;});if(selected)flag=selected.flag;
 curLang=code;
 var rtl=(code==="AR"||code==="HE");
 document.documentElement.setAttribute("lang",code==="ZH_TW"?"zh-Hant":code.toLowerCase().replace("_","-"));

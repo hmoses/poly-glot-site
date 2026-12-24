@@ -63,6 +63,7 @@ jobs:
           node scripts/test-compare-response-transition.cjs
           node scripts/test-story-animation.cjs
           node scripts/test-separate-localization-demo.cjs
+          node scripts/test-global-language-flags.cjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

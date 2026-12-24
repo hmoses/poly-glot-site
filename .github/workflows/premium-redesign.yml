@@ -60,3 +60,4 @@ jobs:
           node scripts/test-premium-redesign.cjs
           node scripts/test-story-animation.cjs
           node scripts/test-separate-localization-demo.cjs
+          node scripts/test-global-language-flags.cjs
