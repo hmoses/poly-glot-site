@@ -61,6 +61,7 @@ jobs:
           node scripts/test-acquisition-browser.cjs
           node scripts/test-premium-redesign.cjs
           node scripts/test-compare-response-transition.cjs
+          node scripts/test-story-animation.cjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

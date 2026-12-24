@@ -5,6 +5,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),asse
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8'),write=(p,s)=>{const dst=path.join(root,p);fs.mkdirSync(path.dirname(dst),{recursive:true});fs.writeFileSync(dst,s);};
 const labels=require('../assets/js/acquisition-copy.js');
 const premium=require('../assets/js/premium-copy.json');
+const story=require('../assets/js/story-copy.json');
 const source=read('assets/js/i18n.js');
 const ctx={document:{},window:{},console};
 vm.runInNewContext(source.slice(0,source.indexOf('// ===== CSS ====='))+'this.EXPORT={LANGS,T,gt};}).call(this);',ctx);
@@ -21,29 +22,29 @@ const href=c=>c==='EN'?BASE:BASE+'lang/'+slug(c)+'/';
 const e=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const alternates=LANGS.map(({code})=>'<link rel="alternate" hreflang="'+tag(code)+'" href="'+href(code)+'">').join('\n')+'\n<link rel="alternate" hreflang="x-default" href="'+BASE+'">';
 assert.equal(LANGS.length,38);
-for(const {code} of LANGS){assert(labels[code]?.length===5&&compact[code]?.length===10&&policy[code]?.length>=4&&premium[code]?.length===6,code);if(code!=='EN')assert.notEqual(compact[code][0],compact.EN[0],code);}
+for(const {code} of LANGS){assert(labels[code]?.length===5&&compact[code]?.length===10&&policy[code]?.length>=4&&premium[code]?.length===6&&story[code]?.length===9,code);if(code!=='EN')assert.notEqual(compact[code][0],compact.EN[0],code);}
 const dir=(code,relative)=>'<div class="pg-locale-list">'+LANGS.map(l=>'<a lang="'+tag(l.code)+'" hreflang="'+tag(l.code)+'" href="'+(l.code==='EN'?relative:relative+'lang/'+slug(l.code)+'/')+'">'+e(tag(l.code).toUpperCase())+'</a>').join('')+'</div>';
 const homeLinks='<details class="pg-locale-directory"><summary data-pg-acquisition="4" data-no-translate>Languages</summary>'+dir('EN','./')+'</details>';
 function insert(s,start,end,content){const rx=new RegExp('<!-- '+start+' -->[\\s\\S]*?<!-- '+end+' -->');assert(rx.test(s),start);return s.replace(rx,'<!-- '+start+' -->\n'+content+'\n<!-- '+end+' -->');}
 let home=read('index.html');home=insert(home,'PG_HREFLANG_START','PG_HREFLANG_END',alternates);home=insert(home,'PG_LOCALE_DIRECTORY_START','PG_LOCALE_DIRECTORY_END',homeLinks);write('index.html',home);
 for(const {code} of LANGS){if(code==='EN')continue;
- const l=labels[code],c=compact[code],p=policy[code],rtl=['AR','HE'].includes(code),lang=tag(code),url=href(code);
- const desc=c[0]+' '+c[1],back='../../?lang='+code,store='https://apps.apple.com/us/app/id6804499285';
- const title='Poly-Glot AI Workspace — '+l[0];
+ const v=story[code],l=labels[code],c=compact[code],p=policy[code],rtl=['AR','HE'].includes(code),lang=tag(code),url=href(code);
+ const desc=v[1]+' '+c[1],back='../../?lang='+code,store='https://apps.apple.com/us/app/id6804499285';
+ const title='Poly-Glot AI Workspace — '+v[0];
  const html=`<!doctype html>
 <html lang="${lang}" dir="${rtl?'rtl':'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${e(title)}</title><meta name="description" content="${e(desc)}"><meta name="robots" content="index,follow"><link rel="canonical" href="${url}">
 ${alternates}
 <meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:url" content="${url}"><meta property="og:type" content="website"><meta property="og:image" content="${BASE}assets/img/polyglot-linkedin-mcp-parrot-2026-v8.jpg"><meta name="apple-itunes-app" content="app-id=6804499285"><meta name="pg-intent" content="multilingual"><meta name="pg-site-root" content="../../">
-<link rel="icon" href="../../assets/img/icon-128.png"><link rel="stylesheet" href="../../assets/css/acquisition.css?v=20261224"><link rel="stylesheet" href="../../assets/css/premium-redesign.css?v=20261224">
+<link rel="icon" href="../../assets/img/icon-128.png"><link rel="stylesheet" href="../../assets/css/acquisition.css?v=20261224"><link rel="stylesheet" href="../../assets/css/premium-redesign.css?v=20261224"><link rel="stylesheet" href="../../assets/css/story-conversion.css?v=20261224">
 <script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"WebPage",name:title,description:desc,url,inLanguage:lang,isPartOf:{"@type":"WebSite",name:"Poly-Glot AI Workspace",url:BASE}}).replace(/</g,'\\u003c')}</script></head>
 <body class="pg-locale-page"><main><a class="pg-locale-brand" href="${back}"><img width="48" height="48" alt="" src="../../assets/img/icon-128.png">Poly-Glot AI Workspace</a>
-<div class="pg-locale-hero"><div><h1>${e(l[0])}</h1><p>${e(c[0])}</p>
+<div class="pg-locale-hero"><div><h1>${e(v[0])}</h1><p>${e(v[1])}</p><p class="pg-locale-proof">${e(l[0])}</p>
 <a class="pg-locale-download" data-app-store-auto="true" data-pg-cta="localized_hero" href="${store}">${e(l[1])}</a>
 <p class="pg-locale-trial">${e(p[0]+' '+p[1]+' '+p[2])}</p><p class="pg-locale-note">${e(c[1])}</p>
 <a href="${back}#demo">${e(l[3])}</a> · iPhone · iPad · Mac</div>
 <figure><a href="${back}#demo"><img src="../../assets/img/current-ui/iphone-${code}-hero.webp" width="430" height="932" alt="${e(l[3])}" decoding="async" fetchpriority="high"></a><figcaption>${e(l[3])} · iOS ${e(release.ios.version)}</figcaption></figure></div>
-<section><h2>${e(l[2])}</h2><ul>${c.slice(2,5).map(v=>'<li>'+e(v)+'</li>').join('')}</ul></section>
-<section class="pg-premium-faq"><h2>${e(premium[code][5])}</h2><details><summary>${e(premium[code][2])}</summary><p>${e(c[4])}</p><a href="${back}#apps">Live Compare</a></details><details><summary>${e(premium[code][3])}</summary><p>${e(c[2])}</p><p>${e(c[3])}</p><p>${e(c[1])}</p></details><details><summary>${e(premium[code][4])}</summary><p>${e(p.slice(0,4).join(" "))}</p><a href="${back}#pricing">${e(l[1])}</a></details></section><footer><a href="${back}">Poly-Glot AI Workspace</a> · <a href="${back}#pricing">${e(ctx.EXPORT.gt('navPrice1',code)===ctx.EXPORT.gt('navPrice1','EN')?'App Store':ctx.EXPORT.gt('navPrice1',code))}</a>
+<section class="pg-locale-story"><h2>${e(v[2])}</h2><p>${e(v[3])}</p><h3>${e(l[2])}</h3><ul>${c.slice(2,5).map(v=>'<li>'+e(v)+'</li>').join('')}</ul></section>
+<section class="pg-locale-story"><h2>${e(v[4])}</h2><p>${e(v[5])}</p><a href="${back}#pricing">${e(ctx.EXPORT.gt("navPrice1",code))}</a></section><section class="pg-premium-faq"><h2>${e(premium[code][5])}</h2><details><summary>${e(v[6])}</summary><p>${e(v[3])}</p></details><details><summary>${e(v[7])}</summary><p>${e(c[2])}</p><p>${e(c[3])}</p><p>${e(c[4])}</p></details><details><summary>${e(premium[code][2])}</summary><p>${e(c[4])}</p><a href="${back}#apps">Live Compare</a></details><details><summary>${e(premium[code][3])}</summary><p>${e(c[2])}</p><p>${e(c[3])}</p><p>${e(c[1])}</p></details><details><summary>${e(premium[code][4])}</summary><p>${e(p.slice(0,4).join(" "))}</p><a href="${back}#pricing">${e(l[1])}</a></details></section><footer><a href="${back}">Poly-Glot AI Workspace</a> · <a href="${back}#pricing">${e(ctx.EXPORT.gt('navPrice1',code)===ctx.EXPORT.gt('navPrice1','EN')?'App Store':ctx.EXPORT.gt('navPrice1',code))}</a>
 <h2>${e(l[4])}</h2>${dir(code,'../../')}</footer></main>
 <script defer src="../../assets/js/discovery-analytics.js?v=20261224-acquisition"></script></body></html>`;
  write('lang/'+slug(code)+'/index.html',html);

@@ -1,4 +1,4 @@
-name: Compare Mode independent card transition smoke
+name: Actual iPhone Live Compare workflow smoke
 on:
   push:
     branches: [main]
@@ -8,6 +8,8 @@ on:
       - assets/js/compare-response-motion.js
       - assets/css/compare-response-motion.css
       - assets/js/premium-*
+      - assets/img/live-iphone/**
+      - scripts/capture-live-iphone.cjs
       - assets/css/premium-redesign.css
       - scripts/test-compare-response-transition.cjs
       - .github/workflows/compare-response-transition.yml
@@ -18,6 +20,8 @@ on:
       - assets/js/compare-response-motion.js
       - assets/css/compare-response-motion.css
       - assets/js/premium-*
+      - assets/img/live-iphone/**
+      - scripts/capture-live-iphone.cjs
       - assets/css/premium-redesign.css
       - scripts/test-compare-response-transition.cjs
       - .github/workflows/compare-response-transition.yml
@@ -35,7 +39,7 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright@1.55.0
       - run: npx playwright install --with-deps chromium
-      - name: Verify independent streaming, reversible scroll and reduced motion
+      - name: Verify real localized iPhone workflow, replay and reduced motion
         run: |
           python3 -m http.server 8897 --bind 127.0.0.1 >/tmp/pg-compare.log 2>&1 &
           node scripts/test-compare-response-transition.cjs

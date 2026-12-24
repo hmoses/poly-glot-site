@@ -1,41 +1,65 @@
 'use strict';
-// Scroll motion and replay are distinct: desktop cards share a row, mobile cards have
-// independent vertical positions, and response streaming always uses independent timing.
-const assert=require('node:assert/strict');
-const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+// Protect the genuine source-captured iPhone sequence. No provider traffic, credentials, or mock DOM.
+const assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto');
+const {chromium,webkit}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const labels=require('../assets/js/acquisition-copy.js'),manifest=require('../assets/img/live-iphone/manifest.json');
 const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8897').replace(/\/$/,'');
-(async()=>{const b=await chromium.launch();try{
- for(const width of [390,1280]){
-  const p=await b.newPage({viewport:{width,height:900},reducedMotion:'no-preference'});const errors=[];
-  p.on('pageerror',e=>errors.push(e.message));
+const steps=['empty','typing','prompt','setup','key','model-one','models','start','stream','stream-more','result'];
+assert.deepEqual(Object.keys(manifest.locales).sort(),Object.keys(labels).sort());
+assert.equal(Object.keys(manifest.locales).length,38);assert.equal(manifest.sampleOnly,true);
+assert.match(manifest.sourceCommit,/^[a-f0-9]{40}$/);assert.equal(manifest.width,430);assert.equal(manifest.height,932);
+for(const [c,item] of Object.entries(manifest.locales)){
+ assert.deepEqual(item.frames.map(f=>f.name),steps,c);
+ assert(Object.values(item.labels).every(v=>typeof v==='string'&&v.trim()),c);
+ const hashes=new Set();
+ for(const f of item.frames){
+  const b=fs.readFileSync('assets/img/live-iphone/'+c+'-'+f.name+'.webp');assert(b.length>5000&&b.toString('ascii',8,12)==='WEBP',c+' '+f.name);
+  assert(f.point===null||f.point.length===2&&f.point.every(v=>v>=0&&v<=1),c+' cursor '+f.name);
+  if(!['stream','stream-more','result'].includes(f.name))assert(f.point,c+' visible cursor '+f.name);
+  hashes.add(crypto.createHash('sha256').update(b).digest('hex'));
+ }
+ assert.equal(hashes.size,steps.length,c+' distinct captured screen for every action');
+}
+(async()=>{
+ for(const [engine,width] of [[chromium,390],[chromium,1280],[webkit,390]]){
+ const b=await engine.launch();try{
+  const p=await b.newPage({viewport:{width,height:900},reducedMotion:'reduce'});const errors=[],external=[];
+  p.on('pageerror',e=>errors.push(e.message));p.on('request',r=>{if(/openrouter\.ai|api\.openai\.com|api\.anthropic\.com/i.test(r.url()))external.push(r.url());});
   await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
   await p.goto(base+'/?lang=EN',{waitUntil:'domcontentloaded'});
-  await p.waitForFunction(()=>window._pgCompareResponseMotion?.mode==='scroll-throttled-css-eased-v4'&&window.PGPremiumSite?.ready);
-  const cards=p.locator('#pg-live-stream .inline-response-row');
-  assert.equal(await cards.count(),3);
-  assert.equal(await cards.locator('.pg-motion-card').count(),0);
-  const scroll=async(fraction)=>{
-   await p.evaluate(f=>{const e=document.querySelector('#pg-live-stream .inline-response-row');window.scrollTo({top:Math.max(0,scrollY+e.getBoundingClientRect().top-innerHeight*f),behavior:'instant'});window._pgCompareResponseMotion.update();},fraction);
-   await p.waitForTimeout(300);
-   return p.evaluate(()=>window._pgCompareResponseMotion.snapshot());
-  };
-  const early=await scroll(.86),mid=await scroll(.55),late=await scroll(.26),back=await scroll(.55);
-  assert.equal(early.length,3);assert(late[0].progress>early[0].progress+.45,'scroll progress');
-  assert(Math.abs(mid[0].progress-back[0].progress)<.15,'reversible progress');
-  assert(Math.abs(mid[0].y-late[0].y)>1,'motion follows scroll');
-  if(width===390){assert(new Set(mid.map(v=>v.progress.toFixed(2))).size>=2,'independent mobile card positions');}
-  else {assert(mid.every(v=>Math.abs(v.progress-mid[0].progress)<.05),'aligned desktop row');}
-  await p.locator('.pg-demo-replay').click();
-  assert.equal(await p.locator('#pg-live-stream').getAttribute('data-pg-animation'),'running');
-  const timings=await cards.locator('p').evaluateAll(es=>es.map(e=>({name:getComputedStyle(e).animationName,delay:getComputedStyle(e).animationDelay,duration:getComputedStyle(e).animationDuration})));
-  assert(timings.every(t=>t.name==='pg-stream-reveal'));
-  assert.equal(new Set(timings.map(t=>t.delay)).size,3,'independent example stream timings');
-  await p.waitForFunction(()=>window.PGPremiumSite.animation==='complete');
-  await p.emulateMedia({reducedMotion:'reduce'});await p.locator('.pg-demo-replay').click();
-  assert.equal(await p.locator('#pg-live-stream').getAttribute('data-pg-animation'),'complete');
-  assert(await cards.evaluateAll(es=>es.every(e=>getComputedStyle(e).opacity==='1'&&getComputedStyle(e).transform==='none')));
+  await p.waitForFunction(()=>window.PGPremiumSite?.ready);
+  const root=p.locator('#pg-live-stream'),phone=p.locator('.pg-live-iphone-screen'),img=p.locator('#pg-live-iphone-frame'),replay=p.locator('.pg-demo-replay');
+  const select=p.locator('#pg-live-iphone-language');
+  assert.equal(await root.locator('.inline-response-row').count(),0);
+  assert.equal(await select.locator('option').count(),38);
+  await replay.scrollIntoViewIfNeeded();
+  // Every locale has a real result loaded at the correct phone geometry.
+  for(const c of Object.keys(manifest.locales)){
+   await select.selectOption(c);
+   await p.waitForFunction(c=>{let i=document.querySelector('#pg-live-iphone-frame');return i.src.endsWith(c+'-result.webp')&&i.complete&&i.naturalWidth===430&&i.naturalHeight===932;},c);
+   assert.equal(await root.getAttribute('data-pg-locale'),c);assert.equal(await root.getAttribute('data-pg-frame'),'result');
+  }
+  await select.selectOption('EN');
+  const box=await phone.boundingBox();assert(box.width>=150&&Math.abs(box.width/box.height-430/932)<.005);
+  await p.emulateMedia({reducedMotion:'no-preference'});
+  await p.evaluate(()=>{window.__pgFrames=[];const e=document.querySelector('#pg-live-stream');new MutationObserver(()=>{const key=e.dataset.pgLocale+':'+e.dataset.pgFrame;if(window.__pgFrames.at(-1)!==key)window.__pgFrames.push(key);}).observe(e,{attributes:true,attributeFilter:['data-pg-locale','data-pg-frame']});});
+  await replay.click();assert.equal(await root.getAttribute('data-pg-animation'),'running');
+  await p.waitForFunction(()=>window.PGPremiumSite.animation==='complete',null,{timeout:30000});
+  const seen=await p.evaluate(()=>window.__pgFrames);
+  for(const c of ['ES','JA','AR'])assert(seen.includes(c+':empty'),'automatic language preview '+c);
+  let cursor=-1;
+  for(const step of steps){const next=seen.indexOf('EN:'+step,cursor+1);assert(next>cursor,'missing or out-of-order '+step+': '+seen);cursor=next;}
+  assert.equal(await root.getAttribute('data-pg-frame'),'result');
+  assert.equal(await img.evaluate(e=>e.naturalWidth),430);
+  // Stop button stops the sequence, and reduced motion never animates.
+  await replay.click();await p.waitForFunction(()=>window.PGPremiumSite.animation==='running');assert.equal(await replay.textContent(),manifest.locales.EN.labels.stop);
+  await replay.click();assert.equal(await root.getAttribute('data-pg-animation'),'complete');
+  await p.emulateMedia({reducedMotion:'reduce'});await replay.click();
+  assert.equal(await root.getAttribute('data-pg-animation'),'complete');
+  assert(await root.locator('.pg-live-iphone-cursor').evaluate(e=>e.hidden));
+  assert.equal(external.length,0,'demo contacted a provider');
   assert.equal(errors.length,0,errors.join('; '));assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+3));
-  console.log('PASS '+width+'px: reversible scroll motion, aligned/independent card positions, three distinct stream timings and reduced motion');
-  await p.close();
+  console.log('PASS '+width+'px: 38 actual iPhone locale sets, full ordered key/models/stream/result animation, no provider calls, reduced motion and Stop');
+ }finally{await b.close()}
  }
-}finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1});
+})().catch(e=>{console.error(e);process.exitCode=1});

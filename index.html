@@ -1318,7 +1318,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
 </style>
 <link rel="stylesheet" href="assets/css/compact-marketing.css?v=20261222">
 </head>
-<body class="pg-premium-home">
+<body class="pg-premium-home pg-story-home">
 
 <!-- ===== NAV ===== -->
 <nav class="nav" id="top">
@@ -1366,8 +1366,8 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
     <div class="hero-inner">
       <div class="hero-content">
         <div class="hero-badge" data-i18n="heroBadge"><span class="dot"></span> Available Now on Mac, iPhone &amp; iPad</div>
-        <h1 data-no-translate><span class="gradient-text" data-pg-acquisition="0">8 AIs. 38 Languages. One Workspace.</span></h1>
-        <p class="hero-sub" data-no-translate data-pg-compact="0">Create once. Send to multiple AIs. Compare answers.</p>
+        <h1 data-no-translate><span data-no-translate data-pg-story="0" class="gradient-text">AI changes. Your workflow doesn’t have to.</span></h1>
+        <p data-no-translate data-pg-story="1" class="hero-sub">Create a prompt once. Choose the AI that fits your task. Compare results in your language.</p>
 
         <div class="hero-actions hero-actions-conversion">
           <a class="btn-coming-soon hero-primary-download" data-pg-cta="hero" data-no-translate href="https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285" data-app-store-auto="true" style="text-decoration:none;color:inherit">
@@ -1378,7 +1378,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
         </div>
         <p class="hero-trial-note pg-hero-provider-note" data-no-translate data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p>
         <div class="hero-trial-note" data-no-translate data-pg-compact-trial>Start your 3-day free trial. Apple checkout confirms trial availability and subscription terms. Unless canceled, Apple charges the displayed plan price after the trial and renews automatically.</div>
-        <div class="pg-compact-metrics"><span data-i18n="f1">2,000+ Prompt Templates</span><span data-i18n="f5">Fully Localized in 38 Languages</span></div>
+        <p class="pg-story-hero-proof" data-no-translate data-pg-acquisition="0">8 AIs. 38 Languages. One Workspace.</p><div class="pg-compact-metrics"><span data-i18n="f1">2,000+ Prompt Templates</span></div>
       </div>
       <div id="pg-compact-hero" data-no-translate>
   <a href="#screenshots" class="pg-current-hero-link">
@@ -1467,6 +1467,13 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
   </div>
 </section>
 
+<section id="workspace-subscription" class="container" data-no-translate>
+<h2 data-no-translate data-pg-story="2" class="pg-story-heading">Built to adapt as AI evolves.</h2><p data-no-translate data-pg-story="3" class="pg-story-lead">Models, prices and access rules change. Keep your prompts and templates in one workspace, and choose among supported providers and connection methods. Provider availability and usage limits may change.</p><h3 data-pg-acquisition="2">Three ways to use AI</h3>
+<ul><li data-pg-compact="2">On iPhone and iPad, open supported AI apps and use your existing AI accounts and subscriptions.</li>
+<li data-pg-compact="3">Smart Send · Browser handoff (including Mac) uses provider web access; free access may not include your paid app benefits.</li>
+<li data-pg-compact="4">Live Compare streams responses through OpenRouter or your own relay. Separate API charges may apply.</li></ul><p class="pg-story-disclosure" data-no-translate data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p>
+</section>
+
 <section class="section showcase" id="apps">
   <div class="container">
     <div class="showcase-inline-section">
@@ -1483,23 +1490,22 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
         <span class="ai-provider-badge" style="--ai:#de5833"><span class="ai-dot"></span>DuckDuckGo AI</span>
       </div>
 
-      <div id="pg-live-stream" data-pg-animation="ready"><div class="inline-prompt-block">
-        <div class="inline-prompt-text" data-no-translate data-pg-compact="5">How can I earn extra income?</div>
+      <div id="pg-live-stream" data-pg-animation="ready" data-pg-frame="result" data-pg-locale="EN" data-no-translate>
+        <div class="pg-live-iphone-intro">
+          <p class="pg-live-iphone-headline" data-pg-compact="9" data-no-translate>Same question. Different answers. Better decisions.</p>
+          <p class="pg-example-caption" data-no-translate data-pg-recovery="4">Example — no AI request</p>
+          <label class="pg-live-iphone-language"><span data-pg-acquisition="4" data-no-translate>Languages</span><select id="pg-live-iphone-language" disabled><option value="EN">English</option></select></label>
+          <button class="pg-demo-replay" type="button" data-pg-premium="1" data-no-translate disabled>Replay demo</button>
+          <div class="pg-live-iphone-stage" aria-live="off">Live Compare</div>
+          <div class="pg-live-iphone-progress" aria-hidden="true"><span></span></div>
+        </div>
+        <div class="pg-live-iphone-hardware">
+          <div class="pg-live-iphone-screen">
+            <img id="pg-live-iphone-frame" src="assets/img/live-iphone/EN-result.webp" width="430" height="932" loading="lazy" decoding="async" alt="Live Compare">
+            <span class="pg-live-iphone-cursor" aria-hidden="true" hidden></span>
+          </div>
+        </div>
       </div>
-
-      <p class="pg-example-caption" data-no-translate data-pg-recovery="4">Example — no AI request</p><div class="inline-response-list">
-        <div class="inline-response-row">
-          <div class="inline-response-badge"><span class="ai-provider-badge compact" style="--ai:#10a37f"><span class="ai-dot"></span>ChatGPT</span></div><p  data-no-translate data-pg-compact="6">Sell a skill you already have.</p>
-        </div>
-        <div class="inline-response-row">
-          <div class="inline-response-badge"><span class="ai-provider-badge compact" style="--ai:#d97706"><span class="ai-dot"></span>Claude</span></div><p  data-no-translate data-pg-compact="7">Build a sustainable side business.</p>
-        </div>
-        <div class="inline-response-row">
-          <div class="inline-response-badge"><span class="ai-provider-badge compact" style="--ai:#20b2aa"><span class="ai-dot"></span>Perplexity</span></div><p  data-no-translate data-pg-compact="8">Compare costs, demand and earnings.</p>
-        </div>
-      </div>
-
-      <div class="inline-highlight" data-no-translate data-pg-compact="9">Same question. Different answers. Better decisions.</div><button class="pg-demo-replay" type="button" data-pg-premium="1" data-no-translate>Replay demo</button></div>
 <details class="pg-compact-details"><summary data-i18n="sc2Tag">🔀 Compare Mode</summary><section id="pg-compare-guide" class="pg-compare-guide" aria-labelledby="pg-compare-guide-title" data-i18n="pgCompareGuideSentinel">
         <div class="pg-compare-guide-intro">
           <h4 id="pg-compare-guide-title" data-pg-compare-step="title">Compare multiple AIs</h4>
@@ -1523,9 +1529,9 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
 
       </details>
 <section class="pg-compare-guide pg-live-site-guide pg-live-chunked" aria-labelledby="pg-live-site-title" data-no-translate>
-<h4 id="pg-live-site-title" data-pg-live-copy="0">Live Compare</h4>
+<h4 class="pg-story-sr" id="pg-live-site-title" data-pg-live-copy="0">Live Compare</h4>
 <p class="pg-live-status" data-no-translate data-pg-compact="4">Live Compare streams answers through OpenRouter or your own relay. Separate API charges may apply.</p>
-<details class="pg-compact-details"><summary data-i18n="navFAQ">FAQ</summary><p data-no-translate data-pg-recovery="0,1,2,3" style="font-size:inherit;line-height:1.6">Retry incomplete responses only Re-enter your relay key if needed. Completed responses stay in place. Your template drafts, favorites and output language are saved on this device. Your reference image stays attached when you add instructions.</p>
+<details class="pg-compact-details"><summary><span data-no-translate data-pg-story="8" >Technical setup and troubleshooting</span></summary><ul class="pg-story-recovery"><li data-no-translate data-pg-recovery="0">Retry incomplete responses only.</li><li data-no-translate data-pg-recovery="1">Re-enter your relay key if needed. Completed responses stay in place.</li></ul>
 <div class="pg-live-chunks">
 <div class="pg-live-chunk"><h5 data-pg-live-heading="0">How it works</h5><p data-pg-live-copy="2">Stream text from two or more models. Choose a connection and models, start, then save completed responses. Images are not sent.</p></div>
 <div class="pg-live-chunk"><h5 data-pg-live-heading="1">Option 1 · OpenRouter</h5><p data-pg-live-copy="3">Enter your OpenRouter API key and choose models. Your prompt goes to OpenRouter and selected providers; they may charge you. Poly-Glot supplies no API credits.</p></div>
@@ -1536,7 +1542,6 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
   </div>
 </section>
 
-<details class="pg-compact-panel" data-pg-panel="demo" open><summary><span data-i18n="navDemo">Demo</span></summary>
 <section class="section demo-section" id="demo">
   <div class="container">
     <h2 class="section-title" style="text-align:center" data-i18n="demoH">Compare AIs. Work in Your Language.</h2>
@@ -1561,8 +1566,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
           <span id="pg-actual-demo-cursor" aria-hidden="true" hidden></span>
         </div>
       </div></div>
-      <button type="button" id="pg-actual-demo-play" aria-label="See a Step-by-Step Demo">▶ <span>See a Step-by-Step Demo</span></button>
-      <a class="pg-locale-download" data-no-translate data-pg-acquisition="1" data-app-store-auto="true" data-pg-cta="demo" data-pg-intent="compare" href="https://apps.apple.com/us/app/id6804499285">Download on the App Store</a>
+      <div class="pg-demo-progress" aria-hidden="true"><span></span></div><button type="button" id="pg-actual-demo-play" aria-label="See a Step-by-Step Demo"><b aria-hidden="true">▶</b> <span>See a Step-by-Step Demo</span></button>
     </div>
     <div id="pg-legacy-site-demo" hidden inert aria-hidden="true">
     <div style="display:flex;gap:40px;justify-content:center;align-items:flex-start;flex-wrap:wrap">
@@ -1806,49 +1810,226 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
     </div>
   </div>
 </section>
-</details>
-<section id="workspace-subscription" class="container" data-no-translate>
-<h2 data-pg-acquisition="2">Three ways to use AI</h2>
-<ul><li data-pg-compact="2">On iPhone and iPad, open supported AI apps and use your existing AI accounts and subscriptions.</li>
-<li data-pg-compact="3">Smart Send · Browser handoff (including Mac) uses provider web access; free access may not include your paid app benefits.</li>
-<li data-pg-compact="4">Live Compare streams responses through OpenRouter or your own relay. Separate API charges may apply.</li></ul>
-</section>
-<section class="section showcase conversion-value-section" id="value">
+
+
+<section class="section showcase conversion-value-section pg-story-value" id="value"><div class="container"><h2 data-no-translate data-pg-story="4" class="section-title">One workspace subscription. Your choice of AI.</h2><div class="pg-value-intro" id="pg-value-intro"><p data-no-translate data-pg-story="5" class="pg-value-promise">Pro brings together 2,000+ prompt templates, workspace sends, Compare Mode, Live Compare and Magic Studio. Use the AI accounts and connections you choose; third-party subscriptions and API charges are separate.</p><p class="pg-story-device-proof" data-i18n="crossDeviceP">Use the same active Pro entitlement across iPhone, iPad, and Mac with the same Apple ID. Supported MCP clients can use that entitlement after Poly-Glot account linking — no separate MCP subscription.</p></div></div></section>
+
+<section class="section pricing" id="pricing">
   <div class="container">
-    <h2 class="section-title" data-i18n="showcaseH">✨ Already Using Free AI?</h2>
-    <div class="pg-value-intro" id="pg-value-intro">
-      <p class="pg-value-promise" data-no-translate data-pg-compact="0">Create once. Send to multiple AIs. Compare answers.</p><div class="pg-compact-metrics"><span data-i18n="pf1c">All 8 AI Providers</span><span data-i18n="f1">2,000+ Prompt Templates</span><span data-i18n="f5">Fully Localized in 38 Languages</span></div>
-    </div>
-
-    <details class="pg-value-extra"><summary><span data-i18n="sc1H">🔀 Compare 8 AIs — Pick the Best Answer</span></summary><div class="showcase-inline-section">
-      <div class="platform-tag" data-i18n="sc1Tag">💰 Why use 1 AI?</div>
-      <h3 data-i18n="sc1H">🔀 Compare 8 AIs — Pick the Best Answer</h3>
-      <ul id="pg-sc1-chunks" class="pg-sc1-chunks">
-        <li class="pg-sc1-chunk">
-          <span class="pg-sc1-icon" aria-hidden="true">🤖</span>
-          <div><p data-pg-sc1="providers">Send the same prompt to:</p>
-            <p class="pg-sc1-provider-names">ChatGPT · Claude · Gemini · Grok · Perplexity · Mistral · HuggingChat · DuckDuckGo AI</p></div>
-        </li>
-        <li class="pg-sc1-chunk">
-          <span class="pg-sc1-icon" aria-hidden="true">🔀</span>
-          <p data-pg-sc1="compare">Compare answers with 🔀 Compare Mode. Fully localized in 38 languages.</p>
-        </li>
-        
-        <li class="pg-sc1-chunk">
-          <span class="pg-sc1-icon" aria-hidden="true">✨</span>
-          <p data-pg-sc1="pro">Upgrade to Pro for unlimited sends, all templates, and Compare Mode.</p>
-        </li>
+    <div class="section-eyebrow" data-i18n="prEye">&#128176; Pricing</div>
+    <h2 class="section-title" data-i18n="prH">Start your 3-day free trial</h2>
+    <p class="pg-conversion-disclosure" data-no-translate data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p><div class="trial-trust-strip">
+      <span class="trial-trust-icon" aria-hidden="true">✓</span>
+      <ul id="pg-trial-details" class="pg-trial-details" aria-label="Apple subscription trial and renewal details">
+        <li><span class="pg-trial-number" aria-hidden="true">01</span><p data-pg-trial-detail="trial">Start your 3-day free trial. Apple checkout confirms trial availability and subscription terms.</p></li>
+        <li><span class="pg-trial-number" aria-hidden="true">02</span><p data-pg-trial-detail="locked">An active Pro subscription is required for continued access after the trial.</p></li>
+        <li class="pg-compact-legacy"><p data-pg-trial-detail="free">There is no recurring free Send or free-template allowance after the trial.</p></li>
+        <li><span class="pg-trial-number" aria-hidden="true">04</span><p data-pg-trial-detail="billing">Unless canceled, Apple automatically bills and renews the selected plan. Legacy app-managed trials cannot trigger charges without separate subscription approval.</p></li>
       </ul>
+    </div>
+    <div id="pg-pro-plans"></div>
+    <div class="pricing-grid" id="pg-plan-cards">
+      <div class="pricing-card">
+        <div class="pricing-tier" data-i18n="prTier1">START YOUR 3-DAY FREE TRIAL</div>
+        <div class="pricing-name" data-i18n="prName1">3-Day Pro Trial</div>
+        <div class="pricing-price">3<span> days</span></div>
+        <div class="pricing-desc" data-i18n="prDesc1">Apple subscription authorization required · automatic renewal unless canceled</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
 
-      
-
-      <div class="inline-highlight" data-pg-conversion="disclaimer">You pay for Poly-Glot’s workspace, not for AI subscriptions. Third-party AI accounts, paid plans and usage limits are separate.</div>
-      
-    </div></details>
-
-    
+          <li data-i18n="pf1b"><span class="ck">&#10003;</span> Apple Subscription Required</li>
+          <li data-i18n="pf1c"><span class="ck">&#10003;</span> All 8 AI Providers</li>
+          <li data-i18n="pf1d"><span class="ck">&#10003;</span> Type, Paste, Import, Scan, Dictate + Photo to AI</li>
+        </ul>
+        <a class="pricing-cta" data-i18n="prCTA1" data-app-store-auto="true" data-pg-cta="pricing" href="https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12" style="text-decoration:none;color:inherit">Download Free</a>
+      </div>
+      <div class="pricing-card featured">
+        <div class="pricing-tier" data-i18n="prTier2">Pro Monthly</div>
+        <div class="pricing-name" data-i18n="prName2">Pro</div>
+        <div class="pricing-price">$9.99<span>/mo</span></div>
+        <div class="pricing-desc" data-i18n="prDesc2">Full access. Cancel anytime.</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li data-i18n="pf2a"><span class="ck">&#10003;</span> All 2,000+ Templates</li>
+          <li data-i18n="pf2b"><span class="ck">&#10003;</span> 🔀 Compare Mode</li>
+          <li data-i18n="pf2c"><span class="ck">&#10003;</span> Unlimited Sends</li>
+          <li data-i18n="pf2d"><span class="ck">&#10003;</span> All Future Templates</li>
+        </ul>
+        <a class="pricing-cta" data-i18n="prCTA2" data-app-store-auto="true" data-pg-cta="pricing" href="https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12" style="text-decoration:none;color:inherit">Download Free</a>
+      </div>
+      <div class="pricing-card">
+        <div class="pricing-tier" data-i18n="prTier3">Pro Yearly</div>
+        <div class="pricing-name" data-i18n="prName3">Pro Annual</div>
+        <div class="pricing-price">$79.99<span>/yr</span></div>
+        <div class="pricing-desc" data-i18n="prDesc3">Save 33% vs monthly</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li data-i18n="pf3a"><span class="ck">&#10003;</span> Everything in Pro</li>
+          <li data-i18n="pf3b"><span class="ck">&#10003;</span> Best Value</li>
+          <li data-i18n="pf3c"><span class="ck">&#10003;</span> $6.67/mo effective</li>
+          <li data-i18n="pf3d"><span class="ck">&#10003;</span> All Future Updates</li>
+        </ul>
+        <a class="pricing-cta" data-i18n="prCTA3" data-app-store-auto="true" data-pg-cta="pricing" href="https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12" style="text-decoration:none;color:inherit">Download Free</a>
+      </div>
+    </div>
+    <details class="pg-post-trial-outside pg-compact-details"><summary data-i18n="fqFreeQ">Pro is required after the trial</summary>        <div class="free-after-trial-disclosure" id="pg-free-after-trial" role="note">
+          <div class="pg-post-trial-heading-row">
+            <span class="pg-post-trial-sparkle" aria-hidden="true">✦</span>
+            <h4 id="pg-post-trial-heading">Your Pro workspace continues after the trial.</h4>
+          </div>
+          <p id="pg-post-trial-benefits">Keep all 2,000+ templates, eight AI providers, Photo to AI, and Compare Mode with an active Pro subscription. Apple trials renew at the selected plan price unless canceled.</p>
+          <p class="pg-post-trial-note" id="pg-post-trial-note">Apple-authorized trials renew automatically unless canceled. Legacy app-managed trials cannot start paid billing without separate subscription approval.</p>
+          <div class="pg-post-trial-pro-offer">
+            <div class="pg-post-trial-pro-text">
+              <h5 id="pg-post-trial-pro-title">Go further with Pro</h5>
+              <p id="pg-post-trial-pro-copy">Unlimited sends, all 2,000+ templates, and Compare Mode—available on iPhone, iPad, and Mac with the same Apple ID.</p>
+            </div>
+            <a id="pg-post-trial-pro-cta" href="#pg-pro-plans">Compare Pro plans</a>
+          </div>
+        </div>
+</details>
+    <p class="pricing-access-note" style="margin:18px auto 0;max-width:860px;text-align:center;color:var(--text-muted);font-size:.84rem;line-height:1.6;" data-i18n="pricingAccessNote">Use the same active Pro entitlement across iPhone, iPad, and Mac with the same Apple ID. Supported MCP clients can use that entitlement after Poly-Glot account linking — no separate MCP subscription.</p>
+    <div class="pg-mcp-subscribe-shortcut" style="margin:20px auto 0;text-align:center">
+      <a id="pg-mcp-subscribe-shortcut" href="#pg-mcp-subscribe" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border:1px solid rgba(125,211,252,.42);border-radius:12px;background:rgba(125,211,252,.08);color:#9ddfff;font-weight:700;line-height:1.45;text-decoration:none;max-width:100%">
+        <span data-pg-sub-link-t="heading">How to Subscribe to Poly-Glot MCP</span><span aria-hidden="true">→</span>
+      </a>
+    </div>
   </div>
 </section>
+<section class="section" id="faq">
+  <div class="container">
+    <h2 class="section-title" data-i18n="fqH">Common Questions</h2>
+
+    <div class="faq-list">
+<div class="pg-premium-faq" data-no-translate>
+<details><summary><span data-no-translate data-pg-story="6" >What if an AI provider changes its pricing or access?</span></summary><div><p data-no-translate data-pg-story="3" >Models, prices and access rules change. Keep your prompts and templates in one workspace, and choose among supported providers and connection methods. Provider availability and usage limits may change.</p></div></details>
+<details><summary data-pg-premium="3">Can I use my existing AI accounts?</summary><div><p data-pg-compact="2">On iPhone and iPad, open supported AI apps and use your existing AI accounts and subscriptions.</p><p data-pg-compact="3">Smart Send · Browser handoff (including Mac) uses provider web access; free access may not include your paid app benefits.</p><p data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p></div></details>
+<details><summary><span data-no-translate data-pg-story="7" >Do I need an API key?</span></summary><div><p data-pg-fact="standard">Standard Compare uses app or browser handoff: send one prompt to selected AI services, then collect and compare their responses. Handoff requires no API key; provider accounts and limits may apply.</p><p data-pg-compact="4">Live Compare streams answers through OpenRouter or your own relay. Separate API charges may apply.</p></div></details>
+<details><summary data-pg-premium="2">How does Live Compare work?</summary><div><p data-pg-live-copy="2">Stream text from two or more models. Choose a connection and models, start, then save completed responses. Images are not sent.</p><p data-pg-compact="4">Live Compare streams answers through OpenRouter or your own relay. Separate API charges may apply.</p><a href="#apps">Live Compare</a></div></details>
+<details><summary data-pg-premium="4">How does the Pro trial work?</summary><div><p data-pg-compact-trial>Start your 3-day free trial. Apple checkout confirms trial availability and subscription terms. Unless canceled, Apple charges the displayed plan price after the trial and renews automatically.</p><p data-pg-premium-policy>An active Pro subscription is required for continued access after the trial.</p><a href="#pricing" data-i18n="navPrice1">Pricing</a></div></details>
+</div>
+<details class="pg-story-support"><summary><span data-no-translate data-pg-story="8" >Technical setup and troubleshooting</span></summary>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fq1q" onclick="toggleFaq(this)">What is Poly-Glot AI Workspace?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fq1a">Poly-Glot AI Workspace is a native app for Mac, iPhone &amp; iPad that gives you one workspace for 8 supported AI providers: ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, HuggingChat, and DuckDuckGo AI. The UI is localized in 38 languages, includes 2,000+ prompt templates, supports typing, pasting, importing, scanning, and dictation, and lets you choose an output language. Compare Mode helps you send the same prompt to multiple supported AI providers so you can compare the results. Standard app handoff does not require an API key; Live Compare uses a separately configured connection.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fq2q" onclick="toggleFaq(this)">Where is Poly-Glot AI Workspace available?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fq2a">Available now on the App Store for Mac, iPhone, and iPad. You can also connect via MCP — see the Connect section.</p></div>
+      </div>
+      <div id="pgFaq-duo">
+        <h3 id="pgFaq-duo-title" style="font-size:1.05rem;color:#c5beff;margin:22px 0 5px">📱 iPhone Duo help</h3>
+        <div class="faq-item" data-duo-faq="overview">
+          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this);this.setAttribute('aria-expanded',String(this.parentElement.querySelector('.faq-a').classList.contains('open')));" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><span class="pgFaq-duo-question">What does iPhone Duo support?</span><span class="toggle" aria-hidden="true">+</span></div>
+          <div class="faq-a"><p class="pgFaq-duo-answer">Poly-Glot provides a folded single-screen Ask Any AI workspace and an unfolded layout with Ask Any AI on the left and comparison on the right.</p></div>
+        </div>
+        <div class="faq-item" data-duo-faq="folded">
+          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this);this.setAttribute('aria-expanded',String(this.parentElement.querySelector('.faq-a').classList.contains('open')));" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><span class="pgFaq-duo-question">How does Poly-Glot work when iPhone Duo is folded?</span><span class="toggle" aria-hidden="true">+</span></div>
+          <div class="faq-a"><p class="pgFaq-duo-answer">When iPhone Duo is folded, use Ask Any AI in its familiar single-screen layout to prepare prompts, choose an output language, and open supported AI providers.</p></div>
+        </div>
+        <div class="faq-item" data-duo-faq="unfolded">
+          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this);this.setAttribute('aria-expanded',String(this.parentElement.querySelector('.faq-a').classList.contains('open')));" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><span class="pgFaq-duo-question">What changes when iPhone Duo is unfolded?</span><span class="toggle" aria-hidden="true">+</span></div>
+          <div class="faq-a"><p class="pgFaq-duo-answer">When unfolded, Ask Any AI appears on the left and the comparison workspace is on the right, so you can keep prompts and provider response fields visible together.</p></div>
+        </div>
+        <div class="faq-item" data-duo-faq="compare">
+          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this);this.setAttribute('aria-expanded',String(this.parentElement.querySelector('.faq-a').classList.contains('open')));" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><span class="pgFaq-duo-question">How do I use Compare Mode on iPhone Duo?</span><span class="toggle" aria-hidden="true">+</span></div>
+          <div class="faq-a"><p class="pgFaq-duo-answer">Type your prompt and tap Send. Enable Compare Mode, select AI providers, and open each separately. The right-side workspace organizes responses for comparison; AI apps still run separately.</p></div>
+        </div>
+        <div class="faq-item" data-duo-faq="responses">
+          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this);this.setAttribute('aria-expanded',String(this.parentElement.querySelector('.faq-a').classList.contains('open')));" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><span class="pgFaq-duo-question">Does Poly-Glot automatically capture AI responses on Duo?</span><span class="toggle" aria-hidden="true">+</span></div>
+          <div class="faq-a"><p class="pgFaq-duo-answer">No. Poly-Glot cannot read third-party AI apps. Return to the Poly-Glot comparison workspace and enter each provider’s response into its labeled field. The animated preview is illustrative.</p></div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fq3q" onclick="toggleFaq(this)">Is my data private?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fq3a">Photos leave your device only when you choose to share them. See our Privacy Policy for details.</p><p><a href="privacy.html">Read the full Privacy Policy →</a></p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fq4q" onclick="toggleFaq(this)">What is Compare Mode?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fq4a">Compare Mode lets you reuse the same prompt across multiple supported AI providers so you can review different responses and choose the one you prefer. In the current native app workflow, each selected AI opens separately rather than all providers rendering inside one combined response pane. Compare Mode is unlocked during the 3-day trial and locks afterward unless you subscribe to Pro.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fq5q" onclick="toggleFaq(this)">Which AI providers does Poly-Glot support?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fq5a">Poly-Glot supports 8 AI providers: ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, HuggingChat, and DuckDuckGo AI.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fq6q" onclick="toggleFaq(this)">How does the free trial work?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fq6a">Start your 3-day free trial. Apple checkout confirms trial availability and subscription terms. An active Pro subscription is required for continued access after the trial. There is no recurring free Send or free-template allowance after the trial. Unless canceled, Apple automatically bills and renews the selected plan. Legacy app-managed trials cannot trigger charges without separate subscription approval.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fqFreeQ" onclick="toggleFaq(this)">What happens when the 3-day trial ends?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fqFreeA">Apple-authorized trials renew automatically at the selected plan price unless canceled. Pro is required after the trial. Legacy app-managed trials do not start charges without subscription approval.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fq7q" onclick="toggleFaq(this)">How many input methods are supported?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fq7a">Type, paste, import, scan, dictate, and Photo to AI. The interface supports 38 languages.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fq8q" onclick="toggleFaq(this)">Can I cancel my subscription?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fq8a">Yes. Subscriptions are managed through Apple and can be canceled from your Apple subscription settings. Your access remains subject to Apple&apos;s subscription terms and the current billing period.</p></div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fq9q" onclick="toggleFaq(this)">Why use 1 AI when you can compare 8?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fq9a" data-pg-conversion="answer">Create a prompt once, reuse templates, send it to your chosen AIs and compare their responses in one workspace. You pay for Poly-Glot’s workspace, not for AI subscriptions. Third-party AI accounts, paid plans and usage limits are separate.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fq10q" onclick="toggleFaq(this)">What is MCP and how does it work with Poly-Glot?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fq10a">MCP (Model Context Protocol) lets compatible AI assistants connect to external tools. Poly-Glot&apos;s MCP server can expose capabilities such as searching templates, retrieving template details, building prompts, preparing comparisons, checking language options, and opening the workspace from supported MCP clients.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="fqMcpCountQ" onclick="toggleFaq(this)">How many MCP tools are available?<span class="toggle">+</span></div>
+        <div class="faq-a"><p data-i18n="fqMcpCountA">Poly-Glot currently provides 15 MCP tools covering template search and prompt building, Compare Mode preparation, language detection and translation, transcription, subscription status, workspace launch, and Bring Your Own Model workflows.</p></div>
+      </div>
+</details>
+    </div>
+  </div>
+</section>
+<section id="pg-final-cta" class="container" data-no-translate><h2 data-no-translate data-pg-story="4" >One workspace subscription. Your choice of AI.</h2><a class="pg-locale-download" data-pg-cta="final" data-app-store-auto="true" data-pg-acquisition="1" href="https://apps.apple.com/us/app/id6804499285">Download on the App Store</a><p data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p></section>
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-eyebrow" data-i18n="featEye">&#9889; Features</div>
+    <h2 class="section-title" data-i18n="featH">Everything You Need to Write Better Prompts</h2>
+
+    <div class="features-grid">
+      <div class="feature-card feature-primary">
+        <div class="icon-wrap blue">&#128221;</div>
+        <h4 data-i18n="f1">2,000+ Prompt Templates</h4>
+        <p data-i18n="f1p">Curated templates for writing, coding, marketing, education, business, and more. Organized by category, ready to use.</p>
+        <div class="feature-primary-tags" aria-hidden="true">
+          <span>Writing</span><span>Coding</span><span>Marketing</span><span>Education</span><span>Business</span>
+        </div>
+      </div>
+
+      <div class="feature-secondary-grid">
+        <div class="feature-card">
+          <div class="icon-wrap purple">&#9997;&#65039;</div>
+          <h4 data-i18n="f2">Six Ways to Start with AI</h4>
+          <p data-i18n="f2p">Type, paste, import, scan, dictate, or use Photo to AI. Build a structured prompt—or choose a photo to paste or attach in your selected AI chat.</p>
+
+        </div>
+        <div class="feature-card">
+          <div class="icon-wrap green">&#128203;</div>
+          <h4 data-i18n="f3">One-Tap Copy</h4>
+          <p data-i18n="f3p" data-pg-fact="standard">Standard Compare uses app or browser handoff: send one prompt to selected AI services, then collect and compare their responses. Handoff requires no API key; provider accounts and limits may apply.</p>
+        </div>
+        <div class="feature-card feature-private">
+          <div class="icon-wrap amber">&#128274;</div>
+          <h4 data-i18n="fq3q">Is my data private?</h4>
+          <p data-i18n="fq3a">Your settings stay on your device. Photos are shared only when you choose. See our Privacy Policy for details.</p>
+          <a class="pg-feature-privacy-link" href="privacy.html" aria-label="Read full Privacy Policy">Read privacy details →</a>
+        </div>
+        <div class="feature-card feature-localized">
+          <div class="icon-wrap teal">&#127757;</div>
+          <h4 data-i18n="f5">Fully Localized in 38 Languages</h4>
+          <p data-i18n="f5p">The entire UI — every button, label, menu, and template — is fully translated into 38 languages. Choose your output language and send to one AI or compare several. Every response comes back in your selected language from the first word. Not just prompts — the whole app speaks your language.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
 
 <style id="pg-value-intro-readable">
 /* Compact editorial chunks; reuse the site's existing 38 translated strings. */
@@ -2641,48 +2822,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
 
 <div class="section-divider"></div>
 
-<section class="section" id="features">
-  <div class="container">
-    <div class="section-eyebrow" data-i18n="featEye">&#9889; Features</div>
-    <h2 class="section-title" data-i18n="featH">Everything You Need to Write Better Prompts</h2>
 
-    <div class="features-grid">
-      <div class="feature-card feature-primary">
-        <div class="icon-wrap blue">&#128221;</div>
-        <h4 data-i18n="f1">2,000+ Prompt Templates</h4>
-        <p data-i18n="f1p">Curated templates for writing, coding, marketing, education, business, and more. Organized by category, ready to use.</p>
-        <div class="feature-primary-tags" aria-hidden="true">
-          <span>Writing</span><span>Coding</span><span>Marketing</span><span>Education</span><span>Business</span>
-        </div>
-      </div>
-
-      <div class="feature-secondary-grid">
-        <div class="feature-card">
-          <div class="icon-wrap purple">&#9997;&#65039;</div>
-          <h4 data-i18n="f2">Six Ways to Start with AI</h4>
-          <p data-i18n="f2p">Type, paste, import, scan, dictate, or use Photo to AI. Build a structured prompt—or choose a photo to paste or attach in your selected AI chat.</p>
-          
-        </div>
-        <div class="feature-card">
-          <div class="icon-wrap green">&#128203;</div>
-          <h4 data-i18n="f3">One-Tap Copy</h4>
-          <p data-i18n="f3p" data-pg-fact="standard">Standard Compare uses app or browser handoff: send one prompt to selected AI services, then collect and compare their responses. Handoff requires no API key; provider accounts and limits may apply.</p>
-        </div>
-        <div class="feature-card feature-private">
-          <div class="icon-wrap amber">&#128274;</div>
-          <h4 data-i18n="fq3q">Is my data private?</h4>
-          <p data-i18n="fq3a">Your settings stay on your device. Photos are shared only when you choose. See our Privacy Policy for details.</p>
-          <a class="pg-feature-privacy-link" href="privacy.html" aria-label="Read full Privacy Policy">Read privacy details →</a>
-        </div>
-        <div class="feature-card feature-localized">
-          <div class="icon-wrap teal">&#127757;</div>
-          <h4 data-i18n="f5">Fully Localized in 38 Languages</h4>
-          <p data-i18n="f5p">The entire UI — every button, label, menu, and template — is fully translated into 38 languages. Choose your output language and send to one AI or compare several. Every response comes back in your selected language from the first word. Not just prompts — the whole app speaks your language.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <div class="section-divider"></div>
 
@@ -3083,187 +3223,19 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
 </style>
 
 <!-- ===== PRICING ===== -->
-<section class="section pricing" id="pricing">
-  <div class="container">
-    <div class="section-eyebrow" data-i18n="prEye">&#128176; Pricing</div>
-    <h2 class="section-title" data-i18n="prH">Start your 3-day free trial</h2>
-    <p class="pg-conversion-disclosure" data-no-translate data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p><div class="trial-trust-strip">
-      <span class="trial-trust-icon" aria-hidden="true">✓</span>
-      <ul id="pg-trial-details" class="pg-trial-details" aria-label="Apple subscription trial and renewal details">
-        <li><span class="pg-trial-number" aria-hidden="true">01</span><p data-pg-trial-detail="trial">Start your 3-day free trial. Apple checkout confirms trial availability and subscription terms.</p></li>
-        <li><span class="pg-trial-number" aria-hidden="true">02</span><p data-pg-trial-detail="locked">An active Pro subscription is required for continued access after the trial.</p></li>
-        <li class="pg-compact-legacy"><p data-pg-trial-detail="free">There is no recurring free Send or free-template allowance after the trial.</p></li>
-        <li><span class="pg-trial-number" aria-hidden="true">04</span><p data-pg-trial-detail="billing">Unless canceled, Apple automatically bills and renews the selected plan. Legacy app-managed trials cannot trigger charges without separate subscription approval.</p></li>
-      </ul>
-    </div>
-    <div id="pg-pro-plans"></div>
-    <div class="pricing-grid" id="pg-plan-cards">
-      <div class="pricing-card">
-        <div class="pricing-tier" data-i18n="prTier1">START YOUR 3-DAY FREE TRIAL</div>
-        <div class="pricing-name" data-i18n="prName1">3-Day Pro Trial</div>
-        <div class="pricing-price">3<span> days</span></div>
-        <div class="pricing-desc" data-i18n="prDesc1">Apple subscription authorization required · automatic renewal unless canceled</div>
-        <div class="pricing-divider"></div>
-        <ul class="pricing-features">
-          
-          <li data-i18n="pf1b"><span class="ck">&#10003;</span> Apple Subscription Required</li>
-          <li data-i18n="pf1c"><span class="ck">&#10003;</span> All 8 AI Providers</li>
-          <li data-i18n="pf1d"><span class="ck">&#10003;</span> Type, Paste, Import, Scan, Dictate + Photo to AI</li>
-        </ul>
-        <a class="pricing-cta" data-i18n="prCTA1" data-app-store-auto="true" data-pg-cta="pricing" href="https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12" style="text-decoration:none;color:inherit">Download Free</a>
-      </div>
-      <div class="pricing-card featured">
-        <div class="pricing-tier" data-i18n="prTier2">Pro Monthly</div>
-        <div class="pricing-name" data-i18n="prName2">Pro</div>
-        <div class="pricing-price">$9.99<span>/mo</span></div>
-        <div class="pricing-desc" data-i18n="prDesc2">Full access. Cancel anytime.</div>
-        <div class="pricing-divider"></div>
-        <ul class="pricing-features">
-          <li data-i18n="pf2a"><span class="ck">&#10003;</span> All 2,000+ Templates</li>
-          <li data-i18n="pf2b"><span class="ck">&#10003;</span> 🔀 Compare Mode</li>
-          <li data-i18n="pf2c"><span class="ck">&#10003;</span> Unlimited Sends</li>
-          <li data-i18n="pf2d"><span class="ck">&#10003;</span> All Future Templates</li>
-        </ul>
-        <a class="pricing-cta" data-i18n="prCTA2" data-app-store-auto="true" data-pg-cta="pricing" href="https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12" style="text-decoration:none;color:inherit">Download Free</a>
-      </div>
-      <div class="pricing-card">
-        <div class="pricing-tier" data-i18n="prTier3">Pro Yearly</div>
-        <div class="pricing-name" data-i18n="prName3">Pro Annual</div>
-        <div class="pricing-price">$79.99<span>/yr</span></div>
-        <div class="pricing-desc" data-i18n="prDesc3">Save 33% vs monthly</div>
-        <div class="pricing-divider"></div>
-        <ul class="pricing-features">
-          <li data-i18n="pf3a"><span class="ck">&#10003;</span> Everything in Pro</li>
-          <li data-i18n="pf3b"><span class="ck">&#10003;</span> Best Value</li>
-          <li data-i18n="pf3c"><span class="ck">&#10003;</span> $6.67/mo effective</li>
-          <li data-i18n="pf3d"><span class="ck">&#10003;</span> All Future Updates</li>
-        </ul>
-        <a class="pricing-cta" data-i18n="prCTA3" data-app-store-auto="true" data-pg-cta="pricing" href="https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12" style="text-decoration:none;color:inherit">Download Free</a>
-      </div>
-    </div>
-    <details class="pg-post-trial-outside pg-compact-details"><summary data-i18n="fqFreeQ">Pro is required after the trial</summary>        <div class="free-after-trial-disclosure" id="pg-free-after-trial" role="note">
-          <div class="pg-post-trial-heading-row">
-            <span class="pg-post-trial-sparkle" aria-hidden="true">✦</span>
-            <h4 id="pg-post-trial-heading">Your Pro workspace continues after the trial.</h4>
-          </div>
-          <p id="pg-post-trial-benefits">Keep all 2,000+ templates, eight AI providers, Photo to AI, and Compare Mode with an active Pro subscription. Apple trials renew at the selected plan price unless canceled.</p>
-          <p class="pg-post-trial-note" id="pg-post-trial-note">Apple-authorized trials renew automatically unless canceled. Legacy app-managed trials cannot start paid billing without separate subscription approval.</p>
-          <div class="pg-post-trial-pro-offer">
-            <div class="pg-post-trial-pro-text">
-              <h5 id="pg-post-trial-pro-title">Go further with Pro</h5>
-              <p id="pg-post-trial-pro-copy">Unlimited sends, all 2,000+ templates, and Compare Mode—available on iPhone, iPad, and Mac with the same Apple ID.</p>
-            </div>
-            <a id="pg-post-trial-pro-cta" href="#pg-pro-plans">Compare Pro plans</a>
-          </div>
-        </div>
-</details>
-    <p class="pricing-access-note" style="margin:18px auto 0;max-width:860px;text-align:center;color:var(--text-muted);font-size:.84rem;line-height:1.6;" data-i18n="pricingAccessNote">Use the same active Pro entitlement across iPhone, iPad, and Mac with the same Apple ID. Supported MCP clients can use that entitlement after Poly-Glot account linking — no separate MCP subscription.</p>
-    <div class="pg-mcp-subscribe-shortcut" style="margin:20px auto 0;text-align:center">
-      <a id="pg-mcp-subscribe-shortcut" href="#pg-mcp-subscribe" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border:1px solid rgba(125,211,252,.42);border-radius:12px;background:rgba(125,211,252,.08);color:#9ddfff;font-weight:700;line-height:1.45;text-decoration:none;max-width:100%">
-        <span data-pg-sub-link-t="heading">How to Subscribe to Poly-Glot MCP</span><span aria-hidden="true">→</span>
-      </a>
-    </div>
-  </div>
-</section>
+
 
 <div class="section-divider"></div>
 
 <!-- ===== FAQ ===== -->
-<details class="pg-compact-panel" data-pg-panel="faq" open><summary><span data-i18n="navFAQ">FAQ</span></summary>
-<section class="section" id="faq">
-  <div class="container">
-    <div class="section-eyebrow" data-no-translate data-pg-premium="5">FAQ</div>
-    <h2 class="section-title" data-i18n="fqH">Common Questions</h2>
 
-    <div class="faq-list">
-<div class="pg-premium-faq" data-no-translate>
-<details><summary data-pg-premium="2">How does Live Compare work?</summary><div><p data-pg-compact="4">Live Compare streams answers through OpenRouter or your own relay. Separate API charges may apply.</p><p data-pg-recovery="0,1">Retry incomplete responses only. Re-enter your relay key if needed. Completed responses stay in place.</p><a href="#apps">Live Compare</a></div></details>
-<details><summary data-pg-premium="3">Can I use my existing AI accounts?</summary><div><p data-pg-compact="2">On iPhone and iPad, open supported AI apps and use your existing AI accounts and subscriptions.</p><p data-pg-compact="3">Smart Send · Browser handoff (including Mac) uses provider web access; free access may not include your paid app benefits.</p><p data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p></div></details>
-<details><summary data-pg-premium="4">How does the Pro trial work?</summary><div><p data-pg-compact-trial>Start your 3-day free trial. Apple checkout confirms trial availability and subscription terms. Unless canceled, Apple charges the displayed plan price after the trial and renews automatically.</p><p data-pg-premium-policy>An active Pro subscription is required for continued access after the trial.</p><a href="#pricing" data-i18n="navPrice1">Pricing</a></div></details>
-</div>
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fq1q" onclick="toggleFaq(this)">What is Poly-Glot AI Workspace?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fq1a">Poly-Glot AI Workspace is a native app for Mac, iPhone &amp; iPad that gives you one workspace for 8 supported AI providers: ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, HuggingChat, and DuckDuckGo AI. The UI is localized in 38 languages, includes 2,000+ prompt templates, supports typing, pasting, importing, scanning, and dictation, and lets you choose an output language. Compare Mode helps you send the same prompt to multiple supported AI providers so you can compare the results. Standard app handoff does not require an API key; Live Compare uses a separately configured connection.</p></div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fq2q" onclick="toggleFaq(this)">Where is Poly-Glot AI Workspace available?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fq2a">Available now on the App Store for Mac, iPhone, and iPad. You can also connect via MCP — see the Connect section.</p></div>
-      </div>
-      <div id="pgFaq-duo">
-        <h3 id="pgFaq-duo-title" style="font-size:1.05rem;color:#c5beff;margin:22px 0 5px">📱 iPhone Duo help</h3>
-        <div class="faq-item" data-duo-faq="overview">
-          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this);this.setAttribute('aria-expanded',String(this.parentElement.querySelector('.faq-a').classList.contains('open')));" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><span class="pgFaq-duo-question">What does iPhone Duo support?</span><span class="toggle" aria-hidden="true">+</span></div>
-          <div class="faq-a"><p class="pgFaq-duo-answer">Poly-Glot provides a folded single-screen Ask Any AI workspace and an unfolded layout with Ask Any AI on the left and comparison on the right.</p></div>
-        </div>
-        <div class="faq-item" data-duo-faq="folded">
-          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this);this.setAttribute('aria-expanded',String(this.parentElement.querySelector('.faq-a').classList.contains('open')));" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><span class="pgFaq-duo-question">How does Poly-Glot work when iPhone Duo is folded?</span><span class="toggle" aria-hidden="true">+</span></div>
-          <div class="faq-a"><p class="pgFaq-duo-answer">When iPhone Duo is folded, use Ask Any AI in its familiar single-screen layout to prepare prompts, choose an output language, and open supported AI providers.</p></div>
-        </div>
-        <div class="faq-item" data-duo-faq="unfolded">
-          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this);this.setAttribute('aria-expanded',String(this.parentElement.querySelector('.faq-a').classList.contains('open')));" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><span class="pgFaq-duo-question">What changes when iPhone Duo is unfolded?</span><span class="toggle" aria-hidden="true">+</span></div>
-          <div class="faq-a"><p class="pgFaq-duo-answer">When unfolded, Ask Any AI appears on the left and the comparison workspace is on the right, so you can keep prompts and provider response fields visible together.</p></div>
-        </div>
-        <div class="faq-item" data-duo-faq="compare">
-          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this);this.setAttribute('aria-expanded',String(this.parentElement.querySelector('.faq-a').classList.contains('open')));" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><span class="pgFaq-duo-question">How do I use Compare Mode on iPhone Duo?</span><span class="toggle" aria-hidden="true">+</span></div>
-          <div class="faq-a"><p class="pgFaq-duo-answer">Type your prompt and tap Send. Enable Compare Mode, select AI providers, and open each separately. The right-side workspace organizes responses for comparison; AI apps still run separately.</p></div>
-        </div>
-        <div class="faq-item" data-duo-faq="responses">
-          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this);this.setAttribute('aria-expanded',String(this.parentElement.querySelector('.faq-a').classList.contains('open')));" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><span class="pgFaq-duo-question">Does Poly-Glot automatically capture AI responses on Duo?</span><span class="toggle" aria-hidden="true">+</span></div>
-          <div class="faq-a"><p class="pgFaq-duo-answer">No. Poly-Glot cannot read third-party AI apps. Return to the Poly-Glot comparison workspace and enter each provider’s response into its labeled field. The animated preview is illustrative.</p></div>
-        </div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fq3q" onclick="toggleFaq(this)">Is my data private?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fq3a">Photos leave your device only when you choose to share them. See our Privacy Policy for details.</p><p><a href="privacy.html">Read the full Privacy Policy →</a></p></div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fq4q" onclick="toggleFaq(this)">What is Compare Mode?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fq4a">Compare Mode lets you reuse the same prompt across multiple supported AI providers so you can review different responses and choose the one you prefer. In the current native app workflow, each selected AI opens separately rather than all providers rendering inside one combined response pane. Compare Mode is unlocked during the 3-day trial and locks afterward unless you subscribe to Pro.</p></div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fq5q" onclick="toggleFaq(this)">Which AI providers does Poly-Glot support?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fq5a">Poly-Glot supports 8 AI providers: ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, HuggingChat, and DuckDuckGo AI.</p></div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fq6q" onclick="toggleFaq(this)">How does the free trial work?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fq6a">Start your 3-day free trial. Apple checkout confirms trial availability and subscription terms. An active Pro subscription is required for continued access after the trial. There is no recurring free Send or free-template allowance after the trial. Unless canceled, Apple automatically bills and renews the selected plan. Legacy app-managed trials cannot trigger charges without separate subscription approval.</p></div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fqFreeQ" onclick="toggleFaq(this)">What happens when the 3-day trial ends?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fqFreeA">Apple-authorized trials renew automatically at the selected plan price unless canceled. Pro is required after the trial. Legacy app-managed trials do not start charges without subscription approval.</p></div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fq7q" onclick="toggleFaq(this)">How many input methods are supported?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fq7a">Type, paste, import, scan, dictate, and Photo to AI. The interface supports 38 languages.</p></div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fq8q" onclick="toggleFaq(this)">Can I cancel my subscription?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fq8a">Yes. Subscriptions are managed through Apple and can be canceled from your Apple subscription settings. Your access remains subject to Apple&apos;s subscription terms and the current billing period.</p></div>
-      </div>
-
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fq9q" onclick="toggleFaq(this)">Why use 1 AI when you can compare 8?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fq9a" data-pg-conversion="answer">Create a prompt once, reuse templates, send it to your chosen AIs and compare their responses in one workspace. You pay for Poly-Glot’s workspace, not for AI subscriptions. Third-party AI accounts, paid plans and usage limits are separate.</p></div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fq10q" onclick="toggleFaq(this)">What is MCP and how does it work with Poly-Glot?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fq10a">MCP (Model Context Protocol) lets compatible AI assistants connect to external tools. Poly-Glot&apos;s MCP server can expose capabilities such as searching templates, retrieving template details, building prompts, preparing comparisons, checking language options, and opening the workspace from supported MCP clients.</p></div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="fqMcpCountQ" onclick="toggleFaq(this)">How many MCP tools are available?<span class="toggle">+</span></div>
-        <div class="faq-a"><p data-i18n="fqMcpCountA">Poly-Glot currently provides 15 MCP tools covering template search and prompt building, Compare Mode preparation, language detection and translation, transcription, subscription status, workspace launch, and Bring Your Own Model workflows.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-</details>
 
 <div class="section-divider"></div>
 
 
 
 
-<section id="pg-final-cta" class="container" data-no-translate><h2 data-pg-acquisition="0">8 AIs. 38 Languages. One Workspace.</h2><a class="pg-locale-download" data-pg-cta="final" data-app-store-auto="true" data-pg-acquisition="1" href="https://apps.apple.com/us/app/id6804499285">Download on the App Store</a><p data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p></section>
+
 <!-- ===== CONNECT (MCP) ===== -->
 <details class="pg-compact-panel" data-pg-panel="connect"><summary><span>MCP</span></summary>
 <section class="section" id="connect" style="background:var(--bg-alt)">
@@ -13160,13 +13132,15 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script defer src="assets/js/chatbot-provider-updates.js?v=20261222"></script>
 <link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261222-workflow-bezel">
 <script defer src="assets/js/current-ui-preview.js?v=20261222-build1224-1225"></script>
-<script defer src="assets/js/actual-site-demo.js?v=20261222-build1224-1225"></script>
+<script defer src="assets/js/actual-site-demo.js?v=20261224-animated"></script>
 <script defer src="assets/js/compact-marketing-copy.js?v=20261222"></script>
 <a class="pg-sticky-download" data-app-store-auto="true" data-pg-cta="sticky" data-no-translate href="https://apps.apple.com/us/app/id6804499285"><span data-pg-acquisition="1">Download on the App Store</span></a>
 <link rel="stylesheet" href="assets/css/acquisition.css?v=20261224">
-<link rel="stylesheet" href="assets/css/premium-redesign.css?v=20261224">
-<script defer src="assets/js/premium-redesign.js?v=20261224"></script>
+<link rel="stylesheet" href="assets/css/premium-redesign.css?v=20261224-iphone">
+<script defer src="assets/js/premium-redesign.js?v=20261224-iphone"></script>
 <script defer src="assets/js/acquisition-copy.js?v=20261224-premium"></script>
 <script defer src="assets/js/release-display.js?v=20261224"></script>
+<link rel="stylesheet" href="assets/css/story-conversion.css?v=20261224">
+<script defer src="assets/js/story-conversion.js?v=20261224"></script>
 </body>
 </html>
