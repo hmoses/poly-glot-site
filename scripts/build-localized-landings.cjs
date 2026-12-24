@@ -38,7 +38,7 @@ ${alternates}
 <link rel="icon" href="../../assets/img/icon-128.png"><link rel="stylesheet" href="../../assets/css/acquisition.css?v=20261224"><link rel="stylesheet" href="../../assets/css/premium-redesign.css?v=20261224"><link rel="stylesheet" href="../../assets/css/story-conversion.css?v=20261224">
 <script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"WebPage",name:title,description:desc,url,inLanguage:lang,isPartOf:{"@type":"WebSite",name:"Poly-Glot AI Workspace",url:BASE}}).replace(/</g,'\\u003c')}</script></head>
 <body class="pg-locale-page"><main><a class="pg-locale-brand" href="${back}"><img width="48" height="48" alt="" src="../../assets/img/icon-128.png">Poly-Glot AI Workspace</a>
-<div class="pg-locale-hero"><div><h1>${e(v[0])}</h1><p>${e(v[1])}</p><p class="pg-locale-proof">${e(l[0])}</p>
+<div class="pg-locale-hero"><div><h1>${e(v[0])}</h1><p>${e(v[1])}</p>${v[0]!==l[0]?'<p class="pg-locale-proof">'+e(l[0])+'</p>':''}
 <a class="pg-locale-download" data-app-store-auto="true" data-pg-cta="localized_hero" href="${store}">${e(l[1])}</a>
 <p class="pg-locale-trial">${e(p[0]+' '+p[1]+' '+p[2])}</p><p class="pg-locale-note">${e(c[1])}</p>
 <a href="${back}#demo">${e(l[3])}</a> · iPhone · iPad · Mac</div>

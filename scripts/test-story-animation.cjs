@@ -4,7 +4,7 @@ const {chromium,webkit}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const story=require('../assets/js/story-copy.json'),labels=require('../assets/js/acquisition-copy.js'),capture=require('../assets/img/standard-animation/manifest.json');
 const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8897').replace(/\/$/,'');
 const codes=Object.keys(labels),steps=['empty','typing','prompt','providers-empty','provider-one','providers','collect','collected-one','results'];
-assert.deepEqual(Object.keys(story).sort(),codes.slice().sort());assert.equal(codes.length,38);
+assert.deepEqual(Object.keys(story).sort(),codes.slice().sort());assert.equal(story.EN[0],'8 AIs. 38 Languages. One Workspace.');assert.equal(story.EN[1],'Create once. Send to multiple AIs. Compare answers.');for(const c of codes)assert.equal(story[c][0],labels[c][0]);assert.equal(codes.length,38);
 assert.equal(capture.sampleOnly,true);assert.match(capture.source.ios,/^[0-9a-f]{40}$/);assert.match(capture.source.mac,/^[0-9a-f]{40}$/);
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 for(const c of codes){

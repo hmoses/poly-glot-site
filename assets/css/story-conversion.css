@@ -97,3 +97,5 @@
  .pg-localization-intro h3{text-align:center;margin-bottom:14px}
  .pg-localization-screen{border-radius:20px}
 }
+/* Keep the native language selector large enough for touch and Safari focus. */
+#pg-localization-demo #pg-localization-language{min-height:44px!important;height:44px!important;box-sizing:border-box!important;padding:8px 12px!important;font-size:16px!important;line-height:1.25!important;color:#f4f6fb!important;background-color:#171f32!important;border:1px solid #53658b!important;border-radius:10px!important}

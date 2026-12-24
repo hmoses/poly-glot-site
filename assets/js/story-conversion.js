@@ -16,5 +16,5 @@ if(sticky&&screens.length&&'IntersectionObserver' in w){
  screens.forEach(e=>observer.observe(e));
 }
 w.addEventListener('pg:languagechange',render);w.addEventListener('pageshow',render);
-fetch('assets/js/story-copy.json?v=20261224-story').then(r=>{if(!r.ok)throw Error('story localization');return r.json();}).then(o=>{copy=o;render();}).catch(()=>{});
+fetch('assets/js/story-copy.json?v=20261224-classic-hero').then(r=>{if(!r.ok)throw Error('story localization');return r.json();}).then(o=>{copy=o;render();}).catch(()=>{});
 })(window,document);

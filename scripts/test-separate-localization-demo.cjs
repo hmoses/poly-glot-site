@@ -11,7 +11,7 @@ const manifest=require('../assets/img/live-iphone/manifest.json'),codes=Object.k
  await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
  await p.goto(base+'/?lang=EN',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>PGLocalizationDemo?.ready&&PGActualSiteDemo?.state.ready&&PGPremiumSite?.ready);
  const box=p.locator('#pg-localization-demo'),select=box.locator('select'),button=box.locator('button'),image=box.locator('img');
- assert.equal(await select.locator('option').count(),38);assert.equal(await p.locator('#pg-live-stream select,#pg-actual-site-demo select').count(),0);
+ assert.equal(await select.locator('option').count(),38);assert((await select.boundingBox()).height>=44,'mobile language selector tap target');assert.equal(await p.locator('#pg-live-stream select,#pg-actual-site-demo select').count(),0);
  for(const c of codes){
   await select.selectOption(c);await p.waitForFunction(c=>{const i=document.getElementById('pg-localization-image');return i.src.endsWith(c+'-prompt.webp')&&i.complete&&i.naturalWidth===430&&i.naturalHeight===932;},c);
   assert.equal(await box.getAttribute('data-pg-locale'),c);
