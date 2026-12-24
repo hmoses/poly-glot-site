@@ -4,13 +4,13 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require(
 const {chromium,webkit}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const labels=require('../assets/js/acquisition-copy.js'),manifest=require('../assets/img/live-iphone/manifest.json');
 const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8897').replace(/\/$/,'');
-const steps=['empty','typing','prompt','setup','key','model-one','models','start','stream','stream-more','result'];
+const steps=['empty','typing','prompt','setup','key','load-models','catalog','model-one','models','start','stream','stream-more','result'];
 assert.deepEqual(Object.keys(manifest.locales).sort(),Object.keys(labels).sort());
 assert.equal(Object.keys(manifest.locales).length,38);assert.equal(manifest.sampleOnly,true);
 assert.match(manifest.sourceCommit,/^[a-f0-9]{40}$/);assert.equal(manifest.width,430);assert.equal(manifest.height,932);
 for(const [c,item] of Object.entries(manifest.locales)){
  assert.deepEqual(item.frames.map(f=>f.name),steps,c);
- assert(Object.values(item.labels).every(v=>typeof v==='string'&&v.trim()),c);
+ assert(Object.values(item.labels).every(v=>typeof v==='string'&&v.trim()),c);assert(item.labels.load&&item.labels.catalog,c+' localized loading labels');
  const hashes=new Set();
  for(const f of item.frames){
   const b=fs.readFileSync('assets/img/live-iphone/'+c+'-'+f.name+'.webp');assert(b.length>5000&&b.toString('ascii',8,12)==='WEBP',c+' '+f.name);
@@ -27,16 +27,18 @@ for(const [c,item] of Object.entries(manifest.locales)){
   p.on('pageerror',e=>errors.push(e.message));p.on('request',r=>{if(/openrouter\.ai|api\.openai\.com|api\.anthropic\.com/i.test(r.url()))external.push(r.url());});
   await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
   await p.goto(base+'/?lang=EN',{waitUntil:'domcontentloaded'});
-  await p.waitForFunction(()=>window.PGPremiumSite?.ready);
+  await p.waitForFunction(()=>window.PGPremiumSite?.ready&&window._pgI18n&&window.PGProductFacts?.facts);
   const root=p.locator('#pg-live-stream'),phone=p.locator('.pg-live-iphone-screen'),img=p.locator('#pg-live-iphone-frame'),replay=p.locator('.pg-demo-replay');
   assert.equal(await root.locator('select').count(),0);
+  const menu=p.locator('#pg-mobile-menu a[href="#pg-live-stream"]');assert.equal(await menu.count(),1,'direct menu link');
+  await p.locator('.nav-mobile-toggle').click();assert(await menu.isVisible());await menu.click();await p.waitForFunction(()=>location.hash==='#pg-live-stream');
   assert.equal(await root.locator('.inline-response-row').count(),0);
   await replay.scrollIntoViewIfNeeded();
   // Every locale has a real result loaded at the correct phone geometry.
   for(const c of Object.keys(manifest.locales)){
    await p.evaluate(c=>_pgI18n.setLang(c,_pgI18n.LANGS.find(l=>l.code===c)?.flag||''),c);
    await p.waitForFunction(c=>{let i=document.querySelector('#pg-live-iphone-frame');return i.src.endsWith(c+'-result.webp')&&i.complete&&i.naturalWidth===430&&i.naturalHeight===932;},c);
-   assert.equal(await root.getAttribute('data-pg-locale'),c);assert.equal(await root.getAttribute('data-pg-frame'),'result');
+   assert.equal((await menu.textContent()).trim(),await p.evaluate(c=>PGProductFacts.facts.live[c][0],c),c+' localized menu');assert.equal(await root.getAttribute('data-pg-locale'),c);assert.equal(await root.getAttribute('data-pg-frame'),'result');
   }
   await p.evaluate(()=>_pgI18n.setLang('EN',''));
   const box=await phone.boundingBox();assert(box.width>=150&&Math.abs(box.width/box.height-430/932)<.005);

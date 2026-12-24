@@ -38,7 +38,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright@1.55.0
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium webkit
       - name: Verify real localized iPhone workflow, replay and reduced motion
         run: |
           python3 -m http.server 8897 --bind 127.0.0.1 >/tmp/pg-compare.log 2>&1 &

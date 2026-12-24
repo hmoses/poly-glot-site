@@ -35,7 +35,7 @@ for(const code of codes){
  // the chunks, renders live text, and imports each completed answer itself.
  window.fetch=async(input,opts)=>{
   const u=String(input);
-  if(u==='https://openrouter.ai/api/v1/models')return new Response(JSON.stringify({data:[{id:'openai/gpt-4o-mini',name:'GPT-4o mini'},{id:'anthropic/claude-3-haiku',name:'Claude 3 Haiku'}]}),{headers:{'content-type':'application/json'}});
+  if(u==='https://openrouter.ai/api/v1/models'){window.__pgCatalogRequests=(window.__pgCatalogRequests||0)+1;return new Promise(resolve=>{window.__pgReleaseCatalog=()=>resolve(new Response(JSON.stringify({data:[{id:'openai/gpt-4o-mini',name:'GPT-4o mini'},{id:'anthropic/claude-3-haiku',name:'Claude 3 Haiku'}]}),{headers:{'content-type':'application/json'}}));});}
   if(u==='https://openrouter.ai/api/v1/chat/completions'){
    const request=JSON.parse(opts.body);if(!request.stream)throw Error('Expected real streaming request');window.__pgFixtureRequests++;
    const answer=request.model.startsWith('openai/')?_t('demoResp1'):_t('demoResp2');
@@ -65,9 +65,20 @@ for(const code of codes){
  labels.setup=await page.locator('#pgLiveSetupTitle:visible').first().innerText();
  // First capture the real connection screen with no secret/password displayed.
  await save('setup','#pgLiveSetupToken');
+ await page.locator('#pgLiveSetupToken:visible').first().fill('offline-');
+ await page.waitForFunction(()=>window.__pgCatalogRequests===1&&typeof window.__pgReleaseCatalog==='function'&&document.getElementById('pgLiveLoadModels').disabled);
+ await save('key','#pgLiveSetupToken',true);
  await page.locator('#pgLiveSetupToken:visible').first().fill('offline-preview-only');
- await save('key','#pgLiveSetupToken');
- await page.waitForFunction(()=>document.querySelector('[data-gateway-model="chatgpt"] option[value="openai/gpt-4o-mini"]'));
+ labels.load=await page.locator('#pgLiveSetup #pgLiveLoadModels').first().innerText();
+ // The current app automatically requests the catalog when the key is entered.
+ // Hold only the offline response so the genuine Load models control remains visible.
+ assert(await page.locator('#pgLiveSetup #pgLiveGatewayModels').first().evaluate(e=>e.hidden),'catalog must still be hidden while loading');
+ await save('load-models','#pgLiveLoadModels',true);
+ await page.evaluate(()=>window.__pgReleaseCatalog());
+ await page.waitForFunction(()=>!document.getElementById('pgLiveLoadModels').disabled&&!document.getElementById('pgLiveGatewayModels').hidden&&document.querySelector('[data-gateway-model="chatgpt"] option[value="openai/gpt-4o-mini"]')&&document.querySelector('[data-gateway-model="claude"] option[value="anthropic/claude-3-haiku"]'));
+ labels.catalog=await page.locator('#pgLiveSetup #pgLiveChoose').first().innerText();
+ assert(await page.locator('#pgLiveSetup #pgLiveGatewayModels input[type="checkbox"]:checked').count()===0,'show catalog before selecting models');
+ await save('catalog','[data-gateway-model="chatgpt"]',true);
  for(const [key,model] of [['chatgpt','openai/gpt-4o-mini'],['claude','anthropic/claude-3-haiku']]){
   const select=page.locator('[data-gateway-model="'+key+'"]:visible').first();
   await select.evaluate(el=>{el.closest('.pg-live-model-choice').querySelector('input').click()});

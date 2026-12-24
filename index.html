@@ -1332,6 +1332,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
     </div>
     <ul class="nav-links" id="pg-mobile-menu" aria-label="Explore Poly-Glot sections">
       <li><a href="#apps" data-i18n="sc2Tag">🔀 Compare Mode</a></li>
+      <li><a href="#pg-live-stream" data-pg-live-copy="0" data-no-translate>Live Compare</a></li>
       <li><a href="#features" data-i18n="navFeat">Features</a></li>
       <li><a href="#pricing" data-i18n="navPrice1">Pricing</a></li>
       <li><a href="#knowledge-center" data-i18n="navGuides">Guides</a></li>
@@ -1477,7 +1478,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
 <section class="section showcase" id="apps">
   <div class="container">
     <div class="showcase-inline-section">
-      <h2 class="pg-live-demo-heading" data-no-translate>Live Compare</h2>
+      <h2 class="pg-live-demo-heading" data-pg-live-copy="0" data-no-translate>Live Compare</h2>
 
       <div class="inline-provider-row" aria-label="Supported AI providers">
         <span class="ai-provider-badge" style="--ai:#10a37f"><span class="ai-dot"></span>ChatGPT</span>
@@ -3915,6 +3916,8 @@ function _siteDemoStart() {
 /* ===== SMOOTH NAV SCROLL ===== */
 document.querySelectorAll('.nav-links a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
+    // Keep the shared Live Compare deep link in the URL and use its scroll offset.
+    if(a.getAttribute('href')==='#pg-live-stream')return;
     e.preventDefault();
     const target = document.querySelector(a.getAttribute('href'));
     if (target) {
@@ -12487,6 +12490,7 @@ html[data-device-ui-lang="HE"] #gallery-mac #macScreen-askanyai .mac-native-help
 .nav-mobile-toggle{position:relative!important;z-index:20002!important;min-width:44px!important;min-height:44px!important;touch-action:manipulation!important}
 }
 #knowledge-center{scroll-margin-top:80px}
+#pg-live-stream{scroll-margin-top:calc(var(--pg-iphone-nav-height,80px) + 16px)}
 </style>
 <script>
 (function(){
@@ -13149,7 +13153,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <a class="pg-sticky-download" data-app-store-auto="true" data-pg-cta="sticky" data-no-translate href="https://apps.apple.com/us/app/id6804499285"><span data-pg-acquisition="1">Download on the App Store</span></a>
 <link rel="stylesheet" href="assets/css/acquisition.css?v=20261224">
 <link rel="stylesheet" href="assets/css/premium-redesign.css?v=20261224-iphone">
-<script defer src="assets/js/premium-redesign.js?v=20261224-decoded"></script>
+<script defer src="assets/js/premium-redesign.js?v=20261224-model-catalog"></script>
 <script defer src="assets/js/acquisition-copy.js?v=20261224-premium"></script>
 <script defer src="assets/js/release-display.js?v=20261224"></script>
 <link rel="stylesheet" href="assets/css/story-conversion.css?v=20261224-classic-hero">
