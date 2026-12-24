@@ -1,0 +1,44 @@
+name: Premium product-site redesign
+on:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'lang/**'
+      - 'assets/css/premium-redesign.css'
+      - 'assets/js/premium-*'
+      - 'assets/js/acquisition-copy.js'
+      - 'scripts/build-localized-landings.cjs'
+      - 'scripts/test-premium-redesign.cjs'
+      - '.github/workflows/premium-redesign.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'lang/**'
+      - 'assets/css/premium-redesign.css'
+      - 'assets/js/premium-*'
+      - 'assets/js/acquisition-copy.js'
+      - 'scripts/build-localized-landings.cjs'
+      - 'scripts/test-premium-redesign.cjs'
+      - '.github/workflows/premium-redesign.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  premium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.55.0
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          node scripts/build-localized-landings.cjs
+          git diff --exit-code
+          node scripts/test-acquisition.cjs
+      - run: |
+          python3 -m http.server 8897 --bind 127.0.0.1 >/tmp/premium-site.log 2>&1 &
+          node scripts/test-premium-redesign.cjs
