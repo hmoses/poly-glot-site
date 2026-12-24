@@ -45,6 +45,9 @@ async function replay(explicit=false){
  for(let i=0;i<queue.length;i++){
   await ready[i];if(token!==generation)return;
   const x=queue[i];render(x.c,x.f,x.point,(i+1)/queue.length);
+  // The on-screen image, not merely the preloader, must finish decoding before timing the step.
+  await image.decode().catch(()=>{});if(token!==generation)return;
+  if(!image.complete||!image.naturalWidth){stop();return;}
   if(i===queue.length-1){stop();root.dataset.playback='complete';return;}
   await new Promise(resolve=>{resume=resolve;timer=setTimeout(()=>{resume=null;resolve();},x.delay);});
  }

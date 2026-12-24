@@ -28,7 +28,7 @@ function frame(c,f,position,showCursor=true){
  const l=data.labels;
  stage.textContent=(f==='empty'||f==='typing'||f==='prompt'?l.ask:f==='setup'||f==='key'?l.setup:f==='start'?l.start:l.live);
  stage.dir=['AR','HE'].includes(c)?'rtl':'ltr';
- image.alt=stage.textContent;image.src=path(c,f);image.loading='eager';
+ image.alt=stage.textContent;const u=path(c,f);if(image.getAttribute('src')!==u)image.src=u;image.loading='eager';
  progress.style.width=(position*100)+'%';
  const p=item.point;
  cursor.hidden=!p||!showCursor||motion.matches;if(!cursor.hidden){cursor.style.left=(p[0]*100)+'%';cursor.style.top=(p[1]*100)+'%';cursor.classList.remove('pg-tap');void cursor.offsetWidth;cursor.classList.add('pg-tap');}
@@ -47,6 +47,8 @@ async function replay(explicit=false){
  for(let i=0;i<queue.length;i++){
   await prepared[i];if(run!==sequence)return;
   const x=queue[i];frame(x.c,x.f,(i+1)/queue.length,x.cursor);
+  await image.decode().catch(()=>{});if(run!==sequence)return;
+  if(!image.complete||!image.naturalWidth){finish();return;}
   if(i===queue.length-1){finish();return;}
   await new Promise(resolve=>{resume=resolve;timer=setTimeout(()=>{resume=null;resolve();},x.delay);});
  }

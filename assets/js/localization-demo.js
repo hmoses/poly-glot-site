@@ -34,6 +34,8 @@ async function replay(explicit=false){
  const prepared=queue.map(preload);
  for(let i=0;i<queue.length;i++){
   await prepared[i];if(token!==sequence)return;show(queue[i],(i+1)/queue.length);
+  await image.decode().catch(()=>{});if(token!==sequence)return;
+  if(!image.complete||!image.naturalWidth){stop();return;}
   await new Promise(resolve=>{resume=resolve;timer=setTimeout(()=>{resume=null;resolve();},interval);});
   if(token!==sequence)return;
  }
