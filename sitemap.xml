@@ -9,4 +9,44 @@
   <url><loc>https://hmoses.github.io/poly-glot-site/prompt-templates.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hmoses.github.io/poly-glot-site/mcp-integrations.html</loc><lastmod>2026-10-10</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hmoses.github.io/poly-glot-site/privacy-and-pricing.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- PG_LOCALES_START -->
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/es/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/fr/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/de/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/it/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/pt/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/nl/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/ru/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/zh-hans/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/zh-hant/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/ja/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/ko/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/ar/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/hi/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/bn/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/tr/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/pl/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/sv/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/no/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/da/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/fi/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/el/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/he/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/id/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/ms/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/th/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/vi/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/uk/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/cs/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/ro/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/hu/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/sk/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/hr/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/ca/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/af/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/sw/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/ha/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hmoses.github.io/poly-glot-site/lang/am/</loc><changefreq>weekly</changefreq></url>
+  <!-- PG_LOCALES_END -->
 </urlset>
