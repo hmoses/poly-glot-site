@@ -9,7 +9,7 @@ function render(){
  if(!els)return;
  var code=window._pgI18n?.curLang?.()||"EN",data=code==="EN"?EN:(window._pgHomepageFaq||{})[code]||EN;var translated=window._pgSubscriptionFunnel&&window._pgSubscriptionFunnel.policy&&window._pgSubscriptionFunnel.policy[code];if(translated){data=[AFTER[code]||"After the 3-day trial:",translated[1]+" "+translated[2]+" "+translated[3],data[2],data[3]];}
  question(els[0],data[0]);if(els[1])els[1].textContent=data[1];
- question(els[2],data[2]);if(els[3])els[3].textContent=data[3];
+ question(els[2],code==="ZH_TW"?"目前提供多少項 MCP 工具？":data[2]);if(els[3])els[3].textContent=data[3];
  var p=els[4];if(p){var strong=p.querySelector("strong");if(strong)strong.textContent=AFTER[code]||"After the 3-day trial:";
  var n=Array.from(p.childNodes).find(function(x){return x.nodeType===3&&x.nodeValue.trim();});
  if(n)n.nodeValue=" "+(code==="EN"?priceText:data[1]);}
