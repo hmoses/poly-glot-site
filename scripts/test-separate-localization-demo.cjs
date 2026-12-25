@@ -4,12 +4,12 @@ const {webkit,chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8897').replace(/\/$/,'');
 const manifest=require('../assets/img/live-iphone/manifest.json'),codes=Object.keys(manifest.locales);
 (async()=>{
- await Promise.all([[webkit,390],[chromium,390],[chromium,1280]].map(async([engine,width])=>{
+ for(const [engine,width] of [[webkit,390],[chromium,390],[chromium,1280]]){
  const b=await engine.launch();try{
  const p=await b.newPage({viewport:{width,height:844},reducedMotion:'reduce'});const requests=[];
  p.on('request',r=>{if(/openrouter\.ai|api\.openai\.com|api\.anthropic\.com/i.test(r.url()))requests.push(r.url())});
  await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
- await p.goto(base+'/?lang=EN',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.PGLocalizationDemo?.ready&&window.PGActualSiteDemo?.state.ready&&window.PGPremiumSite?.ready);
+ await p.goto(base+'/?lang=EN',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.PGLocalizationDemo?.ready&&window.PGActualSiteDemo?.state.ready&&window.PGPremiumSite?.ready&&window._pgI18n?.curLang?.()==='EN');
  const box=p.locator('#pg-localization-demo'),select=box.locator('select'),button=box.locator('button'),image=box.locator('img');
  assert.equal(await select.locator('option').count(),38);assert((await select.boundingBox()).height>=44,'mobile language selector tap target');assert.equal(await p.locator('#pg-live-stream select,#pg-actual-site-demo select').count(),0);
  for(const c of codes){
@@ -35,5 +35,5 @@ const manifest=require('../assets/img/live-iphone/manifest.json'),codes=Object.k
  const rect=await image.boundingBox();assert(rect.width>=150&&Math.abs(rect.width/rect.height-430/932)<.005);assert.equal(requests.length,0);
  console.log('PASS',engine.name(),width,'38 manual locales; independent, 5-second language holds, pause and reduced motion');
  }finally{await b.close()}
- }));
+ }
 })().catch(e=>{console.error(e);process.exitCode=1});

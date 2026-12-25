@@ -61,6 +61,12 @@ with sync_playwright() as p:
  print('PASS entry points: EN, AR (RTL), JA (3 routes), copy buttons',flush=True)
  page.goto(base+'mcp-integrations.html?lang=EN',wait_until='domcontentloaded')
  page.set_viewport_size({'width':1440,'height':900})
+ page.context.grant_permissions(['clipboard-read','clipboard-write'],origin=base.rstrip('/'))
+ page.locator('[data-pg-mcp-auth-key="4"]').locator('..').locator('[data-pg-copy-button]').click()
+ assert page.evaluate('navigator.clipboard.readText()')==strings['EN'][4]
+ page.locator('[data-pg-mcp-auth] .pg-code-snippet').nth(2).locator('[data-pg-copy-button]').click()
+ assert 'claude mcp login poly-glot' in page.evaluate('navigator.clipboard.readText()')
+ print('PASS real clipboard: prompt and Claude Code setup',flush=True)
  assert page.locator('#pg-mcp-account-guide').evaluate("(e)=>e.scrollWidth<=e.clientWidth+2")
  for name in CLIENTS:
   v=page.locator(f'video:has(source[src="assets/video/mcp/{name}.mp4"])')
