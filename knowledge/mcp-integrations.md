@@ -78,7 +78,7 @@ Claude can choose eligible connected MCP tools from a natural-language conversat
 
 1. Enter the exact HTTPS production URL ending in `/mcp`. Do not paste the MCP.so, Glama, GitHub or registry listing URL.
 2. Configure **remote Streamable HTTP**. Do not use a local stdio command, npm install, local port or a legacy SSE-only setting.
-3. Complete any authorization, connector approval and tool-permission prompts required by the client.
+3. Complete any authorization, connector approval and tool-permission prompts required by the client. On the Poly-Glot authorization page, select **Sign in with Apple**, then **Continue**.
 4. Refresh/rescan tool discovery; try the public read-only `get_language_options` tool. Template catalog searches remain locked until a verified subscription is active.
 5. Run `get_subscription_status` before attempting a Send, comparison or custom-model action.
 
@@ -103,7 +103,7 @@ A healthy endpoint returns `ok`. This confirms service liveness, not a completed
 | Symptom | Check or fix |
 | --- | --- |
 | Connection failed / 404 | Confirm the `/mcp` suffix and HTTP transport; a browser GET is not a valid MCP tool call; check network and server health. |
-| 401 / login loop | Reauthorize the connector and confirm client/server authentication requirements. Never share tokens or Apple login credentials. |
+| 401 / login loop | Anonymous or invalid-bearer protected MCP calls return HTTP 401 with a Bearer OAuth resource-metadata challenge. Authorize or reconnect in the client. A signed-in account without a verified subscription remains locked. Never share tokens or Apple login credentials. |
 | 403 / permission denied | Review client tool permissions, workspace restrictions, and server auth/origin policies; a 403 alone does not prove trial expiry. |
 | No tools / outdated tool list | Rescan/refresh and check the current 15 tools; directory metadata may be stale. |
 | Trial or subscription lock | Call `get_subscription_status`. Eligible customers begin the 3-day Pro trial after authorizing an Apple subscription. Unless canceled, Apple automatically charges and renews at the displayed price. Continued use of restricted tools requires Pro; there is no ongoing free Send or template allowance. Legacy app-managed trials never cause charges without separate Apple subscription approval. Verify or restore subscriptions in the app. |
@@ -153,7 +153,8 @@ If your client displays the MCP template widget, choose Use in this chat to requ
 - Official registry release: 1.11.3 ([latest registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest)); the live endpoint advertises Streamable HTTP and 15 tools. On December 25, 2026, the registry, public health response and MCP initialize handshake all reported 1.11.3.
 - Claude personal accounts: supported remote custom connectors are available on eligible Free, Pro, Max and Ultra plans (Free is limited to one custom connector). In managed Team/Enterprise accounts an owner/admin may need to approve and configure access; individual users authenticate their own account. The Claude custom connector uses OAuth and automatic registration (DCR). [Official Claude instructions](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
 - ChatGPT personal accounts: the full custom MCP server workflow is not included in personal plans under current OpenAI documentation. Business workspace owners/admins can create custom plugins; Enterprise/Edu administrators can authorize developer roles. In eligible workspaces use Plugins > Add custom MCP server > OAuth; create, install and select the plugin in chat. [Official OpenAI instructions](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
-- Claude Code: install the remote endpoint in the user's configuration and complete the OAuth browser flow. A successful MCP connection is not a valid paid entitlement.
+- Claude Code: install the remote endpoint in the user's configuration and complete the OAuth browser flow. On the Poly-Glot authorization page, select **Sign in with Apple**, then **Continue**. Successful Apple sign-in establishes identity, not paid entitlement.
+- Anonymous discovery, subscription status and locked template search remain available. A direct protected tool call without a valid bearer token returns HTTP 401 with a Bearer challenge pointing to OAuth protected resource metadata. Authorize or reconnect the client. An authenticated account without a verified Apple Pro entitlement remains locked; a successful connection or sign-in alone does not unlock Pro.
 - Cursor, Goose, VS Code and Windsurf require compatible remote Streamable HTTP and OAuth support. Edition, organization policy, tool permission and trust settings determine availability. Each account must be authorized; managed workspace access does not automatically confer Poly-Glot Pro.
 - No separate MCP subscription is required. The same verified Apple subscription (or eligible Apple-authorized three-day introductory offer) unlocks protected actions. An anonymous probe returned `subscriptionRequired`, `isPro: false`, and an empty template search on December 25. This proves the unauthenticated gate, not an individual's Apple subscription.
 
@@ -162,7 +163,7 @@ claude mcp add --scope user --transport http poly-glot https://br-steep-leaf-ae2
 claude mcp login poly-glot
 ```
 
-After account authorization, test without sending to any external AI provider:
+After selecting **Sign in with Apple** and **Continue** in the authorization flow, check entitlement without sending to any external AI provider:
 
 > Use Poly-Glot MCP to check my subscription status, find the Unit Test Generator template, open its fields, and build a sample Python pytest prompt.
 

@@ -7,8 +7,11 @@ ROOT=Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
 class Handler(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
-server=http.server.ThreadingHTTPServer(("127.0.0.1",8767),Handler)
-threading.Thread(target=server.serve_forever,daemon=True).start()
+base=os.environ.get("PG_TEST_URL","").rstrip("/")
+if not base:
+    server=http.server.ThreadingHTTPServer(("127.0.0.1",0),Handler)
+    threading.Thread(target=server.serve_forever,daemon=True).start()
+    base=f"http://127.0.0.1:{server.server_port}"
 langs=os.environ.get("PG_LANG_CODES","EN ES FR DE IT PT NL RU ZH ZH_TW JA KO AR HI BN TR PL SV NO DA FI EL HE ID MS TH VI UK CS RO HU SK HR CA AF SW HA AM").replace(","," ").split()
 def state(page):
     return page.evaluate("""() => {
@@ -31,12 +34,15 @@ def state(page):
 with sync_playwright() as p:
     browser=p.chromium.launch(headless=True,args=["--no-sandbox"])
     page=browser.new_page(viewport={"width":1160,"height":800})
+    # This browser regression is local-only: avoid waiting on ads, analytics,
+    # or font hosts while asynchronous localized guidance settles.
+    page.route("**/*",lambda r:r.continue_() if r.request.url.startswith(base+"/") else r.abort())
     errors=[]
     page.on("pageerror",lambda e: errors.append(str(e)))
     baseline=None
     failures=[]
     for code in langs:
-        page.goto("http://127.0.0.1:8767/mcp-integrations.html?lang="+code,wait_until="domcontentloaded")
+        page.goto(base+"/mcp-integrations.html?lang="+code,wait_until="domcontentloaded")
         try:
             page.wait_for_function("""code => {
               let root=document.querySelector('#mcp-troubleshooting');
@@ -59,7 +65,9 @@ with sync_playwright() as p:
               missing:window._pgSecondaryLocaleAudit?.missing?.slice(0,6)
             })""")
             print("TIMEOUT DIAGNOSTIC",code,json.dumps(diagnostic,ensure_ascii=False)[:3500],flush=True)
-            failures.append((code,"load timeout",str(e)[:90],diagnostic));continue
+            failures.append((code,"load timeout",str(e)[:90],diagnostic))
+            if code=="EN":raise AssertionError("English MCP baseline did not load") from e
+            continue
         # The visible widget guidance and exact count must agree with the
         # localized source on both MCP documentation routes.
         catalog_path=ROOT/"assets/locales/subpages"/(code.lower()+".json")
@@ -100,7 +108,7 @@ with sync_playwright() as p:
         if code in ("EN","ES","NL","ZH_TW","AR","VI"):
             print("SAMPLE",code,json.dumps(x,ensure_ascii=False)[:2800],flush=True)
         print("CHECK",code,x["guide"],x["keys"],x["guideCoverage"],x["techCoverage"],flush=True)
-        page.goto("http://127.0.0.1:8767/connect.html?lang="+code,wait_until="domcontentloaded")
+        page.goto(base+"/connect.html?lang="+code,wait_until="domcontentloaded")
         page.wait_for_function("(t)=>document.querySelector('[data-mcp-widget-followup]')?.textContent===t",arg=expected_note,timeout=12000)
         page.wait_for_function("(t)=>document.querySelector('[data-mcp-exact-catalog]')?.textContent===t",arg=expected_count,timeout=12000)
         assert re.search(r"2[,.]075",expected_count) and "15" in expected_count and "38" in expected_count,code
