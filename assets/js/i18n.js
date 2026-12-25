@@ -6,6 +6,10 @@
 (function(){
 "use strict";
 
+// Runtime localization controller: owns language selection, page translation,
+// directionality, and synchronization with embedded workspace/chat surfaces.
+// Keep translation dictionaries and runtime behavior separate from app entitlement logic.
+
 // ===== 38 LANGUAGES — same codes, flags, order as the app =====
 var LANGS=[
 {code:"EN",flag:"🇺🇸",name:"English"},
@@ -1940,6 +1944,7 @@ if(slot){slot.appendChild(wrap);}else{var navBrand=document.querySelector('.nav-
 }
 
 // ===== SET LANGUAGE =====
+// Persists the selected locale and refreshes the language picker without reloading the page.
 function setLang(code,flag){
 var selected=LANGS.find(function(l){return l.code===code;});if(selected)flag=selected.flag;
 curLang=code;
@@ -1990,6 +1995,7 @@ try{sessionStorage.setItem('pgLang',code);}catch(e){}
 }
 
 // ===== APPLY TO ALL SITE ELEMENTS =====
+// Applies the active locale to every registered page surface, including dynamically tagged text.
 function applyAll(lang){
 document.querySelectorAll('[data-i18n]').forEach(function(el){
 var k=el.getAttribute('data-i18n'),v=gt(k,lang);
@@ -2084,6 +2090,7 @@ css.textContent='#pgGlobalLangPicker{position:relative;z-index:99998;margin-left
 document.head.appendChild(css);
 
 // ===== INIT =====
+// Initializes the picker and locale runtime once the document is ready.
 function init(){
 buildPicker();tagAll();
 // Locale priority: explicit URL > remembered visitor selection > browser preferences > English.
