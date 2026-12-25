@@ -29,7 +29,7 @@ function insert(s,start,end,content){const rx=new RegExp('<!-- '+start+' -->[\\s
 let home=read('index.html');home=insert(home,'PG_HREFLANG_START','PG_HREFLANG_END',alternates);home=insert(home,'PG_LOCALE_DIRECTORY_START','PG_LOCALE_DIRECTORY_END',homeLinks);write('index.html',home);
 for(const {code} of LANGS){if(code==='EN')continue;
  const v=story[code],l=labels[code],c=compact[code],p=policy[code],rtl=['AR','HE'].includes(code),lang=tag(code),url=href(code);
- const desc=v[1]+' '+c[1],back='../../?lang='+code,store='https://apps.apple.com/us/app/id6804499285';
+ const desc=v[1]+' '+c[1],back='../../?lang='+code,store='https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&ct=pg-product-site&mt=8';
  const title='Poly-Glot AI Workspace — '+v[0];
  const html=`<!doctype html>
 <html lang="${lang}" dir="${rtl?'rtl':'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${e(title)}</title><meta name="description" content="${e(desc)}"><meta name="robots" content="index,follow"><link rel="canonical" href="${url}">
@@ -39,14 +39,14 @@ ${alternates}
 <script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"WebPage",name:title,description:desc,url,inLanguage:lang,isPartOf:{"@type":"WebSite",name:"Poly-Glot AI Workspace",url:BASE}}).replace(/</g,'\\u003c')}</script></head>
 <body class="pg-locale-page"><main><a class="pg-locale-brand" href="${back}"><img width="48" height="48" alt="" src="../../assets/img/icon-128.png">Poly-Glot AI Workspace</a>
 <div class="pg-locale-hero"><div><h1>${e(v[0])}</h1><p>${e(v[1])}</p>${v[0]!==l[0]?'<p class="pg-locale-proof">'+e(l[0])+'</p>':''}
-<a class="pg-locale-download" data-app-store-auto="true" data-pg-cta="localized_hero" href="${store}">${e(l[1])}</a>
+<a class="pg-locale-download" data-app-store-auto="true" data-pg-cta="localized_hero" href="${e(store)}">${e(l[1])}</a>
 <p class="pg-locale-trial">${e(p[0]+' '+p[1]+' '+p[2])}</p><p class="pg-locale-note">${e(c[1])}</p>
 <a href="${back}#demo">${e(l[3])}</a> · iPhone · iPad · Mac</div>
 <figure><a href="${back}#demo"><img src="../../assets/img/current-ui/iphone-${code}-hero.webp" width="430" height="932" alt="${e(l[3])}" decoding="async" fetchpriority="high"></a><figcaption>${e(l[3])} · iOS ${e(release.ios.version)}</figcaption></figure></div>
 <section class="pg-locale-story"><h2>${e(v[2])}</h2><p>${e(v[3])}</p><h3>${e(l[2])}</h3><ul>${c.slice(2,5).map(v=>'<li>'+e(v)+'</li>').join('')}</ul></section>
 <section class="pg-locale-story"><h2>${e(v[4])}</h2><p>${e(v[5])}</p><a href="${back}#pricing">${e(ctx.EXPORT.gt("navPrice1",code))}</a></section><section class="pg-premium-faq"><h2>${e(premium[code][5])}</h2><details><summary>${e(v[6])}</summary><p>${e(v[3])}</p></details><details><summary>${e(v[7])}</summary><p>${e(c[2])}</p><p>${e(c[3])}</p><p>${e(c[4])}</p></details><details><summary>${e(premium[code][2])}</summary><p>${e(c[4])}</p><a href="${back}#apps">Live Compare</a></details><details><summary>${e(premium[code][3])}</summary><p>${e(c[2])}</p><p>${e(c[3])}</p><p>${e(c[1])}</p></details><details><summary>${e(premium[code][4])}</summary><p>${e(p.slice(0,4).join(" "))}</p><a href="${back}#pricing">${e(l[1])}</a></details></section><footer><a href="${back}">Poly-Glot AI Workspace</a> · <a href="${back}#pricing">${e(ctx.EXPORT.gt('navPrice1',code)===ctx.EXPORT.gt('navPrice1','EN')?'App Store':ctx.EXPORT.gt('navPrice1',code))}</a>
 <h2>${e(l[4])}</h2>${dir(code,'../../')}</footer></main>
-<script defer src="../../assets/js/discovery-analytics.js?v=20261224-acquisition"></script></body></html>`;
+<script defer src="../../assets/js/discovery-analytics.js?v=20261225-campaign"></script></body></html>`;
  write('lang/'+slug(code)+'/index.html',html);
 }
 const sitemap=read('sitemap.xml').replace(/\s*<!-- PG_LOCALES_START -->[\s\S]*?<!-- PG_LOCALES_END -->/,'').replace('</urlset>','\n  <!-- PG_LOCALES_START -->\n'+LANGS.filter(l=>l.code!=='EN').map(({code})=>'  <url><loc>'+href(code)+'</loc><changefreq>weekly</changefreq></url>').join('\n')+'\n  <!-- PG_LOCALES_END -->\n</urlset>');

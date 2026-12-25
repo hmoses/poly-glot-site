@@ -42,7 +42,17 @@ for(const code of locales){
 }
 const campaigns=JSON.parse(fs.readFileSync('store-campaigns.json','utf8'));
 assert.equal(campaigns.appStoreId,'6804499285');
-assert(campaigns.providerToken===null||/^\d+$/.test(campaigns.providerToken));
+const official='https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&ct=pg-product-site&mt=8';
+const encoded=official.replaceAll('&','&amp;');
+assert.equal(campaigns.defaultCampaignUrl,official);
+assert.equal(campaigns.providerToken,'128126578');assert.equal(campaigns.campaigns.home,'pg-product-site');
+for(const filename of ['index.html','compare-ai-tools.html','connect.html','mcp-integrations.html','multilingual-ai-workspace.html','privacy-and-pricing.html','prompt-templates.html','support.html',...locales.map(c=>'lang/'+({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase())+'/index.html')]){
+ const html=fs.readFileSync(filename,'utf8');
+ const anchors=html.match(/<a\b[^>]*href="https:\/\/apps\.apple\.com\/[^"]*id6804499285[^"]*"[^>]*>/g)||[];
+ assert(anchors.length,filename);
+ for(const a of anchors) if(!a.includes('data-pg-release=')&&!a.includes('data-app-store-target="mac"')&&!a.includes('ppid=')) assert(a.includes('href="'+encoded+'"'),filename+' '+a);
+}
+assert(fs.readFileSync('assets/js/discovery-analytics.js','utf8').includes(official));
 for(const page of Object.values(campaigns.approvedProductPages))assert(page.approved===true&&/^[a-f0-9-]{36}$/i.test(page.id));
 assert.equal((home.match(/gtag\('event','app_store_click'/g)||[]).length,0);
 console.log('PASS: release evidence/freshness, mobile CTA and content order, 38 locale URLs, reciprocal hreflang/sitemap, RTL, safe App Store routing.');
