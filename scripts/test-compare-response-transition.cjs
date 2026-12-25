@@ -37,7 +37,7 @@ for(const [c,item] of Object.entries(manifest.locales)){
   // Every locale has a real result loaded at the correct phone geometry.
   for(const c of Object.keys(manifest.locales)){
    await p.evaluate(c=>_pgI18n.setLang(c,_pgI18n.LANGS.find(l=>l.code===c)?.flag||''),c);
-   await p.waitForFunction(c=>{let i=document.querySelector('#pg-live-iphone-frame');return new URL(i.src).pathname.endsWith(c+'-result.webp')&&i.complete&&i.naturalWidth===430&&i.naturalHeight===932;},c);
+   await p.waitForFunction(c=>{let i=document.querySelector('#pg-live-iphone-frame');return new URL(i.src).pathname.endsWith(c+'-result.webp')&&i.complete&&i.naturalWidth===430&&i.naturalHeight===932;},c).catch(async e=>{throw Error(e.message+" "+engine.name()+" "+width+" "+c+" "+JSON.stringify(await p.evaluate(()=>{let i=document.querySelector("#pg-live-iphone-frame");return {lang:_pgI18n.curLang(),src:i.src,complete:i.complete,width:i.naturalWidth,height:i.naturalHeight,frame:PGPremiumSite.frame,locale:PGPremiumSite.locale,animation:PGPremiumSite.animation};})));});
    assert.equal((await menu.textContent()).trim(),await p.evaluate(c=>PGProductFacts.facts.live[c][0],c),c+' localized menu');assert.equal(await root.getAttribute('data-pg-locale'),c);assert.equal(await root.getAttribute('data-pg-frame'),'result');
   }
   await p.evaluate(()=>_pgI18n.setLang('EN',''));
