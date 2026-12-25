@@ -5,14 +5,34 @@
 <link rel="preload" href="assets/js/i18n.js?v=20261224-flags" as="script" fetchpriority="low">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Connect Poly-Glot Across the MCP Ecosystem — MCP Setup Guide</title>
-<meta name="description" content="Connect Poly-Glot AI Workspace across compatible MCP clients using the same production MCP server. Access 2,075 MCP templates, 15 tools, 38 languages, and Compare Mode.">
+<!-- PG_SOCIAL_PREVIEW_START -->
+<link rel="canonical" href="https://hmoses.github.io/poly-glot-site/connect.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Poly-Glot AI Workspace">
 <meta property="og:title" content="Connect Poly-Glot Across the MCP Ecosystem — MCP Setup">
 <meta property="og:description" content="Connect Poly-Glot across compatible MCP clients with 2,075 MCP templates, 15 tools, 38 languages, and Compare Mode.">
-<meta property="og:image" content="https://hmoses.github.io/poly-glot-site/assets/img/polyglot-linkedin-mcp-parrot-2026-v8.jpg"><meta property="og:image:alt" content="Official Poly-Glot parrot logo, compare 8 AIs, 38 languages, 2,000+ templates, iPhone, iPad, Mac and MCP"><meta property="og:image:type" content="image/png">
+<meta property="og:url" content="https://hmoses.github.io/poly-glot-site/connect.html">
+<meta property="og:image" content="https://hmoses.github.io/poly-glot-site/assets/img/polyglot-linkedin-mcp-parrot-2026-v8.jpg">
+<meta property="og:image:secure_url" content="https://hmoses.github.io/poly-glot-site/assets/img/polyglot-linkedin-mcp-parrot-2026-v8.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Poly-Glot official parrot icon, compare 8 AIs, 38 languages, 2,000+ templates and MCP on iPhone, iPad and Mac">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Connect Poly-Glot Across the MCP Ecosystem — MCP Setup">
+<meta name="twitter:description" content="Connect Poly-Glot across compatible MCP clients with 2,075 MCP templates, 15 tools, 38 languages, and Compare Mode.">
 <meta name="twitter:image" content="https://hmoses.github.io/poly-glot-site/assets/img/polyglot-linkedin-mcp-parrot-2026-v8.jpg">
+<meta name="twitter:image:alt" content="Poly-Glot official parrot icon, compare 8 AIs, 38 languages, 2,000+ templates and MCP on iPhone, iPad and Mac">
+<!-- PG_SOCIAL_PREVIEW_END -->
+
+<meta name="description" content="Connect Poly-Glot AI Workspace across compatible MCP clients using the same production MCP server. Access 2,075 MCP templates, 15 tools, 38 languages, and Compare Mode.">
+
+
+
+
+
+
+
 <link rel="icon" type="image/png" href="assets/img/icon-128.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -144,6 +164,8 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 <link rel="stylesheet" href="assets/css/code-copy.css?v=20261010-copy2">
 <link rel="stylesheet" href="assets/css/scanable-copy.css?v=20261011-readability1"><link rel="stylesheet" href="assets/css/product-guide-2026.css?v=20261210-1">
 <link rel="stylesheet" href="assets/css/compact-marketing.css?v=20261224-flags">
+<link rel="stylesheet" href="assets/css/mcp-account-guide.css?v=20261225-mcp-auth"><script defer src="assets/js/mcp-account-guide-locales.js?v=20261225-apple-oauth-challenge"></script>
+<link rel="stylesheet" href="assets/css/code-highlighting.css?v=20261225-code1">
 </head>
 <body>
 
@@ -184,6 +206,19 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
   </div>
 </section>
 
+<section id="pg-mcp-account-guide" class="pg-mcp-account-guide" data-pg-mcp-auth data-no-translate aria-labelledby="pg-mcp-account-title">
+ <h2 id="pg-mcp-account-title" data-pg-mcp-auth-key="0">Connect and verify MCP access</h2>
+ <p data-pg-mcp-auth-key="1">A connection is not a subscription. Sign in through OAuth with the account linked to your Apple purchase. Without a verified subscription, template access remains locked.</p>
+ <p data-pg-mcp-auth-key="7">On the Poly-Glot authorization page, choose “Sign in with Apple”, then “Continue”. HTTP 401 on a protected tool means authorization is required; reconnect if needed. Signing in alone does not unlock Pro.</p>
+ <div class="pg-mcp-plan-grid"><article><p data-pg-mcp-auth-key="2">Personal accounts: Claude supports custom remote connectors on eligible personal plans. ChatGPT personal plans do not include full custom MCP.</p><div class="pg-mcp-accounts">Claude Free · Pro · Max · Ultra</div><a href="https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities" target="_blank" rel="noopener noreferrer">Claude ↗</a></article><article><p data-pg-mcp-auth-key="3">Managed accounts: ChatGPT Business, Enterprise and Edu and Claude Team/Enterprise may require an administrator or authorized developer. Other clients depend on their edition and organization policies.</p><div class="pg-mcp-accounts">ChatGPT Business · Enterprise · Edu<br>Claude Team · Enterprise</div><a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt" target="_blank" rel="noopener noreferrer">ChatGPT ↗</a></article></div>
+ <div class="pg-mcp-steps-grid"><article><h3>Claude / Claude Desktop</h3><p dir="ltr">Connectors → Add custom connector → OAuth → Automatic registration (DCR) → Connect</p><div class="pg-code-snippet" data-pg-code-block><code class="pg-code-snippet-content">https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp</code><button type="button" class="pg-code-copy" data-pg-copy-button data-no-translate>Copy</button></div></article><article><h3>ChatGPT</h3><p dir="ltr">Plugins → Add custom MCP server → OAuth → Create as a plugin → Install</p><div class="pg-code-snippet" data-pg-code-block><code class="pg-code-snippet-content">https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp</code><button type="button" class="pg-code-copy" data-pg-copy-button data-no-translate>Copy</button></div></article></div>
+ <h3>Claude Code</h3><div class="pg-code-snippet" data-pg-code-block><code class="pg-code-snippet-content">claude mcp add --scope user --transport http poly-glot https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp
+claude mcp login poly-glot</code><button type="button" class="pg-code-copy" data-pg-copy-button data-no-translate>Copy</button></div>
+ <div class="pg-mcp-tool-chain" dir="ltr">get_subscription_status → search_templates → get_template → build_prompt</div>
+ <div class="pg-code-snippet" data-pg-code-block><code class="pg-code-snippet-content" data-pg-mcp-auth-key="4">Use Poly-Glot MCP to check my subscription status, find the Unit Test Generator template, open its fields, and build a sample Python pytest prompt.</code><button type="button" class="pg-code-copy" data-pg-copy-button data-no-translate>Copy</button></div>
+ <div class="pg-mcp-auth-links"><a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest" target="_blank" rel="noopener noreferrer">Official MCP Registry · v1.11.3</a><span>Streamable HTTP · OAuth/PKCE · 15 MCP tools</span></div>
+ <a class="pg-mcp-gallery-link" data-pg-mcp-auth-key="5" href="mcp-integrations.html#pg-mcp-client-demos">MCP client walkthroughs</a>
+ </section>
 <!-- ===== WHAT IS MCP ===== -->
 <section class="section">
   <h2 class="section-title">🔌 What is MCP?</h2>
@@ -583,5 +618,6 @@ function copyCode(btn) {
 <script defer src="assets/js/product-facts-2026.js?v=20261225-live-image"></script>
 <link rel="stylesheet" href="assets/css/mobile-layout-2026.css?v=20261210-conversion">
 <script defer src="assets/js/workspace-recovery-copy.js?v=20261213"></script>
+<script defer src="assets/js/code-highlighting.js?v=20261225-code1"></script>
 </body>
 </html>

@@ -20,20 +20,25 @@ async def main():
  if len(files)<39:
   raise SystemExit(f'Translation catalogs not yet generated: found {len(files)} of 39 JSON artifacts')
  os.chdir(ROOT)
- server=http.server.ThreadingHTTPServer(('127.0.0.1',8765),Handler)
- threading.Thread(target=server.serve_forever,daemon=True).start()
+ base=os.environ.get('PG_TEST_URL','').rstrip('/')
+ server=None
+ if not base:
+  server=http.server.ThreadingHTTPServer(('127.0.0.1',0),Handler)
+  threading.Thread(target=server.serve_forever,daemon=True).start()
+  base=f'http://127.0.0.1:{server.server_address[1]}'
  failures=[]
  async with async_playwright() as p:
   browser=await p.chromium.launch(headless=True,args=['--no-sandbox'])
   context=await browser.new_context()
   page=await context.new_page()
+  await page.route("**/*", lambda r:r.continue_() if r.request.url.startswith(base+"/") else r.abort())
   for code in CODES:
    for path in PAGES:
-    url='http://127.0.0.1:8765/'+path+'?lang='+code
+    url=base+'/'+path+'?lang='+code
     await page.goto(url,wait_until='domcontentloaded',timeout=20000)
     if path in ('linkedin.html','linkedin-mcp-2026.html'):
      try:
-      await page.wait_for_url(lambda url: str(url).startswith('http://127.0.0.1:8765/?lang='+code),timeout=10000)
+      await page.wait_for_url(lambda url: str(url).startswith(base+'/?lang='+code),timeout=10000)
      except Exception:failures.append((path,code,'redirect did not preserve language',page.url))
      try:await page.wait_for_function('window._pgI18n && window._pgI18n.curLang()==='+json.dumps(code),timeout=7000)
      except Exception:pass
@@ -69,7 +74,7 @@ async def main():
     print(code,path,'OK' if not failures or failures[-1][0:2]!=(path,code) else 'FAIL',flush=True)
   # Exercise a dynamically changing counter on every localized subpage.
   for code in CODES:
-   await page.goto('http://127.0.0.1:8765/seo-setup.html?lang='+code,wait_until='domcontentloaded')
+   await page.goto(base+'/seo-setup.html?lang='+code,wait_until='domcontentloaded')
    if code!='EN':
     await page.wait_for_function('(c) => !!window._pgSecondaryExact?.[c]',arg=code,timeout=15000)
     await page.wait_for_timeout(150)
@@ -82,18 +87,18 @@ async def main():
     print('DYNAMIC',code,label,flush=True)
   # The selector must persist on an actual internal navigation, not only query URLs.
   for code in ('ES','AR','HE','VI','ZH_TW'):
-   await page.goto('http://127.0.0.1:8765/compare-ai-tools.html?lang='+code,wait_until='domcontentloaded')
+   await page.goto(base+'/compare-ai-tools.html?lang='+code,wait_until='domcontentloaded')
    await page.wait_for_function('(code) => window._pgI18n?.curLang?.() === code',arg=code)
    await page.locator('a[href*="prompt-templates.html"]').first.click()
    await page.wait_for_url('**/prompt-templates.html*')
    await page.wait_for_function('(code) => window._pgI18n?.curLang?.() === code',arg=code)
    nav=await page.evaluate('''() => ({language:window._pgI18n?.curLang?.(),saved:localStorage.getItem('pgLang')})''')
    if nav['language']!=code or nav['saved']!=code:failures.append(('navigation',code,'locale not persistent',nav))
-   await page.goto('http://127.0.0.1:8765/terms.html',wait_until='domcontentloaded')
+   await page.goto(base+'/terms.html',wait_until='domcontentloaded')
    await page.wait_for_function('(code) => window._pgI18n?.curLang?.() === code',arg=code)
    print('NAVIGATION',code,'PASSED',flush=True)
   await browser.close()
- server.shutdown()
+ if server:server.shutdown()
  report={'checked':len(CODES)*len(PAGES),'failures':failures}
  (ROOT/'localization-browser-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  print(json.dumps({'checked':report['checked'],'failures':len(failures),'examples':failures[:10]},ensure_ascii=False))

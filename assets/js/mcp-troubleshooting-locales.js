@@ -31,14 +31,22 @@ function collect(){
 }
 function setLanguage(code,dict){
  collect();if(!root||code!==current())return;
- var completed=0;
+ var completed=0,missing=[];
  items.forEach(function(item){
   var strings=dict&&dict[item.key];
+  // The plain 429/network paragraph can be split into multiple text nodes by
+  // the general subpage localizer. Apply its complete catalog string atomically
+  // and count coverage only after the visible content is correct.
+  if(item.key==="error6Body"&&!item.el.querySelector("code,pre,a,button,input")){
+   var plain=code==="EN"?"Retry after a short delay and check the client's network, any proxy or firewall, and server status. Avoid repeating a paid or Send action until you have checked whether the previous request completed. Include the time, MCP client and error code in a support request\u2014never include secrets.": Array.isArray(strings)&&strings.every(function(t){return typeof t==="string"&&!!t.trim();})?strings.join(" "):null;
+   if(plain!==null){if(item.el.textContent.trim()!==plain)item.el.textContent=plain;if(code!=="EN")completed++;return;}
+  }
+
   // Other localized guides can combine paragraphs into a single text node.
   // Preserve every translated sentence when that happens.
   if(Array.isArray(strings)&&item.nodes.length===1&&strings.length>1)strings=[strings.join(" ")];
   var usable=Array.isArray(strings)&&strings.length===item.nodes.length&&strings.every(function(t){return typeof t==="string"&&!!t.trim();});
-  if(usable)completed++;
+  if(usable)completed++;else if(code!=="EN")missing.push(item.key+":"+item.nodes.length+"/"+(Array.isArray(strings)?strings.length:0));
   // Current Claude setup is rendered by the dedicated 38-language guide.
   // Keep it in coverage accounting but do not overwrite the current UI path.
   if(item.key==="clientClaude"&&window._pgClaudeGuide)return;
@@ -51,18 +59,10 @@ function setLanguage(code,dict){
    if(node.nodeValue!==value)node.nodeValue=value;
   });
  });
- // Guard against late-rendered troubleshooting text-node changes.
- // The 429/network-error paragraph has no inline code or links, so applying
- // its single catalog string directly is safe and preserves complete meaning.
- var error6=root.querySelector('[data-mcp-tr="error6Body"]');
- var error6Strings=dict&&dict.error6Body;
- if(error6&&code!=="EN"&&Array.isArray(error6Strings)&&error6Strings.every(function(x){return typeof x==="string"&&!!x.trim();})&&!error6.querySelector("code,pre,a,button,input")){
-   var error6Copy=error6Strings.join(" ");
-   if(error6.textContent.trim()!==error6Copy)error6.textContent=error6Copy;
- }
  root.setAttribute("dir",code==="AR"||code==="HE"?"rtl":"ltr");
  root.setAttribute("data-mcp-translation",code==="EN"?"english":completed===items.length?"complete":"partial");
  root.setAttribute("data-mcp-translation-count",String(completed));
+ root.setAttribute("data-mcp-translation-missing",missing.join(","));
  root.setAttribute("data-mcp-active-language",code);
  // The visible translated labels also label the endpoint group and button
  // for screen readers; raw HTTPS configuration text is never translated.
