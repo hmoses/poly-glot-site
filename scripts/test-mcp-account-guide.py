@@ -17,7 +17,7 @@ for k,v in strings.items():
 for f in FILES:
  s=(ROOT/f).read_text()
  assert s.count('id="pg-mcp-account-guide"')==1
- assert 'claude mcp login poly-glot' in s and 'Official MCP Registry · v1.11.2' in s
+ assert 'claude mcp login poly-glot' in s and 'Official MCP Registry · v1.11.3' in s
  assert 'mcp-account-guide-locales.js?' in s
  assert 'get_subscription_status → search_templates → get_template → build_prompt' in s
  if f!='mcp-integrations.html': assert 'href="mcp-integrations.html#pg-mcp-client-demos"' in s
