@@ -172,7 +172,11 @@
 #pg-actual-site-demo .pg-demo-screen{aspect-ratio:390/844;position:relative;overflow:hidden;border-radius:19px;background:#101319}
 #pg-actual-site-demo[data-device="iphone"] .pg-demo-hardware::before,#pg-actual-site-demo[data-device="iphone"] .pg-demo-hardware::after{content:"";display:block;margin:0 auto 5px;background:#565c68;height:4px;width:25%;border-radius:5px}
 #pg-actual-site-demo[data-device="iphone"] .pg-demo-hardware::after{margin:5px auto 0;background:#c1c5cd}
-#pg-actual-site-demo[data-device="mac"] .pg-demo-hardware{width:min(100%,960px);aspect-ratio:1374/958;padding:0;border:0;border-radius:0;background:url('../img/current-ui/original-mac-frame.webp') center/contain no-repeat;box-shadow:none}
+/* Keep the Mac screen aperture in the artwork's coordinate space on WebKit
+   as well as Chromium. Percentage padding on a bounded parent avoids Safari
+   flex cross-axis stretching the aspect-ratio box when switching devices. */
+#pg-actual-site-demo[data-device="mac"] .pg-demo-stage{display:block;width:min(100%,960px)}
+#pg-actual-site-demo[data-device="mac"] .pg-demo-hardware{width:100%;aspect-ratio:auto;height:0;min-height:0;padding:0 0 calc(100% * 958 / 1374);border:0;border-radius:0;background:url('../img/current-ui/original-mac-frame.webp') center/contain no-repeat;box-shadow:none}
 #pg-actual-site-demo[data-device="mac"] .pg-demo-screen{position:absolute;left:10.2%;top:5.22%;width:79.55%;height:81.65%;aspect-ratio:auto;border-radius:6px}
 #pg-actual-site-demo[data-device="ipad"] .pg-demo-hardware{width:min(100%,620px);border-radius:25px;padding:12px;background:linear-gradient(145deg,#777f90,#141922 22%,#080a0e)}
 #pg-actual-site-demo[data-device="ipad"] .pg-demo-screen{aspect-ratio:4/3;border-radius:11px}
