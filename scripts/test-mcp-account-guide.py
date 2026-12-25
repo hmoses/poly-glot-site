@@ -12,7 +12,8 @@ src=(ROOT/'assets/js/mcp-account-guide-locales.js').read_text()
 strings=json.loads(re.search(r'const copy=(\{.*?\});\nfunction apply',src).group(1))
 assert set(strings)==set(LANGS)
 for k,v in strings.items():
- assert len(v)==7 and all(s.strip() for s in v),k
+ assert len(v)==8 and all(s.strip() for s in v),k
+ assert all(t in v[7] for t in ('Sign in with Apple','Continue','HTTP 401','Pro')),k
  if k!='EN': assert all(a!=b for a,b in zip(v,strings['EN'])),k
 for f in FILES:
  s=(ROOT/f).read_text()
@@ -46,6 +47,7 @@ with sync_playwright() as p:
   expected=strings[lang]
   assert page.locator('[data-pg-mcp-auth-key="0"]').inner_text()==expected[0],lang
   assert page.locator('[data-pg-mcp-auth-key="4"]').inner_text()==expected[4],lang
+  assert page.locator('[data-pg-mcp-auth-key="7"]').inner_text()==expected[7],lang
   assert page.locator('#pg-mcp-client-demos video').count()==7
   assert page.locator('#pg-mcp-client-demos video[preload="none"]').count()==7
   assert page.locator('#pg-mcp-account-guide').evaluate("(e)=>e.scrollWidth<=e.clientWidth+2"),lang
@@ -55,6 +57,7 @@ with sync_playwright() as p:
    page.goto(base+file+'?lang='+lang,wait_until='domcontentloaded')
    page.wait_for_function("l=>document.querySelector('[data-pg-mcp-auth]')?.dataset.pgMcpAuthLanguage===l",arg=lang,timeout=15000)
    assert page.locator('[data-pg-mcp-auth-key="2"]').text_content()==strings[lang][2],(file,lang)
+   assert page.locator('[data-pg-mcp-auth-key="7"]').text_content()==strings[lang][7],(file,lang)
    assert page.locator('[data-pg-mcp-auth] [data-pg-copy-button]').count()>=4
    if file=='index.html': assert page.locator('a[href="mcp-integrations.html"]:visible').count()>=1
    else: assert page.locator('[data-pg-mcp-auth]').is_visible()

@@ -53,15 +53,46 @@ assert status['status']=='subscriptionRequired' and status['isPro'] is False and
 assert status['purchaseRequired'] and status['proTemplatesLocked']
 search=call('search_templates',{'query':'Unit Test Generator','limit':5,'uiLanguage':'EN'},4)
 assert search['results']==[] and search['entitlement']['purchaseRequired']
-print('PASS actual MCP initialize/list/status/search; anonymous catalog locked',flush=True)
-for i,(name,args) in enumerate([
+languages=call('get_language_options',{},5)
+assert languages['view']=='languages' and len(languages['languages'])==38
+capabilities=call('get_custom_model_capabilities',{},6)
+assert capabilities['view']=='byom_capabilities'
+workspace=call('open_workspace',{},7)
+assert workspace['results']==[] and workspace['entitlement']['purchaseRequired'] and not workspace['entitlement']['isPro']
+print('PASS actual MCP initialize/list and all five public tools; anonymous workspace/catalog locked',flush=True)
+# A direct protected operation must trigger the standard OAuth challenge before
+# any protected tool content is inspected or returned. Stub inputs cannot
+# invoke providers; the absent/invalid bearer is deliberately unauthenticated.
+protected=[
  ('get_template',{'name':'Unit Test Generator','uiLanguage':'EN'}),
- ('build_prompt',{'name':'Unit Test Generator','values':{'language':'Python','framework':'pytest'},'uiLanguage':'EN','inputLanguage':'EN','outputLanguage':'EN'})],5):
- data=call(name,args,i)
- print('Gate',name,'view',data.get('view'),'keys',sorted(data),flush=True)
- assert data['entitlement']['purchaseRequired'] and data['entitlement']['isPro'] is False
- template=data.get('template') or {}
- assert data.get('view')=='locked',data.get('view')
- assert not template.get('fields') and not template.get('prompt') and not template.get('hasPrompt') and not data.get('prompt') and not data.get('result'),sorted(template)
- print('Locked template metadata only:',sorted(template),flush=True)
-print('PASS protected fields and prompt body blocked without subscription',flush=True)
+ ('build_prompt',{'name':'Unit Test Generator','values':{'language':'Python','framework':'pytest'},'uiLanguage':'EN','inputLanguage':'EN','outputLanguage':'EN'}),
+ ('prepare_compare',{}),('prepare_custom_compare',{}),('validate_custom_model',{}),
+ ('run_custom_model',{}),('transcribe_audio',{}),('detect_language',{}),
+ ('translate_text',{}),('localize_text',{}),
+]
+resource_metadata=base+'/.well-known/oauth-protected-resource/mcp'
+fixture='invalid-website-regression-fixture'
+for i,(name,args) in enumerate(protected,8):
+ for token in (None,fixture):
+  req_headers={**headers}
+  if token:req_headers['Authorization']='Bearer '+token
+  msg={'jsonrpc':'2.0','method':'tools/call','id':i,'params':{'name':name,'arguments':args}}
+  request=u.Request(url,data=json.dumps(msg).encode(),headers=req_headers,method='POST')
+  try:
+   with u.urlopen(request,timeout=20) as response:
+    raise AssertionError((name,'invalid bearer' if token else 'missing bearer','protected direct operation did not return HTTP 401',response.status))
+  except e.HTTPError as denied:
+   with denied:
+    assert denied.code==401,(name,denied.code)
+    challenge=denied.headers.get('WWW-Authenticate','')
+    assert challenge.startswith('Bearer '),(name,'missing Bearer challenge')
+    assert 'resource_metadata="'+resource_metadata+'"' in challenge,(name,'missing OAuth resource metadata')
+    assert 'scope="mcp:read mcp:write"' in challenge,(name,'missing MCP scope')
+    assert ('error="invalid_token"' in challenge)==bool(token),(name,'incorrect token challenge')
+    assert 'no-store' in denied.headers.get('Cache-Control',''),(name,'cacheable auth challenge')
+    assert 'www-authenticate' in denied.headers.get('Access-Control-Expose-Headers','').lower(),(name,'challenge unavailable to browser clients')
+    raw=denied.read().decode()
+    assert json.loads(raw)=={'error':'invalid_token' if token else 'authorization_required'},(name,'unexpected protected challenge payload')
+    assert fixture not in raw and fixture not in challenge,(name,'credential echoed')
+print('PASS all 10 direct protected operations: absent/invalid bearer → HTTP 401, standard resource metadata, no premium payload',flush=True)
+print('Public discovery/status/search remain locked without Pro. Signed-in paid access requires separate real entitlement verification.',flush=True)
