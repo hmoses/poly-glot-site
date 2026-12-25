@@ -41,7 +41,7 @@ See the MCP setup section on the Poly-Glot homepage for the production endpoint 
 
 ## How to connect Poly-Glot to Claude
 
-For **Claude Pro or Max**, open **Customize → Connectors → + Add → Add custom connector**. Name the connector **Poly-Glot**, enter the production remote MCP URL `https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp`, review authentication, and finish adding it. For Team or Enterprise workspaces, an authorized owner may need to add the connector under organization settings first. In a Claude conversation, select **+ → Connectors** and enable Poly-Glot.
+For eligible personal Claude plans, open **Connectors → Add → Custom → Web** (or **Add custom connector**). Name the connector **Poly-Glot**, enter the production remote MCP URL `https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp`, review authentication, and finish adding it. For Team or Enterprise workspaces, an authorized owner may need to add the connector under organization settings first. In a Claude conversation, select **+ → Connectors** and enable Poly-Glot.
 
 **Official source:** https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp
 
@@ -49,7 +49,7 @@ For **Claude Pro or Max**, open **Customize → Connectors → + Add → Add cus
 
 Claude can choose eligible connected MCP tools from a natural-language conversation. Mention the tool by name if you want a specific action, then review any approval prompts. Here are copyable examples:
 
-1. **Read-only template discovery:** "Use Poly-Glot's search_templates tool to find LinkedIn templates for AI productivity."
+1. **Template discovery (entitlement required):** "Use Poly-Glot's search_templates tool to find LinkedIn templates for AI productivity."
 2. **Prompt creation (Send action):** "Find an accessible LinkedIn template in Poly-Glot and use build_prompt to create a prompt about AI productivity. Ask for missing template values."
 3. **Comparison preparation (Send action; active trial or Pro):** "Use Poly-Glot's prepare_compare tool to prepare this LinkedIn post prompt for ChatGPT, Claude, and Gemini."
 4. **Subscription status (read-only):** "Use Poly-Glot's get_subscription_status tool to show what features my account can access."
@@ -79,7 +79,7 @@ Claude can choose eligible connected MCP tools from a natural-language conversat
 1. Enter the exact HTTPS production URL ending in `/mcp`. Do not paste the MCP.so, Glama, GitHub or registry listing URL.
 2. Configure **remote Streamable HTTP**. Do not use a local stdio command, npm install, local port or a legacy SSE-only setting.
 3. Complete any authorization, connector approval and tool-permission prompts required by the client.
-4. Refresh/rescan tool discovery; try a read-only tool such as `get_language_options` or `search_templates`.
+4. Refresh/rescan tool discovery; try the public read-only `get_language_options` tool. Template catalog searches remain locked until a verified subscription is active.
 5. Run `get_subscription_status` before attempting a Send, comparison or custom-model action.
 
 ### Service health and protocol verification
@@ -91,8 +91,8 @@ A healthy endpoint returns `ok`. This confirms service liveness, not a completed
 
 ### Client-specific troubleshooting
 
-- **ChatGPT:** Check whether the Apps/custom MCP configuration is available for your plan/workspace. Configure the production endpoint, approve authorization, scan tools and enable/select the created app in a chat. Official details: https://help.openai.com/en/articles/12584461-developer-mode-and-full-mcp-connectors-in-chatgpt
-- **Claude / Claude Desktop:** On an individual Pro or Max plan, use **Customize → Connectors → + Add → Add custom connector** and the production remote MCP URL. In chat use **+ → Connectors** to enable Poly-Glot. Team and Enterprise connectors may first require an administrator to add the remote connector under organization settings. Do not place this remote endpoint in Claude Desktop's local stdio JSON configuration. Official guide: https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp
+- **ChatGPT:** Check whether the Plugins custom MCP server configuration is available for your eligible workspace. Configure the production endpoint, approve authorization, scan tools and enable/select the created app in a chat. Official details: https://help.openai.com/en/articles/12584461-developer-mode-and-full-mcp-connectors-in-chatgpt
+- **Claude / Claude Desktop:** On an eligible personal plan, use **Connectors → Add → Custom → Web** (or **Add custom connector**) and the production remote MCP URL. In chat use **+ → Connectors** to enable Poly-Glot. Team and Enterprise connectors may first require an administrator to add the remote connector under organization settings. Do not place this remote endpoint in Claude Desktop's local stdio JSON configuration. Official guide: https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp
 - **Cursor:** Add a remote HTTP MCP server in MCP settings. Enable the server, approve tools, then refresh the tool list.
 - **Goose:** Configure a remote Streamable HTTP MCP extension, enable it and restart the session if discovery is stale.
 - **VS Code:** Use an MCP-capable version/extension, configure an HTTP remote server, confirm workspace trust and tool approval.
@@ -121,8 +121,8 @@ When reporting a problem, include the client, transport, tool name, HTTP/error c
 
 ### Verified tool behavior and account requirements
 
-- **Discovery is not a Send:** `get_language_options`, `search_templates`, `get_subscription_status`, and `get_custom_model_capabilities` are read-only. They do not start a trial or require a subscription.
-- **An MCP connection is not a Pro subscription:** Public tool discovery and browsing can work without a paid subscription; a verified account is required for persisted trial activation and restricted Send actions. Without verified authentication, the server does not silently activate a trial or grant Pro.
+- **Discovery is not a Send:** `get_language_options`, `search_templates`, `get_subscription_status`, and `get_custom_model_capabilities` are read-only. They do not start a trial or a charge. Template discovery requires a verified active entitlement; public language and subscription metadata remain readable.
+- **An MCP connection is not a Pro subscription:** Public tool discovery can work without a paid subscription; the template catalog, fields, prompt bodies and restricted actions require a verified active entitlement. Without verified authentication, the server does not silently activate a trial or grant Pro.
 - **Comparison preparation is not model execution:** `prepare_compare` builds one canonical prompt and provider instructions. It does not automatically invoke ChatGPT, Claude, Gemini, or other built-in providers or collect their responses. Client UI support and any subsequent AI execution are separate.
 - **Trial:** Eligible customers authorize an Apple subscription to begin a three-day Pro trial. Unless canceled, the chosen plan renews automatically after the trial at the price displayed by Apple. Continued restricted access requires Pro; earlier app-managed trials never cause charges without separate Apple subscription approval.
 - **Restricted features:** Pro template bodies, Compare Mode, BYOM endpoint validation and execution, and processing tools for translation, language detection, localization, and transcription require eligible trial or Pro access, as enforced server-side.
@@ -138,7 +138,7 @@ The production MCP endpoint and live server/tool catalog determine runtime behav
 
 ## Current pricing contract (verified October 23, 2026)
 
-The hosted MCP integrates with Poly-Glot's verified Apple subscription entitlements. Eligible customers explicitly authorize the 3-day introductory Pro trial in the native iOS/macOS app, followed by paid renewal unless canceled. US reference prices are $9.99 per month and $79.99 per year; the Apple purchase sheet determines storefront price and eligibility. **There is no post-trial recurring free Send, free-template allowance, or MCP-initiated billing.** Read-only discovery may remain available. Premium prompt-building, comparison and language/BYOM execution require verified access. MCP.so/Glama cached listings can display superseded descriptions; this document and the live entitlement response are more authoritative than those caches.
+The hosted MCP integrates with Poly-Glot's verified Apple subscription entitlements. Eligible customers explicitly authorize the 3-day introductory Pro trial in the native iOS/macOS app, followed by paid renewal unless canceled. US reference prices are $9.99 per month and $79.99 per year; the Apple purchase sheet determines storefront price and eligibility. **There is no post-trial recurring free Send, free-template allowance, or MCP-initiated billing.** Public tool and language metadata remain available; the template catalog is locked without a verified active entitlement. Premium prompt-building, comparison and language/BYOM execution require verified access. MCP.so/Glama cached listings can display superseded descriptions; this document and the live entitlement response are more authoritative than those caches.
 
 ## December 21 catalog and release alignment
 
@@ -147,3 +147,23 @@ The shared canonical catalog contains 2,075 unique templates, and the hosted MCP
 ## MCP widget follow-up (December 25)
 
 If your client displays the MCP template widget, choose Use in this chat to request a follow-up message in the current client, or copy the prompt. Comparison preparation does not send prompts to other AI services or collect replies. The host controls follow-up message delivery. Provider accounts and service charges are separate. Custom-model credentials are separate transient inputs.
+
+## MCP account compatibility, setup, and verification (December 25, 2026)
+
+- Official registry release: 1.11.2 ([latest registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest)); the live endpoint advertises Streamable HTTP and 15 tools. The live runtime reported 1.11.0 in its health metadata on December 25; registry and deployed runtime version strings should not be conflated.
+- Claude personal accounts: supported remote custom connectors are available on eligible Free, Pro, Max and Ultra plans (Free is limited to one custom connector). In managed Team/Enterprise accounts an owner/admin may need to approve and configure access; individual users authenticate their own account. The Claude custom connector uses OAuth and automatic registration (DCR). [Official Claude instructions](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
+- ChatGPT personal accounts: the full custom MCP server workflow is not included in personal plans under current OpenAI documentation. Business workspace owners/admins can create custom plugins; Enterprise/Edu administrators can authorize developer roles. In eligible workspaces use Plugins > Add custom MCP server > OAuth; create, install and select the plugin in chat. [Official OpenAI instructions](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
+- Claude Code: install the remote endpoint in the user's configuration and complete the OAuth browser flow. A successful MCP connection is not a valid paid entitlement.
+- Cursor, Goose, VS Code and Windsurf require compatible remote Streamable HTTP and OAuth support. Edition, organization policy, tool permission and trust settings determine availability. Each account must be authorized; managed workspace access does not automatically confer Poly-Glot Pro.
+- No separate MCP subscription is required. The same verified Apple subscription (or eligible Apple-authorized three-day introductory offer) unlocks protected actions. An anonymous probe returned `subscriptionRequired`, `isPro: false`, and an empty template search on December 25. This proves the unauthenticated gate, not an individual's Apple subscription.
+
+```sh
+claude mcp add --scope user --transport http poly-glot https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp
+claude mcp login poly-glot
+```
+
+After account authorization, test without sending to any external AI provider:
+
+> Use Poly-Glot MCP to check my subscription status, find the Unit Test Generator template, open its fields, and build a sample Python pytest prompt.
+
+Tool sequence: `get_subscription_status` → `search_templates` → `get_template` → `build_prompt`. Do not attempt protected tools until the entitlement response confirms access. The client walkthrough gallery at https://hmoses.github.io/poly-glot-site/mcp-integrations.html#pg-mcp-client-demos includes an existing Claude product-widget demo and clearly marked instructional examples for other clients. They are not evidence of live paid subscriber testing.

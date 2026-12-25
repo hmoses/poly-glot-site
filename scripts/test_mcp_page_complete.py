@@ -20,7 +20,7 @@ def state(page):
        eyebrow:document.querySelector('main .eyebrow')?.textContent.trim(),
        title:document.querySelector('main h1')?.textContent.trim(),
        lead:document.querySelector('main .lead')?.textContent.trim(),
-       guide:guide?.dataset.mcpTranslation, keys:guide?.dataset.mcpTranslationCount,
+       guide:guide?.dataset.mcpTranslation, keys:guide?.dataset.mcpTranslationCount, missing:guide?.dataset.mcpTranslationMissing,
        guideTitle:guide?.querySelector('h2')?.textContent.trim(),
        accordionTitle:claude?.querySelector('summary')?.textContent.trim(),
        guideCoverage:document.documentElement.dataset.pgClaudeGuideCoverage,
@@ -73,6 +73,17 @@ with sync_playwright() as p:
         # re-scan. Require its final complete state after widget copy is visible.
         if code!="EN":
             page.wait_for_function("()=>document.querySelector('#mcp-troubleshooting')?.dataset.mcpTranslation==='complete'",timeout=12000)
+        if code in ('ES','RU'):
+            # Reproduce the exact race: the generic localizer may split the
+            # plain network-error paragraph into two text nodes.
+            expected=json.loads((ROOT/'assets/locales/mcp-troubleshooting'/(code.lower()+'.json')).read_text())['strings']['error6Body']
+            page.evaluate("""() => {
+                const el=document.querySelector('[data-mcp-tr="error6Body"]');
+                const t=el.textContent, half=Math.floor(t.length/2);
+                el.replaceChildren(document.createTextNode(t.slice(0,half)),document.createTextNode(t.slice(half)));
+                window._pgMcpTroubleshootLocale.apply();
+            }""")
+            page.wait_for_function("""t=>document.querySelector('[data-mcp-tr="error6Body"]')?.textContent.trim()===t && document.querySelector('#mcp-troubleshooting')?.dataset.mcpTranslation==='complete'""",arg=' '.join(expected),timeout=12000)
         x=state(page)
         if code=="EN":baseline=x
         else:
@@ -84,7 +95,7 @@ with sync_playwright() as p:
             for key in ["title","lead","guideTitle","accordionTitle"]:
                 if x[key]==baseline[key] or not x[key]:
                     failures.append((code,key+" remained English"))
-            if x["guide"]!="complete":failures.append((code,"troubleshooting coverage: "+str(x["guide"])+"/"+str(x["keys"])))
+            if x["guide"]!="complete":failures.append((code,"troubleshooting coverage: "+str(x["guide"])+"/"+str(x["keys"])+" missing="+str(x["missing"])))
             if x["guideCoverage"]!="complete":failures.append((code,"Claude guide coverage: "+str(x["guideCoverage"])))
         if code in ("EN","ES","NL","ZH_TW","AR","VI"):
             print("SAMPLE",code,json.dumps(x,ensure_ascii=False)[:2800],flush=True)

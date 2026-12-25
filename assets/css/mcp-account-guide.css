@@ -1,0 +1,17 @@
+/* Responsive, account-specific MCP setup guide; existing brand colors. */
+.pg-mcp-account-guide{margin:32px 0;padding:clamp(15px,3vw,28px);border:1px solid var(--border,#38445b);border-radius:16px;background:var(--bg-surface,var(--card,#121a2c));color:var(--text,#edf0f7);min-width:0;overflow-wrap:anywhere}
+.pg-mcp-account-guide h2{margin:0 0 14px;font-size:clamp(1.25rem,2.8vw,1.75rem);line-height:1.25}
+.pg-mcp-account-guide h3{font-size:1.03rem;margin:18px 0 10px}
+.pg-mcp-account-guide p{margin:0 0 12px;line-height:1.65;color:var(--text-muted,#b1bfd4)}
+.pg-mcp-plan-grid,.pg-mcp-steps-grid,.pg-mcp-demo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:16px 0}
+.pg-mcp-plan-grid>article,.pg-mcp-steps-grid>article,.pg-mcp-demo-grid>article{padding:14px;border:1px solid var(--border,#35415b);border-radius:12px;min-width:0}
+.pg-mcp-steps-grid h3,.pg-mcp-demo-grid h4{margin:0 0 10px}.pg-mcp-accounts{font-size:.86rem;font-weight:650;margin:0 0 10px}
+.pg-mcp-account-guide .pg-code-snippet{position:relative;display:flex;align-items:flex-start;gap:10px;min-width:0;padding:12px;background:#0b1223;color:#a5e5ff;border-radius:9px;margin:10px 0;overflow:hidden}
+.pg-mcp-account-guide .pg-code-snippet-content{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;min-width:0;flex:1;font-size:.83rem;line-height:1.65}
+.pg-mcp-account-guide .pg-code-copy{flex:0 0 auto;position:static;color:#d8edfa;background:#254164;border:1px solid #567492;border-radius:6px;font-size:.72rem;padding:6px 9px;cursor:pointer}
+.pg-mcp-tool-chain{font: .85rem/1.7 ui-monospace,SFMono-Regular,monospace;overflow-wrap:anywhere;color:var(--accent,#a7caff);margin:14px 0}
+.pg-mcp-auth-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;font-size:.82rem;margin-top:15px}
+.pg-mcp-account-guide a{color:var(--accent,#92d3ff);text-decoration:underline;text-underline-offset:3px}.pg-mcp-gallery-link{display:inline-block;margin-top:17px;font-weight:700}
+#pg-mcp-client-demos{scroll-margin-top:100px;margin-top:26px}.pg-mcp-demo-grid video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#0b1020;border-radius:9px;border:1px solid var(--border,#38445b)}
+.pg-mcp-demo-grid h4{font-size:.98rem}.pg-mcp-demo-grid>article{padding:11px}
+@media(max-width:680px){.pg-mcp-plan-grid,.pg-mcp-steps-grid,.pg-mcp-demo-grid{grid-template-columns:minmax(0,1fr)}.pg-mcp-account-guide{padding:14px}.pg-mcp-account-guide .pg-code-snippet{flex-wrap:wrap}.pg-mcp-account-guide .pg-code-snippet-content{flex-basis:100%}}

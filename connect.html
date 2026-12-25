@@ -144,6 +144,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 <link rel="stylesheet" href="assets/css/code-copy.css?v=20261010-copy2">
 <link rel="stylesheet" href="assets/css/scanable-copy.css?v=20261011-readability1"><link rel="stylesheet" href="assets/css/product-guide-2026.css?v=20261210-1">
 <link rel="stylesheet" href="assets/css/compact-marketing.css?v=20261224-flags">
+<link rel="stylesheet" href="assets/css/mcp-account-guide.css?v=20261225-mcp-auth"><script defer src="assets/js/mcp-account-guide-locales.js?v=20261225-mcp-auth"></script>
 </head>
 <body>
 
@@ -184,6 +185,18 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
   </div>
 </section>
 
+<section id="pg-mcp-account-guide" class="pg-mcp-account-guide" data-pg-mcp-auth data-no-translate aria-labelledby="pg-mcp-account-title">
+ <h2 id="pg-mcp-account-title" data-pg-mcp-auth-key="0">Connect and verify MCP access</h2>
+ <p data-pg-mcp-auth-key="1">A connection is not a subscription. Sign in through OAuth with the account linked to your Apple purchase. Without a verified subscription, template access remains locked.</p>
+ <div class="pg-mcp-plan-grid"><article><p data-pg-mcp-auth-key="2">Personal accounts: Claude supports custom remote connectors on eligible personal plans. ChatGPT personal plans do not include full custom MCP.</p><div class="pg-mcp-accounts">Claude Free · Pro · Max · Ultra</div><a href="https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities" target="_blank" rel="noopener noreferrer">Claude ↗</a></article><article><p data-pg-mcp-auth-key="3">Managed accounts: ChatGPT Business, Enterprise and Edu and Claude Team/Enterprise may require an administrator or authorized developer. Other clients depend on their edition and organization policies.</p><div class="pg-mcp-accounts">ChatGPT Business · Enterprise · Edu<br>Claude Team · Enterprise</div><a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt" target="_blank" rel="noopener noreferrer">ChatGPT ↗</a></article></div>
+ <div class="pg-mcp-steps-grid"><article><h3>Claude / Claude Desktop</h3><p dir="ltr">Connectors → Add custom connector → OAuth → Automatic registration (DCR) → Connect</p><div class="pg-code-snippet" data-pg-code-block><code class="pg-code-snippet-content">https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp</code><button type="button" class="pg-code-copy" data-pg-copy-button data-no-translate>Copy</button></div></article><article><h3>ChatGPT</h3><p dir="ltr">Plugins → Add custom MCP server → OAuth → Create as a plugin → Install</p><div class="pg-code-snippet" data-pg-code-block><code class="pg-code-snippet-content">https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp</code><button type="button" class="pg-code-copy" data-pg-copy-button data-no-translate>Copy</button></div></article></div>
+ <h3>Claude Code</h3><div class="pg-code-snippet" data-pg-code-block><code class="pg-code-snippet-content">claude mcp add --scope user --transport http poly-glot https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp
+claude mcp login poly-glot</code><button type="button" class="pg-code-copy" data-pg-copy-button data-no-translate>Copy</button></div>
+ <div class="pg-mcp-tool-chain" dir="ltr">get_subscription_status → search_templates → get_template → build_prompt</div>
+ <div class="pg-code-snippet" data-pg-code-block><code class="pg-code-snippet-content" data-pg-mcp-auth-key="4">Use Poly-Glot MCP to check my subscription status, find the Unit Test Generator template, open its fields, and build a sample Python pytest prompt.</code><button type="button" class="pg-code-copy" data-pg-copy-button data-no-translate>Copy</button></div>
+ <div class="pg-mcp-auth-links"><a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest" target="_blank" rel="noopener noreferrer">Official MCP Registry · v1.11.2</a><span>Streamable HTTP · OAuth/PKCE · 15 MCP tools</span></div>
+ <a class="pg-mcp-gallery-link" data-pg-mcp-auth-key="5" href="mcp-integrations.html#pg-mcp-client-demos">MCP client walkthroughs</a>
+ </section>
 <!-- ===== WHAT IS MCP ===== -->
 <section class="section">
   <h2 class="section-title">🔌 What is MCP?</h2>
