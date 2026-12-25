@@ -68,7 +68,7 @@ w.addEventListener('pg:languagechange',()=>{stop();render(lang(),manual[step]||'
 Promise.all([
  fetch(base+'manifest.json?v=20261224-template').then(r=>{if(!r.ok)throw Error('actual animation unavailable');return r.json()}),
  fetch('assets/js/premium-copy.json?v=20261224').then(r=>r.json()),
- fetch('assets/img/live-iphone/manifest.json?v=20261224-iphone').then(r=>r.json())
+ fetch('assets/img/live-iphone/manifest.json?v=20261225-vision-catalog').then(r=>r.json())
 ]).then(([m,c,l])=>{manifest=m;copy=c;live=l;render(lang(),'create-tab',false);label();if(visible&&!played&&!motion.matches)replay();}).catch(()=>{});
 w.PGActualSiteDemo={get state(){return {device,step,frame,language:lang(),shownLanguage,ready:!!manifest,playback:root.dataset.playback||'ready'};}};
 })(window,document);

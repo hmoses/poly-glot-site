@@ -56,6 +56,7 @@ jobs:
           SERVER_PID=$!
           trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
+          node scripts/test-live-image-copy.cjs
           node scripts/test-chatbot-live-preview.cjs
           node scripts/test-compact-marketing.cjs
           node scripts/test-acquisition-browser.cjs

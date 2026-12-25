@@ -16,5 +16,5 @@ assert.equal(release.locales,38);let count=0;
 for(const [d,[w,h]] of Object.entries(dims)){const codes=Object.keys(names[d]);assert.equal(codes.length,38);assert.deepEqual(codes.sort(),Object.keys(workflow[d]).sort());for(const l of codes){assert.equal(names[d][l].length,5);const r=workflow[d][l];assert.equal(r.labels.length,4);assert.equal(r.points.length,4);assert(r.title);for(const s of tabs.concat(steps)){check(d+'-'+l+'-'+s+'.webp',w,h);count++}if(d==='iphone'){check(d+'-'+l+'-hero.webp',430,932);count++;}}}
 assert.equal(count,release.fullViewportImages+release.workflowImages);
 assert.equal(crypto.createHash('sha256').update(fs.readFileSync(release.duoPreserved.path)).digest('hex'),release.duoPreserved.sha256);
-const html=fs.readFileSync('index.html','utf8');assert(html.includes('id="pg-legacy-site-demo" hidden inert aria-hidden="true"'));assert(html.includes('actual-site-demo.js?v=20261224-template'));assert(fs.existsSync('assets/img/standard-animation/manifest.json'));
+const html=fs.readFileSync('index.html','utf8');assert(html.includes('id="pg-legacy-site-demo" hidden inert aria-hidden="true"'));assert(html.includes('actual-site-demo.js?v=20261225-vision-catalog'));assert(fs.existsSync('assets/img/standard-animation/manifest.json'));
 console.log('PASS',count,'full-sized localized previews / workflows; original Duo artwork checksum preserved');

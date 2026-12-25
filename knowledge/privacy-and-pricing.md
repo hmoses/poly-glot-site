@@ -42,3 +42,7 @@ An active Pro subscription is required for sends, templates, Compare Mode and ot
 - [Official product site](https://hmoses.github.io/poly-glot-site/)
 - [App Store](https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12)
 - [MCP setup](https://hmoses.github.io/poly-glot-site/#connect)
+
+## Live Compare: optional image input
+
+With OpenRouter, you can attach one optional image and choose at least two image-capable models. When you start or explicitly retry failed responses, your prompt and image are sent to OpenRouter and the selected providers; separate API charges may apply. Your own relay remains text-only. Older text-only recordings do not show the image control.

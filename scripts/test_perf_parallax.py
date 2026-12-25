@@ -42,6 +42,7 @@ async def main():
             browser = await p.chromium.launch(headless=True, args=["--no-sandbox"])
             for width, height, language in [(1280, 900, "ES"), (390, 844, "AR")]:
                 page = await browser.new_page(viewport={"width": width, "height": height})
+                await page.route("**/*", lambda r: r.continue_() if r.request.url.startswith("http://127.0.0.1:") else r.abort())
                 errors = []
                 page.on("pageerror", lambda e: errors.append(str(e)))
                 for path in PAGES:
@@ -78,6 +79,8 @@ async def main():
                 await page.close()
 
             reduced = await browser.new_page(viewport={"width": 390, "height": 844}, reduced_motion="reduce")
+
+            await reduced.route("**/*", lambda r: r.continue_() if r.request.url.startswith("http://127.0.0.1:") else r.abort())
             await reduced.goto("http://127.0.0.1:8693/connect.html?lang=EN", wait_until="domcontentloaded")
             await reduced.wait_for_function("document.body.classList.contains('pg-subpage-motion')")
             style = await reduced.locator(".guide-card").first.evaluate("(e)=>({transform:getComputedStyle(e).transform,opacity:getComputedStyle(e).opacity})")

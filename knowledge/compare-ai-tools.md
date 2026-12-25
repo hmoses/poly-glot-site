@@ -40,3 +40,7 @@ Eligible customers can use Compare Mode during an Apple-authorized 3-day Pro int
 In the native workspace, choose the AIs and open Compare responses. Tap a provider to send the prompt. Copy its answer, return to Poly-Glot and select Paste response for that AI; Clear removes only that answer. Where supported, use the provider's share action to return the answer to Poly-Glot, then select the provider to import it. If the share contains only a link, copy and paste the actual answer instead. The app does not automatically read or stream third-party responses. On macOS, use the corresponding click or paste actions. An active Apple-authorized introductory trial or verified Pro subscription is required.
 
 For Magic Studio, an optional reference image and instructions transfer into Ask Any AI on Continue to AI. Paste or attach the reference image and text in the selected AI where supported; the external provider generates the AI media. On-device Motion Cards are a separate local creation flow.
+
+## Live Compare: optional image input
+
+With OpenRouter, you can attach one optional image and choose at least two image-capable models. When you start or explicitly retry failed responses, your prompt and image are sent to OpenRouter and the selected providers; separate API charges may apply. Your own relay remains text-only. Older text-only recordings do not show the image control.
