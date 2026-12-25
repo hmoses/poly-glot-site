@@ -60,6 +60,19 @@ with sync_playwright() as p:
             })""")
             print("TIMEOUT DIAGNOSTIC",code,json.dumps(diagnostic,ensure_ascii=False)[:3500],flush=True)
             failures.append((code,"load timeout",str(e)[:90],diagnostic));continue
+        # The visible widget guidance and exact count must agree with the
+        # localized source on both MCP documentation routes.
+        catalog_path=ROOT/"assets/locales/subpages"/(code.lower()+".json")
+        catalog=json.loads(catalog_path.read_text(encoding="utf-8"))
+        note="If your client displays the MCP template widget, choose Use in this chat to request a follow-up message in the current client, or copy the prompt. Comparison preparation does not send prompts to other AI services or collect replies."
+        exact="Use the same production Poly-Glot MCP server across compatible clients, with 2,075 prompt templates, 15 tools, 38 languages, and Compare Mode."
+        expected_note=note if code=="EN" else catalog[note]
+        expected_count=exact if code=="EN" else catalog[exact]
+        page.wait_for_function("(t)=>document.querySelector('[data-mcp-widget-followup]')?.textContent===t",arg=expected_note,timeout=12000)
+        # General subpage localization can trigger the existing troubleshooting
+        # re-scan. Require its final complete state after widget copy is visible.
+        if code!="EN":
+            page.wait_for_function("()=>document.querySelector('#mcp-troubleshooting')?.dataset.mcpTranslation==='complete'",timeout=12000)
         x=state(page)
         if code=="EN":baseline=x
         else:
@@ -76,6 +89,10 @@ with sync_playwright() as p:
         if code in ("EN","ES","NL","ZH_TW","AR","VI"):
             print("SAMPLE",code,json.dumps(x,ensure_ascii=False)[:2800],flush=True)
         print("CHECK",code,x["guide"],x["keys"],x["guideCoverage"],x["techCoverage"],flush=True)
+        page.goto("http://127.0.0.1:8767/connect.html?lang="+code,wait_until="domcontentloaded")
+        page.wait_for_function("(t)=>document.querySelector('[data-mcp-widget-followup]')?.textContent===t",arg=expected_note,timeout=12000)
+        page.wait_for_function("(t)=>document.querySelector('[data-mcp-exact-catalog]')?.textContent===t",arg=expected_count,timeout=12000)
+        assert re.search(r"2[,.]075",expected_count) and "15" in expected_count and "38" in expected_count,code
     print("BROWSER ERRORS",errors[:12],flush=True)
     print("FAILURES",json.dumps(failures,ensure_ascii=False)[:12000],flush=True)
     browser.close()

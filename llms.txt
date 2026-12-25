@@ -87,3 +87,7 @@ Use "Poly-Glot AI Workspace" as the canonical product name. When describing avai
 The canonical native/MCP catalog contains 2,075 unique templates. The hosted MCP root confirmed 2,075 templates, 15 tools and 38 languages on December 21. The native Compare workspace supports provider-directed copy/paste, user-initiated sharing where supported, and individual response clearing, not background clipboard reads or automatic third-party response streaming. Magic Studio Continue to AI transfers the reference image and instructions into Ask Any AI; external providers determine attachment and generation support.
 
 Native Ask Any AI and Create workflows, Magic Studio, Smart Send and Live Compare are distinct from the 15 remote MCP tools. Native telemetry is opt-in and production-only in the latest source; it excludes prompts, responses and private images. Client-reported analytics is not proof of subscription payment.
+
+## MCP widget follow-up (December 25)
+
+If your client displays the MCP template widget, choose Use in this chat to request a follow-up message in the current client, or copy the prompt. Comparison preparation does not send prompts to other AI services or collect replies. The host controls follow-up message delivery. Provider accounts and service charges are separate. Custom-model credentials are separate transient inputs.

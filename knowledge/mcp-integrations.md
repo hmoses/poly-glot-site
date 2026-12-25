@@ -143,3 +143,7 @@ The hosted MCP integrates with Poly-Glot's verified Apple subscription entitleme
 ## December 21 catalog and release alignment
 
 The shared canonical catalog contains 2,075 unique templates, and the hosted MCP root confirms 15 tools, 38 languages and no recurring free allowances. Native Ask Any AI, Create, Magic Studio, Smart Send and Live Compare are not additional hosted MCP tools. Native production-only opt-in analytics is separate from MCP operational reporting and does not grant entitlements. App Store review candidates do not advance the public minimum build.
+
+## MCP widget follow-up (December 25)
+
+If your client displays the MCP template widget, choose Use in this chat to request a follow-up message in the current client, or copy the prompt. Comparison preparation does not send prompts to other AI services or collect replies. The host controls follow-up message delivery. Provider accounts and service charges are separate. Custom-model credentials are separate transient inputs.

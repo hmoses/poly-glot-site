@@ -5,6 +5,8 @@ on:
     paths:
       - 'scripts/test_mcp_page_complete.py'
       - 'mcp-integrations.html'
+      - 'connect.html'
+      - 'assets/locales/subpages/**'
       - 'assets/js/mcp-troubleshooting-locales.js'
       - 'assets/js/mcp-technical-accuracy.js'
       - 'assets/js/claude-guide-locales.js'
