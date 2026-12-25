@@ -13,7 +13,7 @@ const manifest=require('../assets/img/live-iphone/manifest.json'),codes=Object.k
  const box=p.locator('#pg-localization-demo'),select=box.locator('select'),button=box.locator('button'),image=box.locator('img');
  assert.equal(await select.locator('option').count(),38);assert((await select.boundingBox()).height>=44,'mobile language selector tap target');assert.equal(await p.locator('#pg-live-stream select,#pg-actual-site-demo select').count(),0);
  for(const c of codes){
-  await select.selectOption(c);await p.waitForFunction(c=>{const i=document.getElementById('pg-localization-image');return i.src.endsWith(c+'-prompt.webp')&&i.complete&&i.naturalWidth===430&&i.naturalHeight===932;},c);
+  await select.selectOption(c);await p.waitForFunction(c=>{const i=document.getElementById('pg-localization-image');return new URL(i.src).pathname.endsWith(c+'-prompt.webp')&&i.complete&&i.naturalWidth===430&&i.naturalHeight===932;},c);
   assert.equal(await box.getAttribute('data-pg-locale'),c);
   // Only the standalone demo changes language; never change the main site or workflow locale.
   assert.equal(await p.evaluate(()=>_pgI18n.curLang()),'EN');assert.equal(await p.locator('#pg-live-stream').getAttribute('data-pg-locale'),'EN');assert.equal(await p.locator('#pg-actual-site-demo').getAttribute('data-language'),'EN');

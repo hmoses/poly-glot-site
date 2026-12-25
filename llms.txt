@@ -91,3 +91,7 @@ Native Ask Any AI and Create workflows, Magic Studio, Smart Send and Live Compar
 ## MCP widget follow-up (December 25)
 
 If your client displays the MCP template widget, choose Use in this chat to request a follow-up message in the current client, or copy the prompt. Comparison preparation does not send prompts to other AI services or collect replies. The host controls follow-up message delivery. Provider accounts and service charges are separate. Custom-model credentials are separate transient inputs.
+
+## Live Compare: optional image input
+
+With OpenRouter, you can attach one optional image and choose at least two image-capable models. When you start or explicitly retry failed responses, your prompt and image are sent to OpenRouter and the selected providers; separate API charges may apply. Your own relay remains text-only. Older text-only recordings do not show the image control.
