@@ -51,7 +51,7 @@ function patchChat(){
     var d=window._pgI18n&&window._pgI18n.dictionary&&window._pgI18n.dictionary[code]||{};
     entry['how much']=message+'\n\n'+(d.prTier2||'Pro Monthly')+': US$9.99 · '+(d.prTier3||'Pro Annual')+': US$79.99. '+p[1];
     entry.template=p[2];
-    entry.download=p[0]+' '+p[1]+' https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285';
+    entry.download=p[0]+' '+p[1]+' https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&ct=pg-product-site&mt=8';
     var topics=chat.TOPICS[key];if(topics&&topics._afterTrial)topics._freePlan=topics._afterTrial;if(isProductHome&&topics)topics._trial=trialPromo[code][0];
     var responses=chat.CHAT_RESPONSES[key];
     if(responses){

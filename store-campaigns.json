@@ -1,7 +1,10 @@
 {
   "schema": 1,
   "appStoreId": "6804499285",
-  "providerToken": null,
+  "providerToken": "128126578",
   "approvedProductPages": {},
-  "campaigns": {}
+  "campaigns": {
+    "home": "pg-product-site"
+  },
+  "defaultCampaignUrl": "https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&ct=pg-product-site&mt=8"
 }
