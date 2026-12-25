@@ -597,7 +597,7 @@
   "Use the Apps or developer/custom MCP configuration available to your account or workspace. Add the remote URL, complete any authorization, scan tools and select the app in your chat. App and developer-mode availability varies by plan and workspace permissions.",
   "Use the client's account authorization flow and reconnect if the session expires. Check the server's authentication requirements and client permissions. Never paste Apple passwords, API tokens or subscription receipts into public chats, screenshots or issue reports.",
   "Use the exact server URL.",
-  "Use the same production Poly-Glot MCP server across compatible clients, with 2,000+ prompt templates, 15 tools, 38 languages, and Compare Mode.",
+  "Use the same production Poly-Glot MCP server across compatible clients, with 2,075 prompt templates, 15 tools, 38 languages, and Compare Mode.",
   "Use the XML file method — download the BingSiteAuth.xml file and upload to your repo root",
   "Use to choose a supported language, then verify input and output language settings. For , confirm the audio format, size and permissions match tool requirements. Try or separately to isolate the issue.",
   "Use to inspect current access. Eligible customers start the 3-day Pro introductory trial by approving an Apple subscription. Apple automatically charges and renews the chosen plan unless canceled. Compare Mode, BYOM and other Pro features require an active trial or Pro subscription; the retired free allowance no longer applies. To resolve a paid-access mismatch, sign in with the linked account and verify or restore your Apple subscription in the app.",
@@ -650,5 +650,6 @@
   "YOU",
   "You can browse free MCP tools from a compatible client. Starting the trial and using restricted tools requires a verified Poly-Glot account, and Apple subscription purchase or restoration may require the native app. MCP client support and embedded GUI availability vary.",
   "your prompt to send it.",
-  " View on the App Store"
+  " View on the App Store",
+  "If your client displays the MCP template widget, choose Use in this chat to request a follow-up message in the current client, or copy the prompt. Comparison preparation does not send prompts to other AI services or collect replies."
 ]
