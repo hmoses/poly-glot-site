@@ -13,6 +13,7 @@ async def main():
     async with async_playwright() as pw:
         browser=await pw.chromium.launch(headless=True,args=['--no-sandbox'])
         page=await browser.new_page(viewport={'width':390,'height':844},device_scale_factor=2,is_mobile=True,has_touch=True)
+        await page.route("**/*", lambda r: r.continue_() if r.request.url.startswith("http://127.0.0.1:") else r.abort())
         errors=[]
         page.on('pageerror',lambda error:errors.append(str(error)))
         await page.goto('http://127.0.0.1:8877/?lang=FR',wait_until='domcontentloaded',timeout=30000)

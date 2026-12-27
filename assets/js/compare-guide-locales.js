@@ -19,3 +19,108 @@ function current(){return window._pgI18n&&typeof window._pgI18n.curLang==='funct
 window.addEventListener('pg:languagechange',event=>apply(event.detail&&event.detail.code||current()));
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>apply(current()),{once:true});else apply(current());
 })();
+
+
+/* Standard Compare practice: illustrative, entirely in memory, no clipboard/API/account access. */
+(function(w,d){'use strict';
+const guide=d.getElementById('pg-compare-guide');if(!guide)return;
+const style=d.createElement('style');style.textContent=`
+#pg-compare-practice{margin-top:22px;padding-top:18px;border-top:1px solid rgba(125,211,252,.22);color:#e8ecf4;text-align:start}
+#pg-compare-practice h4,#pg-compare-practice h5{color:#d9efff;margin:0 0 8px}
+#pg-compare-practice p{font-size:.87rem;line-height:1.55;margin:0 0 12px;overflow-wrap:anywhere}
+#pg-compare-practice .pc-note{color:#7dd3fc;font-weight:700}
+#pg-compare-practice .pc-prompt{padding:12px;border:1px solid #414e62;background:#151c2c;border-radius:10px}
+#pg-compare-practice fieldset{border:0;margin:12px 0;padding:0;min-width:0}
+#pg-compare-practice legend{font-weight:700;margin-bottom:8px}
+#pg-compare-practice label{display:inline-flex;align-items:center;gap:7px;margin:0 10px 8px 0;padding:8px 12px;border-radius:8px;background:#202b3c;cursor:pointer;min-height:44px}
+#pg-compare-practice input{width:18px;height:18px;accent-color:#5eead4}
+#pg-compare-practice button{border:1px solid #536c89;background:#263c56;color:#fff;border-radius:9px;font:inherit;font-weight:700;padding:9px 14px;min-height:44px;cursor:pointer;max-width:100%;overflow-wrap:anywhere}
+#pg-compare-practice button:focus-visible{outline:3px solid #7dd3fc;outline-offset:3px}
+#pg-compare-practice button:disabled{opacity:.45;cursor:default}
+#pg-compare-practice [hidden]{display:none!important}
+#pg-compare-practice .pc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+#pg-compare-practice article{border:1px solid #37465f;border-radius:12px;background:#141c2b;padding:12px;min-width:0}
+#pg-compare-practice article[data-collected="true"]{border-color:#34d399}
+#pg-compare-practice .pc-sample{white-space:pre-wrap;border-radius:8px;background:#1e2a3e;padding:10px;overflow-wrap:anywhere}
+#pg-compare-practice .pc-actions{display:flex;flex-wrap:wrap;gap:8px}
+#pg-compare-practice .pc-result{margin-top:12px;font-weight:700;color:#6ee7b7}
+@media(max-width:640px){#pg-compare-practice .pc-grid{grid-template-columns:1fr}}
+`;d.head.appendChild(style);
+const root=d.createElement('section');root.id='pg-compare-practice';root.setAttribute('data-no-translate','');root.className='notranslate';
+root.setAttribute('aria-labelledby','pc-heading');
+root.innerHTML='<h4 id="pc-heading"></h4><p class="pc-note"></p><p class="pc-prompt"></p><fieldset><legend></legend><label><input type="checkbox" value="0">ChatGPT</label><label><input type="checkbox" value="1">Claude</label></fieldset><div class="pc-actions"><button type="button" data-pc-action="prepare" disabled></button><button type="button" data-pc-action="reset"></button></div><p class="pc-status" aria-live="polite"></p><div class="pc-grid" hidden></div><p class="pc-result" aria-live="polite"></p>';
+guide.appendChild(root);
+const prompts={"EN":"Write a polite email asking to repair the heating.","ES":"Escribe un correo amable solicitando reparar la calefacción.","FR":"Rédigez un e-mail poli pour demander la réparation du chauffage.","DE":"Schreibe eine höfliche E-Mail mit der Bitte, die Heizung zu reparieren.","IT":"Scrivi un'e-mail cortese per chiedere di riparare il riscaldamento.","PT":"Escreva um e-mail educado pedindo o conserto do aquecimento.","NL":"Schrijf een beleefde e-mail met het verzoek de verwarming te repareren.","RU":"Напишите вежливое письмо с просьбой отремонтировать отопление.","ZH":"写一封礼貌的邮件，请求维修暖气。","ZH_TW":"寫一封有禮貌的電子郵件，請求維修暖氣。","JA":"暖房の修理を依頼する丁寧なメールを書いてください。","KO":"난방 수리를 요청하는 정중한 이메일을 작성하세요.","AR":"اكتب رسالة بريد إلكتروني مهذبة تطلب إصلاح التدفئة.","HI":"हीटिंग की मरम्मत का अनुरोध करते हुए एक विनम्र ईमेल लिखें।","BN":"গরম করার যন্ত্র মেরামতের অনুরোধ করে একটি ভদ্র ইমেল লিখুন।","TR":"Isıtmanın onarılmasını isteyen kibar bir e-posta yaz.","PL":"Napisz uprzejmy e-mail z prośbą o naprawę ogrzewania.","SV":"Skriv ett artigt mejl där du ber att få värmen reparerad.","NO":"Skriv en høflig e-post der du ber om reparasjon av oppvarmingen.","DA":"Skriv en høflig e-mail med en anmodning om at få varmen repareret.","FI":"Kirjoita kohtelias sähköposti, jossa pyydät lämmityksen korjaamista.","EL":"Γράψτε ένα ευγενικό email που ζητά επισκευή της θέρμανσης.","HE":"כתוב הודעת דוא״ל מנומסת המבקשת לתקן את החימום.","ID":"Tulis email yang sopan untuk meminta perbaikan pemanas.","MS":"Tulis e-mel sopan yang meminta sistem pemanasan dibaiki.","TH":"เขียนอีเมลอย่างสุภาพเพื่อขอให้ซ่อมระบบทำความร้อน","VI":"Viết email lịch sự yêu cầu sửa hệ thống sưởi.","UK":"Напишіть ввічливий лист із проханням полагодити опалення.","CS":"Napište zdvořilý e-mail s žádostí o opravu topení.","RO":"Scrieți un e-mail politicos pentru a solicita repararea încălzirii.","HU":"Írj udvarias e-mailt a fűtés javítását kérve.","SK":"Napíšte zdvorilý e-mail so žiadosťou o opravu kúrenia.","HR":"Napišite pristojan e-mail sa zahtjevom za popravak grijanja.","CA":"Escriu un correu amable demanant que es repari la calefacció.","AF":"Skryf 'n beleefde e-pos waarin jy vra dat die verwarming herstel word.","SW":"Andika barua pepe ya heshima ukiomba mfumo wa kupasha joto urekebishwe.","HA":"Rubuta imel mai ladabi kana neman a gyara na'urar dumama.","AM":"የማሞቂያ ጥገና የሚጠይቅ ጨዋ ኢሜይል ጻፉ።"};
+const names=['ChatGPT','Claude'];let selected=[false,false],stages=[0,0],copied=-1,prepared=false,picked=-1;
+const q=s=>root.querySelector(s);
+for(let i=0;i<2;i++){
+ const card=d.createElement('article');card.dataset.provider=String(i);
+ card.innerHTML='<h5>'+names[i]+'</h5><p class="pc-note"></p><p class="pc-sample" hidden></p><div class="pc-actions"><button type="button" data-pc-action="send"></button><button type="button" data-pc-action="copy" hidden></button><button type="button" data-pc-action="paste" hidden></button><button type="button" data-pc-action="pick" hidden></button></div>';
+ q('.pc-grid').appendChild(card);
+}
+function render(){
+ const raw=String(w._pgI18n?.curLang?.()||d.documentElement.lang||'EN').toUpperCase().replace('-','_');
+ const l=w._pgDeviceUI?._strings(raw), replies=w._pgMacDemoResponses?.[raw], disclosure=w.PGWorkspaceRecoveryCopy?.[raw]?.[4];
+ if(!l||!replies||!disclosure||!prompts[raw]){root.hidden=true;return;}root.hidden=false;
+ const text=key=>guide.querySelector('[data-pg-compare-step="'+key+'"]')?.textContent||'';
+ root.lang=raw==='ZH_TW'?'zh-Hant':raw.toLowerCase();root.dir=['AR','HE'].includes(raw)?'rtl':'ltr';
+ q('h4').textContent=w.PGManualCompareNames[raw]+' · '+(w._pgI18n?.gt?.('navDemo',raw)||l.replay);
+ q('.pc-note').textContent=disclosure;q('.pc-prompt').textContent=prompts[raw];
+ q('legend').textContent=text('chooseTitle');q('[data-pc-action="prepare"]').textContent=l.compareSend;
+ q('[data-pc-action="prepare"]').disabled=prepared||!selected.every(Boolean);
+ q('[data-pc-action="reset"]').textContent=l.replay||l.clearAll;
+ const instructions=w._pgNativeCompareCopy?.[raw];
+ q('.pc-status').textContent=prepared?((stages.every(s=>s===3))?text('pickBody'):(instructions?.[1]||text('sendBody'))):(instructions?.[0]||text('chooseBody'));
+
+ root.querySelectorAll('input').forEach((el,i)=>{el.checked=selected[i];el.disabled=prepared;});
+ q('.pc-grid').hidden=!prepared;
+ root.querySelectorAll('article').forEach((card,i)=>{
+  const s=stages[i],buttons=card.querySelectorAll('button'),sample=card.querySelector('.pc-sample');
+  card.dataset.collected=String(s===3);card.querySelector('.pc-note').textContent=disclosure;
+  sample.hidden=s===0;sample.textContent=s?replies[i]:'';
+  buttons[0].textContent=l.send;buttons[0].hidden=s!==0;
+  buttons[1].textContent=(copied===i?'✓ ':'')+l.copy;buttons[1].hidden=s!==1;
+  buttons[2].textContent=l.paste+' · '+l.response;buttons[2].hidden=s!==2;buttons[2].disabled=copied!==i;
+  buttons[3].textContent=(picked===i?'✓ ':'')+text('pickTitle');buttons[3].hidden=!stages.every(v=>v===3);buttons[3].setAttribute('aria-pressed',String(picked===i));
+ });
+ q('.pc-result').textContent=stages.every(v=>v===3)?(picked>=0?'✓ '+names[picked]:text('pickTitle')):'';
+}
+root.addEventListener('change',event=>{if(event.target.matches('input[type=checkbox]')&&!prepared){selected[Number(event.target.value)]=event.target.checked;render();}});
+root.addEventListener('click',event=>{
+ const button=event.target.closest('button[data-pc-action]');if(!button||button.disabled)return;
+ const action=button.dataset.pcAction;
+ if(action==='reset'){selected=[false,false];stages=[0,0];copied=-1;prepared=false;picked=-1;render();return;}
+ if(action==='prepare'&&selected.every(Boolean)){prepared=true;render();return;}
+ const i=Number(button.closest('article')?.dataset.provider);
+ if(!prepared||!selected[i])return;
+ if(action==='send'&&stages[i]===0)stages[i]=1;
+ if(action==='copy'&&stages[i]===1){if(copied>=0&&stages[copied]===2)stages[copied]=1;copied=i;stages[i]=2;}
+ if(action==='paste'&&stages[i]===2&&copied===i){stages[i]=3;copied=-1;}
+ if(action==='pick'&&stages.every(v=>v===3))picked=i;
+ render();
+});
+w.addEventListener('pg:languagechange',()=>queueMicrotask(render));
+if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',render,{once:true});else render();
+w.addEventListener('pageshow',render);
+})(window,document);
+
+window.PGLiveCompareSummaries={"EN":"Optional: use your own OpenRouter API key to stream replies from multiple models at once.","ES":"Opcional: usa tu propia clave API de OpenRouter para recibir respuestas de varios modelos a la vez.","FR":"Facultatif : utilisez votre propre clé API OpenRouter pour recevoir les réponses de plusieurs modèles en continu et simultanément.","DE":"Optional: Nutze deinen eigenen OpenRouter-API-Schlüssel, um Antworten mehrerer Modelle gleichzeitig zu streamen.","IT":"Facoltativo: usa la tua chiave API OpenRouter per ricevere in streaming le risposte di più modelli contemporaneamente.","PT":"Opcional: use sua própria chave de API OpenRouter para transmitir respostas de vários modelos ao mesmo tempo.","NL":"Optioneel: gebruik je eigen OpenRouter API-sleutel om antwoorden van meerdere modellen tegelijk te streamen.","RU":"Необязательно: используйте собственный ключ API OpenRouter, чтобы получать потоковые ответы нескольких моделей одновременно.","ZH":"可选：使用您自己的 OpenRouter API 密钥，同时流式接收多个模型的回答。","ZH_TW":"選用：使用您自己的 OpenRouter API 金鑰，同時串流接收多個模型的回覆。","JA":"オプション：ご自身のOpenRouter APIキーで、複数モデルの回答を同時にストリーミングします。","KO":"선택 사항: 자신의 OpenRouter API 키로 여러 모델의 답변을 동시에 스트리밍하세요.","AR":"اختياري: استخدم مفتاح OpenRouter API الخاص بك لبث ردود عدة نماذج في الوقت نفسه.","HI":"वैकल्पिक: अपनी OpenRouter API कुंजी से कई मॉडलों के जवाब एक साथ स्ट्रीम करें।","BN":"ঐচ্ছিক: নিজের OpenRouter API কী ব্যবহার করে একাধিক মডেলের উত্তর একসঙ্গে স্ট্রিম করুন।","TR":"İsteğe bağlı: kendi OpenRouter API anahtarınızla birden fazla modelin yanıtlarını eşzamanlı akış olarak alın.","PL":"Opcjonalnie: użyj własnego klucza API OpenRouter, aby strumieniowo odbierać odpowiedzi kilku modeli jednocześnie.","SV":"Valfritt: använd din egen OpenRouter API-nyckel för att strömma svar från flera modeller samtidigt.","NO":"Valgfritt: bruk din egen OpenRouter API-nøkkel for å strømme svar fra flere modeller samtidig.","DA":"Valgfrit: brug din egen OpenRouter API-nøgle til at streame svar fra flere modeller samtidigt.","FI":"Valinnainen: käytä omaa OpenRouter API-avaintasi useiden mallien vastausten suoratoistoon samanaikaisesti.","EL":"Προαιρετικά: χρησιμοποιήστε το δικό σας κλειδί API OpenRouter για ταυτόχρονη ροή απαντήσεων από πολλά μοντέλα.","HE":"אופציונלי: השתמשו במפתח OpenRouter API משלכם כדי לקבל תשובות מכמה מודלים בסטרימינג בו-זמנית.","ID":"Opsional: gunakan kunci API OpenRouter Anda sendiri untuk menerima streaming jawaban dari beberapa model sekaligus.","MS":"Pilihan: gunakan kunci API OpenRouter anda sendiri untuk menstrim jawapan daripada beberapa model serentak.","TH":"ทางเลือก: ใช้คีย์ OpenRouter API ของคุณเองเพื่อรับคำตอบแบบสตรีมจากหลายโมเดลพร้อมกัน","VI":"Tùy chọn: dùng khóa API OpenRouter của bạn để nhận câu trả lời trực tuyến từ nhiều mô hình cùng lúc.","UK":"Необов’язково: використовуйте власний ключ API OpenRouter для одночасного потокового отримання відповідей кількох моделей.","CS":"Volitelné: použijte vlastní klíč API OpenRouter pro současné streamování odpovědí více modelů.","RO":"Opțional: folosiți propria cheie API OpenRouter pentru a primi simultan răspunsuri în flux de la mai multe modele.","HU":"Opcionális: saját OpenRouter API-kulcsoddal egyszerre több modell válaszát streamelheted.","SK":"Voliteľné: použite vlastný kľúč API OpenRouter na súčasné streamovanie odpovedí viacerých modelov.","HR":"Neobavezno: upotrijebite vlastiti OpenRouter API ključ za istodobni prijenos odgovora više modela.","CA":"Opcional: fes servir la teva clau API d’OpenRouter per rebre simultàniament respostes en flux de diversos models.","AF":"Opsioneel: gebruik jou eie OpenRouter API-sleutel om antwoorde van verskeie modelle gelyktydig te stroom.","SW":"Hiari: tumia ufunguo wako wa API wa OpenRouter kupokea majibu ya miundo kadhaa kwa mtiririko kwa wakati mmoja.","HA":"Na zaɓi: yi amfani da maɓallin API na OpenRouter naka don karɓar amsoshin samfura da yawa kai tsaye a lokaci guda.","AM":"አማራጭ፦ ከብዙ ሞዴሎች ምላሾችን በአንድ ጊዜ ለመልቀቅ የራስዎን OpenRouter API ቁልፍ ይጠቀሙ።"};
+/* Two distinct comparison modes. Site-only navigation, no requests or entitlements. */
+(function(w,d){'use strict';
+function apply(){
+ const F=w.PGProductFacts?.facts;
+ const c=String(w._pgI18n?.curLang?.()||'EN').toUpperCase().replace(/-/g,'_');
+ if(!F?.standard[c]||!w.PGManualCompareNames?.[c])return;
+ const manual=w.PGManualCompareNames[c],live=F.live[c][0];
+ const copy={manual,live,standard:F.standard[c],stream:w.PGLiveCompareSummaries[c]+' '+F.live[c][1],pricing:F.livePricing[c][0]+' '+F.livePricing[c][1]};
+ d.querySelectorAll('[data-pg-compare-mode]').forEach(el=>{const v=copy[el.dataset.pgCompareMode];if(v&&el.textContent!==v)el.textContent=v;});
+ const title=d.querySelector('#pg-compare-guide-title');if(title)title.textContent=manual;
+}
+function openGuide(){let guide=d.getElementById('pg-compare-guide');if(guide)guide.closest('details').open=true;}
+d.addEventListener('click',e=>{if(e.target.closest?.('a[href="#pg-compare-guide"]'))openGuide();},true);
+w.addEventListener('hashchange',()=>{if(location.hash==='#pg-compare-guide')openGuide();});
+function init(){apply();if(location.hash==='#pg-compare-guide'){openGuide();requestAnimationFrame(()=>d.getElementById('pg-compare-guide')?.scrollIntoView());}}
+w.addEventListener('pg:languagechange',()=>{queueMicrotask(apply);requestAnimationFrame(apply);});
+w.addEventListener('pageshow',init);
+if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})(window,document);

@@ -13,6 +13,7 @@ async def main():
     async with async_playwright() as p:
         browser=await p.chromium.launch(headless=True)
         page=await browser.new_page(viewport={'width':390,'height':844},reduced_motion='reduce')
+        await page.route("**/*", lambda r: r.continue_() if r.request.url.startswith("http://127.0.0.1:") else r.abort())
         await page.goto('http://127.0.0.1:'+str(server.server_port)+'/?lang=EN',wait_until='domcontentloaded')
         await page.wait_for_function('window._pgMagicStudioChatLookup && window._pgI18n')
         await page.evaluate("document.getElementById('magic-studio').closest('details').open=true")

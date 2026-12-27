@@ -41,6 +41,10 @@ In the native workspace, choose the AIs and open Compare responses. Tap a provid
 
 For Magic Studio, an optional reference image and instructions transfer into Ask Any AI on Continue to AI. Paste or attach the reference image and text in the selected AI where supported; the external provider generates the AI media. On-device Motion Cards are a separate local creation flow.
 
+## Does Live Compare cost extra?
+
+Standard Compare uses your chosen AI apps or browser services: copy answers back into Poly-Glot and select Paste response for each provider. It does not require an OpenRouter key or credits; provider accounts, limits and Poly-Glot Pro access remain separate. Live Compare streams text from selected compatible models using your own OpenRouter API key or HTTPS relay. Creating an OpenRouter API key and loading models are free; free models have usage limits and most Live Compare models require OpenRouter credits. Prices and availability may change. Poly-Glot supplies no API credits. See [OpenRouter free models](https://openrouter.ai/collections/free-models) and [model pricing](https://openrouter.ai/models). If signup fails, try a trusted network or contact OpenRouter support. For a genuine incomplete response, check credits and model availability, shorten the prompt, or wait and retry after a rate or connection error.
+
 ## Live Compare: optional image input
 
 With OpenRouter, you can attach one optional image and choose at least two image-capable models. When you start or explicitly retry failed responses, your prompt and image are sent to OpenRouter and the selected providers; separate API charges may apply. Your own relay remains text-only. Older text-only recordings do not show the image control.

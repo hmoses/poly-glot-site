@@ -5,6 +5,9 @@ on:
     paths:
       - '.github/workflows/live-mcp-docs.yml'
       - 'assets/locales/mcp-technical/**'
+      - 'assets/js/mcp-account-guide-locales.js'
+      - 'mcp-integrations.html'
+      - 'scripts/test-mcp-live-access.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
+      - uses: actions/checkout@v4
+      - name: Verify actual MCP tool discovery and public entitlement gate
+        run: python3 scripts/test-mcp-live-access.py
       - name: Verify production MCP health metadata and remote connection details
         run: |
           python - <<'PY'
@@ -27,10 +33,12 @@ jobs:
           assert status.get('tools')==15,('Production tool count mismatch',status.get('tools'))
           assert status.get('supportedLanguages')==38,status
           assert status.get('endpoint')=='/mcp',status
-          assert status.get('templates',0)>=1000,status
-          assert status.get('freeTemplates')==25,status
+          assert status.get('templates')==2075,status
+          assert status.get('freeTemplates')==0,status
           assert status.get('trial',{}).get('days')==3,status
-          assert status.get('trial',{}).get('autoConverts') is False,status
+          assert status.get('trial',{}).get('requiresApplePurchaseAuthorization') is True
+          assert status.get('trial',{}).get('renewsAutomaticallyUnlessCanceled') is True
+          assert status.get('pricing',{}).get('dailyFreeSends')==0,status
           print('PASS live MCP server reports correct source contract',flush=True)
           PY
       - name: Verify published pages and representative translated technical catalogs

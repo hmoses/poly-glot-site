@@ -15,6 +15,7 @@ async def main():
         browser=await p.chromium.launch(headless=True,args=['--no-sandbox'])
         context=await browser.new_context(viewport={'width':390,'height':844},device_scale_factor=2,is_mobile=True,has_touch=True)
         page=await context.new_page()
+        await page.route("**/*", lambda r: r.continue_() if r.request.url.startswith("http://127.0.0.1:") else r.abort())
         for locale in ("EN","FR","JA","DE","AR","HE"):
             await page.goto('http://127.0.0.1:8768/index.html?lang='+locale,wait_until="domcontentloaded")
             await page.wait_for_function("(locale) => window._pgI18n && window._pgI18n.curLang()===locale",arg=locale,timeout=15000)

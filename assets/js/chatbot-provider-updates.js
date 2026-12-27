@@ -15,6 +15,10 @@ function recent(l){l=key(l);const r=locales[l],f=w.PGProductFacts?.facts;
  return join('**'+r.label+'**',r.body,native,recovery.slice(0,4),f?.magic?.[l]?.slice(1,3),f?.live?.[l]?.slice(0,2));
 }
 function lookup(q,l){l=key(l);q=normalize(q);if(!q)return null;
+ const live=w.PGProductFacts?.facts?.live?.[l]?.[0];
+ if(/\bopen\s*router\b|\bbyom\b|live compare|custom relay|\bfree models?\b|model pricing|api credits/.test(q)||(live&&q.includes(normalize(live))))return 'live compare';
+ const apiFaq=normalize(d.querySelector?.('[data-pg-story="7"]')?.textContent);
+ if((apiFaq&&q===apiFaq)||(/\bapi\s*key\b|\bno api\b|\baccess key\b/.test(q)&&!/\bmcp\b|model context protocol/.test(q)))return 'api';
  if(/same apple (?:id|account)|one (?:purchase|subscription) across devices|same poly-glot subscription/.test(q))return 'cross device';
  if(q==='ai provider access'||q===normalize(w.PGProviderAccessCopy?.[l]?.[0]))return 'provider access';
  if(q==='latest workflow updates'||q===normalize(locales[l].label))return 'latest workflow updates';
@@ -24,13 +28,15 @@ function lookup(q,l){l=key(l);q=normalize(q);if(!q)return null;
  return null;
 }
 function answerTopic(topic,l,answer){l=key(l);const f=w.PGProductFacts?.facts,dict=w._pgI18n?.dictionary?.[l]||{},r=provider(l);
+ if(topic==='live compare'&&w.PGProductFacts?.liveAnswer)return join(w.PGProductFacts.liveAnswer(l),w.PGProductFacts.pricingMarkdown(l));
+ if(topic==='api'&&w.PGProductFacts?.liveAnswer)return join(f?.standard?.[l],w.PGProductFacts.liveAnswer(l),w.PGProductFacts.pricingMarkdown(l));
  if(topic==='provider access')return r;
  if(topic==='latest workflow updates')return recent(l);
  if(topic==='cross device')return join(dict.crossDeviceH,dict.crossDeviceP,r)||answer;
  if(topic==='send'||topic==='auto fill'||topic==='how does it work')return join(f?.standard?.[l],w._pgNativeCompareCopy?.[l]||[],r)||answer;
- if(topic==='compare')return join(f?.standard?.[l],w._pgNativeCompareCopy?.[l]||[],f?.live?.[l]?.slice(0,2))||answer;
+ if(topic==='compare')return join(f?.standard?.[l],(w._pgNativeCompareCopy?.[l]||[]).filter(v=>!f?.standard?.[l]?.includes(v)),f?.live?.[l]?.slice(0,2),w.PGProductFacts?.pricingText?.(l),w.PGProductFacts?.pricingMarkdown?.(l))||answer;
  if(topic==='which ai')return join(answer,'ChatGPT · Claude · Gemini · Grok · Perplexity · Mistral · HuggingChat · DuckDuckGo AI',r);
- if(['how much','differ','what is poly-glot','feature'].includes(topic))return join(answer,r,topic==='feature'?recent(l):null);
+ if(['how much','differ','what is poly-glot','feature'].includes(topic))return join(answer,r,topic==='feature'?recent(l):null,topic==='how much'?w.PGProductFacts?.pricingText?.(l):null);
  return answer;
 }
 function apply(){const chat=w._pgChatI18n,prov=w.PGProviderAccessCopy;if(!chat||!prov)return;

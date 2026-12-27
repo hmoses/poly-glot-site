@@ -17,6 +17,7 @@ async def main():
             browser=await pw.chromium.launch(headless=True,args=['--no-sandbox'])
             for width in (390,1280):
                 page=await browser.new_page(viewport={'width':width,'height':844})
+                await page.route("**/*", lambda r: r.continue_() if r.request.url.startswith("http://127.0.0.1:") else r.abort())
                 for path in PAGES:
                     errors=[]
                     page.on('pageerror',lambda e: errors.append(str(e)))
@@ -43,11 +44,13 @@ async def main():
                     print('PASS',width,path,'motion',result['section'],result['card'],result['head'],flush=True)
                 await page.close()
             analytics=await browser.new_page(viewport={'width':390,'height':844})
+            await analytics.route("**/*", lambda r: r.continue_() if r.request.url.startswith("http://127.0.0.1:") else r.abort())
             await analytics.goto('http://127.0.0.1:8878/go/stats/',wait_until='domcontentloaded')
             await analytics.wait_for_function("document.body.classList.contains('pg-subpage-motion')")
             assert await analytics.locator('.grid > .card.pg-motion-card').count()>=1
             await analytics.close()
             home=await browser.new_page(viewport={'width':390,'height':844})
+            await home.route("**/*", lambda r: r.continue_() if r.request.url.startswith("http://127.0.0.1:") else r.abort())
             await home.goto('http://127.0.0.1:8878/?lang=FR',wait_until='domcontentloaded')
             await home.wait_for_function("Boolean(window._pgI18n?.LANGS?.length === 38 && window.switchGallery)",timeout=35000)
             # The interactive gallery can replace image nodes after boot. Verify lazy

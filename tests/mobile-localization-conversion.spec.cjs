@@ -7,6 +7,8 @@ for(const width of [320,390,430,768,1280]){
   test('all pages '+lang+' '+width,async({page})=>{
    test.setTimeout(180000);
    await page.setViewportSize({width,height:844});
+   // This local layout/locale matrix must not wait on external analytics or AI services.
+   await page.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
    for(const path of pages){
     const response=await page.goto(base+path+'?lang='+encodeURIComponent(lang),{waitUntil:'domcontentloaded'});
     expect(response.status()).toBeLessThan(400);
