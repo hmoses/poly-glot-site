@@ -40,6 +40,7 @@ ${alternates}
 <body class="pg-locale-page"><main><a class="pg-locale-brand" href="${back}"><img width="48" height="48" alt="" src="../../assets/img/icon-128.png">Poly-Glot AI Workspace</a>
 <div class="pg-locale-hero"><div><h1>${e(v[0])}</h1><p>${e(v[1])}</p>${v[0]!==l[0]?'<p class="pg-locale-proof">'+e(l[0])+'</p>':''}
 <a class="pg-locale-download" data-app-store-auto="true" data-pg-cta="localized_hero" href="${e(store)}">${e(l[1])}</a>
+<p class="pg-native-download-note"><a href="https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&amp;ct=pg-product-site&amp;mt=8" data-app-store-auto="true" data-pg-cta="native_download_note">${e(l[1])}</a> · <span dir="ltr">iPhone · iPad · macOS</span></p>
 <p class="pg-locale-trial">${e(p[0]+' '+p[1]+' '+p[2])}</p><p class="pg-locale-note">${e(c[1])}</p>
 <a href="${back}#demo">${e(l[3])}</a> · iPhone · iPad · Mac</div>
 <figure><a href="${back}#demo"><img src="../../assets/img/current-ui/iphone-${code}-hero.webp" width="430" height="932" alt="${e(l[3])}" decoding="async" fetchpriority="high"></a><figcaption>${e(l[3])} · iOS ${e(release.ios.version)}</figcaption></figure></div>
