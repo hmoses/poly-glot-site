@@ -21,6 +21,7 @@ with sync_playwright() as p:
         page.wait_for_function("c=>window.PGProductFacts?.facts?.standard[c] && document.querySelector('#compare-modes [data-pg-compare-mode=standard]').textContent===window.PGProductFacts.facts.standard[c]",arg=lang)
         assert modes.locator("h2").nth(0).inner_text()==page.evaluate("c=>window.PGManualCompareNames[c]",lang)
         assert modes.locator("h2").nth(1).inner_text()==page.evaluate("c=>window.PGProductFacts.facts.live[c][0]",lang)
+        assert modes.locator("[data-pg-compare-mode=stream]").inner_text()==page.evaluate("c=>window.PGLiveCompareSummaries[c]",lang)
         assert modes.locator("[data-pg-compare-mode=pricing]").inner_text()==page.evaluate("c=>window.PGProductFacts.facts.livePricing[c].slice(0,2).join(' ')",lang)
         assert modes.evaluate("(el)=>el.scrollWidth<=el.clientWidth+1")
         modes.locator('a[href="#pg-compare-guide"]').click()
