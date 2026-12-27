@@ -4,6 +4,8 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8'),write=(p,s)=>{const dst=path.join(root,p);fs.mkdirSync(path.dirname(dst),{recursive:true});fs.writeFileSync(dst,s);};
 const labels=require('../assets/js/acquisition-copy.js');
+const webLabels=require('../assets/js/web-workspace-copy.js');
+const webLaunch=require('../web-workspace-launch.json');
 const premium=require('../assets/js/premium-copy.json');
 const story=require('../assets/js/story-copy.json');
 const source=read('assets/js/i18n.js');
@@ -20,13 +22,17 @@ const tag=c=>({ZH:'zh-Hans',ZH_TW:'zh-Hant',NO:'no'}[c]||c.toLowerCase());
 const slug=c=>tag(c).toLowerCase();
 const href=c=>c==='EN'?BASE:BASE+'lang/'+slug(c)+'/';
 const e=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+assert.equal(Object.keys(webLabels).length,38);assert(['draft','live'].includes(webLaunch.status));
+if(webLaunch.status==='live'){const url=new URL(webLaunch.publicUrl);assert(url.protocol==='https:'&&!url.username&&!url.password&&!url.hash&&!/^(localhost|127\.|\[|.*\.local$)/i.test(url.hostname));}else assert.equal(webLaunch.publicUrl,null);
+const webSection=(code,root='')=>{const w=webLabels[code];assert(w?.length===4);const label=webLaunch.status==='live'?3:2;
+ return `<section class="pg-web-workspace" id="pg-web-workspace" data-no-translate aria-labelledby="pg-web-workspace-heading" style="max-width:850px;margin:24px auto;padding:clamp(16px,4vw,28px);box-sizing:border-box;border:1px solid #70b4e0;border-radius:16px;background:#141c2b;color:#edf6ff;text-align:start;overflow-wrap:anywhere"><h2 id="pg-web-workspace-heading" style="color:#e7f6ff;margin:0 0 10px" data-pg-web-copy="0">${e(w[0])}</h2><p dir="ltr" style="font-weight:700;color:#a8dfff;margin:0 0 10px">Windows · Linux · Chromebook</p><p data-pg-web-copy="1" style="margin:0 0 16px">${e(w[1])}</p>${webLaunch.status==='live'?`<a class="pg-locale-download" href="${e(webLaunch.publicUrl)}" data-pg-cta="web_workspace" data-pg-web-copy="3">${e(w[label])}</a>`:`<strong data-pg-web-copy="2" style="display:inline-block;color:#b4e6ff;border:1px solid #70b4e0;border-radius:8px;padding:10px 14px">${e(w[label])}</strong>`}</section>`;};
 const alternates=LANGS.map(({code})=>'<link rel="alternate" hreflang="'+tag(code)+'" href="'+href(code)+'">').join('\n')+'\n<link rel="alternate" hreflang="x-default" href="'+BASE+'">';
 assert.equal(LANGS.length,38);
 for(const {code} of LANGS){assert(labels[code]?.length===5&&compact[code]?.length===10&&policy[code]?.length>=4&&premium[code]?.length===6&&story[code]?.length===9,code);if(code!=='EN')assert.notEqual(compact[code][0],compact.EN[0],code);}
 const dir=(code,relative)=>'<div class="pg-locale-list">'+LANGS.map(l=>'<a lang="'+tag(l.code)+'" hreflang="'+tag(l.code)+'" href="'+(l.code==='EN'?relative:relative+'lang/'+slug(l.code)+'/')+'">'+e(tag(l.code).toUpperCase())+'</a>').join('')+'</div>';
 const homeLinks='<details class="pg-locale-directory"><summary data-pg-acquisition="4" data-no-translate>Languages</summary>'+dir('EN','./')+'</details>';
 function insert(s,start,end,content){const rx=new RegExp('<!-- '+start+' -->[\\s\\S]*?<!-- '+end+' -->');assert(rx.test(s),start);return s.replace(rx,'<!-- '+start+' -->\n'+content+'\n<!-- '+end+' -->');}
-let home=read('index.html');home=insert(home,'PG_HREFLANG_START','PG_HREFLANG_END',alternates);home=insert(home,'PG_LOCALE_DIRECTORY_START','PG_LOCALE_DIRECTORY_END',homeLinks);write('index.html',home);
+let home=read('index.html');home=insert(home,'PG_HREFLANG_START','PG_HREFLANG_END',alternates);home=insert(home,'PG_LOCALE_DIRECTORY_START','PG_LOCALE_DIRECTORY_END',homeLinks);home=insert(home,'PG_WEB_WORKSPACE_START','PG_WEB_WORKSPACE_END',webSection('EN'));write('index.html',home);
 for(const {code} of LANGS){if(code==='EN')continue;
  const v=story[code],l=labels[code],c=compact[code],p=policy[code],rtl=['AR','HE'].includes(code),lang=tag(code),url=href(code);
  const desc=v[1]+' '+c[1],back='../../?lang='+code,store='https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&ct=pg-product-site&mt=8';
@@ -44,6 +50,7 @@ ${alternates}
 <p class="pg-locale-trial">${e(p[0]+' '+p[1]+' '+p[2])}</p><p class="pg-locale-note">${e(c[1])}</p>
 <a href="${back}#demo">${e(l[3])}</a> · iPhone · iPad · Mac</div>
 <figure><a href="${back}#demo"><img src="../../assets/img/current-ui/iphone-${code}-hero.webp" width="430" height="932" alt="${e(l[3])}" decoding="async" fetchpriority="high"></a><figcaption>${e(l[3])} · iOS ${e(release.ios.version)}</figcaption></figure></div>
+${webSection(code)}
 <section class="pg-locale-story"><h2>${e(v[2])}</h2><p>${e(v[3])}</p><h3>${e(l[2])}</h3><ul>${c.slice(2,5).map(v=>'<li>'+e(v)+'</li>').join('')}</ul></section>
 <section class="pg-locale-story"><h2>${e(v[4])}</h2><p>${e(v[5])}</p><a href="${back}#pricing">${e(ctx.EXPORT.gt("navPrice1",code))}</a></section><section class="pg-premium-faq"><h2>${e(premium[code][5])}</h2><details><summary>${e(v[6])}</summary><p>${e(v[3])}</p></details><details><summary>${e(v[7])}</summary><p>${e(c[2])}</p><p>${e(c[3])}</p><p>${e(c[4])}</p></details><details><summary>${e(premium[code][2])}</summary><p>${e(c[4])}</p><a href="${back}#apps">Live Compare</a></details><details><summary>${e(premium[code][3])}</summary><p>${e(c[2])}</p><p>${e(c[3])}</p><p>${e(c[1])}</p></details><details><summary>${e(premium[code][4])}</summary><p>${e(p.slice(0,4).join(" "))}</p><a href="${back}#pricing">${e(l[1])}</a></details></section><footer><a href="${back}">Poly-Glot AI Workspace</a> · <a href="${back}#pricing">${e(ctx.EXPORT.gt('navPrice1',code)===ctx.EXPORT.gt('navPrice1','EN')?'App Store':ctx.EXPORT.gt('navPrice1',code))}</a>
 <h2>${e(l[4])}</h2>${dir(code,'../../')}</footer></main>

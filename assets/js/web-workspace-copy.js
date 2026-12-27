@@ -1,0 +1,45 @@
+(function(root){'use strict';
+const labels={
+EN:['Poly-Glot in your browser','Use AI templates and compare responses on your computer. The web workspace has a separate Stripe subscription.','Coming soon','Open web workspace'],
+ES:['Poly-Glot en tu navegador','Usa plantillas de IA y compara respuestas en tu ordenador. El espacio web tiene una suscripción independiente mediante Stripe.','Próximamente','Abrir espacio web'],
+FR:['Poly-Glot dans votre navigateur','Utilisez les modèles IA et comparez les réponses sur votre ordinateur. L’espace web a un abonnement distinct via Stripe.','Bientôt disponible','Ouvrir l’espace web'],
+DE:['Poly-Glot im Browser','Nutzen Sie KI-Vorlagen und vergleichen Sie Antworten am Computer. Der Web-Arbeitsbereich hat ein separates Stripe-Abonnement.','Demnächst verfügbar','Web-Arbeitsbereich öffnen'],
+IT:['Poly-Glot nel browser','Usa i modelli IA e confronta le risposte sul computer. L’area web ha un abbonamento separato tramite Stripe.','Prossimamente','Apri area web'],
+PT:['Poly-Glot no navegador','Use modelos de IA e compare respostas no computador. O espaço web tem uma assinatura separada via Stripe.','Em breve','Abrir espaço web'],
+NL:['Poly-Glot in je browser','Gebruik AI-sjablonen en vergelijk antwoorden op je computer. De webwerkruimte heeft een apart Stripe-abonnement.','Binnenkort','Webwerkruimte openen'],
+RU:['Poly-Glot в браузере','Используйте ИИ-шаблоны и сравнивайте ответы на компьютере. Для веб-версии предусмотрена отдельная подписка через Stripe.','Скоро','Открыть веб-версию'],
+ZH:['在浏览器中使用 Poly-Glot','在电脑上使用 AI 模板并比较回复。网页版工作空间通过 Stripe 单独订阅。','即将推出','打开网页版工作空间'],
+ZH_TW:['在瀏覽器中使用 Poly-Glot','在電腦上使用 AI 範本並比較回覆。網頁版工作空間透過 Stripe 單獨訂閱。','即將推出','開啟網頁版工作空間'],
+JA:['ブラウザで Poly-Glot','パソコンで AI テンプレートを使い、回答を比較できます。ウェブ版は Stripe の別契約です。','近日公開','ウェブ版を開く'],
+KO:['브라우저에서 Poly-Glot','컴퓨터에서 AI 템플릿을 사용하고 응답을 비교하세요. 웹 작업 공간은 Stripe 별도 구독입니다.','출시 예정','웹 작업 공간 열기'],
+AR:['Poly-Glot في متصفحك','استخدم قوالب الذكاء الاصطناعي وقارن الإجابات على حاسوبك. لمساحة العمل على الويب اشتراك منفصل عبر Stripe.','قريبًا','افتح مساحة العمل على الويب'],
+HI:['अपने ब्राउज़र में Poly-Glot','अपने कंप्यूटर पर AI टेम्पलेट इस्तेमाल करें और उत्तरों की तुलना करें। वेब वर्कस्पेस की Stripe सदस्यता अलग है।','जल्द आ रहा है','वेब वर्कस्पेस खोलें'],
+BN:['আপনার ব্রাউজারে Poly-Glot','কম্পিউটারে AI টেমপ্লেট ব্যবহার করুন এবং উত্তর তুলনা করুন। ওয়েব ওয়ার্কস্পেসের Stripe সাবস্ক্রিপশন আলাদা।','শীঘ্রই আসছে','ওয়েব ওয়ার্কস্পেস খুলুন'],
+TR:['Tarayıcınızda Poly-Glot','Bilgisayarınızda yapay zekâ şablonlarını kullanın ve yanıtları karşılaştırın. Web çalışma alanının Stripe aboneliği ayrıdır.','Çok yakında','Web çalışma alanını aç'],
+PL:['Poly-Glot w przeglądarce','Korzystaj z szablonów AI i porównuj odpowiedzi na komputerze. Przestrzeń webowa ma osobną subskrypcję przez Stripe.','Wkrótce','Otwórz przestrzeń webową'],
+SV:['Poly-Glot i webbläsaren','Använd AI-mallar och jämför svar på din dator. Webbarbetsytan har en separat Stripe-prenumeration.','Kommer snart','Öppna webbarbetsytan'],
+NO:['Poly-Glot i nettleseren','Bruk KI-maler og sammenlign svar på datamaskinen. Arbeidsområdet på nett har et eget Stripe-abonnement.','Kommer snart','Åpne nettarbeidsområdet'],
+DA:['Poly-Glot i browseren','Brug AI-skabeloner, og sammenlign svar på din computer. Webarbejdsområdet har et separat Stripe-abonnement.','Kommer snart','Åbn webarbejdsområdet'],
+FI:['Poly-Glot selaimessasi','Käytä tekoälymalleja ja vertaile vastauksia tietokoneellasi. Verkkotyötilalla on erillinen Stripe-tilaus.','Tulossa pian','Avaa verkkotyötila'],
+EL:['Poly-Glot στο πρόγραμμα περιήγησης','Χρησιμοποιήστε πρότυπα AI και συγκρίνετε απαντήσεις στον υπολογιστή σας. Ο διαδικτυακός χώρος έχει ξεχωριστή συνδρομή μέσω Stripe.','Σύντομα','Άνοιγμα διαδικτυακού χώρου'],
+HE:['Poly-Glot בדפדפן שלך','השתמש בתבניות AI והשווה תשובות במחשב. לסביבת העבודה באינטרנט מנוי נפרד דרך Stripe.','בקרוב','פתח סביבת עבודה באינטרנט'],
+ID:['Poly-Glot di browser Anda','Gunakan templat AI dan bandingkan jawaban di komputer Anda. Ruang kerja web memiliki langganan Stripe terpisah.','Segera hadir','Buka ruang kerja web'],
+MS:['Poly-Glot dalam pelayar anda','Gunakan templat AI dan bandingkan respons pada komputer anda. Ruang kerja web mempunyai langganan Stripe berasingan.','Akan datang','Buka ruang kerja web'],
+TH:['Poly-Glot ในเบราว์เซอร์ของคุณ','ใช้เทมเพลต AI และเปรียบเทียบคำตอบบนคอมพิวเตอร์ พื้นที่ทำงานผ่านเว็บมีการสมัครสมาชิก Stripe แยกต่างหาก','เร็ว ๆ นี้','เปิดพื้นที่ทำงานบนเว็บ'],
+VI:['Poly-Glot trong trình duyệt','Dùng mẫu AI và so sánh câu trả lời trên máy tính. Không gian làm việc web có gói đăng ký Stripe riêng.','Sắp ra mắt','Mở không gian làm việc web'],
+UK:['Poly-Glot у браузері','Використовуйте шаблони ШІ та порівнюйте відповіді на комп’ютері. Вебпростір має окрему підписку через Stripe.','Незабаром','Відкрити вебпростір'],
+CS:['Poly-Glot v prohlížeči','Používejte šablony AI a porovnávejte odpovědi v počítači. Webový pracovní prostor má samostatné předplatné přes Stripe.','Již brzy','Otevřít webový prostor'],
+RO:['Poly-Glot în browser','Folosește șabloane AI și compară răspunsuri pe computer. Spațiul web are un abonament separat prin Stripe.','În curând','Deschide spațiul web'],
+HU:['Poly-Glot a böngészőben','Használj AI-sablonokat és hasonlítsd össze a válaszokat a számítógépeden. A webes munkaterülethez külön Stripe-előfizetés tartozik.','Hamarosan','Webes munkaterület megnyitása'],
+SK:['Poly-Glot v prehliadači','Používajte šablóny AI a porovnávajte odpovede v počítači. Webový pracovný priestor má samostatné predplatné cez Stripe.','Už čoskoro','Otvoriť webový priestor'],
+HR:['Poly-Glot u pregledniku','Koristite AI predloške i usporedite odgovore na računalu. Web-radni prostor ima zasebnu Stripe pretplatu.','Uskoro','Otvori web-radni prostor'],
+CA:['Poly-Glot al navegador','Utilitza plantilles d’IA i compara respostes a l’ordinador. L’espai web té una subscripció independent mitjançant Stripe.','Properament','Obre l’espai web'],
+AF:['Poly-Glot in jou blaaier','Gebruik KI-sjablone en vergelyk antwoorde op jou rekenaar. Die webwerkruimte het ’n aparte Stripe-intekening.','Binnekort','Maak webwerkruimte oop'],
+SW:['Poly-Glot kwenye kivinjari chako','Tumia violezo vya AI na linganisha majibu kwenye kompyuta yako. Nafasi ya kazi ya wavuti ina usajili tofauti kupitia Stripe.','Inakuja hivi karibuni','Fungua nafasi ya kazi ya wavuti'],
+HA:['Poly-Glot a burauzarka','Yi amfani da samfuran AI kuma ka kwatanta amsoshi a kwamfutarka. Wurin aiki na yanar gizo yana da biyan kuɗi na Stripe dabam.','Nan ba da jimawa ba','Buɗe wurin aiki na yanar gizo'],
+AM:['Poly-Glot በአሳሽዎ','በኮምፒውተርዎ የAI ቅጾችን ይጠቀሙ እና መልሶችን ያነጻጽሩ። የድር የሥራ ቦታው የተለየ የStripe ምዝገባ አለው።','በቅርቡ ይመጣል','የድር የሥራ ቦታን ክፈት']};
+if(typeof module!=='undefined'&&module.exports)module.exports=labels;
+if(!root.document)return;
+function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const l=labels[c]||labels.EN;document.querySelectorAll('[data-pg-web-copy]').forEach(e=>{e.textContent=l[Number(e.dataset.pgWebCopy)];});}
+root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();
+})(typeof window!=='undefined'?window:globalThis);

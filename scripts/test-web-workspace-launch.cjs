@@ -1,0 +1,6 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const labels=require('../assets/js/web-workspace-copy.js'),config=require('../web-workspace-launch.json');
+const e=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+assert.equal(Object.keys(labels).length,38);for(const [code,l] of Object.entries(labels)){assert.equal(l.length,4);assert(l.every(x=>x.length>0));const p=code==='EN'?'index.html':'lang/'+({ZH:'zh-hans',ZH_TW:'zh-hant'}[code]||code.toLowerCase())+'/index.html';const html=fs.readFileSync(p,'utf8');const s=html.match(/<section class="pg-web-workspace"[\s\S]*?<\/section>/);assert(s,p);assert(s[0].includes(e(l[0]))&&s[0].includes(e(l[1]))&&s[0].includes('Windows · Linux · Chromebook'),p);assert(html.includes('id6804499285'),p+' retained native download');if(config.status==='draft'){assert.equal(config.publicUrl,null);assert(s[0].includes(e(l[2]))&&!s[0].includes('<a ')&&!s[0].includes('href='),p+' draft contains no web launch link');}else{assert(s[0].includes(e(l[3]))&&s[0].includes('href="'+e(config.publicUrl)+'"'),p+' exact verified production URL');}}
+console.log('PASS 38 localized web sections, native downloads retained, draft no link / live release URL exact');
