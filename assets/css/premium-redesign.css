@@ -93,3 +93,9 @@
 /* The Manual and Live capture players share the same geometry and treatment. */
 #apps #pg-compare-guide{max-width:none;padding:0;border:0;background:transparent}
 #pg-manual-stream{margin-bottom:20px}
+
+/* A separate, labelled detail from the captured screen; not a fabricated app panel. */
+#pg-manual-stream .pg-manual-paste-detail{margin:12px 0 0;padding:9px;border:1px solid #52658c;border-radius:10px;background:#101827;min-width:0}
+#pg-manual-stream .pg-manual-paste-detail[hidden]{display:none!important}
+#pg-manual-stream .pg-manual-paste-detail p{font-size:.78rem;line-height:1.4;color:#bac9e3;margin:0 0 6px;overflow-wrap:anywhere}
+#pg-manual-stream .pg-manual-detail-crop{aspect-ratio:390/56;width:100%;position:relative;overflow:hidden;border-radius:7px;background-repeat:no-repeat;background-size:100% auto}
