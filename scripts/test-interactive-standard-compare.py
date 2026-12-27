@@ -6,13 +6,36 @@ Install playwright and its Chromium browser; serve the repository before running
 No provider request is made. All answers are fixture text.
 """
 import sys
+import os
+import json
+from pathlib import Path
+from PIL import Image
 from urllib.parse import urlencode
 from playwright.sync_api import sync_playwright
 
 URL = sys.argv[1] if len(sys.argv)>1 else "http://localhost:8000/"
 LANGS = "EN ES FR DE IT PT NL RU ZH ZH_TW JA KO AR HI BN TR PL SV NO DA FI EL HE ID MS TH VI UK CS RO HU SK HR CA AF SW HA AM".split()
+# Each tap is anchored to measured pixels from the original captured screen.
+root=Path(__file__).resolve().parents[1]
+evidence=json.loads((root/"assets/img/standard-animation/manual-paste-controls.json").read_text())
+assert evidence["sourceSize"]==[390,844] and set(evidence["locales"])==set(LANGS)
+for lang,controls in evidence["locales"].items():
+    im=Image.open(root/evidence["source"].replace("{locale}",lang)).convert("RGB")
+    assert im.size==(390,844)
+    for provider in ("chatgpt","claude"):
+        left,top,right,bottom=controls[provider]
+        assert right-left>300 and 40<=bottom-top<=48 and 0<=left<right<=390 and 0<=top<bottom<=844
+        # Green button background away from text, checked against actual pixels.
+        for x in (50,80,310,340):
+            for y in (top+9,(top+bottom)//2,bottom-9):
+                r,g,b=im.getpixel((x,y))
+                assert g>r+14 and g>b+3, (lang,provider,x,y,(r,g,b))
+    assert controls["chatgpt"][3]<controls["claude"][1]
+    assert all(controls[k].strip() for k in ("paste","response","detail"))
 with sync_playwright() as p:
-    browser = p.chromium.launch()
+    opts={}
+    if os.getenv("PG_CHROMIUM_EXECUTABLE"):opts={"executable_path":os.environ["PG_CHROMIUM_EXECUTABLE"],"args":["--no-sandbox"]}
+    browser = p.chromium.launch(**opts)
     for lang in LANGS:
         page = browser.new_page(viewport={"width":390,"height":844},reduced_motion="reduce")
         page.goto(URL+"?"+urlencode({"lang":lang}),wait_until="domcontentloaded")
@@ -113,9 +136,28 @@ with sync_playwright() as p:
     manual.locator(".pg-demo-replay").click()
     assert manual.get_attribute("data-pg-animation")=="paused"
     manual.locator(".pg-demo-replay").click()
-    page.wait_for_function("window.PGManualCompareDemo.state.frame==='collect'",timeout=25000)
-    page.wait_for_function("window.PGManualCompareDemo.state.frame==='results' && window.PGManualCompareDemo.state.animation==='complete'",timeout=20000)
+    page.wait_for_function("window.PGManualCompareDemo.state.phase==='chatgpt-paste-detail'",timeout=25000)
+    assert manual.get_attribute("data-tap-provider")=="chatgpt"
+    assert manual.get_attribute("data-pg-frame")=="collect"
+    inset=manual.locator(".pg-manual-paste-detail")
+    assert inset.is_visible()
+    assert inset.locator("p").inner_text()==evidence["locales"]["EN"]["detail"]
+    assert inset.locator(".pg-manual-detail-crop").get_attribute("data-source-frame")=="collected-one"
+    assert inset.locator(".pg-manual-detail-crop .pg-live-iphone-cursor").is_visible()
+    assert "iphone-EN-collected-one.webp" in inset.locator(".pg-manual-detail-crop").evaluate("(e)=>getComputedStyle(e).backgroundImage")
+    page.wait_for_function("window.PGManualCompareDemo.state.phase==='chatgpt-collected'",timeout=10000)
+    assert inset.is_hidden()
+    assert manual.get_attribute("data-pg-frame")=="collected-one"
+    page.wait_for_function("window.PGManualCompareDemo.state.phase==='claude-paste'",timeout=10000)
+    assert manual.get_attribute("data-tap-provider")=="claude"
+    cursor=manual.locator(".pg-live-iphone-screen .pg-live-iphone-cursor")
+    assert cursor.is_visible()
+    bounds=evidence["locales"]["EN"]["claude"]
+    point=cursor.evaluate("(e)=>[parseFloat(e.style.left),parseFloat(e.style.top)]")
+    assert abs(point[0]-(bounds[0]+bounds[2])/2/390*100)<0.1
+    assert abs(point[1]-(bounds[1]+bounds[3])/2/844*100)<0.1
+    page.wait_for_function("window.PGManualCompareDemo.state.phase==='results' && window.PGManualCompareDemo.state.animation==='complete'",timeout=10000)
     assert manual.locator("img").get_attribute("src").endswith("iphone-EN-results.webp?v=20261224-template")
     page.close()
     browser.close()
-print("PASS: 38 localized practice workflows, shared capture player styling and independent Manual Compare animation/reduced-motion/replay/stop")
+print("PASS: 38 localized practice workflows, actual Paste control evidence and ordered per-provider tap phases, shared player styling and replay/stop")

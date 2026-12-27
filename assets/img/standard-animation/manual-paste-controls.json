@@ -1,0 +1,657 @@
+{
+  "source": "assets/img/standard-animation/iphone-{locale}-collected-one.webp",
+  "sourceSize": [
+    390,
+    844
+  ],
+  "first": "Actual ChatGPT Paste response control detail from the already-collected screen; the original waiting screen omits this button below the fold.",
+  "second": "Actual Claude waiting-for-response Paste response control in collected-one.",
+  "locales": {
+    "AF": {
+      "chatgpt": [
+        21,
+        336,
+        370,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Plak antwoord",
+      "response": "Antwoord",
+      "detail": "Knoppiebesonderheid uit die skerm met versamelde antwoord"
+    },
+    "AM": {
+      "chatgpt": [
+        21,
+        350,
+        369,
+        394
+      ],
+      "claude": [
+        21,
+        602,
+        369,
+        646
+      ],
+      "paste": "ምላሽ ለጥፍ",
+      "response": "ምላሽ",
+      "detail": "ምላሽ ከተሰበሰበበት ገጽ የአዝራሩ ቅርብ ዕይታ"
+    },
+    "AR": {
+      "chatgpt": [
+        21,
+        366,
+        370,
+        410
+      ],
+      "claude": [
+        21,
+        602,
+        369,
+        646
+      ],
+      "paste": "لصق الرد",
+      "response": "الرد",
+      "detail": "تفصيل الزر من شاشة الرد المجمّع"
+    },
+    "BN": {
+      "chatgpt": [
+        21,
+        350,
+        370,
+        394
+      ],
+      "claude": [
+        22,
+        602,
+        369,
+        646
+      ],
+      "paste": "উত্তর পেস্ট করুন",
+      "response": "উত্তর",
+      "detail": "সংগৃহীত উত্তর দেখানো স্ক্রিনের বোতামের বিবরণ"
+    },
+    "CA": {
+      "chatgpt": [
+        21,
+        336,
+        370,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Enganxa la resposta",
+      "response": "Resposta",
+      "detail": "Detall del botó a la pantalla amb la resposta recollida"
+    },
+    "CS": {
+      "chatgpt": [
+        21,
+        336,
+        370,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Vložit odpověď",
+      "response": "Odpověď",
+      "detail": "Detail tlačítka z obrazovky se získanou odpovědí"
+    },
+    "DA": {
+      "chatgpt": [
+        21,
+        366,
+        369,
+        410
+      ],
+      "claude": [
+        22,
+        602,
+        370,
+        646
+      ],
+      "paste": "Indsæt svar",
+      "response": "Svar",
+      "detail": "Knapdetalje fra skærmen med indsamlet svar"
+    },
+    "DE": {
+      "chatgpt": [
+        21,
+        336,
+        370,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Antwort einfügen",
+      "response": "Antwort",
+      "detail": "Schaltflächendetail aus der Ansicht mit erfasster Antwort"
+    },
+    "EL": {
+      "chatgpt": [
+        21,
+        336,
+        370,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Επικόλληση απάντησης",
+      "response": "Απάντηση",
+      "detail": "Λεπτομέρεια κουμπιού από την οθόνη συλλεγμένης απάντησης"
+    },
+    "EN": {
+      "chatgpt": [
+        20,
+        336,
+        369,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Paste response",
+      "response": "Response",
+      "detail": "Button detail from collected screen"
+    },
+    "ES": {
+      "chatgpt": [
+        21,
+        336,
+        367,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Pegar respuesta",
+      "response": "Respuesta",
+      "detail": "Detalle del botón en la pantalla con respuesta recogida"
+    },
+    "FI": {
+      "chatgpt": [
+        20,
+        350,
+        369,
+        394
+      ],
+      "claude": [
+        22,
+        602,
+        369,
+        646
+      ],
+      "paste": "Liitä vastaus",
+      "response": "Vastaus",
+      "detail": "Painikkeen lähikuva vastauksen sisältävästä näkymästä"
+    },
+    "FR": {
+      "chatgpt": [
+        20,
+        336,
+        368,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Coller la réponse",
+      "response": "Réponse",
+      "detail": "Détail du bouton sur l’écran avec réponse recueillie"
+    },
+    "HA": {
+      "chatgpt": [
+        21,
+        350,
+        370,
+        394
+      ],
+      "claude": [
+        22,
+        602,
+        370,
+        646
+      ],
+      "paste": "Manna amsa",
+      "response": "Amsa",
+      "detail": "Hoton kusa na maɓalli daga allon da aka tattara amsa"
+    },
+    "HE": {
+      "chatgpt": [
+        21,
+        350,
+        369,
+        394
+      ],
+      "claude": [
+        21,
+        602,
+        370,
+        646
+      ],
+      "paste": "הדבק תשובה",
+      "response": "תשובה",
+      "detail": "תקריב של הכפתור ממסך התשובה שנאספה"
+    },
+    "HI": {
+      "chatgpt": [
+        21,
+        366,
+        370,
+        410
+      ],
+      "claude": [
+        22,
+        602,
+        370,
+        646
+      ],
+      "paste": "जवाब चिपकाएँ",
+      "response": "जवाब",
+      "detail": "एकत्रित जवाब वाली स्क्रीन से बटन का विवरण"
+    },
+    "HR": {
+      "chatgpt": [
+        20,
+        350,
+        369,
+        394
+      ],
+      "claude": [
+        22,
+        602,
+        370,
+        646
+      ],
+      "paste": "Zalijepi odgovor",
+      "response": "Odgovor",
+      "detail": "Detalj gumba sa zaslona s prikupljenim odgovorom"
+    },
+    "HU": {
+      "chatgpt": [
+        21,
+        336,
+        370,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Válasz beillesztése",
+      "response": "Válasz",
+      "detail": "Gombrészlet a begyűjtött választ mutató képernyőről"
+    },
+    "ID": {
+      "chatgpt": [
+        20,
+        350,
+        369,
+        394
+      ],
+      "claude": [
+        22,
+        602,
+        369,
+        646
+      ],
+      "paste": "Tempel jawaban",
+      "response": "Jawaban",
+      "detail": "Detail tombol dari layar dengan jawaban terkumpul"
+    },
+    "IT": {
+      "chatgpt": [
+        21,
+        350,
+        370,
+        394
+      ],
+      "claude": [
+        22,
+        602,
+        369,
+        646
+      ],
+      "paste": "Incolla risposta",
+      "response": "Risposta",
+      "detail": "Dettaglio del pulsante dalla schermata con risposta raccolta"
+    },
+    "JA": {
+      "chatgpt": [
+        20,
+        350,
+        369,
+        394
+      ],
+      "claude": [
+        21,
+        602,
+        370,
+        646
+      ],
+      "paste": "回答を貼り付け",
+      "response": "回答",
+      "detail": "回答取得後の画面からボタンを拡大表示"
+    },
+    "KO": {
+      "chatgpt": [
+        21,
+        366,
+        369,
+        410
+      ],
+      "claude": [
+        22,
+        602,
+        369,
+        646
+      ],
+      "paste": "응답 붙여넣기",
+      "response": "응답",
+      "detail": "답변 수집 화면의 버튼 확대"
+    },
+    "MS": {
+      "chatgpt": [
+        21,
+        336,
+        368,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Tampal jawapan",
+      "response": "Jawapan",
+      "detail": "Butiran butang daripada skrin jawapan yang dikumpulkan"
+    },
+    "NL": {
+      "chatgpt": [
+        21,
+        336,
+        370,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Antwoord plakken",
+      "response": "Antwoord",
+      "detail": "Knopdetail uit scherm met verzameld antwoord"
+    },
+    "NO": {
+      "chatgpt": [
+        20,
+        350,
+        370,
+        394
+      ],
+      "claude": [
+        22,
+        602,
+        370,
+        646
+      ],
+      "paste": "Lim inn svar",
+      "response": "Svar",
+      "detail": "Knappedetalj fra skjermen med innsamlet svar"
+    },
+    "PL": {
+      "chatgpt": [
+        21,
+        336,
+        369,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Wklej odpowiedź",
+      "response": "Odpowiedź",
+      "detail": "Detal przycisku z ekranu z zebraną odpowiedzią"
+    },
+    "PT": {
+      "chatgpt": [
+        21,
+        336,
+        369,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Colar resposta",
+      "response": "Resposta",
+      "detail": "Detalhe do botão na tela com resposta coletada"
+    },
+    "RO": {
+      "chatgpt": [
+        21,
+        336,
+        367,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Lipește răspunsul",
+      "response": "Răspuns",
+      "detail": "Detaliu al butonului din ecranul cu răspunsul colectat"
+    },
+    "RU": {
+      "chatgpt": [
+        21,
+        336,
+        369,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        369,
+        632
+      ],
+      "paste": "Вставить ответ",
+      "response": "Ответ",
+      "detail": "Фрагмент кнопки на экране с полученным ответом"
+    },
+    "SK": {
+      "chatgpt": [
+        21,
+        336,
+        370,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Vložiť odpoveď",
+      "response": "Odpoveď",
+      "detail": "Detail tlačidla z obrazovky so získanou odpoveďou"
+    },
+    "SV": {
+      "chatgpt": [
+        20,
+        346,
+        368,
+        390
+      ],
+      "claude": [
+        21,
+        598,
+        369,
+        642
+      ],
+      "paste": "Klistra in svar",
+      "response": "Svar",
+      "detail": "Knappdetalj från skärmen med insamlat svar"
+    },
+    "SW": {
+      "chatgpt": [
+        20,
+        346,
+        369,
+        390
+      ],
+      "claude": [
+        21,
+        598,
+        370,
+        642
+      ],
+      "paste": "Bandika jibu",
+      "response": "Jibu",
+      "detail": "Mwonekano wa karibu wa kitufe kutoka skrini yenye jibu lililokusanywa"
+    },
+    "TH": {
+      "chatgpt": [
+        21,
+        366,
+        369,
+        410
+      ],
+      "claude": [
+        22,
+        602,
+        369,
+        646
+      ],
+      "paste": "วางคำตอบ",
+      "response": "คำตอบ",
+      "detail": "ภาพขยายปุ่มจากหน้าจอที่รวบรวมคำตอบแล้ว"
+    },
+    "TR": {
+      "chatgpt": [
+        20,
+        350,
+        369,
+        394
+      ],
+      "claude": [
+        22,
+        602,
+        370,
+        646
+      ],
+      "paste": "Yanıtı yapıştır",
+      "response": "Yanıt",
+      "detail": "Yanıtın toplandığı ekrandan düğme ayrıntısı"
+    },
+    "UK": {
+      "chatgpt": [
+        20,
+        336,
+        368,
+        380
+      ],
+      "claude": [
+        21,
+        588,
+        370,
+        632
+      ],
+      "paste": "Вставити відповідь",
+      "response": "Відповідь",
+      "detail": "Фрагмент кнопки з екрана з отриманою відповіддю"
+    },
+    "VI": {
+      "chatgpt": [
+        21,
+        350,
+        369,
+        394
+      ],
+      "claude": [
+        22,
+        602,
+        369,
+        646
+      ],
+      "paste": "Dán câu trả lời",
+      "response": "Câu trả lời",
+      "detail": "Chi tiết nút từ màn hình đã thu thập câu trả lời"
+    },
+    "ZH": {
+      "chatgpt": [
+        21,
+        350,
+        369,
+        394
+      ],
+      "claude": [
+        22,
+        602,
+        370,
+        646
+      ],
+      "paste": "粘贴回答",
+      "response": "回答",
+      "detail": "已收集回答界面的按钮特写"
+    },
+    "ZH_TW": {
+      "chatgpt": [
+        20,
+        350,
+        369,
+        394
+      ],
+      "claude": [
+        22,
+        602,
+        370,
+        646
+      ],
+      "paste": "貼上回覆",
+      "response": "回覆",
+      "detail": "已收集回覆畫面的按鈕特寫"
+    }
+  }
+}
