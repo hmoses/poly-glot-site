@@ -10,10 +10,12 @@ import os
 import json
 from pathlib import Path
 from PIL import Image
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 from playwright.sync_api import sync_playwright
 
 URL = sys.argv[1] if len(sys.argv)>1 else "http://localhost:8000/"
+origin=urlsplit(URL)
+assert origin.scheme=="http" and origin.hostname in ("127.0.0.1","localhost","::1") and not origin.username and not origin.password, "Run this regression only against a local loopback site"
 LANGS = "EN ES FR DE IT PT NL RU ZH ZH_TW JA KO AR HI BN TR PL SV NO DA FI EL HE ID MS TH VI UK CS RO HU SK HR CA AF SW HA AM".split()
 # Each tap is anchored to measured pixels from the original captured screen.
 root=Path(__file__).resolve().parents[1]
@@ -36,8 +38,19 @@ with sync_playwright() as p:
     opts={}
     if os.getenv("PG_CHROMIUM_EXECUTABLE"):opts={"executable_path":os.environ["PG_CHROMIUM_EXECUTABLE"],"args":["--no-sandbox"]}
     browser = p.chromium.launch(**opts)
+    def offline_page(**kwargs):
+        page=browser.new_page(service_workers='block',**kwargs)
+        # The website demo needs no external provider, analytics, payment, or API traffic.
+        def route_local(route):
+            u=urlsplit(route.request.url)
+            if u.scheme==origin.scheme and u.netloc==origin.netloc:
+                route.continue_()
+            else:
+                route.abort()
+        page.route("**/*",route_local)
+        return page
     for lang in LANGS:
-        page = browser.new_page(viewport={"width":390,"height":844},reduced_motion="reduce")
+        page = offline_page(viewport={"width":390,"height":844},reduced_motion="reduce")
         page.goto(URL+"?"+urlencode({"lang":lang}),wait_until="domcontentloaded")
         modes=page.locator("#compare-modes")
         modes.wait_for(state="visible")
@@ -113,7 +126,7 @@ with sync_playwright() as p:
         assert page.locator("#pg-compare-guide").is_visible()
         assert page.locator("#pg-compare-practice").is_visible()
         page.close()
-    page=browser.new_page(viewport={"width":1200,"height":900},reduced_motion="no-preference")
+    page=offline_page(viewport={"width":1200,"height":900},reduced_motion="no-preference")
     page.goto(URL,wait_until="domcontentloaded")
     page.wait_for_function("window.PGActualSiteDemo?.state.ready")
     page.locator("[data-demo-step='3']").click()
