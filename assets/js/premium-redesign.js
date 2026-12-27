@@ -4,11 +4,11 @@ const root=d.getElementById('pg-live-stream');if(!root)return;
 const motion=w.matchMedia('(prefers-reduced-motion: reduce)');
 const image=root.querySelector('#pg-live-iphone-frame'),cursor=root.querySelector('.pg-live-iphone-cursor'),control=root.querySelector('.pg-demo-replay'),stage=root.querySelector('.pg-live-iphone-stage'),progress=root.querySelector('.pg-live-iphone-progress span');
 let locales=null,manifest=null,timer=null,resume=null,played=false,visible=false,sequence=0,explicitRun=false;
-const stages=['empty','typing','prompt','setup','key','load-models','catalog','model-one','models','start','stream','stream-more','result'];
-const delays=[2200,3000,3200,3600,4200,3500,4000,3000,3200,2500,3300,4000,0];
+const stages=['empty','typing','prompt','setup','key','load-models','catalog','image-preview','vision-catalog','model-one','models','start','stream','stream-more','result'];
+const delays=[2200,3000,3200,3600,4200,3500,4000,4200,4000,3000,3200,2500,3300,4000,0];
 function lang(){return String(w._pgI18n?.curLang?.()||'EN').toUpperCase().replace(/-/g,'_');}
 function code(){return manifest?.locales[lang()]?lang():'EN';}
-function path(c,f){return 'assets/img/live-iphone/'+c+'-'+f+'.webp';}
+function path(c,f){return 'assets/img/live-iphone/'+c+'-'+f+'.webp?v=20261225-vision-catalog';}
 function updateControl(){
  const c=code(),current=manifest?.locales[c];
  control.textContent=root.dataset.pgAnimation==='running'?(current?.labels.stop||'Stop'):(locales?.[lang()]||locales?.EN||[])[1]||'Replay demo';
@@ -26,7 +26,7 @@ function frame(c,f,position,showCursor=true){
  const item=data.frames.find(x=>x.name===f);if(!item)return;
  root.dataset.pgLocale=c;root.dataset.pgFrame=f;
  const l=data.labels;
- stage.textContent=(f==='empty'||f==='typing'||f==='prompt'?l.ask:f==='setup'||f==='key'?l.setup:f==='load-models'?l.load:f==='catalog'?l.catalog:f==='start'?l.start:l.live);
+ stage.textContent=(f==='empty'||f==='typing'||f==='prompt'?l.ask:f==='setup'||f==='key'?l.setup:f==='load-models'?l.load:f==='catalog'?l.catalog:f==='image-preview'?l.image:f==='vision-catalog'?l.vision:f==='start'?l.start:l.live);
  stage.dir=['AR','HE'].includes(c)?'rtl':'ltr';
  image.alt=stage.textContent;const u=path(c,f);if(image.getAttribute('src')!==u)image.src=u;image.loading='eager';
  progress.style.width=(position*100)+'%';
@@ -62,7 +62,7 @@ w.addEventListener('pg:languagechange',()=>{finish();render();});
 w.addEventListener('pageshow',render);
 Promise.all([
  fetch('assets/js/premium-copy.json?v=20261224').then(r=>{if(!r.ok)throw Error('premium locale copy');return r.json();}),
- fetch('assets/img/live-iphone/manifest.json?v=20261224-model-catalog').then(r=>{if(!r.ok)throw Error('iPhone demo manifest');return r.json();})
+ fetch('assets/img/live-iphone/manifest.json?v=20261225-vision-catalog').then(r=>{if(!r.ok)throw Error('iPhone demo manifest');return r.json();})
 ]).then(([copy,captures])=>{
  locales=copy;manifest=captures;
  control.disabled=false;render();finish();if(visible&&!played)replay();

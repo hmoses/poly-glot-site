@@ -4,6 +4,7 @@ const {webkit,chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8897').replace(/\/$/,'');
 const manifest=require('../assets/img/live-iphone/manifest.json'),codes=Object.keys(manifest.locales);
 (async()=>{
+ // Run each independent browser sequentially to avoid CPU/decoder starvation during full release QA.
  for(const [engine,width] of [[webkit,390],[chromium,390],[chromium,1280]]){
  const b=await engine.launch();try{
  const p=await b.newPage({viewport:{width,height:844},reducedMotion:'reduce'});const requests=[];
@@ -11,9 +12,9 @@ const manifest=require('../assets/img/live-iphone/manifest.json'),codes=Object.k
  await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
  await p.goto(base+'/?lang=EN',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.PGLocalizationDemo?.ready&&window.PGActualSiteDemo?.state.ready&&window.PGPremiumSite?.ready&&window._pgI18n?.curLang?.()==='EN');
  const box=p.locator('#pg-localization-demo'),select=box.locator('select'),button=box.locator('button'),image=box.locator('img');
- assert.equal(await select.locator('option').count(),38);assert((await select.boundingBox()).height>=44,'mobile language selector tap target');assert.equal(await p.locator('#pg-live-stream select,#pg-actual-site-demo select').count(),0);
+ assert.equal(await select.locator('option').count(),38);await p.waitForFunction(()=>document.getElementById('pg-localization-language').getBoundingClientRect().height>=44).catch(async e=>{throw Error(e.message+' language selector tap target '+engine.name()+' '+width+' '+JSON.stringify(await select.boundingBox()));});assert((await select.boundingBox()).height>=44,'mobile language selector tap target');assert.equal(await p.locator('#pg-live-stream select,#pg-actual-site-demo select').count(),0);
  for(const c of codes){
-  await select.selectOption(c);await p.waitForFunction(c=>{const i=document.getElementById('pg-localization-image');return i.src.endsWith(c+'-prompt.webp')&&i.complete&&i.naturalWidth===430&&i.naturalHeight===932;},c);
+  await select.selectOption(c);await p.waitForFunction(c=>{const i=document.getElementById('pg-localization-image');return new URL(i.src).pathname.endsWith(c+'-prompt.webp')&&i.complete&&i.naturalWidth===430&&i.naturalHeight===932;},c);
   assert.equal(await box.getAttribute('data-pg-locale'),c);
   // Only the standalone demo changes language; never change the main site or workflow locale.
   assert.equal(await p.evaluate(()=>_pgI18n.curLang()),'EN');assert.equal(await p.locator('#pg-live-stream').getAttribute('data-pg-locale'),'EN');assert.equal(await p.locator('#pg-actual-site-demo').getAttribute('data-language'),'EN');

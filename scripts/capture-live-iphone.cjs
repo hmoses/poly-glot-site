@@ -12,7 +12,7 @@ assert.match(process.env.PG_IOS_SOURCE||'',/^[0-9a-f]{40}$/,'Set PG_IOS_SOURCE t
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;
 const browser=await webkit.launch();try{
 async function newPage(){const page=await browser.newPage({viewport:{width,height},deviceScaleFactor:1,reducedMotion:'reduce'});
-await page.route('**/*',r=>r.request().url().startsWith(origin+'/')?r.continue():r.abort());
+await page.route(/^https?:\/\//,r=>r.request().url().startsWith(origin+'/')?r.continue():r.abort());
 await page.goto(origin+'/index.html',{waitUntil:'domcontentloaded'});
 await page.waitForFunction(()=>window.pgDuoResponses&&window.PGCleanWorkspace&&document.getElementById('pgLiveAskEntry'));
 await page.addStyleTag({content:'body{overflow:hidden!important} #toast,#pgNameModal,#pgOnboarding,#paywallOverlay,#pg-analytics-consent,#pgUpdatePrompt,#pg-release-announcement,#pg-manual-release-announcement,#pgGatewayRetry,#trialBanner,#pg-release-announcement-modal{display:none!important} *{animation:none!important;transition:none!important}'});
@@ -35,9 +35,9 @@ for(const code of codes){
  // the chunks, renders live text, and imports each completed answer itself.
  window.fetch=async(input,opts)=>{
   const u=String(input);
-  if(u==='https://openrouter.ai/api/v1/models'){window.__pgCatalogRequests=(window.__pgCatalogRequests||0)+1;return new Promise(resolve=>{window.__pgReleaseCatalog=()=>resolve(new Response(JSON.stringify({data:[{id:'openai/gpt-4o-mini',name:'GPT-4o mini'},{id:'anthropic/claude-3-haiku',name:'Claude 3 Haiku'}]}),{headers:{'content-type':'application/json'}}));});}
+  if(u==='https://openrouter.ai/api/v1/models'){window.__pgCatalogRequests=(window.__pgCatalogRequests||0)+1;return new Promise(resolve=>{window.__pgReleaseCatalog=()=>resolve(new Response(JSON.stringify({data:[{id:'openai/example-vision',name:'Example vision A',architecture:{input_modalities:['text','image'],output_modalities:['text']}},{id:'anthropic/example-vision',name:'Example vision B',architecture:{input_modalities:['text','image'],output_modalities:['text']}},{id:'openai/example-text',name:'Example text only',architecture:{input_modalities:['text'],output_modalities:['text']}}]}),{headers:{'content-type':'application/json'}}));});}
   if(u==='https://openrouter.ai/api/v1/chat/completions'){
-   const request=JSON.parse(opts.body);if(!request.stream)throw Error('Expected real streaming request');window.__pgFixtureRequests++;
+   const request=JSON.parse(opts.body);if(!request.stream)throw Error('Expected real streaming request');const c=request.messages?.[0]?.content;if(!Array.isArray(c)||c[0]?.type!=='text'||c[1]?.type!=='image_url'||!c[1]?.image_url?.url?.startsWith('data:image/jpeg;base64,')||!['openai/example-vision','anthropic/example-vision'].includes(request.model))throw Error('Expected verified vision-only multimodal request');window.__pgFixtureRequests++;
    const answer=request.model.startsWith('openai/')?_t('demoResp1'):_t('demoResp2');
    const chars=Array.from(answer);const middle=Math.max(1,Math.floor(chars.length*.28)),next=Math.max(middle+1,Math.floor(chars.length*.65));const enc=new TextEncoder();
    const frame=(content,finish_reason=null)=>enc.encode('data: '+JSON.stringify({choices:[{delta:{content},finish_reason}]})+'\n\n');
@@ -48,7 +48,7 @@ for(const code of codes){
  await page.waitForTimeout(100);
  const frames=[];
  async function save(name,selector,scroll=false){
-  if(scroll&&selector)await page.locator(selector+':visible').first().scrollIntoViewIfNeeded();
+  if(scroll&&selector)await page.locator(selector+':visible').first().evaluate(el=>el.scrollIntoView({block:'center'}));
   await page.waitForTimeout(65);
   const point=selector?await page.locator(selector+':visible').first().evaluate(el=>{let r=el.getBoundingClientRect();return r.width&&r.height&&r.top>=0&&r.bottom<=innerHeight?[(r.left+r.width/2)/innerWidth,(r.top+r.height/2)/innerHeight]:null;}):null;
   const f=path.join(dest,code+'-'+name);
@@ -75,11 +75,25 @@ for(const code of codes){
  assert(await page.locator('#pgLiveSetup #pgLiveGatewayModels').first().evaluate(e=>e.hidden),'catalog must still be hidden while loading');
  await save('load-models','#pgLiveLoadModels',true);
  await page.evaluate(()=>window.__pgReleaseCatalog());
- await page.waitForFunction(()=>!document.getElementById('pgLiveLoadModels').disabled&&!document.getElementById('pgLiveGatewayModels').hidden&&document.querySelector('[data-gateway-model="chatgpt"] option[value="openai/gpt-4o-mini"]')&&document.querySelector('[data-gateway-model="claude"] option[value="anthropic/claude-3-haiku"]'));
+ await page.waitForFunction(()=>!document.getElementById('pgLiveLoadModels').disabled&&!document.getElementById('pgLiveGatewayModels').hidden&&document.querySelector('[data-gateway-model="chatgpt"] option[value="openai/example-vision"]')&&document.querySelector('[data-gateway-model="claude"] option[value="anthropic/example-vision"]'));
  labels.catalog=await page.locator('#pgLiveSetup #pgLiveChoose').first().innerText();
  assert(await page.locator('#pgLiveSetup #pgLiveGatewayModels input[type="checkbox"]:checked').count()===0,'show catalog before selecting models');
- await save('catalog','[data-gateway-model="chatgpt"]',true);
- for(const [key,model] of [['chatgpt','openai/gpt-4o-mini'],['claude','anthropic/claude-3-haiku']]){
+ await save('catalog','#pgLiveImagePick',true);
+ // The offline input is a synthetic illustration of a heater, matching the
+ // existing localized landlord-email prompt. No external photo or request.
+ assert(await page.locator('#pgLiveGatewayModels option[value="openai/example-text"]').count(),'text-only example initially present');
+ assert.equal(await page.evaluate(()=>window.__pgFixtureRequests),0);
+ const png=await page.evaluate(()=>{const canvas=document.createElement('canvas');canvas.width=800;canvas.height=500;const x=canvas.getContext('2d');x.fillStyle='#d7e9f1';x.fillRect(0,0,800,500);x.fillStyle='#677687';x.fillRect(0,390,800,110);x.fillStyle='#345569';x.fillRect(118,124,565,241);x.fillStyle='#faf7ed';x.fillRect(127,133,547,219);for(let i=0;i<8;i++){x.fillStyle='#a7b1ba';x.fillRect(158+i*65,160,45,170);x.fillStyle='#f7f7ef';x.fillRect(162+i*65,165,23,158);}x.fillStyle='#303846';x.fillRect(156,355,36,42);x.fillRect(604,355,36,42);x.fillStyle='#22618d';x.beginPath();x.arc(55,58,20,0,Math.PI*2);x.fill();x.strokeStyle='#22618d';x.lineWidth=12;x.beginPath();x.moveTo(55,10);x.lineTo(55,58);x.stroke();return canvas.toDataURL('image/png').split(',')[1];});
+ await page.locator('body > #pgLiveSetup #pgLiveImageFile').setInputFiles({name:'synthetic-heater.png',mimeType:'image/png',buffer:Buffer.from(png,'base64')});
+ await page.waitForFunction(()=>{const i=document.querySelector('body > #pgLiveSetup #pgLiveImagePreview');return !i.hidden&&i.complete&&i.naturalWidth>0&&i.src.startsWith('data:image/jpeg;base64,')},null,{timeout:5000}).catch(async e=>{console.log(await page.evaluate(()=>[...document.querySelectorAll('#pgLiveSetup, #pgLiveImagePreview, #pgLiveImageStatus, #pgLiveImageFile')].map(x=>({id:x.id,parent:x.parentElement.id,hidden:x.hidden,text:x.id==='pgLiveImageStatus'?x.textContent:undefined,src:x.src?.slice(0,30),naturalWidth:x.naturalWidth,files:x.files?.length}))));throw e;});
+ assert.equal(await page.locator('#pgLiveGatewayModels option[value="openai/example-text"]').count(),0,'text-only model removed when image attached');
+ assert.equal(await page.evaluate(()=>window.__pgFixtureRequests),0,'attachment does not send');
+ labels.image=await page.locator('body > #pgLiveSetup #pgLiveImageStatus').innerText();
+ labels.vision=await page.locator('body > #pgLiveSetup #pgLiveChoose').innerText();
+ await save('image-preview','#pgLiveImagePreview',true);
+ await save('vision-catalog','[data-gateway-model="chatgpt"]',true);
+
+ for(const [key,model] of [['chatgpt','openai/example-vision'],['claude','anthropic/example-vision']]){
   const select=page.locator('[data-gateway-model="'+key+'"]:visible').first();
   await select.evaluate(el=>{el.closest('.pg-live-model-choice').querySelector('input').click()});
   await select.selectOption(model);
@@ -99,8 +113,8 @@ for(const code of codes){
  await page.evaluate(()=>window.__pgFixtureContinue.forEach(f=>f(true)));
  await page.waitForFunction(()=>{let x=pgDuoResponses.current();return !!x?.answers.chatgpt&&!!x?.answers.claude;});
  await page.locator('#pgLiveResults:visible').first().scrollIntoViewIfNeeded();await save('result',null);
- manifest[code]={labels,frames};await page.close();
- console.log('CAPTURE',code,frames.length,'actual iPhone frames; two intercepted example streams');
+ manifest[code]={labels,frames,imageExample:true,visionOnly:true,explicitStart:true};await page.close();
+ console.log('CAPTURE',code,frames.length,'actual iPhone frames; synthetic image, filtered vision catalog, two intercepted streams');
 }
-fs.writeFileSync(path.join(dest,process.env.PG_CAPTURE_CODES?'pilot.json':'manifest.json'),JSON.stringify({width,height,sourceCommit:process.env.PG_IOS_SOURCE,sampleOnly:true,locales:manifest}));
+fs.writeFileSync(path.join(dest,process.env.PG_CAPTURE_CODES?'pilot.json':'manifest.json'),JSON.stringify({width,height,sourceCommit:process.env.PG_IOS_SOURCE,sampleOnly:true,syntheticImage:true,locales:manifest}));
 }finally{await browser.close();server.close();}})().catch(e=>{console.error(e);server.close();process.exitCode=1;});

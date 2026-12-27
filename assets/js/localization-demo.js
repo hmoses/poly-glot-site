@@ -6,7 +6,7 @@ const interval=5000,examples=['ES','JA','AR','EN','FR'];
 let captures,copy,timer=null,resume=null,sequence=0,visible=false,played=false,manual=false,shown='EN';
 const siteLang=()=>String(w._pgI18n?.curLang?.()||'EN').toUpperCase().replace(/-/g,'_');
 const valid=c=>captures?.locales[c]?c:'EN';
-const src=c=>'assets/img/live-iphone/'+c+'-prompt.webp';
+const src=c=>'assets/img/live-iphone/'+c+'-prompt.webp?v=20261225-vision-catalog';
 function name(c){return w._pgI18n?.LANGS?.find(l=>l.code===c)?.name||captures?.locales[c]?.labels.language||c;}
 function label(){
  if(!captures)return;
@@ -48,7 +48,7 @@ motion.addEventListener?.('change',()=>{if(motion.matches)stop('complete');});
 d.addEventListener('visibilitychange',()=>{if(d.hidden)stop();});
 w.addEventListener('pg:languagechange',()=>{if(!captures)return;stop();show(siteLang());label();});
 Promise.all([
- fetch('assets/img/live-iphone/manifest.json?v=20261224-iphone').then(r=>{if(!r.ok)throw Error('localization captures');return r.json();}),
+ fetch('assets/img/live-iphone/manifest.json?v=20261225-vision-catalog').then(r=>{if(!r.ok)throw Error('localization captures');return r.json();}),
  fetch('assets/js/premium-copy.json?v=20261224').then(r=>r.json())
 ]).then(([data,labels])=>{
  captures=data;copy=labels;select.replaceChildren();
