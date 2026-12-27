@@ -23,7 +23,7 @@ function render(c,f,point=true,position=1){
  const u=url(device,c,f);if(image.getAttribute('src')!==u)image.src=u;
  image.alt='Poly-Glot AI Workspace — '+e.labels[step];image.removeAttribute('width');image.removeAttribute('height');
  root.querySelectorAll('[data-demo-device]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.demoDevice===device)));
- root.querySelectorAll('[data-demo-step]').forEach((b,i)=>{b.textContent=e.labels[i];b.setAttribute('aria-selected',String(i===step));});
+ root.querySelectorAll('[data-demo-step]').forEach((b,i)=>{b.textContent=i===3?(w.PGManualCompareNames?.[c]||e.labels[i]):e.labels[i];b.setAttribute('aria-selected',String(i===step));});
  d.getElementById('pg-actual-demo-note').textContent=w.PGWorkspaceRecoveryCopy?.[c]?.[4]||'Example — no AI request';
  if(progress)progress.style.width=(position*100)+'%';
  const p=item.point;

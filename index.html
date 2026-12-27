@@ -1353,7 +1353,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
       <div id="pgLangSlot"></div>
     </div>
     <ul class="nav-links" id="pg-mobile-menu" aria-label="Explore Poly-Glot sections">
-      <li><a href="#apps" data-i18n="sc2Tag">🔀 Compare Mode</a></li>
+      <li><a href="#pg-compare-guide" data-no-translate data-pg-compare-mode="manual">Manual Compare</a></li>
       <li><a href="#pg-live-stream" data-pg-live-copy="0" data-no-translate>Live Compare</a></li>
       <li><a href="#features" data-i18n="navFeat">Features</a></li>
       <li><a href="#pricing" data-i18n="navPrice1">Pricing</a></li>
@@ -1397,7 +1397,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
             <span class="pulse-dot" style="background:#10b981"></span>
             <span> <span data-pg-acquisition="1">Download on the App Store</span></span>
           </a>
-          <a class="hero-secondary-link" href="#demo"><span data-i18n="sc2Tag">🔀 Compare Mode</span> ↓</a><a class="hero-secondary-link" href="#pricing" data-i18n="navPrice1">Pricing</a>
+          <a class="hero-secondary-link" href="#demo"><span data-no-translate data-pg-compare-mode="manual">Manual Compare</span> ↓</a><a class="hero-secondary-link" href="#pricing" data-i18n="navPrice1">Pricing</a>
         </div>
         <p class="hero-trial-note pg-hero-provider-note" data-no-translate data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p>
         <div class="hero-trial-note" data-no-translate data-pg-compact-trial>Start your 3-day free trial. Apple checkout confirms trial availability and subscription terms. Unless canceled, Apple charges the displayed plan price after the trial and renews automatically.</div>
@@ -1500,6 +1500,10 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
 <section class="section showcase" id="apps">
   <div class="container">
     <div class="showcase-inline-section">
+      <div id="compare-modes" data-no-translate style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px;margin:0 0 24px;text-align:start">
+<article style="padding:16px;border:1px solid #536c89;background:#141c2b;border-radius:12px;min-width:0;overflow-wrap:anywhere"><h2 style="font-size:1.2rem;color:#d9efff;margin:0 0 8px" data-pg-compare-mode="manual">Manual Compare</h2><p data-pg-compare-mode="standard">Standard Compare uses app or browser handoff: send one prompt to selected AI services, then collect and compare their responses. Handoff requires no API key; provider accounts and limits may apply. Copy the AI’s answer, return to Poly-Glot and select Paste response for that AI.</p><a href="#pg-compare-guide" data-pg-compare-mode="manual">Manual Compare</a></article>
+<article style="padding:16px;border:1px solid #536c89;background:#141c2b;border-radius:12px;min-width:0;overflow-wrap:anywhere"><h2 style="font-size:1.2rem;color:#d9efff;margin:0 0 8px" data-pg-compare-mode="live">Live Compare</h2><p data-pg-compare-mode="stream">Optional: use your own OpenRouter API key to stream replies from multiple models at once.</p><p data-pg-compare-mode="pricing">Creating an OpenRouter API key is free. Model usage may incur charges. Most Live Compare models currently require OpenRouter credits. Loading models is free; free models have usage limits. Standard Compare needs no OpenRouter credits. Prices and availability can change.</p><a href="#pg-live-stream" data-pg-compare-mode="live">Live Compare</a></article>
+</div>
       <h2 class="pg-live-demo-heading" data-pg-live-copy="0" data-no-translate>Live Compare</h2>
 
       <div class="inline-provider-row" aria-label="Supported AI providers">
@@ -1528,9 +1532,9 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
           </div>
         </div>
       </div>
-<details class="pg-compact-details"><summary data-i18n="sc2Tag">🔀 Compare Mode</summary><section id="pg-compare-guide" class="pg-compare-guide" aria-labelledby="pg-compare-guide-title" data-i18n="pgCompareGuideSentinel">
+<details class="pg-compact-details"><summary data-no-translate data-pg-compare-mode="manual">Manual Compare</summary><section id="pg-compare-guide" class="pg-compare-guide" aria-labelledby="pg-compare-guide-title" data-i18n="pgCompareGuideSentinel">
         <div class="pg-compare-guide-intro">
-          <h4 id="pg-compare-guide-title" data-pg-compare-step="title">Compare multiple AIs</h4>
+          <h4 id="pg-compare-guide-title" data-pg-compare-step="title">Manual Compare</h4>
           <p data-pg-compare-step="intro">Send the same prompt to multiple AI apps and compare their responses.</p>
         </div>
         <ol class="pg-compare-guide-steps">
@@ -1576,11 +1580,11 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
         <button type="button" data-demo-device="ipad" role="tab">📱 iPad</button>
       </div>
       <p id="pg-actual-demo-note" data-pg-recovery="4">Example — no AI request</p>
-      <div class="pg-demo-steps" role="tablist" aria-label="Workflow">
+      <p data-no-translate style="text-align:center;line-height:1.6;overflow-wrap:anywhere"><a href="#pg-compare-guide" data-pg-compare-mode="manual">Manual Compare</a> · <a href="#pg-live-stream" data-pg-compare-mode="live">Live Compare</a></p><div class="pg-demo-steps" role="tablist" aria-label="Workflow">
         <button type="button" data-demo-step="0" role="tab">Create</button>
         <button type="button" data-demo-step="1" role="tab">Send</button>
         <button type="button" data-demo-step="2" role="tab">Collect</button>
-        <button type="button" data-demo-step="3" role="tab">Compare</button>
+        <button type="button" data-demo-step="3" role="tab">Manual Compare</button>
       </div>
       <div class="pg-demo-stage"><div class="pg-demo-hardware">
         <div class="pg-demo-screen">
@@ -13023,7 +13027,7 @@ html:root #gallery-mac #macScreen-askanyai .mac-ask-body > div:nth-child(7){
   #apps .pg-compare-guide-steps p{font-size:.83rem;line-height:1.6}
 }
 </style>
-<script defer src="assets/js/compare-guide-locales.js?v=20261227-interactive-compare"></script>
+<script defer src="assets/js/compare-guide-locales.js?v=20261227-manual-live-labels"></script>
 <style id="pg-sc1-chunks-styles">
 /* Short scannable value messages instead of one long block; no pricing logic changes. */
 #value .pg-sc1-chunks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;list-style:none;margin:14px 0 25px;padding:0;width:100%;max-width:1020px}
@@ -13179,7 +13183,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script defer src="assets/js/chatbot-provider-updates.js?v=20261226-pricing"></script>
 <link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261225-mac-aperture">
 <script defer src="assets/js/current-ui-preview.js?v=20261222-build1224-1225"></script>
-<script defer src="assets/js/actual-site-demo.js?v=20261227-compare-animation"></script>
+<script defer src="assets/js/actual-site-demo.js?v=20261227-manual-label"></script>
 <script defer src="assets/js/compact-marketing-copy.js?v=20261222"></script>
 <a class="pg-sticky-download" data-app-store-auto="true" data-pg-cta="sticky" data-no-translate href="https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&amp;ct=pg-product-site&amp;mt=8"><span data-pg-acquisition="1">Download on the App Store</span></a>
 <link rel="stylesheet" href="assets/css/acquisition.css?v=20261224">
