@@ -4,7 +4,7 @@ const root=d.getElementById('pg-actual-site-demo');if(!root)return;
 const devices=['mac','iphone','ipad'],base='assets/img/standard-animation/',manual=['create-tab','providers','collect','results'];
 const image=d.getElementById('pg-actual-demo-image'),cursor=d.getElementById('pg-actual-demo-cursor'),play=d.getElementById('pg-actual-demo-play'),progress=root.querySelector('.pg-demo-progress span');
 const motion=w.matchMedia('(prefers-reduced-motion: reduce)');
-let manifest,copy,live,device=w.matchMedia('(max-width:768px)').matches?'iphone':'mac',step=0,frame='create-tab',shownLanguage='EN',timer=null,resume=null,generation=0,running=false,manualRun=false,played=false,visible=false;
+let manifest,copy,live,device=w.matchMedia('(max-width:768px)').matches?'iphone':'mac',step=0,frame='create-tab',shownLanguage='EN',timer=null,resume=null,generation=0,running=false,manualRun=false,played=false,visible=false,replayMode='all';
 const lang=()=>String(w._pgI18n?.curLang?.()||'EN').toUpperCase().replace(/-/g,'_');
 const url=(dev,c,f)=>base+dev+'-'+c+'-'+f+'.webp?v=20261224-template';
 const entry=(c)=>manifest?.devices[device]?.[c]||manifest?.devices[device]?.EN;
@@ -34,14 +34,14 @@ function render(c,f,point=true,position=1){
  if(!cursor.hidden){cursor.style.left=p[0]*100+'%';cursor.style.top=p[1]*100+'%';cursor.classList.remove('pg-tap');void cursor.offsetWidth;cursor.classList.add('pg-tap');}
 }
 function preload(dev,c,f){let i=new Image();i.src=url(dev,c,f);return i.decode().catch(()=>{});}
-async function replay(explicit=false,createOnly=false){
- if(!manifest)return;stop();played=true;
- if(motion.matches||d.hidden){render(lang(),createOnly?'create-tab':'results',false);root.dataset.playback='complete';return;}
+async function replay(explicit=false,mode='all'){
+ if(!manifest)return;stop();played=true;replayMode=mode;
+ if(motion.matches||d.hidden){render(lang(),mode==='create'?'create-tab':'results',false);root.dataset.playback='complete';return;}
  manualRun=explicit;running=true;root.dataset.playback='running';label();
  const token=++generation,target=lang(),selected=device;
  // Workflow stays in the selected website language. Localization has its own demo.
  const frames=entry(target).frames;
- const selectedFrames=createOnly?frames.slice(0,frames.findIndex(f=>f.name==='providers-empty')+1):frames;
+ const selectedFrames=mode==='create'?frames.slice(0,frames.findIndex(f=>f.name==='providers-empty')+1):mode==='compare'?frames.slice(frames.findIndex(f=>f.name==='providers-empty')):frames;
  const queue=selectedFrames.map(f=>({c:target,f:f.name,delay:f.delay||2800,point:true}));
  const ready=queue.map(x=>preload(selected,x.c,x.f));
  for(let i=0;i<queue.length;i++){
@@ -57,8 +57,8 @@ async function replay(explicit=false,createOnly=false){
 root.addEventListener('click',e=>{
  const btn=e.target.closest('button');if(!btn||!manifest)return;
  if(btn.dataset.demoDevice&&devices.includes(btn.dataset.demoDevice)){stop();device=btn.dataset.demoDevice;render(lang(),'create-tab',false);if(!motion.matches){replay(true);requestAnimationFrame(()=>root.scrollIntoView({block:"start",behavior:"instant"}));}return;}
- if(btn.dataset.demoStep!==undefined){stop();played=true;const n=Number(btn.dataset.demoStep);if(n===0&&!motion.matches&&!d.hidden){replay(true,true);}else{render(lang(),manual[n],false,(n+1)/4);}return;}
- if(btn===play){if(running)stop();else{replay(true);requestAnimationFrame(()=>root.scrollIntoView({block:"start",behavior:"instant"}));}}
+ if(btn.dataset.demoStep!==undefined){stop();played=true;const n=Number(btn.dataset.demoStep);if(n===0&&!motion.matches&&!d.hidden){replay(true,'create');}else if(n===3&&!motion.matches&&!d.hidden){replay(true,'compare');}else{render(lang(),manual[n],false,(n+1)/4);}return;}
+ if(btn===play){if(running)stop();else{replay(true,replayMode);requestAnimationFrame(()=>root.scrollIntoView({block:"start",behavior:"instant"}));}}
 });
 if('IntersectionObserver' in w)new IntersectionObserver(entries=>{visible=entries.some(x=>x.isIntersecting);if(visible&&manifest&&!played&&!motion.matches)replay();else if(!visible&&running&&!manualRun)stop();},{threshold:.12}).observe(root);
 else visible=true;

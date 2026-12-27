@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Offline manual comparison and captured animation contract; run from repo root.
+
+Usage: python3 scripts/test-interactive-standard-compare.py [http://localhost:8000/]
+Install playwright and its Chromium browser; serve the repository before running.
+No provider request is made. All answers are fixture text.
+"""
+import sys
+from urllib.parse import urlencode
+from playwright.sync_api import sync_playwright
+
+URL = sys.argv[1] if len(sys.argv)>1 else "http://localhost:8000/"
+LANGS = "EN ES FR DE IT PT NL RU ZH ZH_TW JA KO AR HI BN TR PL SV NO DA FI EL HE ID MS TH VI UK CS RO HU SK HR CA AF SW HA AM".split()
+with sync_playwright() as p:
+    browser = p.chromium.launch()
+    for lang in LANGS:
+        page = browser.new_page(viewport={"width":390,"height":844},reduced_motion="reduce")
+        page.goto(URL+"?"+urlencode({"lang":lang}),wait_until="domcontentloaded")
+        page.locator("#pg-compare-guide").evaluate("(el) => el.closest('details').open=true")
+        demo=page.locator("#pg-compare-practice")
+        demo.wait_for(state="visible")
+        assert demo.get_attribute("dir")==("rtl" if lang in ("AR","HE") else "ltr")
+        assert demo.locator(".pc-note").first.inner_text()==page.evaluate("c => window.PGWorkspaceRecoveryCopy[c][4]",lang)
+        assert demo.locator(".pc-prompt").inner_text().strip()
+        assert demo.locator("[data-pc-action=prepare]").is_disabled()
+        demo.locator("input").nth(0).check()
+        assert demo.locator("[data-pc-action=prepare]").is_disabled()
+        demo.locator("input").nth(1).check()
+        demo.locator("[data-pc-action=prepare]").click()
+        for i in range(2):
+            card=demo.locator("article").nth(i)
+            assert card.locator(".pc-sample").is_hidden()
+            card.locator("[data-pc-action=send]").click()
+            assert card.locator(".pc-sample").inner_text()==page.evaluate("([c,i])=>window._pgMacDemoResponses[c][i]",[lang,i])
+            assert card.locator("[data-pc-action=paste]").is_hidden()
+            card.locator("[data-pc-action=copy]").click()
+            card.locator("[data-pc-action=paste]").click()
+            assert card.get_attribute("data-collected")=="true"
+        demo.locator("[data-pc-action=pick]").nth(1).click()
+        assert demo.locator(".pc-result").inner_text()=="✓ Claude"
+        assert demo.evaluate("(el)=>el.scrollWidth<=el.clientWidth+1")
+        demo.locator("[data-pc-action=reset]").click()
+        assert demo.locator(".pc-grid").is_hidden()
+        assert demo.locator("[data-pc-action=prepare]").is_disabled()
+        page.close()
+    page=browser.new_page(viewport={"width":1200,"height":900},reduced_motion="no-preference")
+    page.goto(URL,wait_until="domcontentloaded")
+    page.wait_for_function("window.PGActualSiteDemo?.state.ready")
+    page.locator("[data-demo-step='3']").click()
+    page.wait_for_function("window.PGActualSiteDemo?.state.playback==='running'")
+    page.wait_for_function("window.PGActualSiteDemo?.state.frame==='provider-one'",timeout=15000)
+    page.wait_for_function("window.PGActualSiteDemo?.state.frame==='results'",timeout=30000)
+    page.locator("#pg-actual-demo-play").click()
+    page.wait_for_function("window.PGActualSiteDemo?.state.playback==='running'")
+    page.locator("#pg-actual-demo-play").click()
+    page.wait_for_function("window.PGActualSiteDemo?.state.playback==='paused'")
+    page.close()
+    browser.close()
+print("PASS: 38 localized practice workflows and Compare animation plus replay/stop")
