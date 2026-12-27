@@ -31,6 +31,27 @@ with sync_playwright() as p:
         page.wait_for_function("window.PGActualSiteDemo?.state.ready")
         assert page.locator("[data-demo-step='3']").inner_text()==page.evaluate("c=>window.PGManualCompareNames[c]",lang)
 
+        # Actual captured iPhone UI: both modes use the same presentation.
+        manual=page.locator("#pg-manual-stream")
+        live=page.locator("#pg-live-stream")
+        manual.wait_for(state="visible")
+        page.wait_for_function("window.PGManualCompareDemo?.ready && window.PGPremiumSite?.ready")
+        assert manual.get_attribute("data-pg-frame")=="results"
+        assert manual.get_attribute("data-pg-locale")==lang
+        assert manual.locator(".pg-example-caption").inner_text()==live.locator(".pg-example-caption").inner_text()
+        assert manual.locator(".pg-demo-replay").inner_text()==live.locator(".pg-demo-replay").inner_text()
+        assert manual.locator("img").get_attribute("src").endswith(f"iphone-{lang}-results.webp?v=20261224-template")
+        page.wait_for_function("document.querySelector('#pg-manual-iphone-frame').complete && document.querySelector('#pg-manual-iphone-frame').naturalWidth>0")
+        assert manual.locator(".pg-live-iphone-cursor").is_hidden()
+        assert manual.evaluate("(el)=>el.scrollWidth<=el.clientWidth+1")
+        # Shared styling, visual geometry, and one-column mobile layout.
+        for cls in [".pg-live-iphone-hardware",".pg-live-iphone-screen"]:
+            a=manual.locator(cls).bounding_box()
+            b=live.locator(cls).bounding_box()
+            assert abs(a["width"]-b["width"])<=1 and abs(a["height"]-b["height"])<=1,(lang,cls,a,b)
+        assert manual.evaluate("(el)=>getComputedStyle(el).gridTemplateColumns.split(' ').length===1")
+        manual.locator(".pg-demo-replay").click()
+        assert manual.get_attribute("data-pg-animation")=="complete"  # reduced motion
         demo=page.locator("#pg-compare-practice")
         demo.wait_for(state="visible")
         assert demo.get_attribute("dir")==("rtl" if lang in ("AR","HE") else "ltr")
@@ -80,6 +101,21 @@ with sync_playwright() as p:
     page.wait_for_function("window.PGActualSiteDemo?.state.playback==='running'")
     page.locator("#pg-actual-demo-play").click()
     page.wait_for_function("window.PGActualSiteDemo?.state.playback==='paused'")
+    # Explicitly exercise the dedicated Manual Compare player without disturbing Live.
+    page.locator('#compare-modes a[href="#pg-compare-guide"]').click()
+    page.wait_for_function("window.PGManualCompareDemo?.ready")
+    manual=page.locator("#pg-manual-stream")
+    if manual.get_attribute("data-pg-animation")=="running":
+        manual.locator(".pg-demo-replay").click()
+    manual.locator(".pg-demo-replay").click()
+    page.wait_for_function("window.PGManualCompareDemo.state.animation==='running'")
+    page.wait_for_function("window.PGManualCompareDemo.state.frame==='provider-one'",timeout=15000)
+    manual.locator(".pg-demo-replay").click()
+    assert manual.get_attribute("data-pg-animation")=="paused"
+    manual.locator(".pg-demo-replay").click()
+    page.wait_for_function("window.PGManualCompareDemo.state.frame==='collect'",timeout=25000)
+    page.wait_for_function("window.PGManualCompareDemo.state.frame==='results' && window.PGManualCompareDemo.state.animation==='complete'",timeout=20000)
+    assert manual.locator("img").get_attribute("src").endswith("iphone-EN-results.webp?v=20261224-template")
     page.close()
     browser.close()
-print("PASS: 38 localized practice workflows and Compare animation plus replay/stop")
+print("PASS: 38 localized practice workflows, shared capture player styling and independent Manual Compare animation/reduced-motion/replay/stop")
