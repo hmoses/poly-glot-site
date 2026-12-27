@@ -118,7 +118,7 @@ for(const engine of [webkit,chromium]){const b=await engine.launch();try{
   for(const device of devices){root.querySelector('[data-demo-device="'+device+'"]').click();
    const frame=root.querySelector('.pg-demo-screen').getBoundingClientRect();
    for(let step=0;step<4;step++){const btn=root.querySelector('[data-demo-step="'+step+'"]');btn.click();await loaded(image);
-    if(image.naturalWidth!==dims[device][0]||image.naturalHeight!==dims[device][1]||!image.src.includes(device+'-'+code+'-'+demoSteps[step]+'.webp')||btn.textContent!==workflow[device][code].labels[step])throw Error('demo mismatch '+code+' '+device+' '+step);
+    if(image.naturalWidth!==dims[device][0]||image.naturalHeight!==dims[device][1]||!image.src.includes(device+'-'+code+'-'+demoSteps[step]+'.webp')||btn.textContent!==(step===3?window.PGManualCompareNames[code]:workflow[device][code].labels[step]))throw Error('demo mismatch '+code+' '+device+' '+step);
     if(Math.abs(root.querySelector('.pg-demo-screen').getBoundingClientRect().height-frame.height)>1)throw Error('demo frame changes size');
     if(getComputedStyle(image).objectFit!=='contain')throw Error('stretched screen');
     if(root.scrollWidth>root.clientWidth+2)throw Error('demo overflow '+code);

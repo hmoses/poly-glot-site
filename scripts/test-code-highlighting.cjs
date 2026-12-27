@@ -16,6 +16,13 @@ async function load(page,file,lang){
  await page.waitForFunction(()=>document.documentElement.dataset.pgCodeHighlightReady==='1');
  if(file!=='seo-setup.html')await page.waitForFunction(l=>document.querySelector('[data-pg-mcp-auth]')?.dataset.pgMcpAuthLanguage===l,lang);
  await page.evaluate(()=>{document.querySelectorAll("#pg-mcp-tools").forEach(e=>{e.open=true;for(let a=e.parentElement;a;a=a.parentElement)if(a.tagName==="DETAILS")a.open=true});window._pgCodeHighlight.refresh()});
+ // Wait for the actual same-origin stylesheet and rendered inline-code style
+ // after asynchronous locale refresh; do not treat transient old CSS as final.
+ await page.waitForFunction(()=>{
+  const sheet=[...document.styleSheets].find(s=>s.href?.includes('assets/css/code-highlighting.css'));
+  const inline=[...document.querySelectorAll('code:not(.pg-code-snippet-content)')].find(n=>n.getBoundingClientRect().width>0&&!n.closest('pre,.pg-code-snippet-content'));
+  return sheet&&sheet.cssRules.length>0&&inline&&getComputedStyle(inline).backgroundColor!=='rgba(0, 0, 0, 0)'&&getComputedStyle(inline).fontFamily.includes('monospace');
+ });
 }
 async function inspect(page,file,lang,width,engine){
  const metrics=await page.evaluate(()=>{
@@ -47,7 +54,7 @@ async function inspect(page,file,lang,width,engine){
 }
 (async()=>{
  for(const engine of [chromium,webkit]){
-  const browser=await engine.launch();const page=await browser.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});
+  const browser=await engine.launch();try{const page=await browser.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});
   await page.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
   for(const [file,lang,width] of [['mcp-integrations.html','EN',1280],['mcp-integrations.html','AR',320],['connect.html','JA',390],['index.html','EN',320],['seo-setup.html','EN',390]]){
    await page.setViewportSize({width,height:844});await load(page,file,lang);await inspect(page,file,lang,width,engine.name());
@@ -79,6 +86,6 @@ async function inspect(page,file,lang,width,engine){
    }
    console.log('PASS Chromium: 38 localized prompts and literal ranges; exact real clipboard for endpoint, JSON, shell and natural-language prompt');
   }
-  await browser.close();
+  }finally{await browser.close();}
  }
 })().catch(err=>{console.error(err);process.exitCode=1;});
