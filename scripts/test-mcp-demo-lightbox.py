@@ -17,8 +17,12 @@ threading.Thread(target=server.serve_forever,daemon=True).start()
 base=f'http://127.0.0.1:{server.server_port}/'
 with sync_playwright() as p:
  engine=os.environ.get('PG_LIGHTBOX_ENGINE','chromium')
- browser=getattr(p,engine).launch(headless=True,**({'args':['--no-sandbox']} if engine=='chromium' else {}))
- page=browser.new_page(viewport={'width':1440,'height':900},reduced_motion='reduce')
+ channel=(os.environ.get('PG_CHROMIUM_CHANNEL') or ('chrome' if Path('/Applications/Google Chrome.app').is_dir() else '')) if engine=='chromium' else ''
+ opts={'args':['--no-sandbox']} if engine=='chromium' else {}
+ if channel:opts['channel']=channel
+ browser=getattr(p,engine).launch(headless=True,**opts)
+ print('Media browser:',channel or engine,flush=True)
+ page=browser.new_page(viewport={'width':1440,'height':900},reduced_motion='reduce',service_workers='block')
  page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
  def goto(lang='EN'):
   page.goto(base+'mcp-integrations.html?lang='+lang+'#pg-mcp-client-demos',wait_until='domcontentloaded')

@@ -39,7 +39,11 @@ server=http.server.ThreadingHTTPServer(('127.0.0.1',0),Handler)
 threading.Thread(target=server.serve_forever,daemon=True).start()
 base=f'http://127.0.0.1:{server.server_port}/'
 with sync_playwright() as p:
- browser=p.chromium.launch(headless=True,args=['--no-sandbox'])
+ # Bundled Playwright Chromium on macOS does not include H.264. Use
+ # an isolated headless Chrome context there (never the user's profile).
+ channel=os.environ.get('PG_CHROMIUM_CHANNEL') or ('chrome' if Path('/Applications/Google Chrome.app').is_dir() else '')
+ browser=p.chromium.launch(headless=True,args=['--no-sandbox'],**({'channel':channel} if channel else {}))
+ print('Media browser:',channel or 'bundled chromium',flush=True)
  page=browser.new_page(viewport={'width':390,'height':844},reduced_motion='reduce',service_workers='block')
  page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
  for lang in LANGS:
