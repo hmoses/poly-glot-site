@@ -21,6 +21,7 @@ if(api.TOPICS[k])api.TOPICS[k]._live=live[0];
 }
 function label(key,fallback){const l=lang(),api=w._pgChatI18n,dict=w._pgI18n?.dictionary?.[l]||{};return api?.getTopics?.(l)?.[key]||dict[key]||fallback;}
 function normalizeCount(v){return String(v).replace(/1([,.\u00a0\u202f ])000/g,"2$1000").replace(/\b1000(?=\+|\s)/g,"2000");}
+w.PGManualCompareNames={"EN":"Manual Compare","ES":"Comparación manual","FR":"Comparaison manuelle","DE":"Manueller Vergleich","IT":"Confronto manuale","PT":"Comparação manual","NL":"Handmatig vergelijken","RU":"Ручное сравнение","ZH":"手动比较","ZH_TW":"手動比較","JA":"手動比較","KO":"수동 비교","AR":"المقارنة اليدوية","HI":"मैन्युअल तुलना","BN":"ম্যানুয়াল তুলনা","TR":"Manuel Karşılaştırma","PL":"Porównanie ręczne","SV":"Manuell jämförelse","NO":"Manuell sammenligning","DA":"Manuel sammenligning","FI":"Manuaalinen vertailu","EL":"Χειροκίνητη σύγκριση","HE":"השוואה ידנית","ID":"Perbandingan manual","MS":"Perbandingan manual","TH":"เปรียบเทียบด้วยตนเอง","VI":"So sánh thủ công","UK":"Ручне порівняння","CS":"Ruční porovnání","RO":"Comparare manuală","HU":"Kézi összehasonlítás","SK":"Ručné porovnanie","HR":"Ručna usporedba","CA":"Comparació manual","AF":"Handmatige vergelyking","SW":"Ulinganisho wa mikono","HA":"Kwatantawa da hannu","AM":"በእጅ ማነጻጸር"};
 const routes=[
 ["compare","_compare","Compare Mode","compare-ai-tools.html","sc2H"],
 ["live","_live","Live Compare","compare-ai-tools.html#live-compare",""],
@@ -31,7 +32,7 @@ const routes=[
 ["mcp","_mcp","MCP","mcp-integrations.html",""],
 ["support","_support","Support","support.html",""]
 ];
-function routeLabel(r){return r[0]==="live"?current().live[0]:r[0]==="magic"?(facts.magic[lang()]||facts.magic.EN)[0]:label(r[1],r[2]);}
+function routeLabel(r){return r[0]==="compare"?(w.PGManualCompareNames[lang()]||w.PGManualCompareNames.EN):r[0]==="live"?current().live[0]:r[0]==="magic"?(facts.magic[lang()]||facts.magic.EN)[0]:label(r[1],r[2]);}
 function routeAnswer(r){
  const l=lang(),v=current(),dict=w._pgI18n?.dictionary?.[l]||{},c=w._pgChatI18n?.KBL?.[l==="ZH_TW"?"ZH-TW":l]||{};
  if(r[0]==="live")return liveAnswer(l);
@@ -71,7 +72,7 @@ function demos(){
  d.querySelectorAll("[data-pg-guide-label]").forEach(el=>{const r=routes.find(x=>x[0]===el.dataset.pgGuideLabel);if(r)put(el,routeLabel(r));});
  d.querySelectorAll("[data-pg-catalog-label]").forEach(el=>put(el,label("_templates","Templates")));
  d.querySelectorAll("[data-pg-catalog]").forEach(el=>{const topic=label("_templates","Templates");put(el,el.dataset.pgCatalog==="mcp"?"MCP · "+topic:"iPhone · iPad · Mac · "+topic);});
- const links={compare:"./#apps",live:"compare-ai-tools.html#live-compare",templates:"./#template-categories",language:"./#demo",pricing:"./#pricing",mcp:"./#connect",support:"support.html"};
+ const links={compare:"./#pg-compare-guide",live:"./#pg-live-stream",templates:"./#template-categories",language:"./#demo",pricing:"./#pricing",mcp:"./#connect",support:"support.html"};
  d.querySelectorAll("[data-pg-demo-topic]").forEach(root=>{
   const buttons=Array.from(root.querySelectorAll("[data-pg-demo-choice]"));
   const body=root.querySelector("[data-pg-demo-body]"),a=root.querySelector("[data-pg-demo-link]");
