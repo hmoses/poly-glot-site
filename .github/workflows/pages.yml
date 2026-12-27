@@ -37,6 +37,8 @@ jobs:
           node scripts/test-chatbot-provider-updates.cjs
           node scripts/test-preview-release-assets.cjs
           node --check assets/js/actual-site-demo.js
+          node --check assets/js/manual-compare-demo.js
+          node --check assets/js/compare-guide-locales.js
           node --check assets/js/current-ui-preview.js
       - name: Check Photo-to-AI, MCP and parallax JavaScript syntax
         run: |
@@ -76,6 +78,15 @@ jobs:
           python -m playwright install chromium
           python scripts/test-mcp-account-guide.py
           python scripts/test-mcp-demo-lightbox.py
+      - name: Verify Manual Compare capture taps and 38 localized practice workflows
+        run: |
+          python -m pip install --disable-pip-version-check Pillow
+          python3 -m http.server 8897 --bind 127.0.0.1 > /tmp/polyglot-manual-compare-test.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
+          curl --silent --fail http://127.0.0.1:8897/ >/dev/null
+          python scripts/test-interactive-standard-compare.py http://127.0.0.1:8897/
       - name: Generate social preview with official icon
         run: |
           python -m pip install --disable-pip-version-check Pillow
