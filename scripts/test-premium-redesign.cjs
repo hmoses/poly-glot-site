@@ -33,12 +33,12 @@ for(const code of codes){
    await p.evaluate(c=>{const l=window._pgI18n.LANGS.find(l=>l.code===c);window._pgI18n.setLang(c,l.flag)},c);
    await p.waitForFunction(v=>document.querySelector('[data-pg-premium="2"]').textContent===v,copy[c][2]);
    await p.locator('.pg-premium-faq details').first().evaluate(e=>e.open=true);
-   const result=await p.evaluate(()=>({overflow:document.documentElement.scrollWidth-innerWidth,phone:(()=>{const e=document.querySelector('.pg-live-iphone-screen'),r=e.getBoundingClientRect();return {w:r.width,h:r.height,ratio:r.width/r.height}})(),replay:document.querySelector('.pg-demo-replay').getBoundingClientRect().height,faq:document.querySelector('.pg-premium-faq details p').getBoundingClientRect().width}));
+   const result=await p.evaluate(()=>({overflow:document.documentElement.scrollWidth-innerWidth,phone:(()=>{const e=document.querySelector('#pg-live-stream .pg-live-iphone-screen'),r=e.getBoundingClientRect();return {w:r.width,h:r.height,ratio:r.width/r.height}})(),replay:document.querySelector('#pg-live-stream .pg-demo-replay').getBoundingClientRect().height,faq:document.querySelector('.pg-premium-faq details p').getBoundingClientRect().width}));
    assert(result.overflow<=3&&result.phone.w>=150&&Math.abs(result.phone.ratio-430/932)<.005&&result.replay>=44&&result.faq>0,JSON.stringify({name,width,c,result}));
   }
  }
- await p.locator('.pg-demo-replay').click();assert.equal(await p.locator('#pg-live-stream').getAttribute('data-pg-animation'),'complete');
- await p.emulateMedia({reducedMotion:'no-preference'});await p.locator('.pg-demo-replay').click();assert.equal(await p.locator('#pg-live-stream').getAttribute('data-pg-animation'),'running');
+ await p.locator('#pg-live-stream .pg-demo-replay').click();assert.equal(await p.locator('#pg-live-stream').getAttribute('data-pg-animation'),'complete');
+ await p.emulateMedia({reducedMotion:'no-preference'});await p.locator('#pg-live-stream .pg-demo-replay').click();assert.equal(await p.locator('#pg-live-stream').getAttribute('data-pg-animation'),'running');
  await p.waitForFunction(()=>document.querySelector('#pg-live-stream').dataset.pgAnimation==='complete',null,{timeout:60000});
  assert.equal(await p.locator('#pg-live-stream .inline-response-row').count(),0);assert.equal(await p.locator('#pg-live-stream select').count(),0);assert.equal(await p.locator('#pg-localization-language option').count(),38);
  assert.equal(errors.filter(e=>/premium-redesign|PGPremiumSite/.test(e)).length,0);

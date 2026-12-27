@@ -28,7 +28,7 @@ for(const [c,item] of Object.entries(manifest.locales)){
   await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
   await p.goto(base+'/?lang=EN',{waitUntil:'domcontentloaded'});
   await p.waitForFunction(()=>window.PGPremiumSite?.ready&&window._pgI18n&&window.PGProductFacts?.facts);
-  const root=p.locator('#pg-live-stream'),phone=p.locator('.pg-live-iphone-screen'),img=p.locator('#pg-live-iphone-frame'),replay=p.locator('.pg-demo-replay');
+  const root=p.locator('#pg-live-stream'),phone=p.locator('#pg-live-stream .pg-live-iphone-screen'),img=p.locator('#pg-live-iphone-frame'),replay=p.locator('#pg-live-stream .pg-demo-replay');
   assert.equal(await root.locator('select').count(),0);
   const menu=p.locator('#pg-mobile-menu a[href="#pg-live-stream"]');assert.equal(await menu.count(),1,'direct menu link');
   await p.locator('.nav-mobile-toggle').click();assert(await menu.isVisible());await menu.click();await p.waitForFunction(()=>location.hash==='#pg-live-stream');
