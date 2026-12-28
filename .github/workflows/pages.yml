@@ -26,6 +26,7 @@ jobs:
           node scripts/build-localized-landings.cjs
           node scripts/test-acquisition.cjs
           node scripts/test-web-public-preview.cjs
+          REQUIRE_COMPLETE_LOCALIZATION=1 node scripts/test-localized-preview-media.cjs
           node --check assets/js/web-preview-copy.js
           node --check assets/js/web-preview-language-menu.js
           node --check assets/js/acquisition-copy.js
@@ -66,6 +67,7 @@ jobs:
           node scripts/test-compact-marketing.cjs
           node scripts/test-acquisition-browser.cjs
           node scripts/test-web-public-preview-browser.cjs
+          node scripts/test-all-preview-playback.cjs
           node scripts/test-web-coming-soon-browser.cjs
           node scripts/test-web-preview-language-menu.cjs
           node scripts/test-premium-redesign.cjs
