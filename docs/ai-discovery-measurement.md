@@ -67,3 +67,7 @@ Do not equate a Google-indexed page with an LLM answer citation. Do not assume a
 ## Safeguards
 
 No changes to app purchases, subscriptions, MCP transport, API endpoints, localization, CSS, SEO canonical tags, sitemap routing, or the existing homepage Google Tag. Measure post-deployment GA4 hits and Google/Bing status independently.
+
+## Global distribution (December 28, 2026)
+
+The canonical public site has 38 localized landing pages and 38 preview pages. The sitemap and reciprocal locale tags are verified by `python3 scripts/global-search-distribution.py`. Publish the IndexNow ownership file with the public site. After a verified deployment, use `python3 scripts/global-search-distribution.py --submit --since PREVIOUS_DEPLOYED_COMMIT` to notify participating search engines of changed canonical URLs. For the December 2026 multilingual preview redesign the first batch can use `--initial-recent-redesign`. IndexNow acceptance is not indexing confirmation. Google uses its own sitemap submission. Paid workspace checkout remains separate from public site availability.
