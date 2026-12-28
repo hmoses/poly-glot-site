@@ -28,7 +28,8 @@ def public_route(rel):
 def canon(rel):
  return BASE if rel in ('linkedin.html','linkedin-mcp-2026.html') else BASE+public_route(rel)
 pages=sorted(list(ROOT.glob('*.html'))+[p for name in ('lang','go','live') for p in (ROOT/name).rglob('*.html')])
-assert len(pages)==56 and len(list((ROOT/'lang').rglob('index.html')))==37
+assert len(pages)==94 and len(list((ROOT/'lang').rglob('index.html')))==37 and len(list((ROOT/'lang').rglob('web-preview.html')))==37
+assert len([p for p in pages if p.name!='web-preview.html'])==56
 def validate(rel,src):
  p=Head();p.feed(src);c=canon(rel)
  assert p.canonical==[c],(rel,p.canonical,c)
@@ -46,6 +47,7 @@ def validate(rel,src):
  assert val('twitter:card')=='summary_large_image' and val('twitter:image')==image
  assert val('twitter:title')==val('og:title') and val('twitter:description')==val('og:description') and val('twitter:image:alt')==val('og:image:alt')
  assert ('polyglot-live-social' in image)==rel.startswith('live/'),(rel,image)
+ assert ('polyglot-web-preview-social' in image)==rel.endswith('web-preview.html'),(rel,image)
  return image
 args=argparse.ArgumentParser();args.add_argument('--live',action='store_true');opts=args.parse_args()
 images={validate(p.relative_to(ROOT).as_posix(),p.read_text()) for p in pages}
@@ -53,7 +55,7 @@ for image in images:
  local=ROOT/image.removeprefix(BASE)
  with Image.open(local) as im:assert im.format=='JPEG' and im.size==(1200,630),(image,im.format,im.size)
  assert local.stat().st_size>20000,image
-print('PASS 56 static pages incl. 37 localized routes: complete OG/Twitter cards, clean matching canonical URLs and 1200×630 JPEG thumbnails',flush=True)
+print('PASS 94 static pages incl. 37 localized native and 38 web preview routes: complete OG/Twitter cards, clean matching canonical URLs and 1200×630 JPEG thumbnails',flush=True)
 if opts.live:
  stamp=str(int(time.time()))
  def fetch(url):
@@ -72,4 +74,4 @@ if opts.live:
   data,mime=fetch(image+'?pg_social_qa='+stamp)
   assert mime.startswith('image/jpeg'),(image,mime)
   with Image.open(BytesIO(data)) as im:assert im.format=='JPEG' and im.size==(1200,630)
- print('PASS all 56 public uncached UTM route responses and both live JPEG image dimensions/MIME; requested MCP fragment variant',flush=True)
+ print('PASS all 94 public uncached UTM route responses and all live JPEG image dimensions/MIME; requested MCP fragment variant',flush=True)
