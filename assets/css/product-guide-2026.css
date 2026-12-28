@@ -16,3 +16,5 @@
 .pg-live-guide{border:1px solid #7462c3;border-radius:14px;padding:20px;margin:20px 0;background:#211c37}
 .pg-live-guide p{overflow-wrap:anywhere}
 @media(max-width:600px){.pg-guide-actions a{flex:1 1 135px}.pg-page-assistant-chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#pg-page-guide{padding:14px}#pg-page-assistant button{padding:8px}}
+
+.pg-guide-actions a.pg-topic-web-preview{background:#f7cb4d;color:#201808;font-weight:700;border-color:#f7cb4d}
