@@ -838,7 +838,7 @@
     "tabletCaption": "Valmistele yksi yhteinen kehote ja liitä vastaukset vertailuun.",
     "mobile": "Mobiiliselain",
     "mobileCaption": "Luo luovia kehotteita ja paikallisia kuvakortteja liikkeellä ollessasi.",
-    "demoNote": "Todellisia englanninkielisiä selaintallenteita esimerkkitiedoilla. Äänettömiä, keskeytettäviä esittelyjä; ei tekoälypalvelujen kutsuja.",
+    "demoNote": "Suomenkielisiä selaintallenteita eristetyillä esimerkkitiedoilla. Äänettömiä, keskeytettäviä esittelyjä; tekoälypalveluihin ei tehdä kutsuja. Mallien lähdekehotteet ja koodi voivat olla englanniksi.",
     "templates": "Mallit",
     "templateCaption": "2 075 tarkoitukseen suunniteltua mallia ohjelmointiin, tutkimukseen, kirjoittamiseen, liiketoimintaan, luovuuteen ja arjen työhön. Hae, suodata luokan mukaan, täytä rakenteiset kentät ja luo uudelleenkäytettäviä kehotteita.",
     "ask": "Kysy miltä tahansa tekoälyltä",
@@ -858,7 +858,7 @@
     "nativeDownload": "Lataa App Storesta",
     "hosted": "Tulossa oleva isännöity selainsovellus — Apple-laitetta tai asennusta ei tarvita.",
     "liveCompare": "Reaaliaikainen vertailu · OpenRouter",
-    "liveCompareCaption": "Valitse mallit, anna oma OpenRouter API -avaimesi ja suoratoista vastaukset rinnakkain. Englanninkielinen demo käyttää simuloituja vastauksia; oikeita palveluntarjoajakutsuja ei tehdä."
+    "liveCompareCaption": "Valitse mallit, anna oma OpenRouter API -avaimesi ja suoratoista vastaukset rinnakkain. Suomenkielinen demo käyttää simuloituja vastauksia; oikeita palveluntarjoajakutsuja ei tehdä."
   },
   "EL": {
     "title": "Poly-Glot στο πρόγραμμα περιήγησης",
@@ -1557,4 +1557,4 @@
     "liveCompare": "ቀጥታ ማወዳደር · OpenRouter",
     "liveCompareCaption": "ሞዴሎችን ይምረጡ፣ የራስዎን OpenRouter API ቁልፍ ያስገቡ እና መልሶችን ጎን ለጎን ያሳዩ። ይህ የእንግሊዝኛ ማሳያ የተመሰሉ መልሶችን ይጠቀማል፤ እውነተኛ የአቅራቢ ጥሪዎች አልነቁም።"
   }
-};if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
+};if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status;const src=e.getAttribute('src');if(src?.includes('/web-preview/')||src?.startsWith('assets/img/web-preview/'))e.setAttribute('src',src.replace(/(?:fi\/)?coming-soon-launch\.webp$/, (c==='FI'?'fi/':'')+'coming-soon-launch.webp'))});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
