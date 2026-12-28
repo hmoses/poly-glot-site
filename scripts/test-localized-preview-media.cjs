@@ -1,0 +1,6 @@
+'use strict';
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict'),path=require('node:path'),copy=require('../assets/js/web-preview-copy.js');
+const assetRoot='assets/img/web-preview',slug=c=>({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());let present=[],missing=[];
+for(const c of Object.keys(copy).filter(c=>c!=='EN')){const dir=path.join(assetRoot,slug(c)),file=path.join(dir,'media-receipt.json');const html=fs.readFileSync('lang/'+slug(c)+'/web-preview.html','utf8');if(!fs.existsSync(file)){missing.push(c);assert(!html.includes(assetRoot+'/'+slug(c)+'/web-live-compare.mp4'));continue;}const m=JSON.parse(fs.readFileSync(file));assert.equal(m.locale,c);assert(m.actualBrowserUI&&m.simulatedResponses&&m.noExternalProviderCalls);assert.equal(Object.keys(m.sha256).length,15);for(const [n,h] of Object.entries(m.sha256)){assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(dir,n))).digest('hex'),h,c+' '+n);assert(html.includes(assetRoot+'/'+slug(c)+'/'+n),c+' wrong asset '+n);}present.push(c);}
+console.log('Verified localized media:',present.length,'of 37',present.join(','),'Missing:',missing.join(','));
+if(process.env.REQUIRE_COMPLETE_LOCALIZATION==='1')assert.equal(missing.length,0);
