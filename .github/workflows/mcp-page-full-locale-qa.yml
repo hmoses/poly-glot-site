@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'scripts/test_mcp_page_complete.py'
+      - 'scripts/test-mcp-install-buttons.py'
+      - 'assets/js/mcp-client-guides-locales.js'
       - 'mcp-integrations.html'
       - 'connect.html'
       - 'assets/locales/subpages/**'
@@ -26,9 +28,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install Playwright Chromium
+      - name: Install Playwright Chromium and WebKit
         run: |
           python -m pip install --disable-pip-version-check playwright
-          python -m playwright install --with-deps chromium
+          python -m playwright install --with-deps chromium webkit
       - name: Verify all 38 MCP languages and log missing strings
         run: python scripts/test_mcp_page_complete.py
+
+      - name: Verify localized MCP install buttons and fallbacks
+        run: python scripts/test-mcp-install-buttons.py
