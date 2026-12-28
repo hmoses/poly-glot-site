@@ -2,11 +2,11 @@
   "appStoreId": "6804499285",
   "source": "Apple App Store Connect READY_FOR_SALE (verified per platform)",
   "ios": {
-    "version": "1.1.23",
+    "version": "1.1.25",
     "url": "https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285",
-    "minimumSupportedVersion": "1.1.23",
-    "latestBuild": "1232",
-    "minimumSupportedBuild": "1232"
+    "minimumSupportedVersion": "1.1.25",
+    "latestBuild": "1264",
+    "minimumSupportedBuild": "1264"
   },
   "macos": {
     "version": "3.18",
@@ -15,5 +15,5 @@
     "latestBuild": "1233",
     "minimumSupportedBuild": "1233"
   },
-  "lastPublicReleaseSync": "2026-12-24T17:46:53.748Z"
+  "lastPublicReleaseSync": "2026-12-28T00:21:09.456Z"
 }
