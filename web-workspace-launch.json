@@ -1,4 +1,6 @@
 {
   "publicUrl": null,
-  "status": "draft"
+  "status": "draft",
+  "verifiedLaunch": false,
+  "verifiedTerms": false
 }
