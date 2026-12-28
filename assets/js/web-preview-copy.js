@@ -346,7 +346,7 @@
     "tabletCaption": "准备一个共享提示词，并将回答粘贴到比较模式。",
     "mobile": "移动浏览器",
     "mobileCaption": "随时随地创建创意提示词和本地图形卡片。",
-    "demoNote": "使用示例数据的真实英文浏览器录制。无声、可暂停；不调用 AI 服务商。",
+    "demoNote": "使用示例数据录制的简体中文浏览器演示。视频无声、可暂停；未调用任何 AI 服务商。",
     "templates": "模板",
     "templateCaption": "2,075 个专门设计的模板，涵盖编程、研究、写作、商务、创意和日常工作。搜索、按类别筛选、填写结构化字段并生成可重复使用的提示词。",
     "ask": "问任何AI",
@@ -366,7 +366,7 @@
     "nativeDownload": "在 App Store 下载",
     "hosted": "即将推出托管浏览器应用——无需 Apple 设备或安装。",
     "liveCompare": "实时比较 · OpenRouter",
-    "liveCompareCaption": "选择模型，输入自己的 OpenRouter API 密钥，并排流式显示回答。本英文演示使用模拟回答，此处未启用真实供应商调用。"
+    "liveCompareCaption": "选择模型，输入自己的 OpenRouter API 密钥，并排流式显示回答。本简体中文演示使用模拟回答，此处未启用真实供应商调用。"
   },
   "ZH_TW": {
     "title": "在瀏覽器中使用 Poly-Glot",
