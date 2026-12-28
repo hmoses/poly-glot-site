@@ -15,6 +15,7 @@ function recent(l){l=key(l);const r=locales[l],f=w.PGProductFacts?.facts;
  return join('**'+r.label+'**',r.body,native,recovery.slice(0,4),f?.magic?.[l]?.slice(1,3),f?.live?.[l]?.slice(0,2));
 }
 function lookup(q,l){l=key(l);q=normalize(q);if(!q)return null;
+ const security=w.PGAISecurityCopy?.[l];if(security&&(q==='ai security'||q.includes(normalize(security[0]))||/prompt injection|prompt flood|request flood|flood of prompts|ddos|denial of service|malicious prompt|prompt attack/.test(q)))return 'ai security';
  const live=w.PGProductFacts?.facts?.live?.[l]?.[0];
  if(/\bopen\s*router\b|\bbyom\b|live compare|custom relay|\bfree models?\b|model pricing|api credits/.test(q)||(live&&q.includes(normalize(live))))return 'live compare';
  const apiFaq=normalize(d.querySelector?.('[data-pg-story="7"]')?.textContent);
@@ -28,6 +29,7 @@ function lookup(q,l){l=key(l);q=normalize(q);if(!q)return null;
  return null;
 }
 function answerTopic(topic,l,answer){l=key(l);const f=w.PGProductFacts?.facts,dict=w._pgI18n?.dictionary?.[l]||{},r=provider(l);
+ if(topic==='ai security'&&w.PGAISecurityCopy?.[l])return join('**'+w.PGAISecurityCopy[l][0]+'**',w.PGAISecurityCopy[l][1]);
  if(topic==='live compare'&&w.PGProductFacts?.liveAnswer)return join(w.PGProductFacts.liveAnswer(l),w.PGProductFacts.pricingMarkdown(l));
  if(topic==='api'&&w.PGProductFacts?.liveAnswer)return join(f?.standard?.[l],w.PGProductFacts.liveAnswer(l),w.PGProductFacts.pricingMarkdown(l));
  if(topic==='provider access')return r;
@@ -41,10 +43,10 @@ function answerTopic(topic,l,answer){l=key(l);const f=w.PGProductFacts?.facts,di
 }
 function apply(){const chat=w._pgChatI18n,prov=w.PGProviderAccessCopy;if(!chat||!prov)return;
  for(const l of Object.keys(locales)){const k=l==='ZH_TW'?'ZH-TW':l,labels=chat.TOPICS[k]||(chat.TOPICS[k]={});
-  labels._providerAccess=prov[l][0];labels._latestWorkflow=locales[l].label;
+  labels._aiSecurity=w.PGAISecurityCopy?.[l]?.[0];labels._providerAccess=prov[l][0];labels._latestWorkflow=locales[l].label;
  }
  const sel=d.getElementById('pgChat-topics-select');if(sel){const l=key(),labels=chat.getTopics(l);
- for(const o of sel.options){if(o.value==='AI provider access')o.textContent=labels._providerAccess;if(o.value==='Latest workflow updates')o.textContent=labels._latestWorkflow;}}
+ for(const o of sel.options){if(o.value==='AI security'&&labels._aiSecurity)o.textContent=labels._aiSecurity;if(o.value==='AI provider access')o.textContent=labels._providerAccess;if(o.value==='Latest workflow updates')o.textContent=labels._latestWorkflow;}}
  if(w.pgChat?.renderWelcome&&!d.querySelector('#pgChat-messages .pgChat-msg.user'))w.pgChat.renderWelcome();
 }
 w.PGChatUpdates={locales,lookup,answerTopic,provider,recent};
