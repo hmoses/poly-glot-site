@@ -1,0 +1,23 @@
+{
+  "locale": "PT",
+  "actualBrowserUI": true,
+  "simulatedResponses": true,
+  "noExternalProviderCalls": true,
+  "sha256": {
+    "showcase-desktop.jpg": "05608be8ebc440353be7865c95997fa8420f47274e9ceecbc1eb4caf8a492708",
+    "showcase-tablet.jpg": "d61bb77f9d6c797d7d194586eb141dab2a160f5c2fee77d73ef65d3435ce86d7",
+    "showcase-mobile.jpg": "15f09b2ef1b7a9fc90f8dc800f00beff43f6b55268de85c673cfa2e891d581ae",
+    "web-template-builder.jpg": "d083b0d1cdcd7d3bf32d52ac1fbbc37fb8f85f92bd2693ce459ef6e6aa98f62d",
+    "web-template-builder.mp4": "ff9e1fcb646311d1fc1f2d7e6fdebd205fedc9ceaf24af93fa7643ca12fbaf1e",
+    "web-ask-any-ai.jpg": "9f08e6e7de7266175d4f9e8829027db9275dcb22e35492a0cbdef40e572b5727",
+    "web-ask-any-ai.mp4": "eaea8473916e130eb26907ed089646e1b15b6fd1809bca469bf26a410b0f1d82",
+    "web-manual-compare.jpg": "9958615c0647c2654e7fcda7696b8aa988bc228b216a3f84e374c418c2170274",
+    "web-manual-compare.mp4": "b63a7c5d004d10ee6c762f0fcff67c567937179b584c774b814b145ea22227a9",
+    "web-live-compare.jpg": "698550eeac541baed63c08eaffa41ab95ec125b058d17545f34d9caa887e6c16",
+    "web-live-compare.mp4": "c13ec46dc9af05216bd8422c80dbfad142b25a8cc9100369221cf33d509daeb2",
+    "web-magic-studio.jpg": "0b07c593691ef5b818e6c3c6c79c3895ce5d86bfc90d42440d0fd97d157ba383",
+    "web-magic-studio.mp4": "5123b49d52b9adc9d6eb37594f4057c75cc3e7ef86bf65906dcef640d9a32ea7",
+    "web-magic-studio-mobile.jpg": "29b8eb04bcf50bb70509a8fe2fce03815433997ebdd3f413e79731870d16df5d",
+    "web-magic-studio-mobile.mp4": "e1d5eb3b05dce2335cf676a6e3e6b4006bcc95690bf9e4eebc53ae17dcffcf4f"
+  }
+}

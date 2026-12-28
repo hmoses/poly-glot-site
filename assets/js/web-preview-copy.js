@@ -59,7 +59,7 @@
     "tabletCaption": "Prepara un prompt compartido y pega las respuestas en Comparar.",
     "mobile": "Navegador móvil",
     "mobileCaption": "Crea prompts creativos y tarjetas visuales locales sobre la marcha.",
-    "demoNote": "Grabaciones reales del navegador en inglés con datos de ejemplo. Demostraciones sin sonido, con pausa; sin llamadas a proveedores de IA.",
+    "demoNote": "Grabaciones reales del navegador en español con datos de ejemplo. Demostraciones sin sonido, con pausa; sin llamadas a proveedores de IA.",
     "templates": "Plantillas",
     "templateCaption": "2.075 plantillas especializadas para programación, investigación, escritura, negocios, creatividad y trabajo cotidiano. Busca, filtra por categoría, rellena campos estructurados y genera prompts reutilizables.",
     "ask": "Pregunta a cualquier IA",
@@ -79,7 +79,7 @@
     "nativeDownload": "Descargar en App Store",
     "hosted": "Próxima aplicación alojada en el navegador: sin dispositivo Apple ni instalación.",
     "liveCompare": "Comparación en directo · OpenRouter",
-    "liveCompareCaption": "Selecciona modelos, usa tu propia clave API de OpenRouter y recibe respuestas en paralelo. Esta demostración en inglés usa respuestas simuladas; aquí no se realizan llamadas reales a proveedores."
+    "liveCompareCaption": "Selecciona modelos, usa tu propia clave API de OpenRouter y recibe respuestas en paralelo. Esta demostración en español usa respuestas simuladas; aquí no se realizan llamadas reales a proveedores."
   },
   "FR": {
     "title": "Poly-Glot dans votre navigateur",
@@ -100,7 +100,7 @@
     "tabletCaption": "Préparez un prompt commun et collez les réponses dans Comparer.",
     "mobile": "Navigateur mobile",
     "mobileCaption": "Créez des prompts créatifs et des cartes visuelles locales en déplacement.",
-    "demoNote": "Enregistrements réels du navigateur en anglais avec données d’exemple. Démonstrations silencieuses, pouvant être mises en pause ; aucun appel de fournisseur IA.",
+    "demoNote": "Enregistrements réels du navigateur en français avec données d’exemple. Démonstrations silencieuses, pouvant être mises en pause ; aucun appel de fournisseur IA.",
     "templates": "Modèles",
     "templateCaption": "2 075 modèles spécialisés pour la programmation, la recherche, l’écriture, les affaires, la créativité et le travail quotidien. Recherchez, filtrez par catégorie, remplissez des champs structurés et générez des prompts réutilisables.",
     "ask": "Demandez à n'importe quelle IA",
@@ -120,7 +120,7 @@
     "nativeDownload": "Télécharger sur l’App Store",
     "hosted": "Prochaine application hébergée dans le navigateur — aucun appareil Apple ni installation requis.",
     "liveCompare": "Comparaison en direct · OpenRouter",
-    "liveCompareCaption": "Choisissez les modèles, utilisez votre propre clé API OpenRouter et recevez les réponses côte à côte. Cette démo en anglais utilise des réponses simulées ; aucun appel fournisseur réel ici."
+    "liveCompareCaption": "Choisissez les modèles, utilisez votre propre clé API OpenRouter et recevez les réponses côte à côte. Cette démo en français utilise des réponses simulées ; aucun appel fournisseur réel ici."
   },
   "DE": {
     "title": "Poly-Glot im Browser",
@@ -141,7 +141,7 @@
     "tabletCaption": "Bereiten Sie einen gemeinsamen Prompt vor und fügen Sie Antworten im Vergleich ein.",
     "mobile": "Mobiler Browser",
     "mobileCaption": "Erstellen Sie kreative Prompts und lokale Bildkarten unterwegs.",
-    "demoNote": "Tatsächliche Browseraufnahmen auf Englisch mit Beispieldaten. Stille, pausierbare Demos; keine KI-Anbieteraufrufe.",
+    "demoNote": "Tatsächliche Browseraufnahmen auf Deutsch mit Beispieldaten. Stille, pausierbare Demos; keine KI-Anbieteraufrufe.",
     "templates": "Vorlagen",
     "templateCaption": "2.075 zweckgerichtete Vorlagen für Programmierung, Forschung, Schreiben, Geschäftliches, Kreativität und Alltag. Suchen, nach Kategorie filtern, strukturierte Felder ausfüllen und wiederverwendbare Prompts erstellen.",
     "ask": "Frag jede KI",
@@ -161,7 +161,7 @@
     "nativeDownload": "Im App Store laden",
     "hosted": "Demnächst gehostete Browser-App — kein Apple-Gerät und keine Installation erforderlich.",
     "liveCompare": "Live-Vergleich · OpenRouter",
-    "liveCompareCaption": "Modelle auswählen, eigenen OpenRouter-API-Schlüssel eingeben und Antworten nebeneinander streamen. Diese englische Demo nutzt simulierte Antworten; echte Anbieteraufrufe sind hier deaktiviert."
+    "liveCompareCaption": "Modelle auswählen, eigenen OpenRouter-API-Schlüssel eingeben und Antworten nebeneinander streamen. Diese deutsche Demo nutzt simulierte Antworten; echte Anbieteraufrufe sind hier deaktiviert."
   },
   "IT": {
     "title": "Poly-Glot nel browser",
@@ -182,7 +182,7 @@
     "tabletCaption": "Prepara un prompt condiviso e incolla le risposte in Confronta.",
     "mobile": "Browser mobile",
     "mobileCaption": "Crea prompt creativi e schede visive locali anche in movimento.",
-    "demoNote": "Registrazioni effettive del browser in inglese con dati di esempio. Dimostrazioni silenziose e sospendibili; nessuna chiamata a fornitori AI.",
+    "demoNote": "Registrazioni effettive del browser in italiano con dati di esempio. Dimostrazioni silenziose e sospendibili; nessuna chiamata a fornitori AI.",
     "templates": "Modelli",
     "templateCaption": "2.075 modelli dedicati a programmazione, ricerca, scrittura, lavoro, creatività e attività quotidiane. Cerca, filtra per categoria, compila i campi strutturati e genera prompt riutilizzabili.",
     "ask": "Chiedi a qualsiasi IA",
@@ -202,7 +202,7 @@
     "nativeDownload": "Scarica su App Store",
     "hosted": "Prossima app ospitata nel browser — nessun dispositivo Apple o installazione richiesti.",
     "liveCompare": "Confronto in tempo reale · OpenRouter",
-    "liveCompareCaption": "Scegli i modelli, inserisci la tua chiave API OpenRouter e ricevi le risposte affiancate. Questa demo in inglese usa risposte simulate; nessuna chiamata reale ai provider."
+    "liveCompareCaption": "Scegli i modelli, inserisci la tua chiave API OpenRouter e ricevi le risposte affiancate. Questa demo in italiano usa risposte simulate; nessuna chiamata reale ai provider."
   },
   "PT": {
     "title": "Poly-Glot no navegador",
@@ -223,7 +223,7 @@
     "tabletCaption": "Prepare um prompt partilhado e cole respostas na Comparação.",
     "mobile": "Navegador móvel",
     "mobileCaption": "Crie prompts criativos e cartões visuais locais em movimento.",
-    "demoNote": "Gravações reais do navegador em inglês com dados de exemplo. Demonstrações silenciosas e com pausa; sem chamadas a fornecedores de IA.",
+    "demoNote": "Gravações reais do navegador em português com dados de exemplo. Demonstrações silenciosas e com pausa; sem chamadas a fornecedores de IA.",
     "templates": "Modelos",
     "templateCaption": "2.075 modelos concebidos para programação, investigação, escrita, negócios, criatividade e tarefas do dia a dia. Pesquise, filtre por categoria, preencha campos estruturados e gere prompts reutilizáveis.",
     "ask": "Pergunte a qualquer IA",
@@ -243,7 +243,7 @@
     "nativeDownload": "Baixe na App Store",
     "hosted": "Próximo aplicativo hospedado no navegador — sem dispositivo Apple ou instalação.",
     "liveCompare": "Comparação em direto · OpenRouter",
-    "liveCompareCaption": "Escolha modelos, use a sua chave API OpenRouter e receba respostas lado a lado. Esta demonstração em inglês usa respostas simuladas; não há chamadas reais aos fornecedores."
+    "liveCompareCaption": "Escolha modelos, use a sua chave API OpenRouter e receba respostas lado a lado. Esta demonstração em português usa respostas simuladas; não há chamadas reais aos fornecedores."
   },
   "NL": {
     "title": "Poly-Glot in je browser",
@@ -264,7 +264,7 @@
     "tabletCaption": "Bereid één gedeelde prompt voor en plak de antwoorden in Vergelijken.",
     "mobile": "Mobiele browser",
     "mobileCaption": "Maak creatieve prompts en lokale visuele kaarten onderweg.",
-    "demoNote": "Echte browseropnamen in het Engels met voorbeeldgegevens. Stille demo’s die kunnen worden gepauzeerd; geen aanroepen naar AI-aanbieders.",
+    "demoNote": "Echte browseropnamen in het Nederlands met voorbeeldgegevens. Stille demo’s die kunnen worden gepauzeerd; geen aanroepen naar AI-aanbieders.",
     "templates": "Sjablonen",
     "templateCaption": "2.075 doelgerichte sjablonen voor programmeren, onderzoek, schrijven, ondernemen, creativiteit en dagelijks werk. Zoek, filter op categorie, vul gestructureerde velden in en genereer herbruikbare prompts.",
     "ask": "Vraag het aan elke AI",
@@ -284,7 +284,7 @@
     "nativeDownload": "Download in de App Store",
     "hosted": "Binnenkort een gehoste browser-app — geen Apple-apparaat of installatie nodig.",
     "liveCompare": "Live vergelijken · OpenRouter",
-    "liveCompareCaption": "Kies modellen, gebruik uw eigen OpenRouter-API-sleutel en stream antwoorden naast elkaar. Deze Engelstalige demo gebruikt gesimuleerde antwoorden; echte provideroproepen zijn hier uitgeschakeld."
+    "liveCompareCaption": "Kies modellen, gebruik uw eigen OpenRouter-API-sleutel en stream antwoorden naast elkaar. Deze Nederlandstalige demo gebruikt gesimuleerde antwoorden; echte provideroproepen zijn hier uitgeschakeld."
   },
   "RU": {
     "title": "Poly-Glot в браузере",
@@ -305,7 +305,7 @@
     "tabletCaption": "Подготовьте один общий промпт и вставьте ответы в режим сравнения.",
     "mobile": "Мобильный браузер",
     "mobileCaption": "Создавайте творческие промпты и локальные визуальные карточки в дороге.",
-    "demoNote": "Реальные записи браузера на английском с демонстрационными данными. Без звука, с паузой; без вызовов ИИ-поставщиков.",
+    "demoNote": "Реальные записи браузера на русском с демонстрационными данными. Без звука, с паузой; без вызовов ИИ-поставщиков.",
     "templates": "Шаблоны",
     "templateCaption": "2 075 специализированных шаблонов для программирования, исследований, письма, бизнеса, творчества и повседневных задач. Ищите, фильтруйте по категории, заполняйте структурированные поля и создавайте повторно используемые промпты.",
     "ask": "Спросите любой ИИ",
@@ -325,7 +325,7 @@
     "nativeDownload": "Скачать в App Store",
     "hosted": "Скоро облачное браузерное приложение — устройство Apple и установка не нужны.",
     "liveCompare": "Сравнение в реальном времени · OpenRouter",
-    "liveCompareCaption": "Выберите модели, введите свой API-ключ OpenRouter и получайте ответы одновременно. Эта демонстрация на английском использует имитацию ответов; реальные запросы к поставщикам отключены."
+    "liveCompareCaption": "Выберите модели, введите свой API-ключ OpenRouter и получайте ответы одновременно. Эта демонстрация на русском использует имитацию ответов; реальные запросы к поставщикам отключены."
   },
   "ZH": {
     "title": "在浏览器中使用 Poly-Glot",
@@ -387,7 +387,7 @@
     "tabletCaption": "準備一個共用提示詞，將回答貼到比較模式。",
     "mobile": "行動瀏覽器",
     "mobileCaption": "隨身建立創意提示詞和本機視覺卡片。",
-    "demoNote": "使用示例資料的實際英文瀏覽器錄影。無聲、可暫停的示範；未呼叫 AI 服務商。",
+    "demoNote": "使用示例資料的實際繁體中文瀏覽器錄影。無聲、可暫停的示範；未呼叫 AI 服務商。",
     "templates": "範本",
     "templateCaption": "2,075 個專門設計的範本，涵蓋程式設計、研究、寫作、商務、創意和日常工作。搜尋、依類別篩選、填寫結構化欄位，並建立可重複使用的提示詞。",
     "ask": "問任何AI",
@@ -407,7 +407,7 @@
     "nativeDownload": "在 App Store 下載",
     "hosted": "即將推出託管瀏覽器應用程式——無需 Apple 裝置或安裝。",
     "liveCompare": "即時比較 · OpenRouter",
-    "liveCompareCaption": "選擇模型，輸入自己的 OpenRouter API 金鑰，並排串流顯示回答。本英文示範使用模擬回答，此處未啟用真實供應商呼叫。"
+    "liveCompareCaption": "選擇模型，輸入自己的 OpenRouter API 金鑰，並排串流顯示回答。本繁體中文示範使用模擬回答，此處未啟用真實供應商呼叫。"
   },
   "JA": {
     "title": "ブラウザで Poly-Glot",
@@ -428,7 +428,7 @@
     "tabletCaption": "共通プロンプトを準備し、回答を比較機能に貼り付けます。",
     "mobile": "モバイルブラウザ",
     "mobileCaption": "外出先でクリエイティブなプロンプトを作成し、端末内でビジュアルカードを作れます。",
-    "demoNote": "サンプルデータを使用した英語の実際のブラウザ録画。無音で一時停止可能なデモです。AI プロバイダーは呼び出していません。",
+    "demoNote": "サンプルデータを使用した日本語の実際のブラウザ録画。無音で一時停止可能なデモです。AI プロバイダーは呼び出していません。",
     "templates": "テンプレート",
     "templateCaption": "コーディング、調査、執筆、ビジネス、創作や日常業務のための 2,075 種類のテンプレート。検索、カテゴリでの絞り込み、構造化された項目への入力で再利用可能なプロンプトを作成できます。",
     "ask": "どのAIにも聞ける",
@@ -448,7 +448,7 @@
     "nativeDownload": "App Storeでダウンロード",
     "hosted": "近日公開のホスト型ブラウザアプリ — Apple デバイスやインストールは不要です。",
     "liveCompare": "ライブ比較 · OpenRouter",
-    "liveCompareCaption": "モデルを選び、独自の OpenRouter API キーを入力して回答を並列表示します。この英語デモは模擬回答を使用し、実際のプロバイダー呼び出しは行いません。"
+    "liveCompareCaption": "モデルを選び、独自の OpenRouter API キーを入力して回答を並列表示します。この日本語デモは模擬回答を使用し、実際のプロバイダー呼び出しは行いません。"
   },
   "KO": {
     "title": "브라우저에서 Poly-Glot",
@@ -469,7 +469,7 @@
     "tabletCaption": "공유 프롬프트 하나를 준비하고 응답을 비교 기능에 붙여 넣으세요.",
     "mobile": "모바일 브라우저",
     "mobileCaption": "이동 중에도 창의적인 프롬프트를 만들고 기기에서 시각 카드를 제작하세요.",
-    "demoNote": "샘플 데이터를 사용한 실제 영어 브라우저 녹화입니다. 무음이며 일시 정지할 수 있고 AI 제공업체 호출은 없습니다.",
+    "demoNote": "샘플 데이터를 사용한 실제 한국어 브라우저 녹화입니다. 무음이며 일시 정지할 수 있고 AI 제공업체 호출은 없습니다.",
     "templates": "템플릿",
     "templateCaption": "코딩, 연구, 글쓰기, 비즈니스, 창작, 일상 업무를 위한 2,075개의 목적별 템플릿입니다. 검색하고 범주별로 필터링하며 구조화된 필드를 채워 재사용 가능한 프롬프트를 생성하세요.",
     "ask": "아무 AI에게 물어봐",
@@ -489,7 +489,7 @@
     "nativeDownload": "App Store에서 다운로드",
     "hosted": "출시 예정인 호스팅 브라우저 앱 — Apple 기기나 설치가 필요 없습니다.",
     "liveCompare": "실시간 비교 · OpenRouter",
-    "liveCompareCaption": "모델을 선택하고 자신의 OpenRouter API 키를 입력해 응답을 나란히 스트리밍합니다. 이 영어 데모는 모의 응답을 사용하며 실제 공급자 호출은 하지 않습니다."
+    "liveCompareCaption": "모델을 선택하고 자신의 OpenRouter API 키를 입력해 응답을 나란히 스트리밍합니다. 이 한국어 데모는 모의 응답을 사용하며 실제 공급자 호출은 하지 않습니다."
   },
   "AR": {
     "title": "Poly-Glot في متصفحك",
@@ -510,7 +510,7 @@
     "tabletCaption": "جهّز مطالبة مشتركة والصق الإجابات في المقارنة.",
     "mobile": "متصفح الهاتف",
     "mobileCaption": "أنشئ مطالبات إبداعية وبطاقات مرئية محلية أثناء التنقل.",
-    "demoNote": "تسجيلات فعلية للمتصفح باللغة الإنجليزية ببيانات نموذجية. عروض صامتة قابلة للإيقاف المؤقت؛ دون استدعاء مزود ذكاء اصطناعي.",
+    "demoNote": "تسجيلات فعلية للمتصفح باللغة العربية ببيانات نموذجية. عروض صامتة قابلة للإيقاف المؤقت؛ دون استدعاء مزود ذكاء اصطناعي.",
     "templates": "القوالب",
     "templateCaption": "2,075 قالبًا مخصصًا للبرمجة والبحث والكتابة والأعمال والإبداع والعمل اليومي. ابحث وصفِّ حسب الفئة واملأ الحقول المنظمة وأنشئ مطالبات قابلة لإعادة الاستخدام.",
     "ask": "اسأل أي ذكاء اصطناعي",
@@ -530,7 +530,7 @@
     "nativeDownload": "تنزيل من App Store",
     "hosted": "تطبيق متصفح مستضاف قريبًا — لا حاجة إلى جهاز Apple أو تثبيت.",
     "liveCompare": "مقارنة مباشرة · OpenRouter",
-    "liveCompareCaption": "اختر النماذج وأدخل مفتاح OpenRouter API الخاص بك واعرض الإجابات جنبًا إلى جنب. يستخدم هذا العرض بالإنجليزية إجابات محاكاة؛ لا توجد اتصالات فعلية بمزودي الخدمة."
+    "liveCompareCaption": "اختر النماذج وأدخل مفتاح OpenRouter API الخاص بك واعرض الإجابات جنبًا إلى جنب. يستخدم هذا العرض بالعربية إجابات محاكاة؛ لا توجد اتصالات فعلية بمزودي الخدمة."
   },
   "HI": {
     "title": "अपने ब्राउज़र में Poly-Glot",
@@ -1557,4 +1557,4 @@
     "liveCompare": "ቀጥታ ማወዳደር · OpenRouter",
     "liveCompareCaption": "ሞዴሎችን ይምረጡ፣ የራስዎን OpenRouter API ቁልፍ ያስገቡ እና መልሶችን ጎን ለጎን ያሳዩ። ይህ የእንግሊዝኛ ማሳያ የተመሰሉ መልሶችን ይጠቀማል፤ እውነተኛ የአቅራቢ ጥሪዎች አልነቁም።"
   }
-};if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status;const src=e.getAttribute('src');if(src?.includes('/web-preview/')||src?.startsWith('assets/img/web-preview/'))e.setAttribute('src',src.replace(/(?:fi\/)?coming-soon-launch\.webp$/, (c==='FI'?'fi/':'')+'coming-soon-launch.webp'))});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
+};if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status;const src=e.getAttribute('src');if(src?.includes('/web-preview/')||src?.startsWith('assets/img/web-preview/'))e.setAttribute('src',src.replace(/(web-preview\/)(?:[a-z]{2}(?:-[a-z]+)?\/)?coming-soon-launch\.webp$/, '$1'+(c==='EN'||!copy[c]?'':(({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase())+'/'))+'coming-soon-launch.webp'))});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
