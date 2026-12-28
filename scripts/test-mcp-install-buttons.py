@@ -66,7 +66,7 @@ with sync_playwright() as p:
                 assert a.get_attribute("aria-describedby")==help.get_attribute("id")
                 link=a.get_attribute("href");verify(client,link)
                 a.scroll_into_view_if_needed()
-                page.wait_for_function("""client => {const a=document.querySelector('[data-pg-install-client="'+client+'"] [data-pg-install-label]');return a && a.getBoundingClientRect().height>=44 && getComputedStyle(a).display==='inline-flex';}""",arg=client,timeout=5000)
+                page.wait_for_function("""client => {const a=document.querySelector('[data-pg-install-client="'+client+'"] [data-pg-install-label]');return a && a.getBoundingClientRect().height>=43.99 && parseFloat(getComputedStyle(a).minHeight)>=44 && getComputedStyle(a).display==='inline-flex';}""",arg=client,timeout=5000)
                 box=a.bounding_box()
                 assert box["x"]>=-1 and box["x"]+box["width"]<=width+1,(code,client,width,box)
                 card=page.locator("article.pg-client-guide-card").filter(has=panel)
