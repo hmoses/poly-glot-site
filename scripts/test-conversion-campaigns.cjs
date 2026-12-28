@@ -1,0 +1,14 @@
+'use strict';
+const assert=require('node:assert/strict'), fs=require('node:fs'), {chromium,webkit}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const top=['compare-ai-tools.html','multilingual-ai-workspace.html','prompt-templates.html','mcp-integrations.html','privacy-and-pricing.html'];
+const locales=Object.keys(require('../assets/js/web-preview-copy.js'));assert.equal(locales.length,38);
+for(const file of ['index.html',...locales.filter(x=>x!=='EN').map(x=>'lang/'+({ZH:'zh-hans',ZH_TW:'zh-hant'}[x]||x.toLowerCase())+'/index.html')]){const s=fs.readFileSync(file,'utf8');assert(s.includes('pg-web-preview-link'));assert(s.includes('id6804499285'));assert(s.includes('conversion-campaigns.js'));}
+for(const f of top){const s=fs.readFileSync(f,'utf8');assert(s.includes('pg-topic-web-preview'));assert(s.includes('id6804499285'));}
+const base='http://127.0.0.1:8898/',q='?utm_source=linkedin&utm_medium=organic_social&utm_campaign=pg_202612_web_preview&utm_content=eg_ar';
+(async()=>{for(const engine of [chromium,webkit]){const browser=await engine.launch();try{const ctx=await browser.newContext({viewport:{width:390,height:844}});await ctx.route(/^https?:\/\/(?!127\.0\.0\.1:8898)/,r=>r.abort());const p=await ctx.newPage();
+for(const f of top){await p.goto(base+f+q);await p.waitForFunction(()=>window.PGMarketingCampaign);const a=p.locator('.pg-topic-web-preview');assert(await a.isVisible());assert((await a.getAttribute('href')).includes('utm_content=eg_ar'));await p.evaluate(()=>{window._pgI18n={curLang:()=> 'AR'};window.dispatchEvent(new Event('pg:languagechange'))});assert((await a.getAttribute('href')).includes('lang/ar/web-preview.html'));assert.equal(await a.textContent(),require('../assets/js/web-preview-copy.js').AR.cta);}
+await p.goto(base+'lang/ar/web-preview.html'+q);await p.waitForFunction(()=>window.PGMarketingCampaign);await p.locator('[data-analytics-allow]').click();let rows=await p.evaluate(()=>window.dataLayer.map(x=>Array.from(x)));assert(rows.some(x=>x[0]==='config'&&x[2].campaign_content==='eg_ar'));assert(rows.some(x=>x[0]==='event'&&x[1]==='page_view'));assert(!JSON.stringify(rows).includes('utm_'));
+const a=p.locator('.pg-web-preview-apple');await a.evaluate(el=>{el.addEventListener('click',e=>e.preventDefault(),{once:true});el.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true}));});rows=await p.evaluate(()=>window.dataLayer.map(x=>Array.from(x)));assert(rows.some(x=>x[0]==='event'&&x[1]==='app_store_click'));
+await p.goto(base+'web-preview.html'+q.replace('eg_ar','private-input'));assert.equal(await p.evaluate(()=>PGMarketingCampaign.read()),null);
+await ctx.close();console.log('PASS',engine.name(),'38 country-ready home routes, five topic CTAs, bounded localized links and consented campaign attribution');
+}finally{await browser.close()}}})().catch(e=>{console.error(e);process.exit(1)});

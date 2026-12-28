@@ -13,7 +13,8 @@ function load(){
  window['ga-disable-'+ID]=false;
  gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
  gtag('js',new Date());
- gtag('config',ID,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,ignore_referrer:false});
+ const c=window.PGMarketingCampaign?.read();
+ gtag('config',ID,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,ignore_referrer:false,...(c?{campaign_source:c.source,campaign_medium:c.medium,campaign_name:c.campaign,campaign_content:c.content}:{})});
  const tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.append(tag);
 }
 function track(event,params={}){
@@ -30,6 +31,6 @@ function change(value,store){
 allow.addEventListener('click',()=>{if(!enabled)change(true,true)});
 deny.addEventListener('click',()=>change(false,true));
 try{if(localStorage.getItem(KEY)==='yes')change(true,false)}catch(_){}
-document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(a.matches('.pg-web-preview-apple,.pg-web-coming-soon-native'))track('web_preview_native_click');else if(a.matches('[href="#web-preview-demos"]'))track('web_preview_demo_open');else if(a.matches('.pg-web-preview-lang-option'))track('web_preview_language_select')});
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(a.matches('.pg-web-preview-apple,.pg-web-coming-soon-native')){track('web_preview_native_click');track('app_store_click',{cta_placement:'web_preview'});}else if(a.matches('[href="#web-preview-demos"]'))track('web_preview_demo_open');else if(a.matches('.pg-web-preview-lang-option'))track('web_preview_language_select')});
 document.addEventListener('play',e=>{if(e.target instanceof HTMLVideoElement)track('web_preview_demo_play')},true);
 })();

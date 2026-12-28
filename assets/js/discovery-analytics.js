@@ -116,6 +116,7 @@
       if (!a) return;
       var target;
       try { target = new URL(a.href, location.href); } catch (_) { return; }
+      if(target.origin===location.origin&&target.pathname.endsWith('/web-preview.html')){send('web_preview_click',{page_path:location.pathname,landing_intent:intent,site_locale:locale(),cta_placement:placement(a),transport_type:'beacon'});return;}
       if (target.hostname !== 'apps.apple.com') return;
       if (!/id6804499285(?:$|\/)/.test(target.pathname)) return;
       target=route(a,target);
