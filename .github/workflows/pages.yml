@@ -25,6 +25,9 @@ jobs:
         run: |
           node scripts/build-localized-landings.cjs
           node scripts/test-acquisition.cjs
+          node scripts/test-web-workspace-launch.cjs
+          node scripts/test-web-workspace-seo.cjs
+          node --check assets/js/web-workspace-copy.js
           node --check assets/js/acquisition-copy.js
           node --check assets/js/release-display.js
           node --check assets/js/discovery-analytics.js
@@ -62,6 +65,7 @@ jobs:
           node scripts/test-live-compare-pricing.cjs
           node scripts/test-compact-marketing.cjs
           node scripts/test-acquisition-browser.cjs
+          node scripts/test-web-workspace-launch-browser.cjs
           node scripts/test-premium-redesign.cjs
           node scripts/test-compare-response-transition.cjs
           node scripts/test-story-animation.cjs
