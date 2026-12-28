@@ -1,0 +1,230 @@
+{
+  "EN": {
+    "analyticsTitle": "Optional usage analytics",
+    "analyticsAllow": "Allow optional usage analytics",
+    "analyticsDisable": "Turn off optional usage analytics",
+    "analyticsPrivacy": "Analytics do not record prompts, AI responses, passwords, API keys or payment card details."
+  },
+  "EL": {
+    "analyticsTitle": "Προαιρετικά αναλυτικά στοιχεία χρήσης",
+    "analyticsAllow": "Να επιτρέπονται τα προαιρετικά αναλυτικά στοιχεία χρήσης",
+    "analyticsDisable": "Απενεργοποίηση προαιρετικών αναλυτικών στοιχείων χρήσης",
+    "analyticsPrivacy": "Τα αναλυτικά στοιχεία δεν καταγράφουν προτροπές, απαντήσεις AI, κωδικούς πρόσβασης, κλειδιά API ή στοιχεία καρτών πληρωμής."
+  },
+  "ES": {
+    "analyticsTitle": "Análisis de uso opcionales",
+    "analyticsAllow": "Permitir análisis de uso opcionales",
+    "analyticsDisable": "Desactivar análisis de uso opcionales",
+    "analyticsPrivacy": "Los análisis no registran instrucciones, respuestas de IA, contraseñas, claves API ni datos de tarjetas de pago."
+  },
+  "FR": {
+    "analyticsTitle": "Statistiques d’utilisation facultatives",
+    "analyticsAllow": "Autoriser les statistiques d’utilisation facultatives",
+    "analyticsDisable": "Désactiver les statistiques d’utilisation facultatives",
+    "analyticsPrivacy": "Les statistiques n’enregistrent ni vos instructions, ni les réponses de l’IA, ni vos mots de passe, clés API ou données de carte bancaire."
+  },
+  "DE": {
+    "analyticsTitle": "Optionale Nutzungsanalyse",
+    "analyticsAllow": "Optionale Nutzungsanalyse erlauben",
+    "analyticsDisable": "Optionale Nutzungsanalyse deaktivieren",
+    "analyticsPrivacy": "Die Analyse erfasst keine Prompts, KI-Antworten, Passwörter, API-Schlüssel oder Zahlungskartendaten."
+  },
+  "IT": {
+    "analyticsTitle": "Analisi di utilizzo facoltativa",
+    "analyticsAllow": "Consenti l’analisi di utilizzo facoltativa",
+    "analyticsDisable": "Disattiva l’analisi di utilizzo facoltativa",
+    "analyticsPrivacy": "L’analisi non registra prompt, risposte dell’IA, password, chiavi API o dati delle carte di pagamento."
+  },
+  "PT": {
+    "analyticsTitle": "Análise de uso opcional",
+    "analyticsAllow": "Permitir análise de uso opcional",
+    "analyticsDisable": "Desativar análise de uso opcional",
+    "analyticsPrivacy": "A análise não registra prompts, respostas de IA, senhas, chaves de API nem dados de cartões de pagamento."
+  },
+  "NL": {
+    "analyticsTitle": "Optionele gebruiksanalyse",
+    "analyticsAllow": "Optionele gebruiksanalyse toestaan",
+    "analyticsDisable": "Optionele gebruiksanalyse uitschakelen",
+    "analyticsPrivacy": "De analyse registreert geen prompts, AI-antwoorden, wachtwoorden, API-sleutels of betaalkaartgegevens."
+  },
+  "RU": {
+    "analyticsTitle": "Необязательная аналитика использования",
+    "analyticsAllow": "Разрешить необязательную аналитику использования",
+    "analyticsDisable": "Отключить необязательную аналитику использования",
+    "analyticsPrivacy": "Аналитика не записывает запросы, ответы ИИ, пароли, ключи API или данные платёжных карт."
+  },
+  "ZH": {
+    "analyticsTitle": "可选的使用情况分析",
+    "analyticsAllow": "允许可选的使用情况分析",
+    "analyticsDisable": "关闭可选的使用情况分析",
+    "analyticsPrivacy": "分析不会记录提示词、AI 回复、密码、API 密钥或付款卡信息。"
+  },
+  "ZH_TW": {
+    "analyticsTitle": "選用的使用情況分析",
+    "analyticsAllow": "允許選用的使用情況分析",
+    "analyticsDisable": "關閉選用的使用情況分析",
+    "analyticsPrivacy": "分析不會記錄提示詞、AI 回覆、密碼、API 金鑰或付款卡資訊。"
+  },
+  "JA": {
+    "analyticsTitle": "任意の利用状況分析",
+    "analyticsAllow": "任意の利用状況分析を許可する",
+    "analyticsDisable": "任意の利用状況分析を無効にする",
+    "analyticsPrivacy": "分析ではプロンプト、AI の回答、パスワード、API キー、決済カード情報を記録しません。"
+  },
+  "KO": {
+    "analyticsTitle": "선택적 사용 분석",
+    "analyticsAllow": "선택적 사용 분석 허용",
+    "analyticsDisable": "선택적 사용 분석 끄기",
+    "analyticsPrivacy": "분석은 프롬프트, AI 응답, 비밀번호, API 키 또는 결제 카드 정보를 기록하지 않습니다."
+  },
+  "AR": {
+    "analyticsTitle": "تحليلات الاستخدام الاختيارية",
+    "analyticsAllow": "السماح بتحليلات الاستخدام الاختيارية",
+    "analyticsDisable": "إيقاف تحليلات الاستخدام الاختيارية",
+    "analyticsPrivacy": "لا تسجّل التحليلات المطالبات أو إجابات الذكاء الاصطناعي أو كلمات المرور أو مفاتيح API أو بيانات بطاقات الدفع."
+  },
+  "HI": {
+    "analyticsTitle": "वैकल्पिक उपयोग विश्लेषण",
+    "analyticsAllow": "वैकल्पिक उपयोग विश्लेषण की अनुमति दें",
+    "analyticsDisable": "वैकल्पिक उपयोग विश्लेषण बंद करें",
+    "analyticsPrivacy": "विश्लेषण प्रॉम्प्ट, AI उत्तर, पासवर्ड, API कुंजियाँ या भुगतान कार्ड के विवरण दर्ज नहीं करता।"
+  },
+  "BN": {
+    "analyticsTitle": "ঐচ্ছিক ব্যবহার বিশ্লেষণ",
+    "analyticsAllow": "ঐচ্ছিক ব্যবহার বিশ্লেষণের অনুমতি দিন",
+    "analyticsDisable": "ঐচ্ছিক ব্যবহার বিশ্লেষণ বন্ধ করুন",
+    "analyticsPrivacy": "বিশ্লেষণ প্রম্পট, AI উত্তর, পাসওয়ার্ড, API কী বা পেমেন্ট কার্ডের বিবরণ রেকর্ড করে না।"
+  },
+  "TR": {
+    "analyticsTitle": "İsteğe bağlı kullanım analitiği",
+    "analyticsAllow": "İsteğe bağlı kullanım analitiğine izin ver",
+    "analyticsDisable": "İsteğe bağlı kullanım analitiğini kapat",
+    "analyticsPrivacy": "Analitik istemleri, yapay zekâ yanıtlarını, parolaları, API anahtarlarını veya ödeme kartı bilgilerini kaydetmez."
+  },
+  "PL": {
+    "analyticsTitle": "Opcjonalna analityka użytkowania",
+    "analyticsAllow": "Zezwól na opcjonalną analitykę użytkowania",
+    "analyticsDisable": "Wyłącz opcjonalną analitykę użytkowania",
+    "analyticsPrivacy": "Analityka nie rejestruje poleceń, odpowiedzi AI, haseł, kluczy API ani danych kart płatniczych."
+  },
+  "SV": {
+    "analyticsTitle": "Valfri användningsanalys",
+    "analyticsAllow": "Tillåt valfri användningsanalys",
+    "analyticsDisable": "Stäng av valfri användningsanalys",
+    "analyticsPrivacy": "Analysen registrerar inte prompter, AI-svar, lösenord, API-nycklar eller betalkortsuppgifter."
+  },
+  "NO": {
+    "analyticsTitle": "Valgfri bruksanalyse",
+    "analyticsAllow": "Tillat valgfri bruksanalyse",
+    "analyticsDisable": "Slå av valgfri bruksanalyse",
+    "analyticsPrivacy": "Analysen registrerer ikke ledetekster, KI-svar, passord, API-nøkler eller betalingskortopplysninger."
+  },
+  "DA": {
+    "analyticsTitle": "Valgfri brugsanalyse",
+    "analyticsAllow": "Tillad valgfri brugsanalyse",
+    "analyticsDisable": "Slå valgfri brugsanalyse fra",
+    "analyticsPrivacy": "Analysen registrerer ikke prompts, AI-svar, adgangskoder, API-nøgler eller betalingskortoplysninger."
+  },
+  "FI": {
+    "analyticsTitle": "Valinnainen käyttöanalytiikka",
+    "analyticsAllow": "Salli valinnainen käyttöanalytiikka",
+    "analyticsDisable": "Poista valinnainen käyttöanalytiikka käytöstä",
+    "analyticsPrivacy": "Analytiikka ei tallenna kehotteita, tekoälyn vastauksia, salasanoja, API-avaimia tai maksukorttitietoja."
+  },
+  "HE": {
+    "analyticsTitle": "ניתוח שימוש אופציונלי",
+    "analyticsAllow": "אפשר ניתוח שימוש אופציונלי",
+    "analyticsDisable": "השבת ניתוח שימוש אופציונלי",
+    "analyticsPrivacy": "הניתוח אינו מתעד הנחיות, תשובות AI, סיסמאות, מפתחות API או פרטי כרטיסי תשלום."
+  },
+  "ID": {
+    "analyticsTitle": "Analitik penggunaan opsional",
+    "analyticsAllow": "Izinkan analitik penggunaan opsional",
+    "analyticsDisable": "Nonaktifkan analitik penggunaan opsional",
+    "analyticsPrivacy": "Analitik tidak mencatat prompt, respons AI, kata sandi, kunci API, atau detail kartu pembayaran."
+  },
+  "MS": {
+    "analyticsTitle": "Analitis penggunaan pilihan",
+    "analyticsAllow": "Benarkan analitis penggunaan pilihan",
+    "analyticsDisable": "Matikan analitis penggunaan pilihan",
+    "analyticsPrivacy": "Analitis tidak merekod gesaan, respons AI, kata laluan, kunci API atau butiran kad pembayaran."
+  },
+  "TH": {
+    "analyticsTitle": "การวิเคราะห์การใช้งานแบบเลือกได้",
+    "analyticsAllow": "อนุญาตการวิเคราะห์การใช้งานแบบเลือกได้",
+    "analyticsDisable": "ปิดการวิเคราะห์การใช้งานแบบเลือกได้",
+    "analyticsPrivacy": "การวิเคราะห์จะไม่บันทึกพรอมต์ คำตอบของ AI รหัสผ่าน คีย์ API หรือข้อมูลบัตรชำระเงิน"
+  },
+  "VI": {
+    "analyticsTitle": "Phân tích sử dụng tùy chọn",
+    "analyticsAllow": "Cho phép phân tích sử dụng tùy chọn",
+    "analyticsDisable": "Tắt phân tích sử dụng tùy chọn",
+    "analyticsPrivacy": "Phân tích không ghi lại câu lệnh, câu trả lời AI, mật khẩu, khóa API hoặc thông tin thẻ thanh toán."
+  },
+  "UK": {
+    "analyticsTitle": "Необов’язкова аналітика використання",
+    "analyticsAllow": "Дозволити необов’язкову аналітику використання",
+    "analyticsDisable": "Вимкнути необов’язкову аналітику використання",
+    "analyticsPrivacy": "Аналітика не записує запити, відповіді ШІ, паролі, API-ключі або дані платіжних карток."
+  },
+  "CS": {
+    "analyticsTitle": "Volitelná analytika používání",
+    "analyticsAllow": "Povolit volitelnou analytiku používání",
+    "analyticsDisable": "Vypnout volitelnou analytiku používání",
+    "analyticsPrivacy": "Analytika nezaznamenává zadání, odpovědi AI, hesla, API klíče ani údaje o platebních kartách."
+  },
+  "RO": {
+    "analyticsTitle": "Analiză opțională a utilizării",
+    "analyticsAllow": "Permite analiza opțională a utilizării",
+    "analyticsDisable": "Dezactivează analiza opțională a utilizării",
+    "analyticsPrivacy": "Analiza nu înregistrează solicitările, răspunsurile AI, parolele, cheile API sau datele cardurilor de plată."
+  },
+  "HU": {
+    "analyticsTitle": "Opcionális használati analitika",
+    "analyticsAllow": "Opcionális használati analitika engedélyezése",
+    "analyticsDisable": "Opcionális használati analitika kikapcsolása",
+    "analyticsPrivacy": "Az analitika nem rögzíti az utasításokat, az AI-válaszokat, a jelszavakat, az API-kulcsokat vagy a bankkártyaadatokat."
+  },
+  "SK": {
+    "analyticsTitle": "Voliteľná analytika používania",
+    "analyticsAllow": "Povoliť voliteľnú analytiku používania",
+    "analyticsDisable": "Vypnúť voliteľnú analytiku používania",
+    "analyticsPrivacy": "Analytika nezaznamenáva zadania, odpovede AI, heslá, API kľúče ani údaje o platobných kartách."
+  },
+  "HR": {
+    "analyticsTitle": "Neobavezna analitika korištenja",
+    "analyticsAllow": "Dopusti neobaveznu analitiku korištenja",
+    "analyticsDisable": "Isključi neobaveznu analitiku korištenja",
+    "analyticsPrivacy": "Analitika ne bilježi upite, AI odgovore, lozinke, API ključeve ni podatke o platnim karticama."
+  },
+  "CA": {
+    "analyticsTitle": "Analítica d’ús opcional",
+    "analyticsAllow": "Permet l’analítica d’ús opcional",
+    "analyticsDisable": "Desactiva l’analítica d’ús opcional",
+    "analyticsPrivacy": "L’analítica no registra les instruccions, les respostes de la IA, les contrasenyes, les claus API ni les dades de les targetes de pagament."
+  },
+  "AF": {
+    "analyticsTitle": "Opsionele gebruiksanalise",
+    "analyticsAllow": "Laat opsionele gebruiksanalise toe",
+    "analyticsDisable": "Skakel opsionele gebruiksanalise af",
+    "analyticsPrivacy": "Analise teken nie opdragte, KI-antwoorde, wagwoorde, API-sleutels of betaalkaartbesonderhede aan nie."
+  },
+  "SW": {
+    "analyticsTitle": "Uchanganuzi wa matumizi wa hiari",
+    "analyticsAllow": "Ruhusu uchanganuzi wa matumizi wa hiari",
+    "analyticsDisable": "Zima uchanganuzi wa matumizi wa hiari",
+    "analyticsPrivacy": "Uchanganuzi haurekodi maelekezo, majibu ya AI, nenosiri, funguo za API au taarifa za kadi za malipo."
+  },
+  "HA": {
+    "analyticsTitle": "Nazarin amfani na zaɓi",
+    "analyticsAllow": "Ba da izinin nazarin amfani na zaɓi",
+    "analyticsDisable": "Kashe nazarin amfani na zaɓi",
+    "analyticsPrivacy": "Nazarin ba ya rikodin umarni, amsoshin AI, kalmomin sirri, maɓallan API ko bayanan katunan biyan kuɗi."
+  },
+  "AM": {
+    "analyticsTitle": "አማራጭ የአጠቃቀም ትንታኔ",
+    "analyticsAllow": "አማራጭ የአጠቃቀም ትንታኔን ፍቀድ",
+    "analyticsDisable": "አማራጭ የአጠቃቀም ትንታኔን አጥፋ",
+    "analyticsPrivacy": "ትንታኔው የጽሑፍ መመሪያዎችን፣ የAI ምላሾችን፣ የይለፍ ቃሎችን፣ የAPI ቁልፎችን ወይም የክፍያ ካርድ መረጃዎችን አይመዘግብም።"
+  }
+}
