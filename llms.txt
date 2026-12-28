@@ -123,5 +123,5 @@ Standard Compare uses your chosen AI apps or browser services: copy answers back
 - Public preview: https://hmoses.github.io/poly-glot-site/web-preview.html
 - Paid web subscriptions are not yet available. The planned U.S. rollout begins in California, pending required approvals. The public preview has no sign-in, checkout, or AI provider calls.
 - Planned USD web pricing: $9.99/month or $79.99/year; eligible 3-day trial planned. Web and native Apple subscriptions are separate.
-- The recordings show actual browser template, prompt, manual comparison and local creative workflows using illustrative sample data. They are not native-app recordings or live AI-provider results.
+- The recordings show actual browser template, prompt, manual comparison, simulated Live Compare and local creative workflows using illustrative sample data. They are not native-app recordings or live AI-provider results.
 <!-- PG_WEB_PREVIEW_REF_END -->
