@@ -26,6 +26,7 @@ jobs:
           node scripts/build-localized-landings.cjs
           node scripts/test-acquisition.cjs
           node scripts/test-web-workspace-launch.cjs
+          node scripts/test-web-workspace-seo.cjs
           node --check assets/js/web-workspace-copy.js
           node --check assets/js/acquisition-copy.js
           node --check assets/js/release-display.js
