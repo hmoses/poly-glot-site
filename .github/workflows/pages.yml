@@ -27,6 +27,7 @@ jobs:
           node scripts/test-acquisition.cjs
           node scripts/test-web-public-preview.cjs
           node --check assets/js/web-preview-copy.js
+          node --check assets/js/web-preview-language-menu.js
           node --check assets/js/acquisition-copy.js
           node --check assets/js/release-display.js
           node --check assets/js/discovery-analytics.js
@@ -65,6 +66,7 @@ jobs:
           node scripts/test-compact-marketing.cjs
           node scripts/test-acquisition-browser.cjs
           node scripts/test-web-public-preview-browser.cjs
+          node scripts/test-web-preview-language-menu.cjs
           node scripts/test-premium-redesign.cjs
           node scripts/test-compare-response-transition.cjs
           node scripts/test-story-animation.cjs

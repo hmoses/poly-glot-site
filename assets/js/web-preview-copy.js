@@ -35,7 +35,8 @@
     "faqCompare": "How does Manual Compare work?",
     "faqManual": "Build or enter a shared prompt, open supported AI destinations, then paste their answers into the workspace to compare. Manual Compare does not automatically call AI provider APIs.",
     "native": "Prefer a native Apple app?",
-    "nativeDownload": "Download on the App Store"
+    "nativeDownload": "Download on the App Store",
+    "hosted": "Upcoming hosted browser app — no Apple device or installation required."
   },
   "ES": {
     "title": "Poly-Glot en tu navegador",
@@ -73,7 +74,8 @@
     "faqCompare": "¿Cómo funciona la comparación manual?",
     "faqManual": "Crea o escribe una instrucción compartida, abre los destinos de IA compatibles y pega sus respuestas en el espacio para compararlas. La comparación manual no llama automáticamente a las API de IA.",
     "native": "¿Prefieres la app nativa de Apple?",
-    "nativeDownload": "Descargar en App Store"
+    "nativeDownload": "Descargar en App Store",
+    "hosted": "Próxima aplicación alojada en el navegador: sin dispositivo Apple ni instalación."
   },
   "FR": {
     "title": "Poly-Glot dans votre navigateur",
@@ -111,7 +113,8 @@
     "faqCompare": "Comment fonctionne la comparaison manuelle ?",
     "faqManual": "Créez ou saisissez une consigne commune, ouvrez les services IA compatibles, puis collez leurs réponses dans l’espace pour les comparer. La comparaison manuelle n’appelle pas automatiquement leurs API.",
     "native": "Vous préférez l’application Apple native ?",
-    "nativeDownload": "Télécharger sur l’App Store"
+    "nativeDownload": "Télécharger sur l’App Store",
+    "hosted": "Prochaine application hébergée dans le navigateur — aucun appareil Apple ni installation requis."
   },
   "DE": {
     "title": "Poly-Glot im Browser",
@@ -149,7 +152,8 @@
     "faqCompare": "Wie funktioniert der manuelle Vergleich?",
     "faqManual": "Erstellen oder geben Sie einen gemeinsamen Prompt ein, öffnen Sie unterstützte KI-Dienste und fügen Sie deren Antworten zum Vergleich ein. Der manuelle Vergleich ruft keine KI-APIs automatisch auf.",
     "native": "Bevorzugen Sie die native Apple-App?",
-    "nativeDownload": "Im App Store laden"
+    "nativeDownload": "Im App Store laden",
+    "hosted": "Demnächst gehostete Browser-App — kein Apple-Gerät und keine Installation erforderlich."
   },
   "IT": {
     "title": "Poly-Glot nel browser",
@@ -187,7 +191,8 @@
     "faqCompare": "Come funziona il confronto manuale?",
     "faqManual": "Crea o inserisci un prompt comune, apri i servizi IA supportati e incolla le risposte nell’area per confrontarle. Il confronto manuale non chiama automaticamente le API dei servizi IA.",
     "native": "Preferisci l’app Apple nativa?",
-    "nativeDownload": "Scarica su App Store"
+    "nativeDownload": "Scarica su App Store",
+    "hosted": "Prossima app ospitata nel browser — nessun dispositivo Apple o installazione richiesti."
   },
   "PT": {
     "title": "Poly-Glot no navegador",
@@ -225,7 +230,8 @@
     "faqCompare": "Como funciona a comparação manual?",
     "faqManual": "Crie ou digite um prompt compartilhado, abra os serviços de IA compatíveis e cole as respostas no espaço para comparar. A comparação manual não chama automaticamente as APIs dos provedores.",
     "native": "Prefere a app nativa Apple?",
-    "nativeDownload": "Baixe na App Store"
+    "nativeDownload": "Baixe na App Store",
+    "hosted": "Próximo aplicativo hospedado no navegador — sem dispositivo Apple ou instalação."
   },
   "NL": {
     "title": "Poly-Glot in je browser",
@@ -263,7 +269,8 @@
     "faqCompare": "Hoe werkt handmatig vergelijken?",
     "faqManual": "Maak of typ een gedeelde prompt, open ondersteunde AI-diensten en plak hun antwoorden in de werkruimte om ze te vergelijken. Handmatig vergelijken roept niet automatisch AI-API’s aan.",
     "native": "Liever de native Apple-app?",
-    "nativeDownload": "Download in de App Store"
+    "nativeDownload": "Download in de App Store",
+    "hosted": "Binnenkort een gehoste browser-app — geen Apple-apparaat of installatie nodig."
   },
   "RU": {
     "title": "Poly-Glot в браузере",
@@ -301,7 +308,8 @@
     "faqCompare": "Как работает ручное сравнение?",
     "faqManual": "Создайте или введите общий запрос, откройте поддерживаемые ИИ-сервисы, затем вставьте их ответы для сравнения. Ручное сравнение не вызывает API ИИ автоматически.",
     "native": "Предпочитаете нативное приложение Apple?",
-    "nativeDownload": "Скачать в App Store"
+    "nativeDownload": "Скачать в App Store",
+    "hosted": "Скоро облачное браузерное приложение — устройство Apple и установка не нужны."
   },
   "ZH": {
     "title": "在浏览器中使用 Poly-Glot",
@@ -339,7 +347,8 @@
     "faqCompare": "手动比较如何运作？",
     "faqManual": "构建或输入相同提示词，打开受支持的 AI 服务，再将回复粘贴到工作空间进行比较。手动比较不会自动调用 AI 服务的 API。",
     "native": "更喜欢 Apple 原生应用？",
-    "nativeDownload": "在 App Store 下载"
+    "nativeDownload": "在 App Store 下载",
+    "hosted": "即将推出托管浏览器应用——无需 Apple 设备或安装。"
   },
   "ZH_TW": {
     "title": "在瀏覽器中使用 Poly-Glot",
@@ -377,7 +386,8 @@
     "faqCompare": "手動比較如何運作？",
     "faqManual": "建立或輸入相同提示詞，開啟支援的 AI 服務，再將回覆貼到工作空間進行比較。手動比較不會自動呼叫 AI 服務的 API。",
     "native": "較喜歡 Apple 原生應用程式？",
-    "nativeDownload": "在 App Store 下載"
+    "nativeDownload": "在 App Store 下載",
+    "hosted": "即將推出託管瀏覽器應用程式——無需 Apple 裝置或安裝。"
   },
   "JA": {
     "title": "ブラウザで Poly-Glot",
@@ -415,7 +425,8 @@
     "faqCompare": "手動比較はどのように機能しますか？",
     "faqManual": "共通のプロンプトを作成または入力し、対応する AI サービスを開いて、回答をワークスペースに貼り付けて比較します。手動比較は AI プロバイダーの API を自動で呼び出しません。",
     "native": "Apple のネイティブアプリをご希望ですか？",
-    "nativeDownload": "App Storeでダウンロード"
+    "nativeDownload": "App Storeでダウンロード",
+    "hosted": "近日公開のホスト型ブラウザアプリ — Apple デバイスやインストールは不要です。"
   },
   "KO": {
     "title": "브라우저에서 Poly-Glot",
@@ -453,7 +464,8 @@
     "faqCompare": "수동 비교는 어떻게 작동하나요?",
     "faqManual": "공유 프롬프트를 작성하거나 입력하고 지원하는 AI 서비스를 연 다음 응답을 작업 공간에 붙여 넣어 비교합니다. 수동 비교는 AI 제공업체 API를 자동으로 호출하지 않습니다.",
     "native": "Apple 기본 앱을 선호하시나요?",
-    "nativeDownload": "App Store에서 다운로드"
+    "nativeDownload": "App Store에서 다운로드",
+    "hosted": "출시 예정인 호스팅 브라우저 앱 — Apple 기기나 설치가 필요 없습니다."
   },
   "AR": {
     "title": "Poly-Glot في متصفحك",
@@ -491,7 +503,8 @@
     "faqCompare": "كيف تعمل المقارنة اليدوية؟",
     "faqManual": "أنشئ أو أدخل موجهًا مشتركًا وافتح خدمات الذكاء الاصطناعي المدعومة ثم الصق إجاباتها في مساحة العمل للمقارنة. لا تستدعي المقارنة اليدوية واجهات API لمزودي الذكاء الاصطناعي تلقائيًا.",
     "native": "هل تفضل تطبيق Apple الأصلي؟",
-    "nativeDownload": "تنزيل من App Store"
+    "nativeDownload": "تنزيل من App Store",
+    "hosted": "تطبيق متصفح مستضاف قريبًا — لا حاجة إلى جهاز Apple أو تثبيت."
   },
   "HI": {
     "title": "अपने ब्राउज़र में Poly-Glot",
@@ -529,7 +542,8 @@
     "faqCompare": "मैन्युअल तुलना कैसे काम करती है?",
     "faqManual": "साझा प्रॉम्प्ट बनाएँ या दर्ज करें, समर्थित AI सेवाएँ खोलें और तुलना के लिए उनके उत्तर वर्कस्पेस में पेस्ट करें। मैन्युअल तुलना अपने आप AI प्रदाता API को कॉल नहीं करती।",
     "native": "मूल Apple ऐप पसंद है?",
-    "nativeDownload": "App Store से डाउनलोड करें"
+    "nativeDownload": "App Store से डाउनलोड करें",
+    "hosted": "जल्द आने वाला होस्टेड ब्राउज़र ऐप — Apple डिवाइस या इंस्टॉलेशन की आवश्यकता नहीं है।"
   },
   "BN": {
     "title": "আপনার ব্রাউজারে Poly-Glot",
@@ -567,7 +581,8 @@
     "faqCompare": "ম্যানুয়াল তুলনা কীভাবে কাজ করে?",
     "faqManual": "একটি সাধারণ প্রম্পট তৈরি বা লিখুন, সমর্থিত AI সেবা খুলুন এবং তুলনার জন্য উত্তর ওয়ার্কস্পেসে পেস্ট করুন। ম্যানুয়াল তুলনা স্বয়ংক্রিয়ভাবে AI প্রদানকারীর API ডাকে না।",
     "native": "নেটিভ Apple অ্যাপ পছন্দ?",
-    "nativeDownload": "App Store থেকে ডাউনলোড করুন"
+    "nativeDownload": "App Store থেকে ডাউনলোড করুন",
+    "hosted": "শীঘ্রই আসছে হোস্ট করা ব্রাউজার অ্যাপ — Apple ডিভাইস বা ইনস্টলেশন প্রয়োজন নেই।"
   },
   "TR": {
     "title": "Tarayıcınızda Poly-Glot",
@@ -605,7 +620,8 @@
     "faqCompare": "Manuel Karşılaştırma nasıl çalışır?",
     "faqManual": "Ortak bir istem oluşturun veya yazın, desteklenen yapay zekâ hizmetlerini açın ve karşılaştırmak için yanıtları çalışma alanına yapıştırın. Manuel Karşılaştırma AI sağlayıcı API’lerini otomatik olarak çağırmaz.",
     "native": "Yerel Apple uygulamasını mı tercih edersiniz?",
-    "nativeDownload": "App Store’dan indir"
+    "nativeDownload": "App Store’dan indir",
+    "hosted": "Yakında barındırılan tarayıcı uygulaması — Apple cihazı veya kurulum gerekmez."
   },
   "PL": {
     "title": "Poly-Glot w przeglądarce",
@@ -643,7 +659,8 @@
     "faqCompare": "Jak działa ręczne porównanie?",
     "faqManual": "Utwórz lub wpisz wspólny prompt, otwórz obsługiwane usługi AI, a następnie wklej odpowiedzi, aby je porównać. Ręczne porównanie nie wywołuje automatycznie API dostawców AI.",
     "native": "Wolisz natywną aplikację Apple?",
-    "nativeDownload": "Pobierz z App Store"
+    "nativeDownload": "Pobierz z App Store",
+    "hosted": "Wkrótce hostowana aplikacja przeglądarkowa — bez urządzenia Apple i instalacji."
   },
   "SV": {
     "title": "Poly-Glot i webbläsaren",
@@ -681,7 +698,8 @@
     "faqCompare": "Hur fungerar manuell jämförelse?",
     "faqManual": "Skapa eller ange en gemensam prompt, öppna AI-tjänster som stöds och klistra in deras svar för att jämföra. Manuell jämförelse anropar inte AI-leverantörernas API:er automatiskt.",
     "native": "Föredrar du Apples inbyggda app?",
-    "nativeDownload": "Hämta i App Store"
+    "nativeDownload": "Hämta i App Store",
+    "hosted": "Kommande webbläsarapp med värdtjänst — ingen Apple-enhet eller installation krävs."
   },
   "NO": {
     "title": "Poly-Glot i nettleseren",
@@ -719,7 +737,8 @@
     "faqCompare": "Hvordan fungerer manuell sammenligning?",
     "faqManual": "Lag eller skriv inn en felles prompt, åpne støttede KI-tjenester og lim inn svarene for å sammenligne. Manuell sammenligning kaller ikke automatisk KI-leverandørers API-er.",
     "native": "Foretrekker du den opprinnelige Apple-appen?",
-    "nativeDownload": "Last ned i App Store"
+    "nativeDownload": "Last ned i App Store",
+    "hosted": "Kommende vertsbasert nettleserapp — ingen Apple-enhet eller installasjon kreves."
   },
   "DA": {
     "title": "Poly-Glot i browseren",
@@ -757,7 +776,8 @@
     "faqCompare": "Hvordan fungerer manuel sammenligning?",
     "faqManual": "Opret eller indtast en fælles prompt, åbn understøttede AI-tjenester, og indsæt deres svar til sammenligning. Manuel sammenligning kalder ikke automatisk AI-udbydernes API’er.",
     "native": "Foretrækker du den native Apple-app?",
-    "nativeDownload": "Hent i App Store"
+    "nativeDownload": "Hent i App Store",
+    "hosted": "Kommende hostet browserapp — ingen Apple-enhed eller installation påkrævet."
   },
   "FI": {
     "title": "Poly-Glot selaimessasi",
@@ -795,7 +815,8 @@
     "faqCompare": "Miten manuaalinen vertailu toimii?",
     "faqManual": "Luo tai kirjoita yhteinen kehote, avaa tuetut tekoälypalvelut ja liitä niiden vastaukset työtilaan vertailua varten. Manuaalinen vertailu ei kutsu tekoälypalveluiden API-rajapintoja automaattisesti.",
     "native": "Haluatko mieluummin Applen natiivisovelluksen?",
-    "nativeDownload": "Lataa App Storesta"
+    "nativeDownload": "Lataa App Storesta",
+    "hosted": "Tulossa oleva isännöity selainsovellus — Apple-laitetta tai asennusta ei tarvita."
   },
   "EL": {
     "title": "Poly-Glot στο πρόγραμμα περιήγησης",
@@ -833,7 +854,8 @@
     "faqCompare": "Πώς λειτουργεί η χειροκίνητη σύγκριση;",
     "faqManual": "Δημιουργήστε ή εισάγετε κοινή προτροπή, ανοίξτε υποστηριζόμενες υπηρεσίες AI και επικολλήστε τις απαντήσεις για σύγκριση. Η χειροκίνητη σύγκριση δεν καλεί αυτόματα τα API παρόχων AI.",
     "native": "Προτιμάτε την εγγενή εφαρμογή Apple;",
-    "nativeDownload": "Λήψη από το App Store"
+    "nativeDownload": "Λήψη από το App Store",
+    "hosted": "Επερχόμενη φιλοξενούμενη εφαρμογή προγράμματος περιήγησης — χωρίς συσκευή Apple ή εγκατάσταση."
   },
   "HE": {
     "title": "Poly-Glot בדפדפן שלך",
@@ -871,7 +893,8 @@
     "faqCompare": "איך פועלת השוואה ידנית?",
     "faqManual": "צור או הזן הנחיה משותפת, פתח שירותי AI נתמכים והדבק את התשובות כדי להשוות. השוואה ידנית אינה קוראת אוטומטית ל-API של ספקי AI.",
     "native": "מעדיפים את אפליקציית Apple המקורית?",
-    "nativeDownload": "הורדה מה-App Store"
+    "nativeDownload": "הורדה מה-App Store",
+    "hosted": "אפליקציית דפדפן מתארחת בקרוב — אין צורך במכשיר Apple או בהתקנה."
   },
   "ID": {
     "title": "Poly-Glot di browser Anda",
@@ -909,7 +932,8 @@
     "faqCompare": "Bagaimana perbandingan manual bekerja?",
     "faqManual": "Buat atau masukkan prompt bersama, buka layanan AI yang didukung dan tempelkan jawaban mereka untuk dibandingkan. Perbandingan manual tidak otomatis memanggil API penyedia AI.",
     "native": "Lebih suka aplikasi Apple asli?",
-    "nativeDownload": "Unduh di App Store"
+    "nativeDownload": "Unduh di App Store",
+    "hosted": "Aplikasi browser yang dihosting segera hadir — tidak perlu perangkat Apple atau pemasangan."
   },
   "MS": {
     "title": "Poly-Glot dalam pelayar anda",
@@ -947,7 +971,8 @@
     "faqCompare": "Bagaimanakah perbandingan manual berfungsi?",
     "faqManual": "Bina atau masukkan prom yang sama, buka perkhidmatan AI yang disokong, dan tampal respons untuk dibandingkan. Perbandingan manual tidak memanggil API penyedia AI secara automatik.",
     "native": "Lebih suka aplikasi Apple asli?",
-    "nativeDownload": "Muat turun di App Store"
+    "nativeDownload": "Muat turun di App Store",
+    "hosted": "Aplikasi pelayar yang dihoskan akan datang — tidak perlu peranti Apple atau pemasangan."
   },
   "TH": {
     "title": "Poly-Glot ในเบราว์เซอร์ของคุณ",
@@ -985,7 +1010,8 @@
     "faqCompare": "การเปรียบเทียบด้วยตนเองทำงานอย่างไร",
     "faqManual": "สร้างหรือป้อนพรอมต์ร่วมกัน เปิดบริการ AI ที่รองรับ แล้ววางคำตอบลงในพื้นที่ทำงานเพื่อเปรียบเทียบ การเปรียบเทียบด้วยตนเองจะไม่เรียก API ของผู้ให้บริการ AI โดยอัตโนมัติ",
     "native": "ชอบแอป Apple แบบเนทีฟมากกว่าใช่ไหม",
-    "nativeDownload": "ดาวน์โหลดบน App Store"
+    "nativeDownload": "ดาวน์โหลดบน App Store",
+    "hosted": "เร็ว ๆ นี้ แอปเบราว์เซอร์ที่โฮสต์ไว้ — ไม่ต้องใช้อุปกรณ์ Apple หรือติดตั้ง"
   },
   "VI": {
     "title": "Poly-Glot trong trình duyệt",
@@ -1023,7 +1049,8 @@
     "faqCompare": "So sánh thủ công hoạt động thế nào?",
     "faqManual": "Tạo hoặc nhập lời nhắc chung, mở các dịch vụ AI được hỗ trợ rồi dán câu trả lời vào không gian để so sánh. So sánh thủ công không tự động gọi API của nhà cung cấp AI.",
     "native": "Bạn thích ứng dụng Apple gốc?",
-    "nativeDownload": "Tải trên App Store"
+    "nativeDownload": "Tải trên App Store",
+    "hosted": "Ứng dụng trình duyệt được lưu trữ sắp ra mắt — không cần thiết bị Apple hay cài đặt."
   },
   "UK": {
     "title": "Poly-Glot у браузері",
@@ -1061,7 +1088,8 @@
     "faqCompare": "Як працює ручне порівняння?",
     "faqManual": "Створіть або введіть спільний запит, відкрийте підтримувані сервіси ШІ та вставте відповіді для порівняння. Ручне порівняння не викликає API постачальників ШІ автоматично.",
     "native": "Віддаєте перевагу нативному застосунку Apple?",
-    "nativeDownload": "Завантажити з App Store"
+    "nativeDownload": "Завантажити з App Store",
+    "hosted": "Незабаром розміщений у мережі браузерний застосунок — пристрій Apple або встановлення не потрібні."
   },
   "CS": {
     "title": "Poly-Glot v prohlížeči",
@@ -1099,7 +1127,8 @@
     "faqCompare": "Jak funguje ruční porovnání?",
     "faqManual": "Vytvořte nebo zadejte společnou výzvu, otevřete podporované služby AI a vložte odpovědi k porovnání. Ruční porovnání automaticky nevolá API poskytovatelů AI.",
     "native": "Dáváte přednost nativní aplikaci Apple?",
-    "nativeDownload": "Stáhnout z App Store"
+    "nativeDownload": "Stáhnout z App Store",
+    "hosted": "Připravovaná hostovaná aplikace v prohlížeči — bez zařízení Apple a instalace."
   },
   "RO": {
     "title": "Poly-Glot în browser",
@@ -1137,7 +1166,8 @@
     "faqCompare": "Cum funcționează compararea manuală?",
     "faqManual": "Creează sau introdu un prompt comun, deschide serviciile AI acceptate și lipește răspunsurile pentru a le compara. Compararea manuală nu apelează automat API-urile furnizorilor AI.",
     "native": "Preferați aplicația nativă Apple?",
-    "nativeDownload": "Descarcă din App Store"
+    "nativeDownload": "Descarcă din App Store",
+    "hosted": "În curând, aplicație găzduită în browser — fără dispozitiv Apple sau instalare."
   },
   "HU": {
     "title": "Poly-Glot a böngészőben",
@@ -1175,7 +1205,8 @@
     "faqCompare": "Hogyan működik a kézi összehasonlítás?",
     "faqManual": "Készíts vagy írj be közös promptot, nyisd meg a támogatott AI-szolgáltatásokat, majd illeszd be a válaszokat összehasonlításra. A kézi összehasonlítás nem hív automatikusan AI-szolgáltatói API-kat.",
     "native": "A natív Apple-alkalmazást részesíti előnyben?",
-    "nativeDownload": "Letöltés az App Store-ból"
+    "nativeDownload": "Letöltés az App Store-ból",
+    "hosted": "Hamarosan hosztolt böngészőalkalmazás — nincs szükség Apple-eszközre vagy telepítésre."
   },
   "SK": {
     "title": "Poly-Glot v prehliadači",
@@ -1213,7 +1244,8 @@
     "faqCompare": "Ako funguje manuálne porovnanie?",
     "faqManual": "Vytvorte alebo zadajte spoločnú požiadavku, otvorte podporované služby AI a vložte odpovede na porovnanie. Manuálne porovnanie automaticky nevolá API poskytovateľov AI.",
     "native": "Uprednostňujete natívnu aplikáciu Apple?",
-    "nativeDownload": "Stiahnuť z App Store"
+    "nativeDownload": "Stiahnuť z App Store",
+    "hosted": "Pripravovaná hostovaná aplikácia v prehliadači — bez zariadenia Apple či inštalácie."
   },
   "HR": {
     "title": "Poly-Glot u pregledniku",
@@ -1251,7 +1283,8 @@
     "faqCompare": "Kako funkcionira ručna usporedba?",
     "faqManual": "Izradite ili unesite zajednički upit, otvorite podržane AI usluge i zalijepite njihove odgovore za usporedbu. Ručna usporedba ne poziva automatski API-je AI pružatelja.",
     "native": "Preferirate izvornu Apple aplikaciju?",
-    "nativeDownload": "Preuzmi s App Storea"
+    "nativeDownload": "Preuzmi s App Storea",
+    "hosted": "Uskoro hostirana aplikacija u pregledniku — bez Apple uređaja ili instalacije."
   },
   "CA": {
     "title": "Poly-Glot al navegador",
@@ -1289,7 +1322,8 @@
     "faqCompare": "Com funciona la comparació manual?",
     "faqManual": "Crea o introdueix una instrucció compartida, obre els serveis d’IA compatibles i enganxa les respostes per comparar-les. La comparació manual no crida automàticament les API dels proveïdors d’IA.",
     "native": "Prefereixes l’app nativa d’Apple?",
-    "nativeDownload": "Descarrega a l’App Store"
+    "nativeDownload": "Descarrega a l’App Store",
+    "hosted": "Pròxima aplicació allotjada al navegador — no cal cap dispositiu Apple ni instal·lació."
   },
   "AF": {
     "title": "Poly-Glot in jou blaaier",
@@ -1327,7 +1361,8 @@
     "faqCompare": "Hoe werk handmatige vergelyking?",
     "faqManual": "Bou of tik ’n gedeelde opdrag, maak ondersteunde KI-dienste oop en plak die antwoorde in die werkruimte om te vergelyk. Handmatige vergelyking roep nie KI-verskaffers se API’s outomaties aan nie.",
     "native": "Verkies jy die oorspronklike Apple-toepassing?",
-    "nativeDownload": "Laai af in die App Store"
+    "nativeDownload": "Laai af in die App Store",
+    "hosted": "Komende gehuisveste blaaierapp — geen Apple-toestel of installasie nodig nie."
   },
   "SW": {
     "title": "Poly-Glot kwenye kivinjari chako",
@@ -1365,7 +1400,8 @@
     "faqCompare": "Ulinganisho wa mikono unafanyaje kazi?",
     "faqManual": "Unda au weka ombi la pamoja, fungua huduma za AI zinazotumika na ubandike majibu ili kulinganisha. Ulinganisho wa mikono hauiti API za watoa huduma za AI kiotomatiki.",
     "native": "Unapendelea programu asilia ya Apple?",
-    "nativeDownload": "Pakua kwenye App Store"
+    "nativeDownload": "Pakua kwenye App Store",
+    "hosted": "Programu ya kivinjari inayohostiwa inakuja hivi karibuni — huhitaji kifaa cha Apple wala usakinishaji."
   },
   "HA": {
     "title": "Poly-Glot a burauzarka",
@@ -1403,7 +1439,8 @@
     "faqCompare": "Yaya kwatantawa da hannu ke aiki?",
     "faqManual": "Gina ko shigar da umarni ɗaya, buɗe ayyukan AI da ake tallafawa, sannan liƙa amsoshinsu a wurin aiki don kwatantawa. Kwatantawa da hannu ba ta kiran API na masu samar da AI kai tsaye ba.",
     "native": "Ka fi son manhajar Apple ta asali?",
-    "nativeDownload": "Sauke a App Store"
+    "nativeDownload": "Sauke a App Store",
+    "hosted": "Manhajar burauza da ake ɗaukar nauyinta tana zuwa nan ba da jimawa ba — ba a buƙatar na’urar Apple ko shigarwa."
   },
   "AM": {
     "title": "Poly-Glot በአሳሽዎ",
@@ -1441,6 +1478,7 @@
     "faqCompare": "በእጅ ማነጻጸር እንዴት ይሰራል?",
     "faqManual": "የጋራ ጥያቄ ይፍጠሩ ወይም ያስገቡ፣ የሚደገፉ AI አገልግሎቶችን ይክፈቱ እና ለማነጻጸር መልሶቻቸውን ይለጥፉ። በእጅ ማነጻጸር የAI አቅራቢዎችን API በራስ-ሰር አይጠራም።",
     "native": "የApple ቤተኛ መተግበሪያ ይመርጣሉ?",
-    "nativeDownload": "ከApp Store ያውርዱ"
+    "nativeDownload": "ከApp Store ያውርዱ",
+    "hosted": "በቅርቡ የሚመጣ የተስተናገደ የአሳሽ መተግበሪያ — የApple መሣሪያ ወይም ጭነት አያስፈልግም።"
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
