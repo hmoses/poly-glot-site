@@ -69,6 +69,7 @@ jobs:
           node scripts/test-compact-marketing.cjs
           node scripts/test-acquisition-browser.cjs
           node scripts/test-web-public-preview-browser.cjs
+          node scripts/test-web-preview-analytics.cjs
           node scripts/test-all-preview-playback.cjs
           node scripts/test-web-preview-lightbox.cjs
           node scripts/test-web-coming-soon-browser.cjs
