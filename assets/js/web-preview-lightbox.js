@@ -1,0 +1,21 @@
+/* Web preview video lightbox; all source media stays on this site. */
+(function(w,d){'use strict';
+const copy={
+ EN:['Expand video','Close video'],ES:['Ampliar vídeo','Cerrar vídeo'],FR:['Agrandir la vidéo','Fermer la vidéo'],DE:['Video vergrößern','Video schließen'],IT:['Ingrandisci video','Chiudi video'],PT:['Ampliar vídeo','Fechar vídeo'],NL:['Video vergroten','Video sluiten'],RU:['Развернуть видео','Закрыть видео'],ZH:['放大视频','关闭视频'],ZH_TW:['放大影片','關閉影片'],JA:['動画を拡大','動画を閉じる'],KO:['동영상 확대','동영상 닫기'],AR:['تكبير الفيديو','إغلاق الفيديو'],HI:['वीडियो बड़ा करें','वीडियो बंद करें'],BN:['ভিডিও বড় করুন','ভিডিও বন্ধ করুন'],TR:['Videoyu büyüt','Videoyu kapat'],PL:['Powiększ film','Zamknij film'],SV:['Förstora video','Stäng video'],NO:['Forstørr video','Lukk video'],DA:['Forstør video','Luk video'],FI:['Suurenna video','Sulje video'],EL:['Μεγέθυνση βίντεο','Κλείσιμο βίντεο'],HE:['הגדלת וידאו','סגירת וידאו'],ID:['Perbesar video','Tutup video'],MS:['Besarkan video','Tutup video'],TH:['ขยายวิดีโอ','ปิดวิดีโอ'],VI:['Phóng to video','Đóng video'],UK:['Розгорнути відео','Закрити відео'],CS:['Zvětšit video','Zavřít video'],RO:['Mărește videoclipul','Închide videoclipul'],HU:['Videó nagyítása','Videó bezárása'],SK:['Zväčšiť video','Zavrieť video'],HR:['Povećaj video','Zatvori video'],CA:['Amplia el vídeo','Tanca el vídeo'],AF:['Vergroot video','Maak video toe'],SW:['Panua video','Funga video'],HA:['Faɗaɗa bidiyo','Rufe bidiyo'],AM:['ቪዲዮውን አስፋ','ቪዲዮውን ዝጋ']
+};
+
+const gallery=d.getElementById('web-preview-demos');if(!gallery||typeof HTMLDialogElement==='undefined'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
+const code=d.documentElement.lang.toUpperCase().replace('ZH-HANS','ZH').replace('ZH-HANT','ZH_TW').replace(/-/g,'_'),labels=copy[code]||copy.EN;
+const dialog=d.createElement('dialog'),heading=d.createElement('h2'),top=d.createElement('div'),close=d.createElement('button'),video=d.createElement('video');
+dialog.id='pg-web-video-lightbox';dialog.setAttribute('aria-labelledby','pg-web-lightbox-title');heading.id='pg-web-lightbox-title';top.className='pg-web-lightbox-top';
+close.type='button';close.className='pg-web-lightbox-close';close.textContent='×';close.setAttribute('aria-label',labels[1]);close.title=labels[1];
+video.controls=true;video.muted=true;video.playsInline=true;video.preload='metadata';top.append(heading,close);dialog.append(top,video);d.body.append(dialog);
+let opener=null,source=null,seek=0;
+video.addEventListener('loadedmetadata',()=>{if(seek>0&&seek<video.duration)video.currentTime=seek;});
+for(const article of gallery.querySelectorAll('article')){const original=article.querySelector('video'),name=article.querySelector('h3')?.textContent.trim();if(!original||!name)continue;
+ const b=d.createElement('button');b.className='pg-web-demo-expand';b.type='button';b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-controls',dialog.id);b.setAttribute('aria-label',labels[0]+': '+name);const icon=d.createElement('span');icon.textContent='⤢';icon.setAttribute('aria-hidden','true');const label=d.createElement('span');label.textContent=labels[0];b.append(icon,label);original.after(b);
+ b.addEventListener('click',()=>{if(dialog.open)return;const src=original.querySelector('source')?.src;if(!src||new URL(src).origin!==location.origin)return;opener=b;source=original;seek=original.currentTime||0;gallery.querySelectorAll('video').forEach(v=>v.pause());heading.textContent=name;video.setAttribute('aria-label',name);video.src=src;video.poster=original.poster;video.muted=true;dialog.dataset.portrait=String(Number(original.getAttribute('height'))>Number(original.getAttribute('width')));dialog.showModal();d.documentElement.classList.add('pg-web-lightbox-open');close.focus();video.play().catch(()=>{});});
+}
+close.addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+dialog.addEventListener('close',()=>{const t=video.currentTime;video.pause();video.removeAttribute('src');video.removeAttribute('poster');video.load();if(source&&Number.isFinite(t)&&source.readyState>=1&&t<source.duration)source.currentTime=t;source=null;d.documentElement.classList.remove('pg-web-lightbox-open');opener?.focus({preventScroll:true});opener=null;});
+})(window,document);
