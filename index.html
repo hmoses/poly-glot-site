@@ -4497,6 +4497,7 @@ function _demoStart() {
       <option value="iPhone Duo">📱 iPhone Duo · Folded &amp; Unfolded</option>
       <option value="All devices + MCP">Apple Devices + MCP Access</option>
       <option value="Privacy">Privacy</option>
+      <option value="AI security">AI security: prompt injection and flooding</option>
       <option value="Photo to AI">📷 Photo to AI · Mac / iPhone / iPad</option>
       <option value="Download">Download</option>
       <option value="Cancel subscription">Cancel</option>
@@ -5041,7 +5042,7 @@ function _demoStart() {
     var lang=_chatLang(),labels=window._pgChatI18n?window._pgChatI18n.getTopics(lang):{};
     var live=window.PGProductFacts?window.PGProductFacts.current().live[0]:"Live Compare";
     var magic=window._pgMagicStudioChatTopic?window._pgMagicStudioChatTopic():"Magic Studio";
-    var topics=[["provider access",labels._providerAccess||"AI provider access"],["latest workflow updates",labels._latestWorkflow||"Latest workflow updates"],["compare",labels._compare||"Compare Mode"],["live compare",live],["magic studio",magic],["template",labels._templates||"Templates"],["language",labels._languages||"Languages"],["how much",labels._pricing||"Pricing"],["mcp",labels._mcp||"MCP"],["support",labels._support||"Support"]];
+    var topics=[["provider access",labels._providerAccess||"AI provider access"],["latest workflow updates",labels._latestWorkflow||"Latest workflow updates"],["compare",labels._compare||"Compare Mode"],["live compare",live],["magic studio",magic],["template",labels._templates||"Templates"],["language",labels._languages||"Languages"],["how much",labels._pricing||"Pricing"],["mcp",labels._mcp||"MCP"],["AI security",labels._aiSecurity||"AI security"],["support",labels._support||"Support"]];
     var div=document.createElement("div");div.className="pgChat-suggestions";
     topics.forEach(function(row){var b=document.createElement("button");b.type="button";b.dataset.topic=row[0];b.textContent=row[1];b.setAttribute("onclick","pgChat.ask(this.textContent)");div.appendChild(b);});
     return div.outerHTML;
@@ -13201,7 +13202,8 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <link rel="stylesheet" href="assets/css/mobile-layout-2026.css?v=20261210-conversion">
 <script defer src="assets/js/workspace-recovery-copy.js?v=20261213"></script>
 <script defer src="assets/js/provider-access-copy.js?v=20261222-compact"></script>
-<script defer src="assets/js/chatbot-provider-updates.js?v=20261226-pricing"></script>
+<script defer src="assets/js/ai-security-chat-locales.js?v=20261228-security"></script>
+<script defer src="assets/js/chatbot-provider-updates.js?v=20261228-security"></script>
 <link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261225-mac-aperture">
 <script defer src="assets/js/current-ui-preview.js?v=20261222-build1224-1225"></script>
 <script defer src="assets/js/actual-site-demo.js?v=20261227-manual-label"></script>

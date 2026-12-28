@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const source=fs.readFileSync('assets/js/chatbot-provider-updates.js','utf8');
 const raw=fs.readFileSync('assets/js/provider-access-copy.js','utf8').match(/const locales=(\{.*?\});/s);
-const provider=JSON.parse(raw[1]);const w={PGProviderAccessCopy:provider,addEventListener(){}};
+const provider=JSON.parse(raw[1]);const security=require('../assets/js/ai-security-chat-locales.js');const w={PGProviderAccessCopy:provider,PGAISecurityCopy:security,addEventListener(){}};
 const doc={readyState:'complete',getElementById(){return null}};
 vm.runInNewContext(source,{window:w,document:doc});
 const api=w.PGChatUpdates;
@@ -22,3 +22,6 @@ assert(page.includes('PGChatUpdates.lookup(q,_chatLang())')&&page.includes('PGCh
 assert(page.includes('value="AI provider access"')&&page.includes('value="Latest workflow updates"'));
 assert(page.includes('chatbot-provider-updates.js'));
 console.log('PASS 38 localized chatbot topic and typed-query routes, provider access and version-qualified recent workflows');
+
+assert.deepEqual(Object.keys(security).sort(),Object.keys(api.locales).sort());for(const [l,row] of Object.entries(security)){assert.equal(api.lookup(row[0],l),'ai security');assert(api.answerTopic('ai security',l,'').includes(row[1]));assert(row[1].length>100);}
+for(const q of ['Prompt injection attacks','Can people DDOS providers?','Can users send a flood of prompts?'])assert.equal(api.lookup(q,'EN'),'ai security');assert(page.includes('value="AI security"')&&page.includes('ai-security-chat-locales.js'));console.log('PASS 38 localized prompt injection and flood security routes');
