@@ -23,7 +23,7 @@
     "templateCaption": "2,075 purpose-built templates for coding, research, writing, business, creativity and everyday work. Search, filter by category, fill structured fields and generate reusable prompts.",
     "ask": "Ask Any AI",
     "askCaption": "Prepare one prompt, copy, then open ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat or DuckDuckGo AI. Manual handoff; provider accounts, capabilities and fees remain separate.",
-    "compare": "Compare Mode",
+    "compare": "Manual Compare · Paste answers",
     "compareCaption": "Choose multiple AI destinations, send the same prepared prompt manually, paste answers side by side, and save the comparison only when you choose.",
     "magic": "Magic Studio",
     "magicCaption": "Build creative prompts and hand off to supported provider sites. Make procedural visuals, preview a reference image locally, save PNG, use local speech when available, and record optional silent motion. No built-in AI-generated image, video or talking-photo service.",
@@ -36,7 +36,9 @@
     "faqManual": "Build or enter a shared prompt, open supported AI destinations, then paste their answers into the workspace to compare. Manual Compare does not automatically call AI provider APIs.",
     "native": "Prefer a native Apple app?",
     "nativeDownload": "Download on the App Store",
-    "hosted": "Upcoming hosted browser app — no Apple device or installation required."
+    "hosted": "Upcoming hosted browser app — no Apple device or installation required.",
+    "liveCompare": "Live Compare · OpenRouter",
+    "liveCompareCaption": "Choose models, enter your own OpenRouter API key, and stream responses side by side. This English demo uses simulated responses; real provider calls are not enabled here."
   },
   "ES": {
     "title": "Poly-Glot en tu navegador",
@@ -62,7 +64,7 @@
     "templateCaption": "2.075 plantillas especializadas para programación, investigación, escritura, negocios, creatividad y trabajo cotidiano. Busca, filtra por categoría, rellena campos estructurados y genera prompts reutilizables.",
     "ask": "Pregunta a cualquier IA",
     "askCaption": "Prepara un prompt, cópialo y abre ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat o DuckDuckGo AI. El envío es manual; las cuentas, funciones y tarifas de cada proveedor son independientes.",
-    "compare": "🔀 Modo Comparar",
+    "compare": "Comparación manual · Pegar respuestas",
     "compareCaption": "Elige varios destinos de IA, envía manualmente el mismo prompt preparado, pega las respuestas una junto a otra y guarda la comparación solo cuando quieras.",
     "magic": "Magic Studio",
     "magicCaption": "Crea prompts creativos y trasládalos a sitios de proveedores compatibles. Crea gráficos procedurales, previsualiza una imagen de referencia localmente, guarda PNG, usa voz local cuando esté disponible y graba movimiento silencioso opcional. No incluye un servicio de generación de imágenes, vídeo ni fotos animadas con IA.",
@@ -75,7 +77,9 @@
     "faqManual": "Crea o escribe una instrucción compartida, abre los destinos de IA compatibles y pega sus respuestas en el espacio para compararlas. La comparación manual no llama automáticamente a las API de IA.",
     "native": "¿Prefieres la app nativa de Apple?",
     "nativeDownload": "Descargar en App Store",
-    "hosted": "Próxima aplicación alojada en el navegador: sin dispositivo Apple ni instalación."
+    "hosted": "Próxima aplicación alojada en el navegador: sin dispositivo Apple ni instalación.",
+    "liveCompare": "Comparación en directo · OpenRouter",
+    "liveCompareCaption": "Selecciona modelos, usa tu propia clave API de OpenRouter y recibe respuestas en paralelo. Esta demostración en inglés usa respuestas simuladas; aquí no se realizan llamadas reales a proveedores."
   },
   "FR": {
     "title": "Poly-Glot dans votre navigateur",
@@ -101,7 +105,7 @@
     "templateCaption": "2 075 modèles spécialisés pour la programmation, la recherche, l’écriture, les affaires, la créativité et le travail quotidien. Recherchez, filtrez par catégorie, remplissez des champs structurés et générez des prompts réutilisables.",
     "ask": "Demandez à n'importe quelle IA",
     "askCaption": "Préparez un prompt, copiez-le, puis ouvrez ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat ou DuckDuckGo AI. Le transfert est manuel ; les comptes, fonctionnalités et frais des fournisseurs restent distincts.",
-    "compare": "🔀 Mode Comparaison",
+    "compare": "Comparaison manuelle · Coller les réponses",
     "compareCaption": "Choisissez plusieurs destinations IA, envoyez manuellement le même prompt préparé, collez les réponses côte à côte et enregistrez la comparaison uniquement lorsque vous le souhaitez.",
     "magic": "Magic Studio",
     "magicCaption": "Créez des prompts créatifs et transférez-les vers des sites de fournisseurs compatibles. Créez des visuels procéduraux, prévisualisez localement une image de référence, enregistrez en PNG, utilisez une voix locale si disponible et enregistrez un mouvement silencieux facultatif. Aucun service intégré de génération d’images, de vidéos ou de photos parlantes par IA.",
@@ -114,7 +118,9 @@
     "faqManual": "Créez ou saisissez une consigne commune, ouvrez les services IA compatibles, puis collez leurs réponses dans l’espace pour les comparer. La comparaison manuelle n’appelle pas automatiquement leurs API.",
     "native": "Vous préférez l’application Apple native ?",
     "nativeDownload": "Télécharger sur l’App Store",
-    "hosted": "Prochaine application hébergée dans le navigateur — aucun appareil Apple ni installation requis."
+    "hosted": "Prochaine application hébergée dans le navigateur — aucun appareil Apple ni installation requis.",
+    "liveCompare": "Comparaison en direct · OpenRouter",
+    "liveCompareCaption": "Choisissez les modèles, utilisez votre propre clé API OpenRouter et recevez les réponses côte à côte. Cette démo en anglais utilise des réponses simulées ; aucun appel fournisseur réel ici."
   },
   "DE": {
     "title": "Poly-Glot im Browser",
@@ -140,7 +146,7 @@
     "templateCaption": "2.075 zweckgerichtete Vorlagen für Programmierung, Forschung, Schreiben, Geschäftliches, Kreativität und Alltag. Suchen, nach Kategorie filtern, strukturierte Felder ausfüllen und wiederverwendbare Prompts erstellen.",
     "ask": "Frag jede KI",
     "askCaption": "Bereiten Sie einen Prompt vor, kopieren Sie ihn und öffnen Sie ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat oder DuckDuckGo AI. Manuelle Übergabe; Konten, Funktionen und Gebühren der Anbieter bleiben getrennt.",
-    "compare": "🔀 Vergleichsmodus",
+    "compare": "Manueller Vergleich · Antworten einfügen",
     "compareCaption": "Wählen Sie mehrere KI-Ziele, senden Sie denselben vorbereiteten Prompt manuell, fügen Sie Antworten nebeneinander ein und speichern Sie den Vergleich nur auf Wunsch.",
     "magic": "Magic Studio",
     "magicCaption": "Erstellen Sie kreative Prompts und übergeben Sie sie an unterstützte Anbieterwebsites. Erstellen Sie prozedurale Grafiken, zeigen Sie Referenzbilder lokal an, speichern Sie PNG, nutzen Sie lokale Sprachausgabe, falls verfügbar, und zeichnen Sie optional stille Bewegung auf. Kein integrierter Dienst für KI-generierte Bilder, Videos oder sprechende Fotos.",
@@ -153,7 +159,9 @@
     "faqManual": "Erstellen oder geben Sie einen gemeinsamen Prompt ein, öffnen Sie unterstützte KI-Dienste und fügen Sie deren Antworten zum Vergleich ein. Der manuelle Vergleich ruft keine KI-APIs automatisch auf.",
     "native": "Bevorzugen Sie die native Apple-App?",
     "nativeDownload": "Im App Store laden",
-    "hosted": "Demnächst gehostete Browser-App — kein Apple-Gerät und keine Installation erforderlich."
+    "hosted": "Demnächst gehostete Browser-App — kein Apple-Gerät und keine Installation erforderlich.",
+    "liveCompare": "Live-Vergleich · OpenRouter",
+    "liveCompareCaption": "Modelle auswählen, eigenen OpenRouter-API-Schlüssel eingeben und Antworten nebeneinander streamen. Diese englische Demo nutzt simulierte Antworten; echte Anbieteraufrufe sind hier deaktiviert."
   },
   "IT": {
     "title": "Poly-Glot nel browser",
@@ -179,7 +187,7 @@
     "templateCaption": "2.075 modelli dedicati a programmazione, ricerca, scrittura, lavoro, creatività e attività quotidiane. Cerca, filtra per categoria, compila i campi strutturati e genera prompt riutilizzabili.",
     "ask": "Chiedi a qualsiasi IA",
     "askCaption": "Prepara un prompt, copialo e apri ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat o DuckDuckGo AI. Il passaggio è manuale; account, funzionalità e tariffe dei fornitori restano separati.",
-    "compare": "🔀 Modalità Confronto",
+    "compare": "Confronto manuale · Incolla risposte",
     "compareCaption": "Seleziona più destinazioni AI, invia manualmente lo stesso prompt preparato, incolla le risposte affiancate e salva il confronto solo quando lo desideri.",
     "magic": "Magic Studio",
     "magicCaption": "Crea prompt creativi e trasferiscili ai siti dei fornitori compatibili. Crea visualizzazioni procedurali, visualizza localmente un'immagine di riferimento, salva PNG, usa la voce locale quando disponibile e registra movimenti silenziosi opzionali. Non integra alcun servizio di generazione di immagini, video o foto parlanti tramite AI.",
@@ -192,7 +200,9 @@
     "faqManual": "Crea o inserisci un prompt comune, apri i servizi IA supportati e incolla le risposte nell’area per confrontarle. Il confronto manuale non chiama automaticamente le API dei servizi IA.",
     "native": "Preferisci l’app Apple nativa?",
     "nativeDownload": "Scarica su App Store",
-    "hosted": "Prossima app ospitata nel browser — nessun dispositivo Apple o installazione richiesti."
+    "hosted": "Prossima app ospitata nel browser — nessun dispositivo Apple o installazione richiesti.",
+    "liveCompare": "Confronto in tempo reale · OpenRouter",
+    "liveCompareCaption": "Scegli i modelli, inserisci la tua chiave API OpenRouter e ricevi le risposte affiancate. Questa demo in inglese usa risposte simulate; nessuna chiamata reale ai provider."
   },
   "PT": {
     "title": "Poly-Glot no navegador",
@@ -218,7 +228,7 @@
     "templateCaption": "2.075 modelos concebidos para programação, investigação, escrita, negócios, criatividade e tarefas do dia a dia. Pesquise, filtre por categoria, preencha campos estruturados e gere prompts reutilizáveis.",
     "ask": "Pergunte a qualquer IA",
     "askCaption": "Prepare um prompt, copie-o e abra ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat ou DuckDuckGo AI. Encaminhamento manual; as contas, capacidades e taxas dos fornecedores são independentes.",
-    "compare": "🔀 Modo Comparação",
+    "compare": "Comparação manual · Colar respostas",
     "compareCaption": "Escolha vários destinos de IA, envie manualmente o mesmo prompt preparado, cole as respostas lado a lado e guarde a comparação apenas quando quiser.",
     "magic": "Magic Studio",
     "magicCaption": "Crie prompts criativos e encaminhe-os para sites dos fornecedores compatíveis. Crie imagens procedimentais, pré-visualize localmente uma imagem de referência, guarde PNG, utilize voz local quando disponível e grave movimento silencioso opcional. Não há serviço integrado de geração de imagens, vídeos ou fotografias falantes por IA.",
@@ -231,7 +241,9 @@
     "faqManual": "Crie ou digite um prompt compartilhado, abra os serviços de IA compatíveis e cole as respostas no espaço para comparar. A comparação manual não chama automaticamente as APIs dos provedores.",
     "native": "Prefere a app nativa Apple?",
     "nativeDownload": "Baixe na App Store",
-    "hosted": "Próximo aplicativo hospedado no navegador — sem dispositivo Apple ou instalação."
+    "hosted": "Próximo aplicativo hospedado no navegador — sem dispositivo Apple ou instalação.",
+    "liveCompare": "Comparação em direto · OpenRouter",
+    "liveCompareCaption": "Escolha modelos, use a sua chave API OpenRouter e receba respostas lado a lado. Esta demonstração em inglês usa respostas simuladas; não há chamadas reais aos fornecedores."
   },
   "NL": {
     "title": "Poly-Glot in je browser",
@@ -257,7 +269,7 @@
     "templateCaption": "2.075 doelgerichte sjablonen voor programmeren, onderzoek, schrijven, ondernemen, creativiteit en dagelijks werk. Zoek, filter op categorie, vul gestructureerde velden in en genereer herbruikbare prompts.",
     "ask": "Vraag het aan elke AI",
     "askCaption": "Bereid één prompt voor, kopieer die en open ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat of DuckDuckGo AI. De overdracht is handmatig; accounts, functies en kosten van aanbieders blijven gescheiden.",
-    "compare": "🔀 Vergelijkingsmodus",
+    "compare": "Handmatig vergelijken · Antwoorden plakken",
     "compareCaption": "Kies meerdere AI-bestemmingen, verstuur dezelfde voorbereide prompt handmatig, plak de antwoorden naast elkaar en sla de vergelijking alleen op wanneer je dat wilt.",
     "magic": "Magic Studio",
     "magicCaption": "Maak creatieve prompts en draag ze over naar websites van ondersteunde aanbieders. Maak procedurele beelden, bekijk lokaal een referentieafbeelding, sla PNG op, gebruik lokale spraak wanneer beschikbaar en neem optioneel beweging zonder geluid op. Geen ingebouwde dienst voor door AI gegenereerde afbeeldingen, video’s of sprekende foto’s.",
@@ -270,7 +282,9 @@
     "faqManual": "Maak of typ een gedeelde prompt, open ondersteunde AI-diensten en plak hun antwoorden in de werkruimte om ze te vergelijken. Handmatig vergelijken roept niet automatisch AI-API’s aan.",
     "native": "Liever de native Apple-app?",
     "nativeDownload": "Download in de App Store",
-    "hosted": "Binnenkort een gehoste browser-app — geen Apple-apparaat of installatie nodig."
+    "hosted": "Binnenkort een gehoste browser-app — geen Apple-apparaat of installatie nodig.",
+    "liveCompare": "Live vergelijken · OpenRouter",
+    "liveCompareCaption": "Kies modellen, gebruik uw eigen OpenRouter-API-sleutel en stream antwoorden naast elkaar. Deze Engelstalige demo gebruikt gesimuleerde antwoorden; echte provideroproepen zijn hier uitgeschakeld."
   },
   "RU": {
     "title": "Poly-Glot в браузере",
@@ -296,7 +310,7 @@
     "templateCaption": "2 075 специализированных шаблонов для программирования, исследований, письма, бизнеса, творчества и повседневных задач. Ищите, фильтруйте по категории, заполняйте структурированные поля и создавайте повторно используемые промпты.",
     "ask": "Спросите любой ИИ",
     "askCaption": "Подготовьте один промпт, скопируйте его и откройте ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat или DuckDuckGo AI. Передача вручную; учётные записи, возможности и тарифы поставщиков остаются отдельными.",
-    "compare": "🔀 Режим сравнения",
+    "compare": "Ручное сравнение · Вставка ответов",
     "compareCaption": "Выберите несколько ИИ-сервисов, вручную отправьте один и тот же промпт, вставьте ответы рядом и сохраните сравнение только по своему выбору.",
     "magic": "Magic Studio",
     "magicCaption": "Создавайте творческие промпты и передавайте их на сайты поддерживаемых поставщиков. Делайте процедурную графику, локально просматривайте изображения-референсы, сохраняйте PNG, используйте локальную речь, если доступна, и записывайте по желанию короткое беззвучное движение. Встроенной генерации ИИ-изображений, видео или говорящих фотографий нет.",
@@ -309,7 +323,9 @@
     "faqManual": "Создайте или введите общий запрос, откройте поддерживаемые ИИ-сервисы, затем вставьте их ответы для сравнения. Ручное сравнение не вызывает API ИИ автоматически.",
     "native": "Предпочитаете нативное приложение Apple?",
     "nativeDownload": "Скачать в App Store",
-    "hosted": "Скоро облачное браузерное приложение — устройство Apple и установка не нужны."
+    "hosted": "Скоро облачное браузерное приложение — устройство Apple и установка не нужны.",
+    "liveCompare": "Сравнение в реальном времени · OpenRouter",
+    "liveCompareCaption": "Выберите модели, введите свой API-ключ OpenRouter и получайте ответы одновременно. Эта демонстрация на английском использует имитацию ответов; реальные запросы к поставщикам отключены."
   },
   "ZH": {
     "title": "在浏览器中使用 Poly-Glot",
@@ -335,7 +351,7 @@
     "templateCaption": "2,075 个专门设计的模板，涵盖编程、研究、写作、商务、创意和日常工作。搜索、按类别筛选、填写结构化字段并生成可重复使用的提示词。",
     "ask": "问任何AI",
     "askCaption": "准备并复制一个提示词，然后打开 ChatGPT、Claude、Gemini、Perplexity、Grok、Mistral、HuggingChat 或 DuckDuckGo AI。手动交接；各服务商的账户、功能和费用仍独立。",
-    "compare": "🔀 对比模式",
+    "compare": "手动比较 · 粘贴回答",
     "compareCaption": "选择多个 AI 目标服务，手动发送相同的已准备提示词，并排粘贴回答，仅在您主动选择时保存比较结果。",
     "magic": "Magic Studio",
     "magicCaption": "创建创意提示词并交接至受支持的服务商网站。在本地制作程序化图形、预览参考图片、保存 PNG、使用可用的本地语音，以及选择录制无声动画卡片。没有内置 AI 图像、视频或会说话的照片生成服务。",
@@ -348,7 +364,9 @@
     "faqManual": "构建或输入相同提示词，打开受支持的 AI 服务，再将回复粘贴到工作空间进行比较。手动比较不会自动调用 AI 服务的 API。",
     "native": "更喜欢 Apple 原生应用？",
     "nativeDownload": "在 App Store 下载",
-    "hosted": "即将推出托管浏览器应用——无需 Apple 设备或安装。"
+    "hosted": "即将推出托管浏览器应用——无需 Apple 设备或安装。",
+    "liveCompare": "实时比较 · OpenRouter",
+    "liveCompareCaption": "选择模型，输入自己的 OpenRouter API 密钥，并排流式显示回答。本英文演示使用模拟回答，此处未启用真实供应商调用。"
   },
   "ZH_TW": {
     "title": "在瀏覽器中使用 Poly-Glot",
@@ -374,7 +392,7 @@
     "templateCaption": "2,075 個專門設計的範本，涵蓋程式設計、研究、寫作、商務、創意和日常工作。搜尋、依類別篩選、填寫結構化欄位，並建立可重複使用的提示詞。",
     "ask": "問任何AI",
     "askCaption": "準備一個提示詞並複製，再開啟 ChatGPT、Claude、Gemini、Perplexity、Grok、Mistral、HuggingChat 或 DuckDuckGo AI。手動轉交；各服務商的帳號、功能和費用獨立。",
-    "compare": "🔀 對比模式",
+    "compare": "手動比較 · 貼上回答",
     "compareCaption": "選取多個 AI 目標服務，手動傳送同一個已準備的提示詞，並排貼上回答，僅在您選擇時儲存比較。",
     "magic": "Magic Studio",
     "magicCaption": "建立創意提示詞並手動轉交給支援的服務商網站。在本機建立程序化圖像、預覽參考圖片、儲存 PNG、在可用時使用本機語音，並選擇錄製無聲動態卡片。不內建 AI 圖像、影片或會說話照片的生成服務。",
@@ -387,7 +405,9 @@
     "faqManual": "建立或輸入相同提示詞，開啟支援的 AI 服務，再將回覆貼到工作空間進行比較。手動比較不會自動呼叫 AI 服務的 API。",
     "native": "較喜歡 Apple 原生應用程式？",
     "nativeDownload": "在 App Store 下載",
-    "hosted": "即將推出託管瀏覽器應用程式——無需 Apple 裝置或安裝。"
+    "hosted": "即將推出託管瀏覽器應用程式——無需 Apple 裝置或安裝。",
+    "liveCompare": "即時比較 · OpenRouter",
+    "liveCompareCaption": "選擇模型，輸入自己的 OpenRouter API 金鑰，並排串流顯示回答。本英文示範使用模擬回答，此處未啟用真實供應商呼叫。"
   },
   "JA": {
     "title": "ブラウザで Poly-Glot",
@@ -413,7 +433,7 @@
     "templateCaption": "コーディング、調査、執筆、ビジネス、創作や日常業務のための 2,075 種類のテンプレート。検索、カテゴリでの絞り込み、構造化された項目への入力で再利用可能なプロンプトを作成できます。",
     "ask": "どのAIにも聞ける",
     "askCaption": "プロンプトを一つ準備してコピーし、ChatGPT、Claude、Gemini、Perplexity、Grok、Mistral、HuggingChat または DuckDuckGo AI を開きます。手動で連携する方式です。各プロバイダーのアカウント、機能、料金は別です。",
-    "compare": "🔀 比較モード",
+    "compare": "手動比較 · 回答を貼り付け",
     "compareCaption": "複数の AI 送信先を選び、準備した同じプロンプトを手動で送り、回答を並べて貼り付けます。比較は明示的に保存した場合のみ保存されます。",
     "magic": "Magic Studio",
     "magicCaption": "クリエイティブなプロンプトを作り、対応するプロバイダーのサイトへ手動で渡します。手続き的なビジュアルを作成し、参照画像を端末内でプレビュー、PNG を保存、対応時は端末の音声機能を使用し、任意で無音の動きを録画できます。AI による画像、動画、写真をしゃべらせるサービスは内蔵していません。",
@@ -426,7 +446,9 @@
     "faqManual": "共通のプロンプトを作成または入力し、対応する AI サービスを開いて、回答をワークスペースに貼り付けて比較します。手動比較は AI プロバイダーの API を自動で呼び出しません。",
     "native": "Apple のネイティブアプリをご希望ですか？",
     "nativeDownload": "App Storeでダウンロード",
-    "hosted": "近日公開のホスト型ブラウザアプリ — Apple デバイスやインストールは不要です。"
+    "hosted": "近日公開のホスト型ブラウザアプリ — Apple デバイスやインストールは不要です。",
+    "liveCompare": "ライブ比較 · OpenRouter",
+    "liveCompareCaption": "モデルを選び、独自の OpenRouter API キーを入力して回答を並列表示します。この英語デモは模擬回答を使用し、実際のプロバイダー呼び出しは行いません。"
   },
   "KO": {
     "title": "브라우저에서 Poly-Glot",
@@ -452,7 +474,7 @@
     "templateCaption": "코딩, 연구, 글쓰기, 비즈니스, 창작, 일상 업무를 위한 2,075개의 목적별 템플릿입니다. 검색하고 범주별로 필터링하며 구조화된 필드를 채워 재사용 가능한 프롬프트를 생성하세요.",
     "ask": "아무 AI에게 물어봐",
     "askCaption": "프롬프트 하나를 준비하여 복사한 후 ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat 또는 DuckDuckGo AI를 여세요. 수동 전달 방식이며 각 제공업체의 계정, 기능, 요금은 별도입니다.",
-    "compare": "🔀 비교 모드",
+    "compare": "수동 비교 · 답변 붙여넣기",
     "compareCaption": "여러 AI 서비스 대상을 선택하고 동일하게 준비한 프롬프트를 수동으로 전송한 뒤 응답을 나란히 붙여 넣으세요. 비교 결과는 직접 저장을 선택한 경우에만 저장됩니다.",
     "magic": "Magic Studio",
     "magicCaption": "창의적 프롬프트를 만들고 지원되는 제공업체 사이트로 수동 전달하세요. 절차형 시각물을 만들고 기기 내에서 참조 이미지를 미리 보거나 PNG로 저장할 수 있으며, 지원되는 경우 로컬 음성을 사용하고 선택적으로 무음 모션을 녹화할 수 있습니다. AI 이미지, 동영상 또는 말하는 사진 생성 서비스가 내장되어 있지 않습니다.",
@@ -465,7 +487,9 @@
     "faqManual": "공유 프롬프트를 작성하거나 입력하고 지원하는 AI 서비스를 연 다음 응답을 작업 공간에 붙여 넣어 비교합니다. 수동 비교는 AI 제공업체 API를 자동으로 호출하지 않습니다.",
     "native": "Apple 기본 앱을 선호하시나요?",
     "nativeDownload": "App Store에서 다운로드",
-    "hosted": "출시 예정인 호스팅 브라우저 앱 — Apple 기기나 설치가 필요 없습니다."
+    "hosted": "출시 예정인 호스팅 브라우저 앱 — Apple 기기나 설치가 필요 없습니다.",
+    "liveCompare": "실시간 비교 · OpenRouter",
+    "liveCompareCaption": "모델을 선택하고 자신의 OpenRouter API 키를 입력해 응답을 나란히 스트리밍합니다. 이 영어 데모는 모의 응답을 사용하며 실제 공급자 호출은 하지 않습니다."
   },
   "AR": {
     "title": "Poly-Glot في متصفحك",
@@ -491,7 +515,7 @@
     "templateCaption": "2,075 قالبًا مخصصًا للبرمجة والبحث والكتابة والأعمال والإبداع والعمل اليومي. ابحث وصفِّ حسب الفئة واملأ الحقول المنظمة وأنشئ مطالبات قابلة لإعادة الاستخدام.",
     "ask": "اسأل أي ذكاء اصطناعي",
     "askCaption": "جهّز مطالبة واحدة وانسخها، ثم افتح ChatGPT أو Claude أو Gemini أو Perplexity أو Grok أو Mistral أو HuggingChat أو DuckDuckGo AI. النقل يدوي؛ حسابات المزودين وقدراتهم ورسومهم منفصلة.",
-    "compare": "🔀 وضع المقارنة",
+    "compare": "مقارنة يدوية · لصق الإجابات",
     "compareCaption": "اختر عدة وجهات للذكاء الاصطناعي وأرسل إليها المطالبة المعدّة نفسها يدويًا، ثم الصق الإجابات جنبًا إلى جنب واحفظ المقارنة فقط إذا اخترت ذلك.",
     "magic": "Magic Studio",
     "magicCaption": "أنشئ مطالبات إبداعية وانقلها إلى مواقع المزودين المدعومة يدويًا. أنشئ رسومات إجرائية وعاين صورة مرجعية محليًا واحفظ PNG واستخدم الصوت المحلي عند توفره وسجل حركة صامتة اختياريًا. لا توجد خدمة مدمجة لتوليد صور أو فيديو أو صور ناطقة بالذكاء الاصطناعي.",
@@ -504,7 +528,9 @@
     "faqManual": "أنشئ أو أدخل موجهًا مشتركًا وافتح خدمات الذكاء الاصطناعي المدعومة ثم الصق إجاباتها في مساحة العمل للمقارنة. لا تستدعي المقارنة اليدوية واجهات API لمزودي الذكاء الاصطناعي تلقائيًا.",
     "native": "هل تفضل تطبيق Apple الأصلي؟",
     "nativeDownload": "تنزيل من App Store",
-    "hosted": "تطبيق متصفح مستضاف قريبًا — لا حاجة إلى جهاز Apple أو تثبيت."
+    "hosted": "تطبيق متصفح مستضاف قريبًا — لا حاجة إلى جهاز Apple أو تثبيت.",
+    "liveCompare": "مقارنة مباشرة · OpenRouter",
+    "liveCompareCaption": "اختر النماذج وأدخل مفتاح OpenRouter API الخاص بك واعرض الإجابات جنبًا إلى جنب. يستخدم هذا العرض بالإنجليزية إجابات محاكاة؛ لا توجد اتصالات فعلية بمزودي الخدمة."
   },
   "HI": {
     "title": "अपने ब्राउज़र में Poly-Glot",
@@ -530,7 +556,7 @@
     "templateCaption": "कोडिंग, शोध, लेखन, व्यवसाय, रचनात्मकता और रोज़मर्रा के काम के लिए 2,075 विशेष टेम्पलेट। खोजें, श्रेणी के अनुसार फ़िल्टर करें, संरचित फ़ील्ड भरें और पुन: उपयोग योग्य प्रॉम्प्ट बनाएँ।",
     "ask": "किसी भी AI से पूछें",
     "askCaption": "एक प्रॉम्प्ट तैयार करें, कॉपी करें, फिर ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat या DuckDuckGo AI खोलें। मैन्युअल हस्तांतरण; प्रदाताओं के खाते, क्षमताएँ और शुल्क अलग हैं।",
-    "compare": "🔀 तुलना मोड",
+    "compare": "मैन्युअल तुलना · उत्तर पेस्ट करें",
     "compareCaption": "कई AI गंतव्य चुनें, एक ही तैयार प्रॉम्प्ट मैन्युअल रूप से भेजें, जवाब साथ-साथ पेस्ट करें और केवल अपनी इच्छा से तुलना सहेजें।",
     "magic": "Magic Studio",
     "magicCaption": "रचनात्मक प्रॉम्प्ट बनाएँ और समर्थित प्रदाता साइटों पर हस्तांतरित करें। प्रक्रियात्मक विज़ुअल बनाएँ, संदर्भ चित्र का स्थानीय पूर्वावलोकन करें, PNG सहेजें, उपलब्ध होने पर स्थानीय आवाज़ इस्तेमाल करें और वैकल्पिक मौन गति रिकॉर्ड करें। AI से चित्र, वीडियो या बोलती फ़ोटो बनाने की अंतर्निहित सेवा नहीं है।",
@@ -543,7 +569,9 @@
     "faqManual": "साझा प्रॉम्प्ट बनाएँ या दर्ज करें, समर्थित AI सेवाएँ खोलें और तुलना के लिए उनके उत्तर वर्कस्पेस में पेस्ट करें। मैन्युअल तुलना अपने आप AI प्रदाता API को कॉल नहीं करती।",
     "native": "मूल Apple ऐप पसंद है?",
     "nativeDownload": "App Store से डाउनलोड करें",
-    "hosted": "जल्द आने वाला होस्टेड ब्राउज़र ऐप — Apple डिवाइस या इंस्टॉलेशन की आवश्यकता नहीं है।"
+    "hosted": "जल्द आने वाला होस्टेड ब्राउज़र ऐप — Apple डिवाइस या इंस्टॉलेशन की आवश्यकता नहीं है।",
+    "liveCompare": "लाइव तुलना · OpenRouter",
+    "liveCompareCaption": "मॉडल चुनें, अपनी OpenRouter API कुंजी डालें और उत्तर साथ-साथ स्ट्रीम करें। यह अंग्रेज़ी डेमो नकली उत्तरों का उपयोग करता है; यहाँ वास्तविक प्रदाता कॉल चालू नहीं हैं।"
   },
   "BN": {
     "title": "আপনার ব্রাউজারে Poly-Glot",
@@ -569,7 +597,7 @@
     "templateCaption": "কোডিং, গবেষণা, লেখা, ব্যবসা, সৃজনশীলতা ও দৈনন্দিন কাজের জন্য 2,075টি নির্দিষ্ট উদ্দেশ্যের টেমপ্লেট। খুঁজুন, বিভাগ অনুযায়ী ফিল্টার করুন, কাঠামোবদ্ধ ঘর পূরণ করুন এবং পুনর্ব্যবহারযোগ্য প্রম্পট তৈরি করুন।",
     "ask": "যেকোনো AI কে জিজ্ঞাসা করুন",
     "askCaption": "একটি প্রম্পট প্রস্তুত করে কপি করুন, তারপর ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat বা DuckDuckGo AI খুলুন। এটি হাতে করা স্থানান্তর; প্রদানকারীর অ্যাকাউন্ট, সুবিধা ও ফি আলাদা।",
-    "compare": "🔀 তুলনা মোড",
+    "compare": "ম্যানুয়াল তুলনা · উত্তর পেস্ট করুন",
     "compareCaption": "একাধিক AI গন্তব্য বেছে নিন, একই প্রস্তুত প্রম্পট হাতে পাঠান, উত্তরগুলো পাশাপাশি পেস্ট করুন এবং যখন চাইবেন তখনই তুলনা সংরক্ষণ করুন।",
     "magic": "Magic Studio",
     "magicCaption": "সৃজনশীল প্রম্পট তৈরি করে সমর্থিত প্রদানকারীর সাইটে স্থানান্তর করুন। পদ্ধতিগতভাবে ভিজ্যুয়াল তৈরি করুন, স্থানীয়ভাবে রেফারেন্স ছবি প্রিভিউ করুন, PNG সংরক্ষণ করুন, স্থানীয় কণ্ঠস্বর উপলভ্য হলে ব্যবহার করুন এবং চাইলে নিঃশব্দ গতি রেকর্ড করুন। AI দিয়ে ছবি, ভিডিও বা কথা বলা ছবি তৈরির কোনো অন্তর্নির্মিত পরিষেবা নেই।",
@@ -582,7 +610,9 @@
     "faqManual": "একটি সাধারণ প্রম্পট তৈরি বা লিখুন, সমর্থিত AI সেবা খুলুন এবং তুলনার জন্য উত্তর ওয়ার্কস্পেসে পেস্ট করুন। ম্যানুয়াল তুলনা স্বয়ংক্রিয়ভাবে AI প্রদানকারীর API ডাকে না।",
     "native": "নেটিভ Apple অ্যাপ পছন্দ?",
     "nativeDownload": "App Store থেকে ডাউনলোড করুন",
-    "hosted": "শীঘ্রই আসছে হোস্ট করা ব্রাউজার অ্যাপ — Apple ডিভাইস বা ইনস্টলেশন প্রয়োজন নেই।"
+    "hosted": "শীঘ্রই আসছে হোস্ট করা ব্রাউজার অ্যাপ — Apple ডিভাইস বা ইনস্টলেশন প্রয়োজন নেই।",
+    "liveCompare": "লাইভ তুলনা · OpenRouter",
+    "liveCompareCaption": "মডেল বেছে নিন, নিজের OpenRouter API কী দিন এবং উত্তর পাশাপাশি স্ট্রিম করুন। এই ইংরেজি ডেমোতে অনুকৃত উত্তর রয়েছে; বাস্তব প্রদানকারী কল চালু নেই।"
   },
   "TR": {
     "title": "Tarayıcınızda Poly-Glot",
@@ -608,7 +638,7 @@
     "templateCaption": "Kodlama, araştırma, yazma, iş, yaratıcılık ve günlük işler için özel tasarlanmış 2.075 şablon. Arayın, kategoriye göre filtreleyin, yapılandırılmış alanları doldurun ve yeniden kullanılabilir komutlar oluşturun.",
     "ask": "Herhangi bir Yapay Zekaya Sor",
     "askCaption": "Bir komut hazırlayıp kopyalayın; ardından ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat veya DuckDuckGo AI'yi açın. Elle aktarım; sağlayıcı hesapları, yetenekleri ve ücretleri ayrıdır.",
-    "compare": "🔀 Karşılaştırma Modu",
+    "compare": "Elle karşılaştırma · Yanıtları yapıştır",
     "compareCaption": "Birden çok AI hedefi seçin, aynı hazır komutu elle gönderin, yanıtları yan yana yapıştırın ve karşılaştırmayı yalnızca istediğinizde kaydedin.",
     "magic": "Magic Studio",
     "magicCaption": "Yaratıcı komutlar oluşturun ve desteklenen sağlayıcı sitelerine aktarın. Prosedürel görseller üretin, referans görselini yerel olarak önizleyin, PNG kaydedin, varsa yerel ses kullanın ve isteğe bağlı sessiz hareket kaydedin. Yerleşik AI görsel, video veya konuşan fotoğraf üretim hizmeti yoktur.",
@@ -621,7 +651,9 @@
     "faqManual": "Ortak bir istem oluşturun veya yazın, desteklenen yapay zekâ hizmetlerini açın ve karşılaştırmak için yanıtları çalışma alanına yapıştırın. Manuel Karşılaştırma AI sağlayıcı API’lerini otomatik olarak çağırmaz.",
     "native": "Yerel Apple uygulamasını mı tercih edersiniz?",
     "nativeDownload": "App Store’dan indir",
-    "hosted": "Yakında barındırılan tarayıcı uygulaması — Apple cihazı veya kurulum gerekmez."
+    "hosted": "Yakında barındırılan tarayıcı uygulaması — Apple cihazı veya kurulum gerekmez.",
+    "liveCompare": "Canlı karşılaştırma · OpenRouter",
+    "liveCompareCaption": "Modelleri seçin, kendi OpenRouter API anahtarınızı girin ve yanıtları yan yana akıtın. İngilizce demo simüle edilmiş yanıtlar kullanır; gerçek sağlayıcı çağrıları etkin değildir."
   },
   "PL": {
     "title": "Poly-Glot w przeglądarce",
@@ -647,7 +679,7 @@
     "templateCaption": "2 075 specjalistycznych szablonów do programowania, badań, pisania, biznesu, kreatywności i codziennych zadań. Wyszukuj, filtruj według kategorii, uzupełniaj uporządkowane pola i generuj prompty wielokrotnego użytku.",
     "ask": "Zapytaj dowolne AI",
     "askCaption": "Przygotuj jeden prompt, skopiuj go i otwórz ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat lub DuckDuckGo AI. Przekazywanie ręczne; konta, możliwości i opłaty dostawców pozostają oddzielne.",
-    "compare": "🔀 Tryb porównania",
+    "compare": "Porównanie ręczne · Wklej odpowiedzi",
     "compareCaption": "Wybierz wiele miejsc docelowych AI, wyślij ręcznie ten sam przygotowany prompt, wklej odpowiedzi obok siebie i zapisz porównanie tylko wtedy, gdy zechcesz.",
     "magic": "Magic Studio",
     "magicCaption": "Twórz kreatywne prompty i przekazuj je do obsługiwanych witryn dostawców. Twórz proceduralne grafiki, wyświetlaj lokalny podgląd obrazu referencyjnego, zapisuj PNG, używaj lokalnej mowy, jeśli jest dostępna, oraz opcjonalnie nagrywaj nieme animacje. Brak wbudowanej usługi generowania przez AI obrazów, filmów lub mówiących zdjęć.",
@@ -660,7 +692,9 @@
     "faqManual": "Utwórz lub wpisz wspólny prompt, otwórz obsługiwane usługi AI, a następnie wklej odpowiedzi, aby je porównać. Ręczne porównanie nie wywołuje automatycznie API dostawców AI.",
     "native": "Wolisz natywną aplikację Apple?",
     "nativeDownload": "Pobierz z App Store",
-    "hosted": "Wkrótce hostowana aplikacja przeglądarkowa — bez urządzenia Apple i instalacji."
+    "hosted": "Wkrótce hostowana aplikacja przeglądarkowa — bez urządzenia Apple i instalacji.",
+    "liveCompare": "Porównanie na żywo · OpenRouter",
+    "liveCompareCaption": "Wybierz modele, użyj własnego klucza API OpenRouter i wyświetlaj odpowiedzi obok siebie. Angielska demonstracja wykorzystuje symulowane odpowiedzi; rzeczywiste wywołania dostawców są wyłączone."
   },
   "SV": {
     "title": "Poly-Glot i webbläsaren",
@@ -686,7 +720,7 @@
     "templateCaption": "2 075 ändamålsenliga mallar för programmering, forskning, skrivande, affärer, kreativitet och vardagsarbete. Sök, filtrera efter kategori, fyll i strukturerade fält och skapa återanvändbara prompter.",
     "ask": "Fråga vilken AI som helst",
     "askCaption": "Förbered en prompt, kopiera den och öppna ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat eller DuckDuckGo AI. Överföringen är manuell; leverantörernas konton, funktioner och kostnader är separata.",
-    "compare": "🔀 Jämförelseläge",
+    "compare": "Manuell jämförelse · Klistra in svar",
     "compareCaption": "Välj flera AI-destinationer, skicka samma förberedda prompt manuellt, klistra in svaren sida vid sida och spara jämförelsen bara när du vill.",
     "magic": "Magic Studio",
     "magicCaption": "Skapa kreativa prompter och överför dem till webbplatser för kompatibla leverantörer. Skapa procedurgenererade bilder, förhandsvisa en referensbild lokalt, spara PNG, använd lokal röst när den finns och spela in valfri rörelse utan ljud. Ingen inbyggd tjänst för AI-genererade bilder, videor eller talande foton.",
@@ -699,7 +733,9 @@
     "faqManual": "Skapa eller ange en gemensam prompt, öppna AI-tjänster som stöds och klistra in deras svar för att jämföra. Manuell jämförelse anropar inte AI-leverantörernas API:er automatiskt.",
     "native": "Föredrar du Apples inbyggda app?",
     "nativeDownload": "Hämta i App Store",
-    "hosted": "Kommande webbläsarapp med värdtjänst — ingen Apple-enhet eller installation krävs."
+    "hosted": "Kommande webbläsarapp med värdtjänst — ingen Apple-enhet eller installation krävs.",
+    "liveCompare": "Livejämförelse · OpenRouter",
+    "liveCompareCaption": "Välj modeller, ange din egen OpenRouter-API-nyckel och strömma svar sida vid sida. Den engelska demon använder simulerade svar; inga riktiga leverantörsanrop här."
   },
   "NO": {
     "title": "Poly-Glot i nettleseren",
@@ -725,7 +761,7 @@
     "templateCaption": "2 075 spesialtilpassede maler for programmering, forskning, skriving, forretning, kreativitet og hverdagsarbeid. Søk, filtrer etter kategori, fyll ut strukturerte felt og generer gjenbrukbare prompter.",
     "ask": "Spør hvilken som helst AI",
     "askCaption": "Klargjør en prompt, kopier den og åpne ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat eller DuckDuckGo AI. Overføringen er manuell; leverandørenes kontoer, funksjoner og avgifter er separate.",
-    "compare": "🔀 Sammenligningsmodus",
+    "compare": "Manuell sammenligning · Lim inn svar",
     "compareCaption": "Velg flere AI-destinasjoner, send samme klargjorte prompt manuelt, lim inn svarene side om side og lagre sammenligningen bare når du ønsker det.",
     "magic": "Magic Studio",
     "magicCaption": "Lag kreative prompter og overfør dem til støttede leverandørnettsteder. Lag prosedyregenererte bilder, forhåndsvis et referansebilde lokalt, lagre PNG, bruk lokal tale når det er tilgjengelig, og ta opp valgfri bevegelse uten lyd. Ingen innebygd tjeneste for AI-genererte bilder, video eller talende foto.",
@@ -738,7 +774,9 @@
     "faqManual": "Lag eller skriv inn en felles prompt, åpne støttede KI-tjenester og lim inn svarene for å sammenligne. Manuell sammenligning kaller ikke automatisk KI-leverandørers API-er.",
     "native": "Foretrekker du den opprinnelige Apple-appen?",
     "nativeDownload": "Last ned i App Store",
-    "hosted": "Kommende vertsbasert nettleserapp — ingen Apple-enhet eller installasjon kreves."
+    "hosted": "Kommende vertsbasert nettleserapp — ingen Apple-enhet eller installasjon kreves.",
+    "liveCompare": "Direktesammenligning · OpenRouter",
+    "liveCompareCaption": "Velg modeller, bruk din egen OpenRouter API-nøkkel og strøm svar side om side. Den engelske demoen bruker simulerte svar; ingen faktiske leverandørkall her."
   },
   "DA": {
     "title": "Poly-Glot i browseren",
@@ -764,7 +802,7 @@
     "templateCaption": "2.075 specialbyggede skabeloner til programmering, forskning, skrivning, forretning, kreativitet og dagligt arbejde. Søg, filtrer efter kategori, udfyld strukturerede felter og opret genanvendelige prompts.",
     "ask": "Spørg enhver AI",
     "askCaption": "Forbered en prompt, kopiér den, og åbn ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat eller DuckDuckGo AI. Overførslen er manuel; udbydernes konti, funktioner og gebyrer er adskilte.",
-    "compare": "🔀 Sammenligningstilstand",
+    "compare": "Manuel sammenligning · Indsæt svar",
     "compareCaption": "Vælg flere AI-destinationer, send den samme forberedte prompt manuelt, indsæt svarene side om side, og gem kun sammenligningen, når du ønsker det.",
     "magic": "Magic Studio",
     "magicCaption": "Opret kreative prompts og overfør dem til understøttede udbyderwebsteder. Opret proceduremæssige billeder, vis et referencebillede lokalt, gem PNG, brug lokal tale, når den er tilgængelig, og optag valgfri bevægelse uden lyd. Ingen indbygget tjeneste til AI-genererede billeder, video eller talende fotos.",
@@ -777,7 +815,9 @@
     "faqManual": "Opret eller indtast en fælles prompt, åbn understøttede AI-tjenester, og indsæt deres svar til sammenligning. Manuel sammenligning kalder ikke automatisk AI-udbydernes API’er.",
     "native": "Foretrækker du den native Apple-app?",
     "nativeDownload": "Hent i App Store",
-    "hosted": "Kommende hostet browserapp — ingen Apple-enhed eller installation påkrævet."
+    "hosted": "Kommende hostet browserapp — ingen Apple-enhed eller installation påkrævet.",
+    "liveCompare": "Live-sammenligning · OpenRouter",
+    "liveCompareCaption": "Vælg modeller, indtast din egen OpenRouter API-nøgle, og stream svar side om side. Den engelske demo bruger simulerede svar; ingen rigtige leverandørkald her."
   },
   "FI": {
     "title": "Poly-Glot selaimessasi",
@@ -803,7 +843,7 @@
     "templateCaption": "2 075 tarkoitukseen suunniteltua mallia ohjelmointiin, tutkimukseen, kirjoittamiseen, liiketoimintaan, luovuuteen ja arjen työhön. Hae, suodata luokan mukaan, täytä rakenteiset kentät ja luo uudelleenkäytettäviä kehotteita.",
     "ask": "Kysy miltä tahansa tekoälyltä",
     "askCaption": "Valmistele kehote, kopioi se ja avaa ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat tai DuckDuckGo AI. Siirto tehdään käsin; palveluntarjoajien tilit, ominaisuudet ja maksut ovat erillisiä.",
-    "compare": "🔀 Vertailutila",
+    "compare": "Manuaalinen vertailu · Liitä vastaukset",
     "compareCaption": "Valitse useita tekoälykohteita, lähetä sama valmisteltu kehote käsin, liitä vastaukset rinnakkain ja tallenna vertailu vain halutessasi.",
     "magic": "Magic Studio",
     "magicCaption": "Luo luovia kehotteita ja välitä ne yhteensopivien palveluntarjoajien sivustoille. Luo algoritmisia kuvia, esikatsele viitekuvaa paikallisesti, tallenna PNG, käytä paikallista puhetta, jos saatavilla, ja tallenna halutessasi äänetöntä liikettä. Ei sisäänrakennettua tekoälyllä luotujen kuvien, videoiden tai puhuvien valokuvien palvelua.",
@@ -816,7 +856,9 @@
     "faqManual": "Luo tai kirjoita yhteinen kehote, avaa tuetut tekoälypalvelut ja liitä niiden vastaukset työtilaan vertailua varten. Manuaalinen vertailu ei kutsu tekoälypalveluiden API-rajapintoja automaattisesti.",
     "native": "Haluatko mieluummin Applen natiivisovelluksen?",
     "nativeDownload": "Lataa App Storesta",
-    "hosted": "Tulossa oleva isännöity selainsovellus — Apple-laitetta tai asennusta ei tarvita."
+    "hosted": "Tulossa oleva isännöity selainsovellus — Apple-laitetta tai asennusta ei tarvita.",
+    "liveCompare": "Reaaliaikainen vertailu · OpenRouter",
+    "liveCompareCaption": "Valitse mallit, anna oma OpenRouter API -avaimesi ja suoratoista vastaukset rinnakkain. Englanninkielinen demo käyttää simuloituja vastauksia; oikeita palveluntarjoajakutsuja ei tehdä."
   },
   "EL": {
     "title": "Poly-Glot στο πρόγραμμα περιήγησης",
@@ -842,7 +884,7 @@
     "templateCaption": "2.075 εξειδικευμένα πρότυπα για προγραμματισμό, έρευνα, συγγραφή, επιχειρήσεις, δημιουργικότητα και καθημερινή εργασία. Αναζητήστε, φιλτράρετε ανά κατηγορία, συμπληρώστε δομημένα πεδία και δημιουργήστε επαναχρησιμοποιήσιμα prompts.",
     "ask": "Ρωτήστε οποιοδήποτε AI",
     "askCaption": "Προετοιμάστε ένα prompt, αντιγράψτε το και ανοίξτε ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat ή DuckDuckGo AI. Η μεταφορά γίνεται χειροκίνητα· οι λογαριασμοί, οι δυνατότητες και οι χρεώσεις παρόχων παραμένουν ξεχωριστές.",
-    "compare": "Λειτουργία σύγκρισης",
+    "compare": "Μη αυτόματη σύγκριση · Επικόλληση απαντήσεων",
     "compareCaption": "Επιλέξτε πολλούς προορισμούς AI, στείλτε χειροκίνητα το ίδιο έτοιμο prompt, επικολλήστε τις απαντήσεις δίπλα δίπλα και αποθηκεύστε τη σύγκριση μόνο αν το επιλέξετε.",
     "magic": "Magic Studio",
     "magicCaption": "Δημιουργήστε δημιουργικά prompts και μεταφέρετέ τα σε υποστηριζόμενους παρόχους. Δημιουργήστε διαδικαστικά γραφικά, προβάλετε τοπικά εικόνα αναφοράς, αποθηκεύστε PNG, χρησιμοποιήστε τοπική φωνή όπου διατίθεται και καταγράψτε προαιρετικά σιωπηλή κίνηση. Χωρίς ενσωματωμένη δημιουργία εικόνων, βίντεο ή ομιλουσών φωτογραφιών μέσω AI.",
@@ -855,7 +897,9 @@
     "faqManual": "Δημιουργήστε ή εισάγετε κοινή προτροπή, ανοίξτε υποστηριζόμενες υπηρεσίες AI και επικολλήστε τις απαντήσεις για σύγκριση. Η χειροκίνητη σύγκριση δεν καλεί αυτόματα τα API παρόχων AI.",
     "native": "Προτιμάτε την εγγενή εφαρμογή Apple;",
     "nativeDownload": "Λήψη από το App Store",
-    "hosted": "Επερχόμενη φιλοξενούμενη εφαρμογή προγράμματος περιήγησης — χωρίς συσκευή Apple ή εγκατάσταση."
+    "hosted": "Επερχόμενη φιλοξενούμενη εφαρμογή προγράμματος περιήγησης — χωρίς συσκευή Apple ή εγκατάσταση.",
+    "liveCompare": "Ζωντανή σύγκριση · OpenRouter",
+    "liveCompareCaption": "Επιλέξτε μοντέλα, εισαγάγετε το δικό σας κλειδί API OpenRouter και δείτε απαντήσεις δίπλα δίπλα. Η αγγλική επίδειξη χρησιμοποιεί προσομοιωμένες απαντήσεις, χωρίς πραγματικές κλήσεις παρόχων."
   },
   "HE": {
     "title": "Poly-Glot בדפדפן שלך",
@@ -881,7 +925,7 @@
     "templateCaption": "2,075 תבניות ייעודיות לתכנות, מחקר, כתיבה, עסקים, יצירתיות ועבודה יומיומית. חפשו, סננו לפי קטגוריה, מלאו שדות מובנים וצרו הנחיות שניתן להשתמש בהן שוב.",
     "ask": "שאל כל AI",
     "askCaption": "הכינו הנחיה אחת, העתיקו אותה ופתחו את ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat או DuckDuckGo AI. ההעברה ידנית; לכל ספק חשבון, יכולות וחיובים נפרדים.",
-    "compare": "🔀 מצב השוואה",
+    "compare": "השוואה ידנית · הדבקת תשובות",
     "compareCaption": "בחרו כמה יעדי AI, שלחו ידנית את אותה הנחיה מוכנה, הדביקו תשובות זו לצד זו ושמרו את ההשוואה רק אם בחרתם לעשות זאת.",
     "magic": "Magic Studio",
     "magicCaption": "צרו הנחיות יצירתיות והעבירו אותן ידנית לאתרי ספקים נתמכים. צרו גרפיקה אלגוריתמית, הציגו תמונת ייחוס מקומית, שמרו PNG, השתמשו בקול מקומי כשזמין ובחרו להקליט תנועה ללא שמע. אין שירות מובנה ליצירת תמונות, וידאו או תמונות מדברות באמצעות AI.",
@@ -894,7 +938,9 @@
     "faqManual": "צור או הזן הנחיה משותפת, פתח שירותי AI נתמכים והדבק את התשובות כדי להשוות. השוואה ידנית אינה קוראת אוטומטית ל-API של ספקי AI.",
     "native": "מעדיפים את אפליקציית Apple המקורית?",
     "nativeDownload": "הורדה מה-App Store",
-    "hosted": "אפליקציית דפדפן מתארחת בקרוב — אין צורך במכשיר Apple או בהתקנה."
+    "hosted": "אפליקציית דפדפן מתארחת בקרוב — אין צורך במכשיר Apple או בהתקנה.",
+    "liveCompare": "השוואה חיה · OpenRouter",
+    "liveCompareCaption": "בחרו מודלים, הזינו מפתח API של OpenRouter שלכם והציגו תשובות זו לצד זו. ההדגמה באנגלית משתמשת בתשובות מדומות; אין כאן פניות אמיתיות לספקים."
   },
   "ID": {
     "title": "Poly-Glot di browser Anda",
@@ -920,7 +966,7 @@
     "templateCaption": "2.075 templat khusus untuk pemrograman, riset, penulisan, bisnis, kreativitas, dan pekerjaan sehari-hari. Cari, saring menurut kategori, isi kolom terstruktur, dan buat prompt yang dapat digunakan kembali.",
     "ask": "Tanya AI Mana Saja",
     "askCaption": "Siapkan satu prompt, salin, lalu buka ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat atau DuckDuckGo AI. Pengalihan manual; akun, kemampuan, dan biaya penyedia tetap terpisah.",
-    "compare": "🔀 Mode Perbandingan",
+    "compare": "Bandingkan manual · Tempel jawaban",
     "compareCaption": "Pilih beberapa tujuan AI, kirim prompt yang sama secara manual, tempel jawaban berdampingan, dan simpan perbandingan hanya jika Anda memilih untuk melakukannya.",
     "magic": "Magic Studio",
     "magicCaption": "Buat prompt kreatif dan alihkan secara manual ke situs penyedia yang didukung. Buat visual prosedural, pratinjau gambar referensi secara lokal, simpan PNG, gunakan suara lokal jika tersedia, dan rekam gerakan tanpa suara secara opsional. Tidak ada layanan bawaan untuk menghasilkan gambar, video, atau foto berbicara dengan AI.",
@@ -933,7 +979,9 @@
     "faqManual": "Buat atau masukkan prompt bersama, buka layanan AI yang didukung dan tempelkan jawaban mereka untuk dibandingkan. Perbandingan manual tidak otomatis memanggil API penyedia AI.",
     "native": "Lebih suka aplikasi Apple asli?",
     "nativeDownload": "Unduh di App Store",
-    "hosted": "Aplikasi browser yang dihosting segera hadir — tidak perlu perangkat Apple atau pemasangan."
+    "hosted": "Aplikasi browser yang dihosting segera hadir — tidak perlu perangkat Apple atau pemasangan.",
+    "liveCompare": "Bandingkan langsung · OpenRouter",
+    "liveCompareCaption": "Pilih model, masukkan kunci API OpenRouter sendiri, dan alirkan jawaban berdampingan. Demo bahasa Inggris ini memakai respons simulasi; panggilan penyedia nyata tidak diaktifkan."
   },
   "MS": {
     "title": "Poly-Glot dalam pelayar anda",
@@ -959,7 +1007,7 @@
     "templateCaption": "2,075 templat khusus untuk pengaturcaraan, penyelidikan, penulisan, perniagaan, kreativiti dan kerja harian. Cari, tapis mengikut kategori, isi medan berstruktur dan jana prompt yang boleh digunakan semula.",
     "ask": "Tanya Mana-mana AI",
     "askCaption": "Sediakan satu prompt, salin, kemudian buka ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat atau DuckDuckGo AI. Penyerahan secara manual; akaun, keupayaan dan caj setiap penyedia kekal berasingan.",
-    "compare": "🔀 Mod Perbandingan",
+    "compare": "Perbandingan manual · Tampal jawapan",
     "compareCaption": "Pilih berbilang destinasi AI, hantar prompt yang sama secara manual, tampal jawapan bersebelahan dan simpan perbandingan hanya apabila anda memilih untuk berbuat demikian.",
     "magic": "Magic Studio",
     "magicCaption": "Bina prompt kreatif dan serahkan secara manual kepada laman penyedia yang disokong. Hasilkan visual prosedur, pratonton imej rujukan secara setempat, simpan PNG, gunakan pertuturan setempat apabila tersedia dan pilih untuk merakam gerakan tanpa bunyi. Tiada perkhidmatan terbina dalam untuk menghasilkan imej, video atau foto bercakap dengan AI.",
@@ -972,7 +1020,9 @@
     "faqManual": "Bina atau masukkan prom yang sama, buka perkhidmatan AI yang disokong, dan tampal respons untuk dibandingkan. Perbandingan manual tidak memanggil API penyedia AI secara automatik.",
     "native": "Lebih suka aplikasi Apple asli?",
     "nativeDownload": "Muat turun di App Store",
-    "hosted": "Aplikasi pelayar yang dihoskan akan datang — tidak perlu peranti Apple atau pemasangan."
+    "hosted": "Aplikasi pelayar yang dihoskan akan datang — tidak perlu peranti Apple atau pemasangan.",
+    "liveCompare": "Perbandingan langsung · OpenRouter",
+    "liveCompareCaption": "Pilih model, masukkan kunci API OpenRouter sendiri dan strim jawapan sebelah menyebelah. Demo bahasa Inggeris ini menggunakan respons simulasi; tiada panggilan penyedia sebenar."
   },
   "TH": {
     "title": "Poly-Glot ในเบราว์เซอร์ของคุณ",
@@ -998,7 +1048,7 @@
     "templateCaption": "เทมเพลตที่ออกแบบตามวัตถุประสงค์ 2,075 รายการ สำหรับการเขียนโค้ด การวิจัย การเขียน ธุรกิจ งานสร้างสรรค์ และงานประจำวัน ค้นหา กรองตามหมวดหมู่ กรอกช่องที่มีโครงสร้าง และสร้างพรอมต์ที่นำกลับมาใช้ใหม่ได้",
     "ask": "ถามAIตัวไหนก็ได้",
     "askCaption": "เตรียมพรอมต์หนึ่งรายการ คัดลอก แล้วเปิด ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat หรือ DuckDuckGo AI เป็นการส่งต่อด้วยตนเอง บัญชี ความสามารถ และค่าธรรมเนียมของผู้ให้บริการแต่ละรายแยกจากกัน",
-    "compare": "🔀 โหมดเปรียบเทียบ",
+    "compare": "เปรียบเทียบด้วยตนเอง · วางคำตอบ",
     "compareCaption": "เลือกปลายทาง AI หลายแห่ง ส่งพรอมต์เดียวกันที่เตรียมไว้ด้วยตนเอง วางคำตอบไว้ข้างกัน และบันทึกการเปรียบเทียบเฉพาะเมื่อคุณเลือกบันทึก",
     "magic": "Magic Studio",
     "magicCaption": "สร้างพรอมต์เชิงสร้างสรรค์และส่งต่อด้วยตนเองไปยังเว็บไซต์ผู้ให้บริการที่รองรับ สร้างภาพด้วยอัลกอริทึม ดูตัวอย่างภาพอ้างอิงบนอุปกรณ์ บันทึก PNG ใช้เสียงในเครื่องเมื่อรองรับ และเลือกบันทึกภาพเคลื่อนไหวแบบไม่มีเสียงได้ ไม่มีบริการสร้างภาพ วิดีโอ หรือภาพพูดได้ด้วย AI ในตัว",
@@ -1011,7 +1061,9 @@
     "faqManual": "สร้างหรือป้อนพรอมต์ร่วมกัน เปิดบริการ AI ที่รองรับ แล้ววางคำตอบลงในพื้นที่ทำงานเพื่อเปรียบเทียบ การเปรียบเทียบด้วยตนเองจะไม่เรียก API ของผู้ให้บริการ AI โดยอัตโนมัติ",
     "native": "ชอบแอป Apple แบบเนทีฟมากกว่าใช่ไหม",
     "nativeDownload": "ดาวน์โหลดบน App Store",
-    "hosted": "เร็ว ๆ นี้ แอปเบราว์เซอร์ที่โฮสต์ไว้ — ไม่ต้องใช้อุปกรณ์ Apple หรือติดตั้ง"
+    "hosted": "เร็ว ๆ นี้ แอปเบราว์เซอร์ที่โฮสต์ไว้ — ไม่ต้องใช้อุปกรณ์ Apple หรือติดตั้ง",
+    "liveCompare": "เปรียบเทียบสด · OpenRouter",
+    "liveCompareCaption": "เลือกโมเดล ใส่คีย์ API ของ OpenRouter ของคุณเอง และดูคำตอบแบบสตรีมเคียงข้างกัน เดโมภาษาอังกฤษนี้ใช้คำตอบจำลอง ไม่มีการเรียกผู้ให้บริการจริง"
   },
   "VI": {
     "title": "Poly-Glot trong trình duyệt",
@@ -1037,7 +1089,7 @@
     "templateCaption": "2.075 mẫu chuyên biệt cho lập trình, nghiên cứu, viết lách, kinh doanh, sáng tạo và công việc hàng ngày. Tìm kiếm, lọc theo danh mục, điền các trường có cấu trúc và tạo câu lệnh có thể tái sử dụng.",
     "ask": "Hỏi bất kỳ AI nào",
     "askCaption": "Chuẩn bị và sao chép một câu lệnh, sau đó mở ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat hoặc DuckDuckGo AI. Chuyển tiếp thủ công; tài khoản, tính năng và phí của từng nhà cung cấp là riêng biệt.",
-    "compare": "🔀 Chế độ So sánh",
+    "compare": "So sánh thủ công · Dán câu trả lời",
     "compareCaption": "Chọn nhiều đích AI, gửi thủ công cùng một câu lệnh đã chuẩn bị, dán các câu trả lời cạnh nhau và chỉ lưu kết quả so sánh khi bạn chủ động chọn.",
     "magic": "Magic Studio",
     "magicCaption": "Tạo câu lệnh sáng tạo và chuyển tiếp thủ công tới các trang của nhà cung cấp được hỗ trợ. Tạo hình ảnh bằng thuật toán, xem trước ảnh tham chiếu ngay trên thiết bị, lưu PNG, dùng giọng nói cục bộ nếu có và tùy chọn ghi chuyển động không âm thanh. Không có dịch vụ tạo ảnh, video hoặc ảnh biết nói bằng AI tích hợp.",
@@ -1050,7 +1102,9 @@
     "faqManual": "Tạo hoặc nhập lời nhắc chung, mở các dịch vụ AI được hỗ trợ rồi dán câu trả lời vào không gian để so sánh. So sánh thủ công không tự động gọi API của nhà cung cấp AI.",
     "native": "Bạn thích ứng dụng Apple gốc?",
     "nativeDownload": "Tải trên App Store",
-    "hosted": "Ứng dụng trình duyệt được lưu trữ sắp ra mắt — không cần thiết bị Apple hay cài đặt."
+    "hosted": "Ứng dụng trình duyệt được lưu trữ sắp ra mắt — không cần thiết bị Apple hay cài đặt.",
+    "liveCompare": "So sánh trực tiếp · OpenRouter",
+    "liveCompareCaption": "Chọn mô hình, nhập khóa API OpenRouter của bạn và truyền câu trả lời song song. Bản demo tiếng Anh dùng phản hồi mô phỏng; không gọi nhà cung cấp thật."
   },
   "UK": {
     "title": "Poly-Glot у браузері",
@@ -1076,7 +1130,7 @@
     "templateCaption": "2 075 спеціалізованих шаблонів для програмування, досліджень, письма, бізнесу, творчості й щоденних завдань. Шукайте, фільтруйте за категоріями, заповнюйте структуровані поля й створюйте промпти для повторного використання.",
     "ask": "Запитайте будь-який ШІ",
     "askCaption": "Підготуйте один промпт, скопіюйте його, потім відкрийте ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat або DuckDuckGo AI. Передавання вручну; облікові записи, можливості й тарифи постачальників залишаються окремими.",
-    "compare": "🔀 Режим порівняння",
+    "compare": "Ручне порівняння · Вставлення відповідей",
     "compareCaption": "Оберіть кілька ШІ-сервісів, вручну надішліть однаковий підготовлений промпт, вставте відповіді поруч і збережіть порівняння лише за своїм бажанням.",
     "magic": "Magic Studio",
     "magicCaption": "Створюйте творчі промпти й передавайте їх на сайти підтримуваних постачальників. Створюйте процедурну графіку, локально переглядайте референсні зображення, зберігайте PNG, використовуйте локальне мовлення за наявності й опційно записуйте беззвучний рух. Вбудованого сервісу генерації ШІ-зображень, відео або розмовляючих фотографій немає.",
@@ -1089,7 +1143,9 @@
     "faqManual": "Створіть або введіть спільний запит, відкрийте підтримувані сервіси ШІ та вставте відповіді для порівняння. Ручне порівняння не викликає API постачальників ШІ автоматично.",
     "native": "Віддаєте перевагу нативному застосунку Apple?",
     "nativeDownload": "Завантажити з App Store",
-    "hosted": "Незабаром розміщений у мережі браузерний застосунок — пристрій Apple або встановлення не потрібні."
+    "hosted": "Незабаром розміщений у мережі браузерний застосунок — пристрій Apple або встановлення не потрібні.",
+    "liveCompare": "Порівняння наживо · OpenRouter",
+    "liveCompareCaption": "Виберіть моделі, введіть власний API-ключ OpenRouter й отримуйте відповіді поруч. Англомовна демонстрація використовує змодельовані відповіді; реальні запити до постачальників вимкнено."
   },
   "CS": {
     "title": "Poly-Glot v prohlížeči",
@@ -1115,7 +1171,7 @@
     "templateCaption": "2 075 účelových šablon pro programování, výzkum, psaní, podnikání, kreativitu a každodenní práci. Vyhledávejte, filtrujte podle kategorií, vyplňujte strukturovaná pole a vytvářejte opakovaně použitelné prompty.",
     "ask": "Zeptejte se jakéhokoli AI",
     "askCaption": "Připravte jeden prompt, zkopírujte jej a otevřete ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat nebo DuckDuckGo AI. Ruční předání; účty, možnosti a poplatky poskytovatelů zůstávají oddělené.",
-    "compare": "🔀 Režim porovnání",
+    "compare": "Ruční porovnání · Vložit odpovědi",
     "compareCaption": "Vyberte více cílů AI, ručně odešlete stejný připravený prompt, vložte odpovědi vedle sebe a uložte porovnání, jen když se tak rozhodnete.",
     "magic": "Magic Studio",
     "magicCaption": "Vytvářejte kreativní prompty a předávejte je podporovaným webům poskytovatelů. Vytvářejte procedurální grafiku, lokálně zobrazujte referenční obrázek, ukládejte PNG, používejte lokální řeč, je-li dostupná, a volitelně nahrávejte tichý pohyb. Bez vestavěné služby pro generování obrázků, videí či mluvících fotografií pomocí AI.",
@@ -1128,7 +1184,9 @@
     "faqManual": "Vytvořte nebo zadejte společnou výzvu, otevřete podporované služby AI a vložte odpovědi k porovnání. Ruční porovnání automaticky nevolá API poskytovatelů AI.",
     "native": "Dáváte přednost nativní aplikaci Apple?",
     "nativeDownload": "Stáhnout z App Store",
-    "hosted": "Připravovaná hostovaná aplikace v prohlížeči — bez zařízení Apple a instalace."
+    "hosted": "Připravovaná hostovaná aplikace v prohlížeči — bez zařízení Apple a instalace.",
+    "liveCompare": "Živé porovnání · OpenRouter",
+    "liveCompareCaption": "Vyberte modely, zadejte vlastní API klíč OpenRouter a streamujte odpovědi vedle sebe. Anglická ukázka používá simulované odpovědi; skutečná volání poskytovatelů nejsou povolena."
   },
   "RO": {
     "title": "Poly-Glot în browser",
@@ -1154,7 +1212,7 @@
     "templateCaption": "2.075 de șabloane concepute pentru programare, cercetare, scriere, afaceri, creativitate și sarcini cotidiene. Caută, filtrează după categorie, completează câmpuri structurate și generează prompturi reutilizabile.",
     "ask": "Întreabă orice AI",
     "askCaption": "Pregătește un prompt, copiază-l și deschide ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat sau DuckDuckGo AI. Transfer manual; conturile, funcțiile și taxele furnizorilor rămân separate.",
-    "compare": "🔀 Mod Comparare",
+    "compare": "Comparație manuală · Lipește răspunsuri",
     "compareCaption": "Alege mai multe destinații AI, trimite manual același prompt pregătit, lipește răspunsurile alăturat și salvează comparația numai când dorești.",
     "magic": "Magic Studio",
     "magicCaption": "Creează prompturi creative și transferă-le pe site-urile furnizorilor compatibili. Realizează grafică procedurală, previzualizează local imagini de referință, salvează PNG, folosește vocea locală dacă este disponibilă și înregistrează opțional mișcare fără sunet. Niciun serviciu integrat de generare prin AI a imaginilor, videoclipurilor sau fotografiilor vorbitoare.",
@@ -1167,7 +1225,9 @@
     "faqManual": "Creează sau introdu un prompt comun, deschide serviciile AI acceptate și lipește răspunsurile pentru a le compara. Compararea manuală nu apelează automat API-urile furnizorilor AI.",
     "native": "Preferați aplicația nativă Apple?",
     "nativeDownload": "Descarcă din App Store",
-    "hosted": "În curând, aplicație găzduită în browser — fără dispozitiv Apple sau instalare."
+    "hosted": "În curând, aplicație găzduită în browser — fără dispozitiv Apple sau instalare.",
+    "liveCompare": "Comparație în timp real · OpenRouter",
+    "liveCompareCaption": "Alege modele, introdu cheia API OpenRouter proprie și afișează răspunsuri în paralel. Demo-ul în engleză folosește răspunsuri simulate; apelurile reale către furnizori sunt dezactivate."
   },
   "HU": {
     "title": "Poly-Glot a böngészőben",
@@ -1193,7 +1253,7 @@
     "templateCaption": "2 075 célzott sablon programozáshoz, kutatáshoz, íráshoz, üzleti tevékenységhez, kreativitáshoz és mindennapi munkához. Keressen, kategóriák szerint szűrjön, töltsön ki strukturált mezőket, és készítsen újra felhasználható promptokat.",
     "ask": "Kérdezz bármely AI-t",
     "askCaption": "Készítsen elő egy promptot, másolja ki, majd nyissa meg a ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat vagy DuckDuckGo AI szolgáltatást. Kézi átadás; a szolgáltatók fiókjai, funkciói és díjai különállók maradnak.",
-    "compare": "🔀 Összehasonlító mód",
+    "compare": "Kézi összehasonlítás · Válaszok beillesztése",
     "compareCaption": "Válasszon több AI-célpontot, küldje el kézzel ugyanazt az előkészített promptot, illessze be egymás mellé a válaszokat, és csak akkor mentse az összehasonlítást, ha szeretné.",
     "magic": "Magic Studio",
     "magicCaption": "Készítsen kreatív promptokat, és adja át őket támogatott szolgáltatói webhelyeknek. Hozzon létre procedurális grafikát, tekintse meg helyben a referenciaképet, mentsen PNG-t, használjon helyi beszédet, ha elérhető, és opcionálisan rögzítsen néma mozgást. Nincs beépített AI-kép-, videó- vagy beszélőfotó-generáló szolgáltatás.",
@@ -1206,7 +1266,9 @@
     "faqManual": "Készíts vagy írj be közös promptot, nyisd meg a támogatott AI-szolgáltatásokat, majd illeszd be a válaszokat összehasonlításra. A kézi összehasonlítás nem hív automatikusan AI-szolgáltatói API-kat.",
     "native": "A natív Apple-alkalmazást részesíti előnyben?",
     "nativeDownload": "Letöltés az App Store-ból",
-    "hosted": "Hamarosan hosztolt böngészőalkalmazás — nincs szükség Apple-eszközre vagy telepítésre."
+    "hosted": "Hamarosan hosztolt böngészőalkalmazás — nincs szükség Apple-eszközre vagy telepítésre.",
+    "liveCompare": "Élő összehasonlítás · OpenRouter",
+    "liveCompareCaption": "Válasszon modelleket, adja meg saját OpenRouter API-kulcsát, és jelenítse meg a válaszokat egymás mellett. Az angol bemutató szimulált válaszokat használ; valódi szolgáltatói hívások nincsenek."
   },
   "SK": {
     "title": "Poly-Glot v prehliadači",
@@ -1232,7 +1294,7 @@
     "templateCaption": "2 075 účelových šablón na programovanie, výskum, písanie, podnikanie, kreativitu a každodennú prácu. Vyhľadávajte, filtrujte podľa kategórií, vypĺňajte štruktúrované polia a vytvárajte opakovane použiteľné prompty.",
     "ask": "Opýtajte sa akéhokoľvek AI",
     "askCaption": "Pripravte jeden prompt, skopírujte ho a otvorte ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat alebo DuckDuckGo AI. Ručné odovzdanie; účty, možnosti a poplatky poskytovateľov ostávajú oddelené.",
-    "compare": "🔀 Režim porovnania",
+    "compare": "Ručné porovnanie · Vložiť odpovede",
     "compareCaption": "Vyberte viac cieľov AI, ručne odošlite rovnaký pripravený prompt, vložte odpovede vedľa seba a uložte porovnanie, len keď sa tak rozhodnete.",
     "magic": "Magic Studio",
     "magicCaption": "Vytvárajte kreatívne prompty a odovzdávajte ich podporovaným stránkam poskytovateľov. Vytvárajte procedurálnu grafiku, lokálne zobrazujte referenčný obrázok, ukladajte PNG, používajte lokálnu reč, ak je dostupná, a voliteľne nahrávajte tichý pohyb. Bez vstavanej služby na generovanie obrázkov, videí či hovoriacich fotografií pomocou AI.",
@@ -1245,7 +1307,9 @@
     "faqManual": "Vytvorte alebo zadajte spoločnú požiadavku, otvorte podporované služby AI a vložte odpovede na porovnanie. Manuálne porovnanie automaticky nevolá API poskytovateľov AI.",
     "native": "Uprednostňujete natívnu aplikáciu Apple?",
     "nativeDownload": "Stiahnuť z App Store",
-    "hosted": "Pripravovaná hostovaná aplikácia v prehliadači — bez zariadenia Apple či inštalácie."
+    "hosted": "Pripravovaná hostovaná aplikácia v prehliadači — bez zariadenia Apple či inštalácie.",
+    "liveCompare": "Živé porovnanie · OpenRouter",
+    "liveCompareCaption": "Vyberte modely, zadajte vlastný API kľúč OpenRouter a streamujte odpovede vedľa seba. Anglická ukážka používa simulované odpovede; skutočné volania poskytovateľov sú vypnuté."
   },
   "HR": {
     "title": "Poly-Glot u pregledniku",
@@ -1271,7 +1335,7 @@
     "templateCaption": "2.075 namjenskih predložaka za programiranje, istraživanje, pisanje, poslovanje, kreativnost i svakodnevni rad. Pretražuj, filtriraj prema kategoriji, ispuni strukturirana polja i generiraj promptove za ponovnu upotrebu.",
     "ask": "Pitajte bilo koji AI",
     "askCaption": "Pripremi jedan prompt, kopiraj ga i zatim otvori ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat ili DuckDuckGo AI. Ručni prijenos; računi, mogućnosti i naknade pružatelja ostaju odvojeni.",
-    "compare": "🔀 Način usporedbe",
+    "compare": "Ručno uspoređivanje · Zalijepi odgovore",
     "compareCaption": "Odaberi više AI odredišta, ručno pošalji isti pripremljeni prompt, zalijepi odgovore jedan pokraj drugog i spremi usporedbu samo kada to želiš.",
     "magic": "Magic Studio",
     "magicCaption": "Stvaraj kreativne promptove i prenosi ih na podržana web-mjesta pružatelja. Stvaraj proceduralnu grafiku, lokalno pregledaj referentnu sliku, spremi PNG, koristi lokalni govor ako je dostupan i po želji snimaj tihi pokret. Nema ugrađene usluge generiranja slika, videa ni fotografija koje govore pomoću AI-ja.",
@@ -1284,7 +1348,9 @@
     "faqManual": "Izradite ili unesite zajednički upit, otvorite podržane AI usluge i zalijepite njihove odgovore za usporedbu. Ručna usporedba ne poziva automatski API-je AI pružatelja.",
     "native": "Preferirate izvornu Apple aplikaciju?",
     "nativeDownload": "Preuzmi s App Storea",
-    "hosted": "Uskoro hostirana aplikacija u pregledniku — bez Apple uređaja ili instalacije."
+    "hosted": "Uskoro hostirana aplikacija u pregledniku — bez Apple uređaja ili instalacije.",
+    "liveCompare": "Usporedba uživo · OpenRouter",
+    "liveCompareCaption": "Odaberite modele, unesite vlastiti OpenRouter API ključ i prikazujte odgovore usporedno. Engleska demonstracija koristi simulirane odgovore; stvarni pozivi pružateljima nisu omogućeni."
   },
   "CA": {
     "title": "Poly-Glot al navegador",
@@ -1310,7 +1376,7 @@
     "templateCaption": "2.075 plantilles específiques per a programació, recerca, escriptura, negocis, creativitat i tasques quotidianes. Cerca, filtra per categoria, emplena camps estructurats i genera prompts reutilitzables.",
     "ask": "Pregunta a qualsevol IA",
     "askCaption": "Prepara un prompt, copia’l i obre ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat o DuckDuckGo AI. La transferència és manual; els comptes, les prestacions i les tarifes dels proveïdors són independents.",
-    "compare": "🔀 Mode Comparació",
+    "compare": "Comparació manual · Enganxa respostes",
     "compareCaption": "Tria diverses destinacions d’IA, envia manualment el mateix prompt preparat, enganxa les respostes una al costat de l’altra i desa la comparació només quan ho vulguis.",
     "magic": "Magic Studio",
     "magicCaption": "Crea prompts creatius i transfereix-los a llocs de proveïdors compatibles. Crea gràfics procedimentals, previsualitza localment una imatge de referència, desa PNG, utilitza veu local quan estigui disponible i grava moviment silenciós opcional. No hi ha cap servei integrat de generació d’imatges, vídeos o fotos parlants amb IA.",
@@ -1323,7 +1389,9 @@
     "faqManual": "Crea o introdueix una instrucció compartida, obre els serveis d’IA compatibles i enganxa les respostes per comparar-les. La comparació manual no crida automàticament les API dels proveïdors d’IA.",
     "native": "Prefereixes l’app nativa d’Apple?",
     "nativeDownload": "Descarrega a l’App Store",
-    "hosted": "Pròxima aplicació allotjada al navegador — no cal cap dispositiu Apple ni instal·lació."
+    "hosted": "Pròxima aplicació allotjada al navegador — no cal cap dispositiu Apple ni instal·lació.",
+    "liveCompare": "Comparació en directe · OpenRouter",
+    "liveCompareCaption": "Tria models, introdueix la teva clau API d’OpenRouter i mostra respostes en paral·lel. La demostració en anglès utilitza respostes simulades; no hi ha crides reals als proveïdors."
   },
   "AF": {
     "title": "Poly-Glot in jou blaaier",
@@ -1349,7 +1417,7 @@
     "templateCaption": "2 075 doelgemaakte sjablone vir kodering, navorsing, skryfwerk, besigheid, kreatiwiteit en alledaagse werk. Soek, filtreer volgens kategorie, vul gestruktureerde velde in en genereer herbruikbare prompts.",
     "ask": "Vra enige KI",
     "askCaption": "Berei een prompt voor, kopieer dit en open dan ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat of DuckDuckGo AI. Handmatige oordrag; verskafferrekeninge, funksies en fooie bly afsonderlik.",
-    "compare": "🔀 Vergelykingsmodus",
+    "compare": "Handmatige vergelyking · Plak antwoorde",
     "compareCaption": "Kies verskeie KI-bestemmings, stuur dieselfde voorbereide prompt handmatig, plak antwoorde langs mekaar en stoor die vergelyking slegs wanneer jy kies.",
     "magic": "Magic Studio",
     "magicCaption": "Bou kreatiewe prompts en dra dit oor na ondersteunde verskafferwebwerwe. Maak prosedurele beeldmateriaal, bekyk 'n verwysingsbeeld plaaslik, stoor PNG, gebruik plaaslike spraak indien beskikbaar en neem opsionele stil beweging op. Geen ingeboude KI-gegenereerde beeld-, video- of pratende-foto-diens nie.",
@@ -1362,7 +1430,9 @@
     "faqManual": "Bou of tik ’n gedeelde opdrag, maak ondersteunde KI-dienste oop en plak die antwoorde in die werkruimte om te vergelyk. Handmatige vergelyking roep nie KI-verskaffers se API’s outomaties aan nie.",
     "native": "Verkies jy die oorspronklike Apple-toepassing?",
     "nativeDownload": "Laai af in die App Store",
-    "hosted": "Komende gehuisveste blaaierapp — geen Apple-toestel of installasie nodig nie."
+    "hosted": "Komende gehuisveste blaaierapp — geen Apple-toestel of installasie nodig nie.",
+    "liveCompare": "Regstreekse vergelyking · OpenRouter",
+    "liveCompareCaption": "Kies modelle, voer jou eie OpenRouter API-sleutel in en stroom antwoorde langs mekaar. Die Engelse demo gebruik gesimuleerde antwoorde; geen werklike verskafferoproepe hier nie."
   },
   "SW": {
     "title": "Poly-Glot kwenye kivinjari chako",
@@ -1388,7 +1458,7 @@
     "templateCaption": "Violezo 2,075 vilivyoundwa kwa kusudi maalum la kuandika msimbo, utafiti, uandishi, biashara, ubunifu na kazi za kila siku. Tafuta, chuja kwa kategoria, jaza sehemu zilizo na muundo na unda maelekezo yanayoweza kutumika tena.",
     "ask": "Uliza AI yoyote",
     "askCaption": "Andaa maelekezo moja, yanakili, kisha ufungue ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat au DuckDuckGo AI. Uhamishaji ni wa mikono; akaunti, uwezo na ada za watoa huduma ni tofauti.",
-    "compare": "🔀 Hali ya Kulinganisha",
+    "compare": "Ulinganisho wa mikono · Bandika majibu",
     "compareCaption": "Chagua maeneo kadhaa lengwa ya AI, tuma maelekezo yale yale yaliyotayarishwa kwa mikono, bandika majibu pembeni kwa pembeni na uhifadhi ulinganisho tu ukichagua kufanya hivyo.",
     "magic": "Magic Studio",
     "magicCaption": "Unda maelekezo ya ubunifu na uyahamishie kwa mikono kwenye tovuti za watoa huduma wanaotumika. Tengeneza picha za kialgoriti, hakiki picha ya marejeleo kwenye kifaa, hifadhi PNG, tumia sauti ya kifaa ikipatikana na uchague kurekodi mwendo usio na sauti. Hakuna huduma iliyojengewa ndani ya kutengeneza picha, video au picha zinazozungumza kwa AI.",
@@ -1401,7 +1471,9 @@
     "faqManual": "Unda au weka ombi la pamoja, fungua huduma za AI zinazotumika na ubandike majibu ili kulinganisha. Ulinganisho wa mikono hauiti API za watoa huduma za AI kiotomatiki.",
     "native": "Unapendelea programu asilia ya Apple?",
     "nativeDownload": "Pakua kwenye App Store",
-    "hosted": "Programu ya kivinjari inayohostiwa inakuja hivi karibuni — huhitaji kifaa cha Apple wala usakinishaji."
+    "hosted": "Programu ya kivinjari inayohostiwa inakuja hivi karibuni — huhitaji kifaa cha Apple wala usakinishaji.",
+    "liveCompare": "Ulinganisho wa moja kwa moja · OpenRouter",
+    "liveCompareCaption": "Chagua modeli, ingiza ufunguo wako wa API wa OpenRouter na tiririsha majibu sambamba. Demo hii ya Kiingereza hutumia majibu ya kuigiza; hakuna miito halisi kwa watoa huduma."
   },
   "HA": {
     "title": "Poly-Glot a burauzarka",
@@ -1427,7 +1499,7 @@
     "templateCaption": "Samfura 2,075 da aka tsara don rubuta lamba, bincike, rubutu, kasuwanci, ƙirƙira da aikin yau da kullum. Bincika, tace ta rukuni, cika filayen da aka tsara, sannan ƙirƙiri umarnin da za a sake amfani da su.",
     "ask": "Tambayi kowane AI",
     "askCaption": "Shirya umarni guda ɗaya, kwafe shi, sannan buɗe ChatGPT, Claude, Gemini, Perplexity, Grok, Mistral, HuggingChat ko DuckDuckGo AI. Ana tura umarnin da hannu; asusu, iyawa da kuɗin masu samar da sabis daban suke.",
-    "compare": "🔀 Yanayin Kwatancewa",
+    "compare": "Kwatantawa da hannu · Manna amsoshi",
     "compareCaption": "Zaɓi wuraren AI da yawa, aika umarni ɗaya da aka shirya da hannu, manna amsoshin gefe da gefe, sannan ajiye kwatancen kawai idan ka zaɓa.",
     "magic": "Magic Studio",
     "magicCaption": "Ƙirƙiri umarnin fasaha ka tura su da hannu zuwa shafukan masu samar da sabis masu dacewa. Yi zane ta hanyar ƙa'idojin kwamfuta, duba hoton misali a na'urarka, ajiye PNG, yi amfani da muryar na'ura idan tana samuwa, kuma zaɓi yin rikodin motsi marar sauti. Babu sabis na ƙirƙirar hoton AI, bidiyo ko hoton mai magana a ciki.",
@@ -1440,7 +1512,9 @@
     "faqManual": "Gina ko shigar da umarni ɗaya, buɗe ayyukan AI da ake tallafawa, sannan liƙa amsoshinsu a wurin aiki don kwatantawa. Kwatantawa da hannu ba ta kiran API na masu samar da AI kai tsaye ba.",
     "native": "Ka fi son manhajar Apple ta asali?",
     "nativeDownload": "Sauke a App Store",
-    "hosted": "Manhajar burauza da ake ɗaukar nauyinta tana zuwa nan ba da jimawa ba — ba a buƙatar na’urar Apple ko shigarwa."
+    "hosted": "Manhajar burauza da ake ɗaukar nauyinta tana zuwa nan ba da jimawa ba — ba a buƙatar na’urar Apple ko shigarwa.",
+    "liveCompare": "Kwatantawa kai tsaye · OpenRouter",
+    "liveCompareCaption": "Zaɓi samfura, shigar da maɓallin API na OpenRouter naka, kuma nuna amsoshi gefe da gefe. Wannan demo na Turanci yana amfani da amsoshin kwaikwayo; ba a kiran masu samar da sabis na gaske."
   },
   "AM": {
     "title": "Poly-Glot በአሳሽዎ",
@@ -1466,7 +1540,7 @@
     "templateCaption": "ለኮድ ጽሑፍ፣ ምርምር፣ ጽሑፍ፣ ንግድ፣ ፈጠራ እና ዕለታዊ ሥራ የተዘጋጁ 2,075 አብነቶች። ይፈልጉ፣ በምድብ ያጣሩ፣ የተዋቀሩ መስኮችን ይሙሉ እና እንደገና የሚጠቀሙባቸውን ጥያቄዎች ይፍጠሩ።",
     "ask": "ማንኛውንም AI ጠይቅ",
     "askCaption": "አንድ ጥያቄ ያዘጋጁ፣ ይቅዱ፣ ከዚያ ChatGPT፣ Claude፣ Gemini፣ Perplexity፣ Grok፣ Mistral፣ HuggingChat ወይም DuckDuckGo AI ይክፈቱ። በእጅ ማስተላለፍ ነው፤ የአቅራቢ መለያዎች፣ ችሎታዎች እና ክፍያዎች የተለዩ ናቸው።",
-    "compare": "🔀 የማነጻጸሪያ ሁነታ",
+    "compare": "በእጅ ማወዳደር · መልሶችን ለጥፍ",
     "compareCaption": "በርካታ የAI መዳረሻዎችን ይምረጡ፣ ተመሳሳይ የተዘጋጀ ጥያቄ በእጅ ይላኩ፣ መልሶችን ጎን ለጎን ይለጥፉ፣ እና ሲመርጡ ብቻ ንጽጽሩን ያስቀምጡ።",
     "magic": "Magic Studio",
     "magicCaption": "የፈጠራ ጥያቄዎችን ያዘጋጁ እና ወደ ተስማሚ አቅራቢ ጣቢያዎች በእጅ ያስተላልፉ። በፕሮግራም ሕጎች የእይታ ስዕል ያዘጋጁ፣ የማጣቀሻ ምስልን በመሣሪያዎ ይቅድመ ይመልከቱ፣ PNG ያስቀምጡ፣ የመሣሪያ ድምጽ ሲገኝ ይጠቀሙ፣ አማራጭ ድምጽ አልባ እንቅስቃሴንም ይቅረጹ። በውስጡ የAI ምስል፣ ቪዲዮ ወይም የሚናገር ፎቶ ማመንጫ የለም።",
@@ -1479,6 +1553,8 @@
     "faqManual": "የጋራ ጥያቄ ይፍጠሩ ወይም ያስገቡ፣ የሚደገፉ AI አገልግሎቶችን ይክፈቱ እና ለማነጻጸር መልሶቻቸውን ይለጥፉ። በእጅ ማነጻጸር የAI አቅራቢዎችን API በራስ-ሰር አይጠራም።",
     "native": "የApple ቤተኛ መተግበሪያ ይመርጣሉ?",
     "nativeDownload": "ከApp Store ያውርዱ",
-    "hosted": "በቅርቡ የሚመጣ የተስተናገደ የአሳሽ መተግበሪያ — የApple መሣሪያ ወይም ጭነት አያስፈልግም።"
+    "hosted": "በቅርቡ የሚመጣ የተስተናገደ የአሳሽ መተግበሪያ — የApple መሣሪያ ወይም ጭነት አያስፈልግም።",
+    "liveCompare": "ቀጥታ ማወዳደር · OpenRouter",
+    "liveCompareCaption": "ሞዴሎችን ይምረጡ፣ የራስዎን OpenRouter API ቁልፍ ያስገቡ እና መልሶችን ጎን ለጎን ያሳዩ። ይህ የእንግሊዝኛ ማሳያ የተመሰሉ መልሶችን ይጠቀማል፤ እውነተኛ የአቅራቢ ጥሪዎች አልነቁም።"
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
