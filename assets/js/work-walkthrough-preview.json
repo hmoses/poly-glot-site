@@ -12,7 +12,7 @@
     "session": "Draft retained in this session only.",
     "local": "No automatic saving or code execution. Export a copy before closing.",
     "review": "Paste a reply or choose one from the AI cards. Review and edit before export.",
-    "prior": "Recorded on an earlier Work Mode preview. The steps above describe the updated experience; new recordings are being prepared."
+    "prior": "Recorded on an earlier AI Work preview. The steps above describe the updated experience; new recordings are being prepared."
   },
   "EL": {
     "heading": "Πώς λειτουργεί",
@@ -27,7 +27,7 @@
     "session": "Το πρόχειρο διατηρείται μόνο σε αυτή τη συνεδρία.",
     "local": "Χωρίς αυτόματη αποθήκευση ή εκτέλεση κώδικα. Εξαγάγετε αντίγραφο πριν κλείσετε.",
     "review": "Επικολλήστε μια απάντηση ή επιλέξτε από τις κάρτες ΤΝ. Ελέγξτε και επεξεργαστείτε πριν την εξαγωγή.",
-    "prior": "Καταγράφηκε σε προηγούμενη προεπισκόπηση της λειτουργίας εργασίας. Τα παραπάνω βήματα περιγράφουν την ενημερωμένη εμπειρία· ετοιμάζονται νέες καταγραφές."
+    "prior": "Καταγράφηκε σε προηγούμενη προεπισκόπηση της Εργασία με AI. Τα παραπάνω βήματα περιγράφουν την ενημερωμένη εμπειρία· ετοιμάζονται νέες καταγραφές."
   },
   "ES": {
     "heading": "Cómo funciona",
@@ -42,7 +42,7 @@
     "session": "Borrador conservado solo en esta sesión.",
     "local": "No se guarda nada ni se ejecuta código automáticamente. Exporta una copia antes de cerrar.",
     "review": "Pega una respuesta o elige una de las tarjetas de IA. Revisa y edita antes de exportar.",
-    "prior": "Grabado en una vista previa anterior del modo de trabajo. Los pasos anteriores describen la experiencia actualizada; se están preparando nuevas grabaciones."
+    "prior": "Grabado en una vista previa anterior del Trabajo con IA. Los pasos anteriores describen la experiencia actualizada; se están preparando nuevas grabaciones."
   },
   "FR": {
     "heading": "Comment ça marche",
@@ -57,7 +57,7 @@
     "session": "Brouillon conservé uniquement dans cette session.",
     "local": "Aucun enregistrement automatique ni exécution de code. Exportez une copie avant de fermer.",
     "review": "Collez une réponse ou choisissez-en une dans les cartes IA. Révisez et modifiez avant d’exporter.",
-    "prior": "Enregistré avec une version précédente du mode Travail. Les étapes ci-dessus décrivent la nouvelle expérience ; de nouvelles vidéos sont en préparation."
+    "prior": "Enregistré avec une version précédente du Travail avec l’IA. Les étapes ci-dessus décrivent la nouvelle expérience ; de nouvelles vidéos sont en préparation."
   },
   "DE": {
     "heading": "So funktioniert es",
@@ -72,7 +72,7 @@
     "session": "Entwurf nur in dieser Sitzung erhalten.",
     "local": "Keine automatische Speicherung oder Codeausführung. Exportieren Sie vor dem Schließen eine Kopie.",
     "review": "Fügen Sie eine Antwort ein oder wählen Sie eine KI-Karte aus. Prüfen und bearbeiten Sie vor dem Export.",
-    "prior": "Aufgenommen in einer früheren Arbeitsmodus-Vorschau. Die Schritte oben beschreiben die aktualisierte Erfahrung; neue Aufnahmen werden vorbereitet."
+    "prior": "Aufgenommen in einer früheren KI-Arbeit-Vorschau. Die Schritte oben beschreiben die aktualisierte Erfahrung; neue Aufnahmen werden vorbereitet."
   },
   "IT": {
     "heading": "Come funziona",
@@ -87,7 +87,7 @@
     "session": "Bozza conservata solo in questa sessione.",
     "local": "Nessun salvataggio automatico o esecuzione di codice. Esporta una copia prima di chiudere.",
     "review": "Incolla una risposta o scegline una dalle schede IA. Rivedi e modifica prima di esportare.",
-    "prior": "Registrato in un'anteprima precedente della modalità Lavoro. I passaggi sopra descrivono l’esperienza aggiornata; sono in preparazione nuove registrazioni."
+    "prior": "Registrato in un'anteprima precedente della Lavoro con IA. I passaggi sopra descrivono l’esperienza aggiornata; sono in preparazione nuove registrazioni."
   },
   "PT": {
     "heading": "Como funciona",
@@ -102,7 +102,7 @@
     "session": "Rascunho mantido apenas nesta sessão.",
     "local": "Sem gravação automática ou execução de código. Exporte uma cópia antes de fechar.",
     "review": "Cole uma resposta ou escolha uma dos cartões de IA. Reveja e edite antes de exportar.",
-    "prior": "Gravado em uma prévia anterior do modo Trabalho. As etapas acima descrevem a experiência atualizada; novas gravações estão sendo preparadas."
+    "prior": "Gravado em uma prévia anterior do Trabalho com IA. As etapas acima descrevem a experiência atualizada; novas gravações estão sendo preparadas."
   },
   "NL": {
     "heading": "Hoe het werkt",
@@ -117,7 +117,7 @@
     "session": "Concept alleen in deze sessie behouden.",
     "local": "Geen automatische opslag of uitvoering van code. Exporteer een kopie voordat u sluit.",
     "review": "Plak een antwoord of kies er een op de AI-kaarten. Controleer en bewerk vóór export.",
-    "prior": "Opgenomen in een eerdere preview van de werkmodus. De stappen hierboven beschrijven de bijgewerkte ervaring; nieuwe opnamen worden voorbereid."
+    "prior": "Opgenomen in een eerdere preview van de AI-werk. De stappen hierboven beschrijven de bijgewerkte ervaring; nieuwe opnamen worden voorbereid."
   },
   "RU": {
     "heading": "Как это работает",
@@ -132,7 +132,7 @@
     "session": "Черновик сохранён только в этом сеансе.",
     "local": "Нет автоматического сохранения или выполнения кода. Экспортируйте копию перед закрытием.",
     "review": "Вставьте ответ или выберите его на карточке ИИ. Проверьте и отредактируйте перед экспортом.",
-    "prior": "Записано в предыдущей предварительной версии рабочего режима. Шаги выше описывают обновлённый вариант; готовятся новые записи."
+    "prior": "Записано в предыдущей предварительной версии Работа с ИИ. Шаги выше описывают обновлённый вариант; готовятся новые записи."
   },
   "ZH": {
     "heading": "使用方法",
@@ -147,7 +147,7 @@
     "session": "草稿仅保留在本次会话中。",
     "local": "不会自动保存或执行代码。关闭前请导出副本。",
     "review": "粘贴回复或从 AI 卡片中选择回复。导出前检查并编辑。",
-    "prior": "录制于较早的工作模式预览版本。上方步骤介绍更新后的体验；新的录屏正在准备中。"
+    "prior": "录制于较早的AI 工作预览版本。上方步骤介绍更新后的体验；新的录屏正在准备中。"
   },
   "ZH_TW": {
     "heading": "使用方法",
@@ -162,7 +162,7 @@
     "session": "草稿僅保留在本次工作階段。",
     "local": "不會自動儲存或執行程式碼。關閉前請匯出副本。",
     "review": "貼上回覆或從 AI 卡片選取回覆。匯出前先檢閱並編輯。",
-    "prior": "錄製於較早的工作模式預覽版本。上方步驟介紹更新後的體驗；新的錄影正在準備中。"
+    "prior": "錄製於較早的AI 工作預覽版本。上方步驟介紹更新後的體驗；新的錄影正在準備中。"
   },
   "JA": {
     "heading": "使い方",
@@ -177,7 +177,7 @@
     "session": "下書きはこのセッション内でのみ保持されます。",
     "local": "自動保存やコード実行はありません。閉じる前にコピーを書き出してください。",
     "review": "回答を貼り付けるか、AI カードから選択します。書き出す前に確認・編集してください。",
-    "prior": "以前のワークモードのプレビューを収録したものです。上の手順は更新後の体験を説明しています。新しい収録を準備中です。"
+    "prior": "以前のAI 作業のプレビューを収録したものです。上の手順は更新後の体験を説明しています。新しい収録を準備中です。"
   },
   "KO": {
     "heading": "사용 방법",
@@ -192,7 +192,7 @@
     "session": "초안은 현재 세션에만 보관됩니다.",
     "local": "자동 저장이나 코드 실행이 없습니다. 닫기 전에 사본을 내보내세요.",
     "review": "응답을 붙여넣거나 AI 카드에서 선택하세요. 내보내기 전에 검토하고 편집하세요.",
-    "prior": "이전 작업 모드 미리보기에서 녹화했습니다. 위 단계는 업데이트된 기능을 설명하며 새 녹화를 준비 중입니다."
+    "prior": "이전 AI 작업 미리보기에서 녹화했습니다. 위 단계는 업데이트된 기능을 설명하며 새 녹화를 준비 중입니다."
   },
   "AR": {
     "heading": "كيف يعمل",
@@ -207,7 +207,7 @@
     "session": "تُحفظ المسودة في هذه الجلسة فقط.",
     "local": "لا حفظ تلقائيًا ولا تنفيذ للكود. صدّر نسخة قبل الإغلاق.",
     "review": "الصق ردًا أو اختر واحدًا من بطاقات الذكاء الاصطناعي. راجع وحرر قبل التصدير.",
-    "prior": "سُجّل في معاينة سابقة لوضع العمل. تصف الخطوات أعلاه التجربة المحدّثة؛ ويجري إعداد تسجيلات جديدة."
+    "prior": "سُجّل في معاينة سابقة لالعمل بالذكاء الاصطناعي. تصف الخطوات أعلاه التجربة المحدّثة؛ ويجري إعداد تسجيلات جديدة."
   },
   "HI": {
     "heading": "यह कैसे काम करता है",
@@ -222,7 +222,7 @@
     "session": "मसौदा केवल इस सत्र में रखा जाता है।",
     "local": "स्वचालित सहेजना या कोड चलाना नहीं होता। बंद करने से पहले एक प्रति निर्यात करें।",
     "review": "उत्तर चिपकाएँ या AI कार्ड से चुनें। निर्यात से पहले समीक्षा और संपादन करें।",
-    "prior": "कार्य मोड के पुराने पूर्वावलोकन में रिकॉर्ड किया गया। ऊपर के चरण अपडेट किए गए अनुभव का वर्णन करते हैं; नई रिकॉर्डिंग तैयार की जा रही हैं।"
+    "prior": "AI कार्य के पुराने पूर्वावलोकन में रिकॉर्ड किया गया। ऊपर के चरण अपडेट किए गए अनुभव का वर्णन करते हैं; नई रिकॉर्डिंग तैयार की जा रही हैं।"
   },
   "BN": {
     "heading": "এটি কীভাবে কাজ করে",
@@ -237,7 +237,7 @@
     "session": "খসড়া শুধু এই সেশনে রাখা হয়।",
     "local": "স্বয়ংক্রিয় সংরক্ষণ বা কোড চালানো হয় না। বন্ধ করার আগে একটি কপি রপ্তানি করুন।",
     "review": "উত্তর পেস্ট করুন বা AI কার্ড থেকে বেছে নিন। রপ্তানির আগে পর্যালোচনা ও সম্পাদনা করুন।",
-    "prior": "কাজের মোডের আগের প্রিভিউতে রেকর্ড করা। ওপরের ধাপগুলি হালনাগাদ অভিজ্ঞতা বর্ণনা করে; নতুন রেকর্ডিং প্রস্তুত হচ্ছে।"
+    "prior": "AI কাজের আগের প্রিভিউতে রেকর্ড করা। ওপরের ধাপগুলি হালনাগাদ অভিজ্ঞতা বর্ণনা করে; নতুন রেকর্ডিং প্রস্তুত হচ্ছে।"
   },
   "TR": {
     "heading": "Nasıl çalışır",
@@ -252,7 +252,7 @@
     "session": "Taslak yalnızca bu oturumda tutulur.",
     "local": "Otomatik kayıt veya kod çalıştırma yoktur. Kapatmadan önce bir kopya dışa aktarın.",
     "review": "Bir yanıt yapıştırın veya yapay zekâ kartlarından seçin. Dışa aktarmadan önce inceleyip düzenleyin.",
-    "prior": "Çalışma modunun önceki önizlemesinde kaydedildi. Yukarıdaki adımlar güncellenen deneyimi açıklar; yeni kayıtlar hazırlanıyor."
+    "prior": "Yapay zekâ ile çalışmanun önceki önizlemesinde kaydedildi. Yukarıdaki adımlar güncellenen deneyimi açıklar; yeni kayıtlar hazırlanıyor."
   },
   "PL": {
     "heading": "Jak to działa",
@@ -267,7 +267,7 @@
     "session": "Szkic zachowany tylko w tej sesji.",
     "local": "Bez automatycznego zapisu i uruchamiania kodu. Wyeksportuj kopię przed zamknięciem.",
     "review": "Wklej odpowiedź lub wybierz ją z kart AI. Sprawdź i edytuj przed eksportem.",
-    "prior": "Nagrano we wcześniejszej wersji podglądu trybu pracy. Powyższe kroki opisują zaktualizowane działanie; trwają przygotowania nowych nagrań."
+    "prior": "Nagrano we wcześniejszej wersji podglądu Praca z AI. Powyższe kroki opisują zaktualizowane działanie; trwają przygotowania nowych nagrań."
   },
   "SV": {
     "heading": "Så fungerar det",
@@ -282,7 +282,7 @@
     "session": "Utkast sparas endast i denna session.",
     "local": "Ingen automatisk lagring eller kodkörning. Exportera en kopia innan du stänger.",
     "review": "Klistra in ett svar eller välj ett från AI-korten. Granska och redigera före export.",
-    "prior": "Inspelat i en tidigare förhandsversion av arbetsläget. Stegen ovan beskriver den uppdaterade upplevelsen; nya inspelningar förbereds."
+    "prior": "Inspelat i en tidigare förhandsversion av AI-arbete. Stegen ovan beskriver den uppdaterade upplevelsen; nya inspelningar förbereds."
   },
   "NO": {
     "heading": "Slik fungerer det",
@@ -297,7 +297,7 @@
     "session": "Utkast beholdes bare i denne økten.",
     "local": "Ingen automatisk lagring eller kodekjøring. Eksporter en kopi før du lukker.",
     "review": "Lim inn et svar eller velg fra KI-kortene. Gjennomgå og rediger før eksport.",
-    "prior": "Spilt inn i en tidligere forhåndsvisning av arbeidsmodus. Trinnene over beskriver den oppdaterte opplevelsen; nye opptak forberedes."
+    "prior": "Spilt inn i en tidligere forhåndsvisning av KI-arbeid. Trinnene over beskriver den oppdaterte opplevelsen; nye opptak forberedes."
   },
   "DA": {
     "heading": "Sådan fungerer det",
@@ -312,7 +312,7 @@
     "session": "Kladden bevares kun i denne session.",
     "local": "Ingen automatisk lagring eller kørsel af kode. Eksportér en kopi før lukning.",
     "review": "Indsæt et svar eller vælg fra AI-kortene. Gennemgå og rediger før eksport.",
-    "prior": "Optaget i en tidligere forhåndsvisning af arbejdstilstanden. Trinnene ovenfor beskriver den opdaterede oplevelse; nye optagelser forberedes."
+    "prior": "Optaget i en tidligere forhåndsvisning af AI-arbejde. Trinnene ovenfor beskriver den opdaterede oplevelse; nye optagelser forberedes."
   },
   "FI": {
     "heading": "Näin se toimii",
@@ -327,7 +327,7 @@
     "session": "Luonnos säilyy vain tässä istunnossa.",
     "local": "Ei automaattista tallennusta tai koodin suoritusta. Vie kopio ennen sulkemista.",
     "review": "Liitä vastaus tai valitse se tekoälykorteista. Tarkista ja muokkaa ennen vientiä.",
-    "prior": "Tallennettu Työtilan aiemmassa esikatseluversiossa. Yllä olevat vaiheet kuvaavat päivitettyä käyttökokemusta; uusia tallenteita valmistellaan."
+    "prior": "Tallennettu Tekoälytyö aiemmassa esikatseluversiossa. Yllä olevat vaiheet kuvaavat päivitettyä käyttökokemusta; uusia tallenteita valmistellaan."
   },
   "HE": {
     "heading": "איך זה עובד",
@@ -342,7 +342,7 @@
     "session": "הטיוטה נשמרת בהפעלה זו בלבד.",
     "local": "אין שמירה אוטומטית או הרצת קוד. ייצאו עותק לפני הסגירה.",
     "review": "הדביקו תשובה או בחרו אחת מכרטיסי ה־AI. בדקו וערכו לפני הייצוא.",
-    "prior": "הוקלט בתצוגה מקדימה קודמת של מצב העבודה. השלבים שלמעלה מתארים את החוויה המעודכנת; הקלטות חדשות בהכנה."
+    "prior": "הוקלט בתצוגה מקדימה קודמת של עבודה עם AI. השלבים שלמעלה מתארים את החוויה המעודכנת; הקלטות חדשות בהכנה."
   },
   "ID": {
     "heading": "Cara kerjanya",
@@ -357,7 +357,7 @@
     "session": "Draf disimpan hanya dalam sesi ini.",
     "local": "Tidak ada penyimpanan otomatis atau eksekusi kode. Ekspor salinan sebelum menutup.",
     "review": "Tempel jawaban atau pilih dari kartu AI. Tinjau dan edit sebelum mengekspor.",
-    "prior": "Direkam pada pratinjau Mode Kerja sebelumnya. Langkah di atas menjelaskan pengalaman yang diperbarui; rekaman baru sedang disiapkan."
+    "prior": "Direkam pada pratinjau Kerja dengan AI sebelumnya. Langkah di atas menjelaskan pengalaman yang diperbarui; rekaman baru sedang disiapkan."
   },
   "MS": {
     "heading": "Cara ia berfungsi",
@@ -372,7 +372,7 @@
     "session": "Draf dikekalkan dalam sesi ini sahaja.",
     "local": "Tiada penyimpanan automatik atau pelaksanaan kod. Eksport salinan sebelum menutup.",
     "review": "Tampal jawapan atau pilih daripada kad AI. Semak dan edit sebelum eksport.",
-    "prior": "Dirakam pada pratonton Mod Kerja terdahulu. Langkah di atas menerangkan pengalaman yang dikemas kini; rakaman baharu sedang disediakan."
+    "prior": "Dirakam pada pratonton Kerja dengan AI terdahulu. Langkah di atas menerangkan pengalaman yang dikemas kini; rakaman baharu sedang disediakan."
   },
   "TH": {
     "heading": "วิธีการทำงาน",
@@ -387,7 +387,7 @@
     "session": "เก็บฉบับร่างไว้เฉพาะในเซสชันนี้",
     "local": "ไม่มีการบันทึกอัตโนมัติหรือเรียกใช้โค้ด ส่งออกสำเนาก่อนปิด",
     "review": "วางคำตอบหรือเลือกจากการ์ด AI ตรวจสอบและแก้ไขก่อนส่งออก",
-    "prior": "บันทึกจากโหมดงานรุ่นตัวอย่างก่อนหน้า ขั้นตอนด้านบนอธิบายประสบการณ์ที่อัปเดตแล้ว กำลังเตรียมวิดีโอใหม่"
+    "prior": "บันทึกจากงานด้วย AIรุ่นตัวอย่างก่อนหน้า ขั้นตอนด้านบนอธิบายประสบการณ์ที่อัปเดตแล้ว กำลังเตรียมวิดีโอใหม่"
   },
   "VI": {
     "heading": "Cách hoạt động",
@@ -402,7 +402,7 @@
     "session": "Bản nháp chỉ được giữ trong phiên này.",
     "local": "Không tự động lưu hoặc chạy mã. Xuất một bản sao trước khi đóng.",
     "review": "Dán câu trả lời hoặc chọn từ các thẻ AI. Xem lại và chỉnh sửa trước khi xuất.",
-    "prior": "Ghi lại từ bản xem trước Chế độ Công việc trước đây. Các bước trên mô tả trải nghiệm cập nhật; video mới đang được chuẩn bị."
+    "prior": "Ghi lại từ bản xem trước Công việc với AI trước đây. Các bước trên mô tả trải nghiệm cập nhật; video mới đang được chuẩn bị."
   },
   "UK": {
     "heading": "Як це працює",
@@ -417,7 +417,7 @@
     "session": "Чернетка зберігається лише в цьому сеансі.",
     "local": "Без автоматичного збереження або виконання коду. Експортуйте копію перед закриттям.",
     "review": "Вставте відповідь або виберіть її з карток ШІ. Перевірте й відредагуйте перед експортом.",
-    "prior": "Записано в попередній версії перегляду робочого режиму. Кроки вище описують оновлений досвід; готуються нові записи."
+    "prior": "Записано в попередній версії перегляду Робота зі ШІ. Кроки вище описують оновлений досвід; готуються нові записи."
   },
   "CS": {
     "heading": "Jak to funguje",
@@ -432,7 +432,7 @@
     "session": "Koncept zůstává pouze v této relaci.",
     "local": "Bez automatického ukládání nebo spouštění kódu. Před zavřením exportujte kopii.",
     "review": "Vložte odpověď nebo vyberte z karet AI. Před exportem ji zkontrolujte a upravte.",
-    "prior": "Zaznamenáno v dřívější ukázce pracovního režimu. Výše uvedené kroky popisují aktualizovanou podobu; nové záznamy se připravují."
+    "prior": "Zaznamenáno v dřívější ukázce Práce s AI. Výše uvedené kroky popisují aktualizovanou podobu; nové záznamy se připravují."
   },
   "RO": {
     "heading": "Cum funcționează",
@@ -447,7 +447,7 @@
     "session": "Schița este păstrată doar în această sesiune.",
     "local": "Fără salvare automată sau executare de cod. Exportă o copie înainte de închidere.",
     "review": "Lipește un răspuns sau alege unul din cardurile AI. Verifică și editează înainte de export.",
-    "prior": "Înregistrat într-o versiune anterioară de previzualizare a modului de lucru. Pașii de mai sus descriu experiența actualizată; se pregătesc înregistrări noi."
+    "prior": "Înregistrat într-o versiune anterioară de previzualizare a Lucru cu IA. Pașii de mai sus descriu experiența actualizată; se pregătesc înregistrări noi."
   },
   "HU": {
     "heading": "Hogyan működik",
@@ -462,7 +462,7 @@
     "session": "A piszkozat csak ebben a munkamenetben marad meg.",
     "local": "Nincs automatikus mentés vagy kódfuttatás. Bezárás előtt exportálj másolatot.",
     "review": "Illessz be egy választ, vagy válassz az AI-kártyákról. Exportálás előtt ellenőrizd és szerkeszd.",
-    "prior": "A munkamód korábbi előnézetében készült felvétel. A fenti lépések a frissített élményt mutatják be; az új felvételek készülnek."
+    "prior": "A Munka AI-val korábbi előnézetében készült felvétel. A fenti lépések a frissített élményt mutatják be; az új felvételek készülnek."
   },
   "SK": {
     "heading": "Ako to funguje",
@@ -477,7 +477,7 @@
     "session": "Koncept sa uchová len v tejto relácii.",
     "local": "Bez automatického ukladania alebo vykonávania kódu. Pred zatvorením exportujte kópiu.",
     "review": "Vložte odpoveď alebo vyberte z kariet AI. Pred exportom ju skontrolujte a upravte.",
-    "prior": "Zaznamenané v predchádzajúcej ukážke pracovného režimu. Vyššie uvedené kroky opisujú aktualizované prostredie; pripravujú sa nové záznamy."
+    "prior": "Zaznamenané v predchádzajúcej ukážke Práca s AI. Vyššie uvedené kroky opisujú aktualizované prostredie; pripravujú sa nové záznamy."
   },
   "HR": {
     "heading": "Kako funkcionira",
@@ -492,7 +492,7 @@
     "session": "Skica se čuva samo u ovoj sesiji.",
     "local": "Nema automatskog spremanja ni izvršavanja koda. Izvezite kopiju prije zatvaranja.",
     "review": "Zalijepite odgovor ili odaberite s AI kartica. Pregledajte i uredite prije izvoza.",
-    "prior": "Snimljeno u ranijem pregledu radnog načina. Gornji koraci opisuju ažurirano iskustvo; pripremaju se nove snimke."
+    "prior": "Snimljeno u ranijem pregledu Rad s AI-jem. Gornji koraci opisuju ažurirano iskustvo; pripremaju se nove snimke."
   },
   "CA": {
     "heading": "Com funciona",
@@ -507,7 +507,7 @@
     "session": "L'esborrany només es conserva en aquesta sessió.",
     "local": "Sense desament automàtic ni execució de codi. Exporta una còpia abans de tancar.",
     "review": "Enganxa una resposta o tria'n una de les targetes d'IA. Revisa i edita abans d'exportar.",
-    "prior": "Enregistrat en una previsualització anterior del mode de treball. Els passos anteriors descriuen l’experiència actualitzada; s’estan preparant enregistraments nous."
+    "prior": "Enregistrat en una previsualització anterior del Treball amb IA. Els passos anteriors descriuen l’experiència actualitzada; s’estan preparant enregistraments nous."
   },
   "AF": {
     "heading": "Hoe dit werk",
@@ -522,7 +522,7 @@
     "session": "Konsep word slegs in hierdie sessie behou.",
     "local": "Geen outomatiese stoor of kode-uitvoering nie. Voer 'n kopie uit voordat jy toemaak.",
     "review": "Plak 'n antwoord of kies een uit die KI-kaarte. Hersien en wysig voor uitvoer.",
-    "prior": "Opgeneem in ’n vorige voorskou van Werkmodus. Die stappe hierbo beskryf die bygewerkte ervaring; nuwe opnames word voorberei."
+    "prior": "Opgeneem in ’n vorige voorskou van KI-werk. Die stappe hierbo beskryf die bygewerkte ervaring; nuwe opnames word voorberei."
   },
   "SW": {
     "heading": "Jinsi inavyofanya kazi",
@@ -537,7 +537,7 @@
     "session": "Rasimu inahifadhiwa katika kipindi hiki tu.",
     "local": "Hakuna kuhifadhi kiotomatiki au kuendesha msimbo. Hamisha nakala kabla ya kufunga.",
     "review": "Bandika jibu au chagua kutoka kadi za AI. Kagua na uhariri kabla ya kuhamisha.",
-    "prior": "Ilirekodiwa katika hakikisho la awali la Hali ya Kazi. Hatua zilizo juu zinaeleza matumizi yaliyosasishwa; rekodi mpya zinaandaliwa."
+    "prior": "Ilirekodiwa katika hakikisho la awali la Kazi na AI. Hatua zilizo juu zinaeleza matumizi yaliyosasishwa; rekodi mpya zinaandaliwa."
   },
   "HA": {
     "heading": "Yadda yake aiki",
@@ -552,7 +552,7 @@
     "session": "Ana riƙe da daftarin a wannan zaman kawai.",
     "local": "Ba a adana kai tsaye ko gudanar da lamba. Fitar da kwafi kafin rufewa.",
     "review": "Liƙa amsa ko zaɓi daga katunan AI. Duba kuma gyara kafin fitarwa.",
-    "prior": "An ɗauki bidiyon a tsohon samfotin Yanayin Aiki. Matakan da ke sama suna bayyana sabon tsarin; ana shirya sabbin bidiyoyi."
+    "prior": "An ɗauki bidiyon a tsohon samfotin Aiki da AI. Matakan da ke sama suna bayyana sabon tsarin; ana shirya sabbin bidiyoyi."
   },
   "AM": {
     "heading": "እንዴት ይሰራል",
@@ -567,6 +567,6 @@
     "session": "ረቂቁ የሚቆየው በዚህ ክፍለ ጊዜ ብቻ ነው።",
     "local": "በራስ-ሰር ማስቀመጥ ወይም ኮድ ማስኬድ የለም። ከመዝጋትዎ በፊት ቅጂ ይላኩ።",
     "review": "ምላሽ ይለጥፉ ወይም ከ AI ካርዶች ይምረጡ። ከመላክዎ በፊት ይገምግሙና ያርትዑ።",
-    "prior": "በቀድሞው የሥራ ሁነታ ቅድመ ዕይታ ላይ ተቀርጿል። ከላይ ያሉት ደረጃዎች የተዘመነውን ተሞክሮ ይገልጻሉ፤ አዳዲስ ቅጂዎች እየተዘጋጁ ነው።"
+    "prior": "በቀድሞው ሥራ ከ AI ጋር ቅድመ ዕይታ ላይ ተቀርጿል። ከላይ ያሉት ደረጃዎች የተዘመነውን ተሞክሮ ይገልጻሉ፤ አዳዲስ ቅጂዎች እየተዘጋጁ ነው።"
   }
 }

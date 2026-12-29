@@ -15,12 +15,12 @@ Poly-Glot provides a hosted Streamable HTTP Model Context Protocol server with t
 
 ## How many MCP tools are available?
 
-The current MCP server code registers 17 tools: seven core tools, four BYOM tools, four language and audio tools, and two Work Mode tools. Discovery depends on client support and permissions; some tool actions require an authenticated trial or Pro account.
+The current MCP server code registers 17 tools: seven core tools, four BYOM tools, four language and audio tools, and two AI Work tools. Discovery depends on client support and permissions; some tool actions require an authenticated trial or Pro account.
 **Complete 17-tool inventory**
 
 - Core: `get_language_options`, `get_subscription_status`, `open_workspace`, `search_templates`, `get_template`, `build_prompt`, `prepare_compare`
 - Custom models (BYOM): `get_custom_model_capabilities`, `validate_custom_model`, `run_custom_model`, `prepare_custom_compare`
-- Work Mode: `prepare_work`, `review_work`
+- AI Work: `prepare_work`, `review_work`
 - Language and media: `transcribe_audio`, `detect_language`, `translate_text`, `localize_text`
 
 Canonical MCP tool documentation: https://hmoses.github.io/poly-glot-site/mcp-integrations.html
@@ -170,12 +170,12 @@ After selecting **Sign in with Apple** and **Continue** in the authorization flo
 
 Tool sequence: `get_subscription_status` → `search_templates` → `get_template` → `build_prompt`. Do not attempt protected tools until the entitlement response confirms access. The client walkthrough gallery at https://hmoses.github.io/poly-glot-site/mcp-integrations.html#pg-mcp-client-demos includes an existing Claude product-widget demo and clearly marked instructional examples for other clients. They are not evidence of live paid subscriber testing.
 
-## Work Mode in MCP (live remote runtime 1.12.0; native and web coming soon)
+## AI Work in MCP (live remote runtime 1.12.0; native and web coming soon)
 
-**Start with the deliverable, not a chat.** Decide what you want to produce (write, revise, analyze, debug, or create), then include that outcome in the existing task field. Import or paste approved source, ask the connected host AI to draft, select its useful result, review and edit it, then copy or export it. There is no separate outcome enumeration in the MCP API. Native and web Work Mode will offer additional guided steps and optional Live Compare when released; MCP Work does not run that comparison or start a provider agent.
+**Start with the deliverable, not a chat.** Decide what you want to produce (write, revise, analyze, debug, or create), then include that outcome in the existing task field. Import or paste approved source, ask the connected host AI to draft, select its useful result, review and edit it, then copy or export it. There is no separate outcome enumeration in the MCP API. Native and web AI Work will offer additional guided steps and optional Live Compare when released; MCP Work does not run that comparison or start a provider agent.
 
 The remote runtime now registers **17** tools (deployment 84, verified December 28). The original 15 tool schemas are unchanged. The two additive protected tools:
 - prepare_work: document or code, text or Markdown; nonempty UTF-8 source up to 100,000 bytes, task up to 10,000; existing UI/input/output language selectors. Returns the exact source and task plus hostMessage, work_prepared, requiresReview=true, execution=host_ai. Wait for explicit user direction before asking the host AI to act.
 - review_work: document or code, text or Markdown, nonempty UTF-8 result up to 500,000 bytes, locale selectors. Returns an exact editable draft, status=draft, requiresReview=true, and safe filename polyglot-work.txt or polyglot-work.md. Human review and export are deliberate.
 
-Both tools require OAuth and a verified Apple-authorized trial or Pro subscription. A compatible MCP Apps or ChatGPT widget provides a localized interface in 38 languages, explicit host-message handoff, review/edit and copy/download when the host supports it. Otherwise the host receives the protocol-level text. The server does not execute source code or files, automatically invoke a provider agent or perform paid model calls. Host access, plans and capabilities vary. Native and web Work Mode are not released yet.
+Both tools require OAuth and a verified Apple-authorized trial or Pro subscription. A compatible MCP Apps or ChatGPT widget provides a localized interface in 38 languages, explicit host-message handoff, review/edit and copy/download when the host supports it. Otherwise the host receives the protocol-level text. The server does not execute source code or files, automatically invoke a provider agent or perform paid model calls. Host access, plans and capabilities vary. Native and web AI Work are not released yet.

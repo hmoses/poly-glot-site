@@ -1,0 +1,230 @@
+{
+  "EN": {
+    "work": "AI Work",
+    "useResult": "Use in AI Work",
+    "mode": "AI Work mode",
+    "returnToWork": "Return to AI Work and paste the reply."
+  },
+  "ES": {
+    "work": "Trabajo con IA",
+    "useResult": "Usar en Trabajo con IA",
+    "mode": "modo Trabajo con IA",
+    "returnToWork": "Vuelve a Trabajo con IA y pega la respuesta."
+  },
+  "FR": {
+    "work": "Travail avec l’IA",
+    "useResult": "Utiliser dans Travail avec l’IA",
+    "mode": "mode Travail avec l’IA",
+    "returnToWork": "Revenez à Travail avec l’IA et collez la réponse."
+  },
+  "DE": {
+    "work": "KI-Arbeit",
+    "useResult": "In KI-Arbeit verwenden",
+    "mode": "KI-Arbeitsmodus",
+    "returnToWork": "Kehren Sie zu KI-Arbeit zurück und fügen Sie die Antwort ein."
+  },
+  "IT": {
+    "work": "Lavoro con IA",
+    "useResult": "Usa in Lavoro con IA",
+    "mode": "modalità Lavoro con IA",
+    "returnToWork": "Torna a Lavoro con IA e incolla la risposta."
+  },
+  "PT": {
+    "work": "Trabalho com IA",
+    "useResult": "Usar em Trabalho com IA",
+    "mode": "modo Trabalho com IA",
+    "returnToWork": "Volte a Trabalho com IA e cole a resposta."
+  },
+  "NL": {
+    "work": "AI-werk",
+    "useResult": "Gebruiken in AI-werk",
+    "mode": "AI-werkmodus",
+    "returnToWork": "Ga terug naar AI-werk en plak het antwoord."
+  },
+  "RU": {
+    "work": "Работа с ИИ",
+    "useResult": "Использовать в Работе с ИИ",
+    "mode": "режим работы с ИИ",
+    "returnToWork": "Вернитесь в Работу с ИИ и вставьте ответ."
+  },
+  "ZH": {
+    "work": "AI 工作",
+    "useResult": "用于 AI 工作",
+    "mode": "AI 工作模式",
+    "returnToWork": "返回 AI 工作并粘贴回复。"
+  },
+  "ZH_TW": {
+    "work": "AI 工作",
+    "useResult": "用於 AI 工作",
+    "mode": "AI 工作模式",
+    "returnToWork": "返回 AI 工作並貼上回覆。"
+  },
+  "JA": {
+    "work": "AI 作業",
+    "useResult": "AI 作業で使用",
+    "mode": "AI 作業モード",
+    "returnToWork": "AI 作業に戻って回答を貼り付けます。"
+  },
+  "KO": {
+    "work": "AI 작업",
+    "useResult": "AI 작업에서 사용",
+    "mode": "AI 작업 모드",
+    "returnToWork": "AI 작업으로 돌아와 답변을 붙여넣으세요."
+  },
+  "AR": {
+    "work": "العمل بالذكاء الاصطناعي",
+    "useResult": "استخدام في العمل بالذكاء الاصطناعي",
+    "mode": "وضع العمل بالذكاء الاصطناعي",
+    "returnToWork": "ارجع إلى العمل بالذكاء الاصطناعي والصق الرد."
+  },
+  "HI": {
+    "work": "AI कार्य",
+    "useResult": "AI कार्य में इस्तेमाल करें",
+    "mode": "AI कार्य मोड",
+    "returnToWork": "AI कार्य पर वापस आकर उत्तर पेस्ट करें।"
+  },
+  "BN": {
+    "work": "AI কাজ",
+    "useResult": "AI কাজে ব্যবহার করুন",
+    "mode": "AI কাজের মোড",
+    "returnToWork": "AI কাজে ফিরে উত্তর পেস্ট করুন।"
+  },
+  "TR": {
+    "work": "Yapay zekâ ile çalışma",
+    "useResult": "Yapay zekâ ile çalışmada kullan",
+    "mode": "Yapay zekâ ile çalışma modu",
+    "returnToWork": "Yapay zekâ ile çalışma bölümüne dönüp yanıtı yapıştırın."
+  },
+  "PL": {
+    "work": "Praca z AI",
+    "useResult": "Użyj w Pracy z AI",
+    "mode": "tryb pracy z AI",
+    "returnToWork": "Wróć do Pracy z AI i wklej odpowiedź."
+  },
+  "SV": {
+    "work": "AI-arbete",
+    "useResult": "Använd i AI-arbete",
+    "mode": "AI-arbetsläget",
+    "returnToWork": "Gå tillbaka till AI-arbete och klistra in svaret."
+  },
+  "NO": {
+    "work": "KI-arbeid",
+    "useResult": "Bruk i KI-arbeid",
+    "mode": "KI-arbeidsmodus",
+    "returnToWork": "Gå tilbake til KI-arbeid og lim inn svaret."
+  },
+  "DA": {
+    "work": "AI-arbejde",
+    "useResult": "Brug i AI-arbejde",
+    "mode": "AI-arbejdstilstand",
+    "returnToWork": "Gå tilbage til AI-arbejde og indsæt svaret."
+  },
+  "FI": {
+    "work": "Tekoälytyö",
+    "useResult": "Käytä tekoälytyössä",
+    "mode": "Tekoälytyötila",
+    "returnToWork": "Palaa Tekoälytyöhön ja liitä vastaus."
+  },
+  "EL": {
+    "work": "Εργασία με AI",
+    "useResult": "Χρήση στην Εργασία με AI",
+    "mode": "λειτουργία εργασίας με AI",
+    "returnToWork": "Επιστρέψτε στην Εργασία με AI και επικολλήστε την απάντηση."
+  },
+  "HE": {
+    "work": "עבודה עם AI",
+    "useResult": "השתמש בעבודה עם AI",
+    "mode": "מצב עבודה עם AI",
+    "returnToWork": "חזרו לעבודה עם AI והדביקו את התשובה."
+  },
+  "ID": {
+    "work": "Kerja dengan AI",
+    "useResult": "Gunakan di Kerja dengan AI",
+    "mode": "mode Kerja dengan AI",
+    "returnToWork": "Kembali ke Kerja dengan AI dan tempel balasan."
+  },
+  "MS": {
+    "work": "Kerja dengan AI",
+    "useResult": "Guna dalam Kerja dengan AI",
+    "mode": "mod Kerja dengan AI",
+    "returnToWork": "Kembali ke Kerja dengan AI dan tampal balasan."
+  },
+  "TH": {
+    "work": "งานด้วย AI",
+    "useResult": "ใช้ในงานด้วย AI",
+    "mode": "โหมดงานด้วย AI",
+    "returnToWork": "กลับไปที่งานด้วย AI แล้ววางคำตอบ"
+  },
+  "VI": {
+    "work": "Công việc với AI",
+    "useResult": "Dùng trong Công việc với AI",
+    "mode": "chế độ công việc với AI",
+    "returnToWork": "Quay lại Công việc với AI và dán câu trả lời."
+  },
+  "UK": {
+    "work": "Робота зі ШІ",
+    "useResult": "Використати в Роботі зі ШІ",
+    "mode": "режим роботи зі ШІ",
+    "returnToWork": "Поверніться до Роботи зі ШІ й вставте відповідь."
+  },
+  "CS": {
+    "work": "Práce s AI",
+    "useResult": "Použít v Práci s AI",
+    "mode": "pracovní režim s AI",
+    "returnToWork": "Vraťte se do Práce s AI a vložte odpověď."
+  },
+  "RO": {
+    "work": "Lucru cu IA",
+    "useResult": "Folosește în Lucru cu IA",
+    "mode": "modul Lucru cu IA",
+    "returnToWork": "Revino la Lucru cu IA și lipește răspunsul."
+  },
+  "HU": {
+    "work": "Munka AI-val",
+    "useResult": "Használat a Munka AI-val módban",
+    "mode": "munka AI-val mód",
+    "returnToWork": "Térj vissza a Munka AI-val módhoz, és illeszd be a választ."
+  },
+  "SK": {
+    "work": "Práca s AI",
+    "useResult": "Použiť v Práci s AI",
+    "mode": "pracovný režim s AI",
+    "returnToWork": "Vráťte sa do Práce s AI a vložte odpoveď."
+  },
+  "HR": {
+    "work": "Rad s AI-jem",
+    "useResult": "Koristi u Radu s AI-jem",
+    "mode": "način rada s AI-jem",
+    "returnToWork": "Vratite se u Rad s AI-jem i zalijepite odgovor."
+  },
+  "CA": {
+    "work": "Treball amb IA",
+    "useResult": "Utilitza a Treball amb IA",
+    "mode": "mode Treball amb IA",
+    "returnToWork": "Torna a Treball amb IA i enganxa la resposta."
+  },
+  "AF": {
+    "work": "KI-werk",
+    "useResult": "Gebruik in KI-werk",
+    "mode": "KI-werkmodus",
+    "returnToWork": "Keer terug na KI-werk en plak die antwoord."
+  },
+  "SW": {
+    "work": "Kazi na AI",
+    "useResult": "Tumia katika Kazi na AI",
+    "mode": "hali ya kazi na AI",
+    "returnToWork": "Rudi kwenye Kazi na AI na ubandike jibu."
+  },
+  "HA": {
+    "work": "Aiki da AI",
+    "useResult": "Yi amfani a Aiki da AI",
+    "mode": "yanayin aiki da AI",
+    "returnToWork": "Koma Aiki da AI ka liƙa amsar."
+  },
+  "AM": {
+    "work": "ሥራ ከ AI ጋር",
+    "useResult": "በሥራ ከ AI ጋር ተጠቀም",
+    "mode": "የሥራ ሁነታ ከ AI ጋር",
+    "returnToWork": "ወደ ሥራ ከ AI ጋር ተመልሰው መልሱን ይለጥፉ።"
+  }
+}

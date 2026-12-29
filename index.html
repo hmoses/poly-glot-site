@@ -1588,7 +1588,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
   </div>
 </section>
 
-<section class="section demo-section" id="demo"><div class="container" data-pg-work data-no-translate style="overflow-wrap:anywhere;margin-bottom:1rem"><h3 data-pg-work-copy="0">Work Mode — coming soon</h3><p data-pg-work-copy="1"></p><p data-pg-work-copy="2"></p></div>
+<section class="section demo-section" id="demo"><div class="container" data-pg-work data-no-translate style="overflow-wrap:anywhere;margin-bottom:1rem"><h3 data-pg-work-copy="0">AI Work — coming soon</h3><p data-pg-work-copy="1"></p><p data-pg-work-copy="2"></p></div>
   <div class="container">
     <h2 class="section-title" style="text-align:center" data-i18n="demoH">Compare AIs. Work in Your Language.</h2>
 
@@ -1961,7 +1961,7 @@ html[data-device-ui-lang="HE"] #gallery-ipad .ipad-native-output-select strong{
     <h2 class="section-title" data-i18n="fqH">Common Questions</h2>
 
     <div class="faq-list">
-<div class="pg-premium-faq" data-no-translate><details data-pg-work data-no-translate id="pg-work-mode-docs" class="pg-compact-details"><summary data-pg-work-copy="0">Work Mode — coming soon</summary><div style="padding:12px;overflow-wrap:anywhere"><p data-pg-work-copy="1"></p><p data-pg-work-copy="2"></p><p data-pg-work-copy="4"></p><p data-pg-work-fees></p><ul data-pg-work-providers style="padding-inline-start:1.3rem"></ul></div></details>
+<div class="pg-premium-faq" data-no-translate><details data-pg-work data-no-translate id="pg-work-mode-docs" class="pg-compact-details"><summary data-pg-work-copy="0">AI Work — coming soon</summary><div style="padding:12px;overflow-wrap:anywhere"><p data-pg-work-copy="1"></p><p data-pg-work-copy="2"></p><p data-pg-work-copy="4"></p><p data-pg-work-fees></p><ul data-pg-work-providers style="padding-inline-start:1.3rem"></ul></div></details>
 <details><summary><span data-no-translate data-pg-story="6" >What if an AI provider changes its pricing or access?</span></summary><div><p data-no-translate data-pg-story="3" >Models, prices and access rules change. Keep your prompts and templates in one workspace, and choose among supported providers and connection methods. Provider availability and usage limits may change.</p></div></details>
 <details><summary data-pg-premium="3">Can I use my existing AI accounts?</summary><div><p data-pg-compact="2">On iPhone and iPad, open supported AI apps and use your existing AI accounts and subscriptions.</p><p data-pg-compact="3">Smart Send · Browser handoff (including Mac) uses provider web access; free access may not include your paid app benefits.</p><p data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p></div></details>
 <details><summary><span data-no-translate data-pg-story="7" >Do I need an API key?</span></summary><div><p data-pg-fact="standard">Standard Compare uses app or browser handoff: send one prompt to selected AI services, then collect and compare their responses. Handoff requires no API key; provider accounts and limits may apply. Copy the AI’s answer, return to Poly-Glot and select Paste response for that AI.</p><p data-pg-compact="4">Live Compare streams answers through OpenRouter or your own relay. Separate API charges may apply.</p></div></details>
@@ -4483,7 +4483,7 @@ function _demoStart() {
       <option value="How much does it cost?">Pricing</option>
       <option value="Which AI providers?">Which AIs?</option>
       <option value="AI provider access">Use your favorite AIs — free or paid</option>
-      <option value="Work Mode">Work Mode — coming soon</option>
+      <option value="Work Mode">AI Work — coming soon</option>
       <option value="Latest workflow updates">Latest workflow updates</option>
       <option value="How does it work?">How it works</option>
       <option value="Free plan">Subscription after trial</option>
@@ -5045,7 +5045,7 @@ function _demoStart() {
     var lang=_chatLang(),labels=window._pgChatI18n?window._pgChatI18n.getTopics(lang):{};
     var live=window.PGProductFacts?window.PGProductFacts.current().live[0]:"Live Compare";
     var magic=window._pgMagicStudioChatTopic?window._pgMagicStudioChatTopic():"Magic Studio";
-    var topics=[["work mode",window.PGWorkModeDocs?.copy?.[window.PGWorkModeDocs.key(lang)]?.[0]||"Work Mode — coming soon"],["provider access",labels._providerAccess||"AI provider access"],["latest workflow updates",labels._latestWorkflow||"Latest workflow updates"],["compare",labels._compare||"Compare Mode"],["live compare",live],["magic studio",magic],["template",labels._templates||"Templates"],["language",labels._languages||"Languages"],["how much",labels._pricing||"Pricing"],["mcp",labels._mcp||"MCP"],["AI security",labels._aiSecurity||"AI security"],["support",labels._support||"Support"]];
+    var topics=[["work mode",window.PGWorkModeDocs?.copy?.[window.PGWorkModeDocs.key(lang)]?.[0]||"AI Work — coming soon"],["provider access",labels._providerAccess||"AI provider access"],["latest workflow updates",labels._latestWorkflow||"Latest workflow updates"],["compare",labels._compare||"Compare Mode"],["live compare",live],["magic studio",magic],["template",labels._templates||"Templates"],["language",labels._languages||"Languages"],["how much",labels._pricing||"Pricing"],["mcp",labels._mcp||"MCP"],["AI security",labels._aiSecurity||"AI security"],["support",labels._support||"Support"]];
     var div=document.createElement("div");div.className="pgChat-suggestions";
     topics.forEach(function(row){var b=document.createElement("button");b.type="button";b.dataset.topic=row[0];b.textContent=row[1];b.setAttribute("onclick","pgChat.ask(this.textContent)");div.appendChild(b);});
     return div.outerHTML;
@@ -13099,7 +13099,7 @@ html:root #gallery-mac #macScreen-askanyai .mac-ask-body > div:nth-child(7){
 <script defer src="assets/js/trial-details-locales.js?v=20261224-trial-copy"></script>
 
 <style id="pg-mcp-tools-dropdown-v1">
-/* Original 15 MCP tools retain order and descriptions; Work Mode adds two. */
+/* Original 15 MCP tools retain order and descriptions; AI Work adds two. */
 #connect #pg-mcp-tools{box-sizing:border-box;width:100%;max-width:1080px;margin:10px 0 24px;border:1px solid rgba(125,211,252,.23);border-radius:15px;background:linear-gradient(135deg,rgba(125,211,252,.045),rgba(167,139,250,.025));overflow:hidden}
 #connect #pg-mcp-tools>.pg-mcp-tools-toggle{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px;padding:17px 20px;cursor:pointer;color:#e4f3ff;list-style:none;user-select:none;font-weight:750;line-height:1.45}
 #connect #pg-mcp-tools>.pg-mcp-tools-toggle::-webkit-details-marker{display:none}
@@ -13216,7 +13216,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script defer src="assets/js/workspace-recovery-copy.js?v=20261213"></script>
 <script defer src="assets/js/provider-access-copy.js?v=20261222-compact"></script>
 <script defer src="assets/js/ai-security-chat-locales.js?v=20261228-security"></script>
-<script defer src="assets/js/work-mode-docs.js?v=20261228-outcome-1"></script>
+<script defer src="assets/js/work-mode-docs.js?v=20261228-ai-work"></script>
 <script defer src="assets/js/chatbot-provider-updates.js?v=20261228-work-mode1"></script>
 <link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261225-mac-aperture">
 <script defer src="assets/js/current-ui-preview.js?v=20261222-build1224-1225"></script>

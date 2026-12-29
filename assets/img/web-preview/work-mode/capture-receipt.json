@@ -1,5 +1,5 @@
 {
-  "sourceSHA": "bb63d6d914fe8af5d3411b7dc32e14532763a872",
+  "sourceSHA": "fd7ccb9a14f8f7ce07a41e866047306d698feb1d",
   "sourceMode": "actual private web UI, local HTTPS synthetic entitlement",
   "manualSource": "# Launch notes\n- Update setup guide\n- Test mobile layout\n- Confirm support FAQ",
   "manualTask": "Turn these notes into a launch checklist.",
@@ -13,78 +13,78 @@
       "name": "work-document-manual",
       "steps": [
         {
-          "at": 1.176,
+          "at": 1.661,
           "label": "Choose Write, then import document or notes"
         },
         {
-          "at": 8.56,
+          "at": 9.278,
           "label": "Choose AI apps and see their guidance"
         },
         {
-          "at": 17.031,
+          "at": 18.267,
           "label": "Prepare and copy one shared prompt"
         },
         {
-          "at": 22.702,
+          "at": 23.996,
           "label": "Return and paste sample replies; no provider requests"
         },
         {
-          "at": 26.004,
+          "at": 27.735,
           "label": "Select a complete reply, review and edit"
         },
         {
-          "at": 30.224,
+          "at": 32.534,
           "label": "Export the reviewed Markdown deliverable"
         }
       ],
-      "sourceSHA": "bb63d6d914fe8af5d3411b7dc32e14532763a872"
+      "sourceSHA": "fd7ccb9a14f8f7ce07a41e866047306d698feb1d"
     },
     {
       "name": "desktop",
       "steps": [],
-      "sourceSHA": "bb63d6d914fe8af5d3411b7dc32e14532763a872"
+      "sourceSHA": "fd7ccb9a14f8f7ce07a41e866047306d698feb1d"
     },
     {
       "name": "iphone",
       "steps": [],
-      "sourceSHA": "bb63d6d914fe8af5d3411b7dc32e14532763a872"
+      "sourceSHA": "fd7ccb9a14f8f7ce07a41e866047306d698feb1d"
     },
     {
       "name": "android",
       "steps": [],
-      "sourceSHA": "bb63d6d914fe8af5d3411b7dc32e14532763a872"
+      "sourceSHA": "fd7ccb9a14f8f7ce07a41e866047306d698feb1d"
     },
     {
       "name": "tablet",
       "steps": [],
-      "sourceSHA": "bb63d6d914fe8af5d3411b7dc32e14532763a872"
+      "sourceSHA": "fd7ccb9a14f8f7ce07a41e866047306d698feb1d"
     },
     {
       "name": "duo-landscape",
       "steps": [],
-      "sourceSHA": "bb63d6d914fe8af5d3411b7dc32e14532763a872"
+      "sourceSHA": "fd7ccb9a14f8f7ce07a41e866047306d698feb1d"
     },
     {
       "name": "work-code-live-preview",
       "steps": [
         {
-          "at": 0.548,
+          "at": 0.698,
           "label": "Choose Revise, import Python and describe the task"
         },
         {
-          "at": 7.2,
+          "at": 9.312,
           "label": "Optional Live Compare preview\u2014local fixture only"
         },
         {
-          "at": 16.179,
+          "at": 23.382,
           "label": "Stream two clearly simulated responses"
         },
         {
-          "at": 19.439,
+          "at": 27.195,
           "label": "Choose one completed response, edit, then export"
         }
       ],
-      "sourceSHA": "bb63d6d914fe8af5d3411b7dc32e14532763a872"
+      "sourceSHA": "fd7ccb9a14f8f7ce07a41e866047306d698feb1d"
     }
   ]
 }

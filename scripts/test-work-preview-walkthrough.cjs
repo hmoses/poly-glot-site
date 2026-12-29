@@ -11,7 +11,7 @@ for(const engine of [chromium,webkit]){const b=await engine.launch();try{
   await p.goto(base+route(l),{waitUntil:'domcontentloaded'});
   const s=p.locator('#work-how-it-works');
   assert.equal(await s.locator('h3').innerText(),row.heading);assert.deepEqual(await s.locator('ol li').allTextContents(),row.steps);assert.equal(row.steps.length,6);assert((await s.innerText()).includes(row.session));assert((await s.innerText()).includes(row.local));
-  assert.equal(await p.locator('#work-preview-media-status span[lang=en]').innerText(),'English');
+  assert.equal(await p.locator('#work-preview-media-status span[lang=en]').innerText(),'English');assert((await p.locator('#work-preview-media-status').innerText()).includes(row.prior));
   assert.equal(await p.locator('#web-work-mode video').count(),2);
   assert.equal(await p.locator('#web-work-mode img').count(),8);
   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+2));

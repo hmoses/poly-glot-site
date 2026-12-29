@@ -1,8 +1,9 @@
 'use strict';
 const assert=require('node:assert/strict'),{chromium,webkit}=require('playwright'),{copy,providers}=require('../assets/js/work-mode-docs.js'),base=(process.env.PG_TEST_URL||'http://127.0.0.1:8896/').replace(/\/$/,'')+'/';
 const walk=require('../assets/js/work-walkthrough-preview.json');
+const names=require('../assets/js/ai-work-names.json');
 const slug=l=>({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase());
-(async()=>{assert.equal(Object.keys(copy).length,38);assert.equal(providers.length,8);const outcomeRows=Object.values(copy).map(r=>r[1]);assert.equal(new Set(outcomeRows).size,38);for(const row of Object.values(copy)){assert(row[1].includes("Live Compare"));assert(row[3].includes("Live Compare"));}
+(async()=>{assert.equal(Object.keys(copy).length,38);assert.deepEqual(Object.keys(copy).sort(),Object.keys(names).sort());for(const [l,r] of Object.entries(copy)){assert(r[0].startsWith(names[l].work+' — '));assert(r[1].includes(names[l].work));assert(r[3].includes(names[l].work));}assert.equal(providers.length,8);const outcomeRows=Object.values(copy).map(r=>r[1]);assert.equal(new Set(outcomeRows).size,38);for(const row of Object.values(copy)){assert(row[1].includes("Live Compare"));assert(row[3].includes("Live Compare"));}
 for(const [engine,width] of [[chromium,390],[webkit,1280]]){
  const b=await engine.launch();try{const context=await b.newContext({viewport:{width,height:844},serviceWorkers:'block',reducedMotion:'reduce'});
  await context.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
