@@ -44,6 +44,9 @@ jobs:
           const docs=fs.readFileSync('connect.html','utf8');
           const en=JSON.parse(fs.readFileSync('assets/locales/mcp-technical/en.json','utf8')).strings;
           const tools=[...server.matchAll(/registerAppTool\(server,\s*"([^"]+)"/g),...server.matchAll(/server\.registerTool\(\s*"([^"]+)"/g),...cross.matchAll(/registerTool\(\s*"([^"]+)"/g)].map(m=>m[1]);
+          const workRegistration=server.match(/for\s*\(const\s*\[name,\s*isPreparation\]\s*of\s*(\[\["prepare_work",true\],\["review_work",false\]\])\)\s*\{\s*registerAppTool\(server,name,/);
+          assert.ok(workRegistration,'Missing actual Work Mode tool registration loop');
+          tools.push(...JSON.parse(workRegistration[1]).map(([name])=>name));
           assert.equal(tools.length,17,'Backend does not register 17 tools: '+tools.join(', '));
           assert.equal(new Set(tools).size,17,'Duplicate backend tool names');
           for(const tool of tools)assert.ok(docs.includes(tool),'Missing documented tool '+tool);

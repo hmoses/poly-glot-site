@@ -68,7 +68,7 @@ protected=[
  ('build_prompt',{'name':'Unit Test Generator','values':{'language':'Python','framework':'pytest'},'uiLanguage':'EN','inputLanguage':'EN','outputLanguage':'EN'}),
  ('prepare_compare',{}),('prepare_custom_compare',{}),('validate_custom_model',{}),
  ('run_custom_model',{}),('transcribe_audio',{}),('detect_language',{}),
- ('translate_text',{}),('localize_text',{}),
+ ('translate_text',{}),('localize_text',{}),('prepare_work',{}),('review_work',{}),
 ]
 resource_metadata=base+'/.well-known/oauth-protected-resource/mcp'
 fixture='invalid-website-regression-fixture'
@@ -94,5 +94,5 @@ for i,(name,args) in enumerate(protected,8):
     raw=denied.read().decode()
     assert json.loads(raw)=={'error':'invalid_token' if token else 'authorization_required'},(name,'unexpected protected challenge payload')
     assert fixture not in raw and fixture not in challenge,(name,'credential echoed')
-print('PASS all 10 direct protected operations: absent/invalid bearer → HTTP 401, standard resource metadata, no premium payload',flush=True)
+print('PASS all 12 direct protected operations: absent/invalid bearer → HTTP 401, standard resource metadata, no premium payload',flush=True)
 print('Public discovery/status/search remain locked without Pro. Signed-in paid access requires separate real entitlement verification.',flush=True)
