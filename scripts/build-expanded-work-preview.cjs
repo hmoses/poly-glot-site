@@ -14,7 +14,7 @@ function render(l){
 function generate(){assert.equal(Object.keys(guide).length,38);for(const l of Object.keys(guide)){
  const p=path.join(ROOT,file(l)),r=l==='EN'?'':'../../';let s=fs.readFileSync(p,'utf8');
  const prior=/<section id="expanded-work-preview"[\s\S]*?<\/section>\s*/;
- s=s.replace(prior,'');
+ s=s.replace(prior,'').replace('web-preview-lightbox.js?v=20261228-work-lightbox','web-preview-lightbox.js?v=20261229-work-lightbox');
  const anchor='<section id="web-work-mode"';assert.equal(s.split(anchor).length,2,l);
  s=s.replace(anchor,render(l)+'\n'+anchor);
  const historic='<p id="work-prior-recordings" class="pg-web-preview-note">'+e(guide[l].historical)+'</p>';
