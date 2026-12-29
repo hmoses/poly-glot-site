@@ -11,9 +11,20 @@ w.PGStorySite={get ready(){return !!copy;}};
 // the actual device UI while either animated demo is in view.
 const sticky=d.querySelector('.pg-sticky-download'),screens=[...d.querySelectorAll('.pg-live-iphone-screen,#pg-actual-site-demo .pg-demo-screen,.pg-localization-screen')];
 if(sticky&&screens.length&&'IntersectionObserver' in w){
- const visible=new Map();
- const observer=new IntersectionObserver(items=>{for(const e of items)visible.set(e.target,e.isIntersecting&&e.intersectionRatio>.1);const hide=[...visible.values()].some(Boolean);sticky.classList.toggle('pg-story-demo-hidden',hide);if(w.matchMedia('(max-width:768px)').matches){if(hide){sticky.setAttribute('aria-hidden','true');sticky.tabIndex=-1;}else{sticky.removeAttribute('aria-hidden');sticky.removeAttribute('tabindex');}}},{threshold:[0,.1,.25]});
+ const visible=new Map();let inlineVisible=false;
+ const mobile=w.matchMedia('(max-width:768px)');
+ function sync(){
+  const hide=mobile.matches&&(inlineVisible||[...visible.values()].some(Boolean));
+  sticky.classList.toggle('pg-story-demo-hidden',hide);
+  if(hide){sticky.setAttribute('aria-hidden','true');sticky.tabIndex=-1;}else{sticky.removeAttribute('aria-hidden');sticky.removeAttribute('tabindex');}
+ }
+ const observer=new IntersectionObserver(items=>{for(const e of items)visible.set(e.target,e.isIntersecting&&e.intersectionRatio>.1);sync();},{threshold:[0,.1,.25]});
  screens.forEach(e=>observer.observe(e));
+ // Avoid showing two identical download controls while the in-flow final CTA
+ // is fully visible inside the unobscured mobile viewport. Restore on scroll.
+ const finalCTA=d.querySelector('#pg-final-cta a');
+ if(finalCTA)new IntersectionObserver(items=>{inlineVisible=items.some(e=>e.isIntersecting&&e.intersectionRatio>=.95);sync();},{rootMargin:'-115px 0px -76px 0px',threshold:[0,.95,1]}).observe(finalCTA);
+ mobile.addEventListener?.('change',sync);
 }
 w.addEventListener('pg:languagechange',render);w.addEventListener('pageshow',render);
 fetch('assets/js/story-copy.json?v=20261224-classic-hero').then(r=>{if(!r.ok)throw Error('story localization');return r.json();}).then(o=>{copy=o;render();}).catch(()=>{});
