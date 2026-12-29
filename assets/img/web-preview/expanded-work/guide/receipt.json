@@ -1,0 +1,150 @@
+{
+  "sourceCommit": "342ef7c8f22e23e04f5788f6dff2830943f3e976",
+  "sampleOnly": true,
+  "externalAIRequests": 0,
+  "mobileImages": "Actual browser viewport close-ups cropped below navigation; no compositing or UI fabrication.",
+  "desktopImages": "Actual browser viewport screenshots.",
+  "localeOfRecording": "EN",
+  "captionLocales": 38,
+  "frames": {
+    "desktop-01.png": {
+      "sha256": "10462f111eec946c136c9e740e728873d0af913a4c42e914e34f1788906b859f",
+      "bytes": 150950,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    "desktop-02.png": {
+      "sha256": "68f7d941efaafa188f7f13f7f249b4130474ed1ae610b23eb872e265cdb00628",
+      "bytes": 155032,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    "desktop-03.png": {
+      "sha256": "5dc4d55c411fc05ce99f2b28be34bb66cf7807ee50b50edc0a92cefdf7d436c3",
+      "bytes": 159606,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    "desktop-04.png": {
+      "sha256": "cb8e3cdad55f08f16c0d4c80c77d116299cf2bb07a7c484c63d727675751a21f",
+      "bytes": 126201,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    "desktop-05.png": {
+      "sha256": "c1b7b1d02da1af2247b47c77ae9c167db3314b51e0493232f75aa08bd88d6f78",
+      "bytes": 112758,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    "desktop-06.png": {
+      "sha256": "e7c71758e5f6f4a82fbdeeda7059efb45fa04fe8bfe78bc7564f09089f0ade43",
+      "bytes": 159728,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    "desktop-07.png": {
+      "sha256": "7d60162f879936f098c13661e305b9645a8acc738f384d005c8ccfdb4b20d57f",
+      "bytes": 118803,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    "desktop-08.png": {
+      "sha256": "9e18eed8781bcca5110f24a9a59c96b3897187a5882f3a1bc22b473353a238dd",
+      "bytes": 94667,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    "mobile-01.png": {
+      "sha256": "976897c0ebe80e59baac83738d94739ccd6a163e5075c16de53dfc4fb6d75e9f",
+      "bytes": 85173,
+      "dimensions": [
+        780,
+        1048
+      ]
+    },
+    "mobile-02.png": {
+      "sha256": "f378e92d5beb16612eb755532debc7571db11271f4867372f2267144a844522b",
+      "bytes": 65459,
+      "dimensions": [
+        780,
+        1048
+      ]
+    },
+    "mobile-03.png": {
+      "sha256": "b60a5f3c8a132b900092366a83628228b0a58a9bcc6f43d3319b81529d8e82da",
+      "bytes": 104196,
+      "dimensions": [
+        780,
+        1048
+      ]
+    },
+    "mobile-04.png": {
+      "sha256": "f6573a0613b730df4799ac6a38839222ea653aafe7ed5000fbba1c239ec247e1",
+      "bytes": 90557,
+      "dimensions": [
+        780,
+        1048
+      ]
+    },
+    "mobile-05.png": {
+      "sha256": "65ba7690dfe240ae828f652ca250752e55eea8fc92b4ffe1f2a620fc2931c240",
+      "bytes": 104818,
+      "dimensions": [
+        780,
+        1048
+      ]
+    },
+    "mobile-06.png": {
+      "sha256": "aa5e37cc307c6b70ba6d86a84b280d29e974d5b71c123d90c2387c0606557028",
+      "bytes": 90349,
+      "dimensions": [
+        780,
+        1048
+      ]
+    },
+    "mobile-07.png": {
+      "sha256": "f3e982f986b1a983c742842df6768093fbbe5b7de7d2f69427f58077535dd0e9",
+      "bytes": 89042,
+      "dimensions": [
+        780,
+        1048
+      ]
+    },
+    "mobile-08.png": {
+      "sha256": "c87a925883e3941f11f8340432f071a04408c423e68d4e8a4fcef36406f7930f",
+      "bytes": 87381,
+      "dimensions": [
+        780,
+        1048
+      ]
+    }
+  },
+  "video": {
+    "sha256": "1b9c16a023a7f2acb6fe04a3df6ef8dfb1131dc7740df21423f73c424c312860",
+    "bytes": 2392303,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "durationSeconds": 17.166667,
+    "fps": 30,
+    "silent": true
+  }
+}

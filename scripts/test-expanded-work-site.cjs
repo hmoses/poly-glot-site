@@ -34,9 +34,9 @@ const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8898/').replace(/\/$/,'')
 (async()=>{
 for(const [engine,width] of [[chromium,390],[webkit,1280]]){
  const browser=await engine.launch();try{
- const c=await browser.newContext({viewport:{width,height:844},reducedMotion:'reduce',serviceWorkers:'block'});
+ let c=await browser.newContext({viewport:{width,height:844},reducedMotion:'reduce',serviceWorkers:'block'});
  await c.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
- const p=await c.newPage();
+ let p=await c.newPage();
  for(const [l,rows] of Object.entries(expanded)){
   await p.goto(base+file(l),{waitUntil:'domcontentloaded'});
   const section=p.locator('#expanded-work-preview');
@@ -53,6 +53,7 @@ for(const [engine,width] of [[chromium,390],[webkit,1280]]){
   if(l==='EN'){await v.evaluate(e=>{e.preload='metadata';e.load()});await p.waitForFunction(()=>document.querySelector('#expanded-work-preview video').readyState>=1);assert.equal(await v.evaluate(e=>e.videoWidth),1920);assert.equal(await v.evaluate(e=>e.videoHeight),1080);}
 
  }
+ await c.close();c=await browser.newContext({viewport:{width,height:844},reducedMotion:'reduce',serviceWorkers:'block'});await c.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());p=await c.newPage();
  await p.goto(base,{waitUntil:'domcontentloaded'});
  await p.waitForFunction(()=>window.PGWorkModeDocs&&window.PGChatUpdates&&window._pgI18n);
  for(const [l,rows] of Object.entries(expanded)){

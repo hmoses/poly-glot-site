@@ -55,3 +55,17 @@ html.pg-web-lightbox-open{overflow:hidden}
 
 #expanded-work-preview > video{display:block;width:100%;max-width:100%;height:auto;border-radius:12px;margin:12px 0 18px;background:#101421}
 #expanded-work-preview figure img{display:block;width:100%;height:auto;object-fit:contain}
+
+/* Actual browser close-ups, one task at a time, no tiny full-modal simulation. */
+.pg-expanded-work-guide{border:1px solid var(--pg-preview-line,#414964);border-radius:14px;padding:clamp(12px,2vw,22px);background:#151b2a;margin:16px 0 24px;min-width:0;overflow-wrap:anywhere}
+.pg-expanded-work-guide h3{margin:0 0 8px}.pg-expanded-work-guide [data-guide-caption]{min-height:3em;margin:8px 0;color:inherit;line-height:1.45}
+.pg-expanded-work-guide .pg-guide-nav{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;margin:10px 0}
+.pg-expanded-work-guide button{font:inherit;color:#e7e9f6;background:#202940;border:1px solid #8170dc;border-radius:10px;min-height:44px;padding:8px 12px;cursor:pointer;white-space:normal;overflow-wrap:anywhere}
+.pg-expanded-work-guide button:disabled{opacity:.45;cursor:default}.pg-expanded-work-guide button[aria-current=step]{border:2px solid #facc15;color:#facc15}
+.pg-expanded-work-guide button:focus-visible{outline:3px solid #bba5ff;outline-offset:2px}
+.pg-expanded-work-guide .pg-guide-steps{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:12px 0}
+.pg-expanded-work-guide .pg-guide-steps button{padding:6px}
+.pg-expanded-work-guide picture{display:block;max-width:100%;border:1px solid #56617d;border-radius:12px;background:#101421;overflow:hidden;margin:0 auto}
+.pg-expanded-work-guide picture img{display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:700px){.pg-expanded-work-guide{padding:10px}.pg-expanded-work-guide .pg-guide-steps{grid-template-columns:repeat(4,minmax(0,1fr))}.pg-expanded-work-guide picture{max-width:440px}.pg-expanded-work-guide [data-guide-caption]{min-height:0}}
+@media(prefers-color-scheme:light){.pg-expanded-work-guide{background:#f0f2fb;color:#172034}.pg-expanded-work-guide button{background:#fff;color:#2d235a}.pg-expanded-work-guide button[aria-current=step]{color:#795500;border-color:#ad8215}}
