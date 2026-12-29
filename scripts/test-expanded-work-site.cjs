@@ -34,7 +34,7 @@ const {chromium,webkit}=require('playwright');
 const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8898/').replace(/\/$/,'')+'/';
 (async()=>{
 for(const [engine,width] of [[chromium,390],[webkit,1280]]){
- const browser=await engine.launch();try{
+ const browser=await engine.launch(engine===chromium&&fs.existsSync('/Applications/Google Chrome.app')?{channel:'chrome'}:{});try{
  let c=await browser.newContext({viewport:{width,height:844},reducedMotion:'reduce',serviceWorkers:'block'});
  await c.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
  let p=await c.newPage();
@@ -51,7 +51,7 @@ for(const [engine,width] of [[chromium,390],[webkit,1280]]){
   assert.equal(await section.locator('figure img').count(),4,l+' actual work screenshots');
   for(const img of await section.locator('figure img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(e=>e.decode());assert.equal(await img.evaluate(e=>e.naturalWidth),1280);assert.equal(await img.evaluate(e=>e.naturalHeight),720);}
   const v=section.locator('video');assert.equal(await v.getAttribute('controls'),'');assert((await v.locator('source').getAttribute('src')).endsWith('/localized/'+l+'/'+captured.locales[l].video));
-  if(l==='EN'){await v.evaluate(e=>{e.preload='metadata';e.load()});await p.waitForFunction(()=>document.querySelector('#expanded-work-preview video').readyState>=1);assert.equal(await v.evaluate(e=>e.videoWidth),1920);assert.equal(await v.evaluate(e=>e.videoHeight),1080);}
+  if(l==='EN'){assert(await v.evaluate(e=>e.canPlayType('video/mp4; codecs="avc1.42E01E"')),engine.name()+' must support H.264 for actual playback');await v.evaluate(e=>{e.preload='metadata';e.load()});await p.waitForFunction(()=>document.querySelector('#expanded-work-preview video').readyState>=1);assert.equal(await v.evaluate(e=>e.videoWidth),1920);assert.equal(await v.evaluate(e=>e.videoHeight),1080);}
 
  }
  await c.close();c=await browser.newContext({viewport:{width,height:844},reducedMotion:'reduce',serviceWorkers:'block'});await c.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());p=await c.newPage();
