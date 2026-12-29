@@ -21,7 +21,21 @@ function previewPage(code){const v=copy[code],lang=tag(code),rtl=['AR','HE'].inc
  const shot=(file,w,h,heading,caption)=>`<figure>${image(file,w,h,heading+' — '+caption)}<figcaption><h3>${e(heading)}</h3><p>${e(caption)}</p></figcaption></figure>`;
  const video=(name,heading,caption,portrait=false)=>`<article${portrait?' class="pg-web-preview-portrait"':''}><h3>${e(heading)}</h3><video controls muted playsinline preload="none" poster="${r}assets/img/web-preview/${media}${name}.jpg" width="${portrait?390:1280}" height="${portrait?844:800}" aria-label="${e(heading+' — '+v.demoNote)}"><source src="${r}assets/img/web-preview/${media}${name}.mp4" type="video/mp4"></video><p>${e(caption)}</p></article>`;
 const mediaShot=(file,w,h,label,caption)=>`<figure><img src="${r}assets/img/web-preview/work-mode/${file}" width="${w}" height="${h}" loading="lazy" decoding="async" alt="${e(label+' — '+caption)}"><figcaption><h3>${e(label)}</h3><p>${e(caption)}</p></figcaption></figure>`;
- const mediaVideo=(name,label,caption)=>`<article><h3>${e(label)}</h3><video controls muted playsinline preload="none" poster="${r}assets/img/web-preview/work-mode/${name}.jpg" width="1920" height="1080" aria-label="${e(label+' — '+v.demoNote)}"><source src="${r}assets/img/web-preview/work-mode/${name}.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="${r}assets/img/web-preview/work-mode/${name}.vtt"></video><p>${e(caption)}</p><details lang="en"><summary>English transcript</summary><p>${e(fs.readFileSync(path.join(ROOT,'assets/img/web-preview/work-mode',name+'.vtt'),'utf8').split(/\\r?\\n/).filter(x=>x.trim()&&!/^WEBVTT|-->/.test(x)).join(' · '))}</p></details></article>`;
+ // Read only actual WebVTT cue text. A transcript must never silently render empty.
+ const workTranscript=name=>{
+  const vtt=fs.readFileSync(path.join(ROOT,'assets/img/web-preview/work-mode',name+'.vtt'),'utf8').replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n');
+  assert(vtt.startsWith('WEBVTT\n'),name+' valid WebVTT header');
+  const cues=vtt.split(/\n[ \t]*\n/).map(block=>{
+   const lines=block.split('\n');
+   const timing=lines.findIndex(line=>/^\d{2}:\d{2}:\d{2}\.\d{3}\s+-->\s+\d{2}:\d{2}:\d{2}\.\d{3}/.test(line));
+   if(timing<0)return null;
+   const text=lines.slice(timing+1).join(' ').trim();
+   assert(text,name+' empty cue');return text;
+  }).filter(Boolean);
+  assert(cues.length>0,name+' nonempty transcript');
+  return cues.join(' · ');
+ };
+ const mediaVideo=(name,label,caption)=>`<article><h3>${e(label)}</h3><video controls muted playsinline preload="none" poster="${r}assets/img/web-preview/work-mode/${name}.jpg" width="1920" height="1080" aria-label="${e(label+' — '+v.demoNote)}"><source src="${r}assets/img/web-preview/work-mode/${name}.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="${r}assets/img/web-preview/work-mode/${name}.vtt"></video><p>${e(caption)}</p><details lang="en"><summary>English transcript</summary><p>${e(workTranscript(name))}</p></details></article>`;
  const question=(q,a)=>`<details><summary>${e(q)}</summary><p>${e(a)}</p></details>`;
  return `<!doctype html><html lang="${lang}" dir="${rtl?'rtl':'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(title)}</title><meta name="description" content="${e(desc)}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="${canonical}">
 ${alternates}
