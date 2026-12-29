@@ -47,7 +47,7 @@ Standard Compare uses your chosen AI apps or browser services: copy answers back
 
 ## Work Mode — coming soon
 
-Prepare a task in Poly-Glot, choose a provider, and open its available work experience or chat. Submit the task yourself, review the result and explicitly export it. Work Mode is separate from Manual Compare (copy, send and paste responses; no API key) and Live Compare (supported OpenRouter streaming models with your API key and possible usage charges).
+Ask Any AI is for answers; Work Mode is designed to finish deliverables. Start with the outcome (write, revise, analyze, debug or create), import or paste source, choose a provider, and explicitly send the task in its available work or chat experience. Compare returned responses manually (copy, send and paste; no API key) or, where available, use optional Live Compare (supported OpenRouter streaming models with your API key and possible usage charges). Select the useful result explicitly, review and edit it, and export. The connected provider’s output is a draft, not a verified result.
 
 Planned routing: iPhone/iPad use verified supported app schemes or universal links where installed, falling back to browser; macOS uses supported LaunchServices app detection and browser fallback. Web uses provider browser destinations. Provider accounts, subscription plans, region and free limits are separate; Poly-Glot cannot infer your provider subscription. No automatic submission, execution, unsupported deep links, or automatic agent launches.
 

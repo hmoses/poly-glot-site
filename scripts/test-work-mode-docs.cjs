@@ -1,11 +1,22 @@
 'use strict';
 const assert=require('node:assert/strict'),{chromium,webkit}=require('playwright'),{copy,providers}=require('../assets/js/work-mode-docs.js'),base=(process.env.PG_TEST_URL||'http://127.0.0.1:8896/').replace(/\/$/,'')+'/';
 const slug=l=>({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase());
-(async()=>{assert.equal(Object.keys(copy).length,38);assert.equal(providers.length,8);
+(async()=>{assert.equal(Object.keys(copy).length,38);assert.equal(providers.length,8);const outcomeRows=Object.values(copy).map(r=>r[1]);assert.equal(new Set(outcomeRows).size,38);for(const row of Object.values(copy)){assert(row[1].includes("Live Compare"));assert(row[3].includes("Live Compare"));}
 for(const [engine,width] of [[chromium,390],[webkit,1280]]){
  const b=await engine.launch();try{const context=await b.newContext({viewport:{width,height:844},serviceWorkers:'block',reducedMotion:'reduce'});
  await context.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
  const p=await context.newPage();
+ await p.goto(base,{waitUntil:'domcontentloaded'});
+ await p.waitForFunction(()=>window.PGChatUpdates&&window.PGWorkModeDocs&&window._pgI18n&&window.pgChat);
+ await p.evaluate(()=>{window._pgI18n.setLang('EN','');pgChat.clear();pgChat.ask('Work Mode')});
+ await p.waitForSelector('[data-pg-work-reply]',{state:'attached'});
+ for(const [l,row] of Object.entries(copy)){
+   await p.evaluate(code=>window._pgI18n.setLang(code,''),l);
+   await p.waitForFunction(({l,body,title})=>PGWorkModeDocs.key()===l&&document.querySelector('[data-pg-work-reply] .pgChat-text')?.textContent.includes(body)&&document.querySelector('#pg-work-mode-docs summary').textContent===title&&Array.from(document.querySelectorAll('#pgChat-topics-select option')).find(o=>o.value==='Work Mode')?.textContent===title,{l,body:row[1],title:row[0]},{timeout:45000});
+   assert.equal(await p.locator('#pgChat-messages .user .pgChat-text').innerText(),'Work Mode');
+   assert.equal(await p.locator('[data-pg-work-reply]').count(),1);
+ }
+ console.log('PASS',engine.name(),'all 38 same-page language switches update existing chatbot Work response and FAQ');
  for(const [l,row] of Object.entries(copy)){
   await p.goto(base+'?lang='+l,{waitUntil:'domcontentloaded'});
   await p.waitForFunction(l=>window.PGChatUpdates&&window.PGWorkModeDocs?.key()===l&&document.querySelector('#pg-work-mode-docs summary').textContent===window.PGWorkModeDocs.copy[l][0],l,{timeout:90000});
@@ -25,6 +36,7 @@ for(const [engine,width] of [[chromium,390],[webkit,1280]]){
   const section=p.locator('#web-work-mode');assert.equal(await section.locator('h2').innerText(),row[0]);
   assert.equal(await section.locator('a').count(),8);assert.equal(await section.locator('video').count(),2);assert.equal(await section.locator('video track[srclang=en]').count(),2);assert.equal(await section.locator('img').count(),7);
   assert((await section.innerText()).includes(row[1]));
+  assert.equal(await p.locator('details').filter({has:p.locator('summary',{hasText:row[0]})}).count(),1);
   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+2));
   console.log('PASS',engine.name(),width,l);
  }

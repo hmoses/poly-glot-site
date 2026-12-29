@@ -172,6 +172,8 @@ Tool sequence: `get_subscription_status` → `search_templates` → `get_templat
 
 ## Work Mode in MCP (live remote runtime 1.12.0; native and web coming soon)
 
+**Start with the deliverable, not a chat.** Decide what you want to produce (write, revise, analyze, debug, or create), then include that outcome in the existing task field. Import or paste approved source, ask the connected host AI to draft, select its useful result, review and edit it, then copy or export it. There is no separate outcome enumeration in the MCP API. Native and web Work Mode will offer additional guided steps and optional Live Compare when released; MCP Work does not run that comparison or start a provider agent.
+
 The remote runtime now registers **17** tools (deployment 84, verified December 28). The original 15 tool schemas are unchanged. The two additive protected tools:
 - prepare_work: document or code, text or Markdown; nonempty UTF-8 source up to 100,000 bytes, task up to 10,000; existing UI/input/output language selectors. Returns the exact source and task plus hostMessage, work_prepared, requiresReview=true, execution=host_ai. Wait for explicit user direction before asking the host AI to act.
 - review_work: document or code, text or Markdown, nonempty UTF-8 result up to 500,000 bytes, locale selectors. Returns an exact editable draft, status=draft, requiresReview=true, and safe filename polyglot-work.txt or polyglot-work.md. Human review and export are deliberate.
