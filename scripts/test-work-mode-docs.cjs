@@ -36,7 +36,7 @@ for(const [engine,width] of [[chromium,390],[webkit,1280]]){
   assert(!(await p.locator('head meta[name=description]').getAttribute('content')).includes('15 tools'));
   await p.goto(base+(l==='EN'?'web-preview.html':'lang/'+slug(l)+'/web-preview.html'),{waitUntil:'domcontentloaded'});
   const section=p.locator('#web-work-mode');assert.equal(await section.locator('h2').innerText(),row[0]);
-  assert.equal(await section.locator('a').count(),8);assert.equal(await section.locator('video').count(),2);assert.equal(await section.locator('video track[srclang=en]').count(),2);assert.equal(await section.locator('img').count(),8);
+  assert.equal(await section.locator('a').count(),8);assert.equal(await section.locator('video').count(),3);assert.equal(await section.locator('video track[srclang=en]').count(),l==='EN'?3:2);assert.equal(await section.locator('img').count(),15);
   assert((await section.innerText()).includes(row[1]));
   assert.equal(await section.locator('#work-how-it-works-title').innerText(),walk[l].heading);
   assert.deepEqual(await section.locator('#work-how-it-works ol li').allTextContents(),walk[l].steps);

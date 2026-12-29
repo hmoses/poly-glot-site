@@ -47,3 +47,8 @@ html.pg-web-lightbox-open{overflow:hidden}
 #pg-web-video-lightbox[data-portrait=true] video{aspect-ratio:390/844;width:auto;max-width:100%;height:calc(100dvh - 118px)}
 @media(max-width:540px){#pg-web-video-lightbox{padding:9px;max-width:calc(100vw - 14px);width:calc(100vw - 14px)}#pg-web-video-lightbox[data-portrait=true]{width:calc(100vw - 14px)}}
 @media(prefers-color-scheme:light){.pg-web-demo-expand{background:#fff7db;color:#795500;border-color:#ad8215}.pg-web-demo-expand:hover{background:#ffe79c;color:#4d3500}}
+
+/* Localized AI Work walkthrough media must stay inside narrow devices. */
+#work-how-it-works,#work-localized-demo,#work-localized-shots,#work-localized-shots figure{min-width:0;max-width:100%}
+#work-localized-demo video{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#000;border-radius:9px}
+#work-localized-shots img{display:block;max-width:100%;height:auto}
