@@ -1,0 +1,572 @@
+{
+  "EN": {
+    "heading": "How it works",
+    "steps": [
+      "What do you want to accomplish? Write · Revise · Analyze · Debug · Create · Custom task",
+      "Choose Document or Code and attach a file or paste your source.",
+      "Describe the task, choose an AI and prepare the prompt.",
+      "Copy the prompt, open the AI and paste it there. Copy the reply back into Work.",
+      "Compare (optional)",
+      "Review and edit the result, select a format, then export."
+    ],
+    "session": "Draft retained in this session only.",
+    "local": "No automatic saving or code execution. Export a copy before closing.",
+    "review": "Paste a reply or choose one from the AI cards. Review and edit before export.",
+    "prior": "Recorded on an earlier Work Mode preview. The steps above describe the updated experience; new recordings are being prepared."
+  },
+  "EL": {
+    "heading": "Πώς λειτουργεί",
+    "steps": [
+      "Τι θέλετε να πετύχετε; Γράψτε · Αναθεωρήστε · Αναλύστε · Διορθώστε σφάλματα · Δημιουργήστε · Προσαρμοσμένη εργασία",
+      "Επιλέξτε Έγγραφο ή Κώδικα και επισυνάψτε αρχείο ή επικολλήστε την πηγή.",
+      "Περιγράψτε την εργασία, επιλέξτε ΤΝ και προετοιμάστε την προτροπή.",
+      "Αντιγράψτε την προτροπή, ανοίξτε την ΤΝ και επικολλήστε την. Αντιγράψτε την απάντηση στην Εργασία.",
+      "Συγκρίνετε (προαιρετικά)",
+      "Ελέγξτε και επεξεργαστείτε το αποτέλεσμα, επιλέξτε μορφή και εξαγάγετε."
+    ],
+    "session": "Το πρόχειρο διατηρείται μόνο σε αυτή τη συνεδρία.",
+    "local": "Χωρίς αυτόματη αποθήκευση ή εκτέλεση κώδικα. Εξαγάγετε αντίγραφο πριν κλείσετε.",
+    "review": "Επικολλήστε μια απάντηση ή επιλέξτε από τις κάρτες ΤΝ. Ελέγξτε και επεξεργαστείτε πριν την εξαγωγή.",
+    "prior": "Καταγράφηκε σε προηγούμενη προεπισκόπηση της λειτουργίας εργασίας. Τα παραπάνω βήματα περιγράφουν την ενημερωμένη εμπειρία· ετοιμάζονται νέες καταγραφές."
+  },
+  "ES": {
+    "heading": "Cómo funciona",
+    "steps": [
+      "¿Qué quieres lograr? Redactar · Revisar · Analizar · Depurar · Crear · Tarea personalizada",
+      "Elige Documento o Código y adjunta un archivo o pega la fuente.",
+      "Describe la tarea, elige una IA y prepara el prompt.",
+      "Copia el prompt, abre la IA y pégalo allí. Copia la respuesta de vuelta a Trabajo.",
+      "Comparar (opcional)",
+      "Revisa y edita el resultado, selecciona un formato y exporta."
+    ],
+    "session": "Borrador conservado solo en esta sesión.",
+    "local": "No se guarda nada ni se ejecuta código automáticamente. Exporta una copia antes de cerrar.",
+    "review": "Pega una respuesta o elige una de las tarjetas de IA. Revisa y edita antes de exportar.",
+    "prior": "Grabado en una vista previa anterior del modo de trabajo. Los pasos anteriores describen la experiencia actualizada; se están preparando nuevas grabaciones."
+  },
+  "FR": {
+    "heading": "Comment ça marche",
+    "steps": [
+      "Que souhaitez-vous accomplir ? Rédiger · Réviser · Analyser · Déboguer · Créer · Tâche personnalisée",
+      "Choisissez Document ou Code et joignez un fichier ou collez la source.",
+      "Décrivez la tâche, choisissez une IA et préparez le prompt.",
+      "Copiez le prompt, ouvrez l’IA et collez-le. Copiez la réponse dans Travail.",
+      "Comparer (facultatif)",
+      "Révisez et modifiez le résultat, choisissez un format, puis exportez."
+    ],
+    "session": "Brouillon conservé uniquement dans cette session.",
+    "local": "Aucun enregistrement automatique ni exécution de code. Exportez une copie avant de fermer.",
+    "review": "Collez une réponse ou choisissez-en une dans les cartes IA. Révisez et modifiez avant d’exporter.",
+    "prior": "Enregistré avec une version précédente du mode Travail. Les étapes ci-dessus décrivent la nouvelle expérience ; de nouvelles vidéos sont en préparation."
+  },
+  "DE": {
+    "heading": "So funktioniert es",
+    "steps": [
+      "Was möchten Sie erreichen? Schreiben · Überarbeiten · Analysieren · Debuggen · Erstellen · Eigene Aufgabe",
+      "Wählen Sie Dokument oder Code und hängen Sie eine Datei an oder fügen Sie die Quelle ein.",
+      "Beschreiben Sie die Aufgabe, wählen Sie eine KI und bereiten Sie den Prompt vor.",
+      "Kopieren Sie den Prompt, öffnen Sie die KI und fügen Sie ihn dort ein. Kopieren Sie die Antwort zurück in Arbeit.",
+      "Vergleichen (optional)",
+      "Prüfen und bearbeiten Sie das Ergebnis, wählen Sie ein Format und exportieren Sie."
+    ],
+    "session": "Entwurf nur in dieser Sitzung erhalten.",
+    "local": "Keine automatische Speicherung oder Codeausführung. Exportieren Sie vor dem Schließen eine Kopie.",
+    "review": "Fügen Sie eine Antwort ein oder wählen Sie eine KI-Karte aus. Prüfen und bearbeiten Sie vor dem Export.",
+    "prior": "Aufgenommen in einer früheren Arbeitsmodus-Vorschau. Die Schritte oben beschreiben die aktualisierte Erfahrung; neue Aufnahmen werden vorbereitet."
+  },
+  "IT": {
+    "heading": "Come funziona",
+    "steps": [
+      "Che cosa vuoi ottenere? Scrivere · Revisionare · Analizzare · Correggere il codice · Creare · Attività personalizzata",
+      "Scegli Documento o Codice e allega un file o incolla la fonte.",
+      "Descrivi l’attività, scegli un’IA e prepara il prompt.",
+      "Copia il prompt, apri l’IA e incollalo. Copia la risposta in Lavoro.",
+      "Confrontare (facoltativo)",
+      "Rivedi e modifica il risultato, seleziona un formato ed esporta."
+    ],
+    "session": "Bozza conservata solo in questa sessione.",
+    "local": "Nessun salvataggio automatico o esecuzione di codice. Esporta una copia prima di chiudere.",
+    "review": "Incolla una risposta o scegline una dalle schede IA. Rivedi e modifica prima di esportare.",
+    "prior": "Registrato in un'anteprima precedente della modalità Lavoro. I passaggi sopra descrivono l’esperienza aggiornata; sono in preparazione nuove registrazioni."
+  },
+  "PT": {
+    "heading": "Como funciona",
+    "steps": [
+      "O que você quer realizar? Escrever · Revisar · Analisar · Depurar · Criar · Tarefa personalizada",
+      "Escolha Documento ou Código e anexe um ficheiro ou cole a fonte.",
+      "Descreva a tarefa, escolha uma IA e prepare a instrução.",
+      "Copie a instrução, abra a IA e cole-a. Copie a resposta para Trabalho.",
+      "Comparar (opcional)",
+      "Reveja e edite o resultado, selecione um formato e exporte."
+    ],
+    "session": "Rascunho mantido apenas nesta sessão.",
+    "local": "Sem gravação automática ou execução de código. Exporte uma cópia antes de fechar.",
+    "review": "Cole uma resposta ou escolha uma dos cartões de IA. Reveja e edite antes de exportar.",
+    "prior": "Gravado em uma prévia anterior do modo Trabalho. As etapas acima descrevem a experiência atualizada; novas gravações estão sendo preparadas."
+  },
+  "NL": {
+    "heading": "Hoe het werkt",
+    "steps": [
+      "Wat wilt u bereiken? Schrijven · Herzien · Analyseren · Debuggen · Maken · Eigen taak",
+      "Kies Document of Code en voeg een bestand toe of plak de bron.",
+      "Beschrijf de taak, kies een AI en bereid de prompt voor.",
+      "Kopieer de prompt, open de AI en plak hem daar. Kopieer het antwoord terug naar Werk.",
+      "Vergelijken (optioneel)",
+      "Controleer en bewerk het resultaat, kies een formaat en exporteer."
+    ],
+    "session": "Concept alleen in deze sessie behouden.",
+    "local": "Geen automatische opslag of uitvoering van code. Exporteer een kopie voordat u sluit.",
+    "review": "Plak een antwoord of kies er een op de AI-kaarten. Controleer en bewerk vóór export.",
+    "prior": "Opgenomen in een eerdere preview van de werkmodus. De stappen hierboven beschrijven de bijgewerkte ervaring; nieuwe opnamen worden voorbereid."
+  },
+  "RU": {
+    "heading": "Как это работает",
+    "steps": [
+      "Чего вы хотите достичь? Написать · Доработать · Проанализировать · Отладить · Создать · Своя задача",
+      "Выберите Документ или Код и прикрепите файл либо вставьте источник.",
+      "Опишите задачу, выберите ИИ и подготовьте запрос.",
+      "Скопируйте запрос, откройте ИИ и вставьте его. Скопируйте ответ обратно в раздел Работа.",
+      "Сравнить (необязательно)",
+      "Проверьте и отредактируйте результат, выберите формат и экспортируйте."
+    ],
+    "session": "Черновик сохранён только в этом сеансе.",
+    "local": "Нет автоматического сохранения или выполнения кода. Экспортируйте копию перед закрытием.",
+    "review": "Вставьте ответ или выберите его на карточке ИИ. Проверьте и отредактируйте перед экспортом.",
+    "prior": "Записано в предыдущей предварительной версии рабочего режима. Шаги выше описывают обновлённый вариант; готовятся новые записи."
+  },
+  "ZH": {
+    "heading": "使用方法",
+    "steps": [
+      "您希望完成什么？ 撰写 · 修订 · 分析 · 调试 · 创建 · 自定义任务",
+      "选择文档或代码，附加文件或粘贴源内容。",
+      "描述任务，选择 AI 并准备提示。",
+      "复制提示，打开 AI 并粘贴。将回复复制回工作区。",
+      "比较（可选）",
+      "检查并编辑结果，选择格式，然后导出。"
+    ],
+    "session": "草稿仅保留在本次会话中。",
+    "local": "不会自动保存或执行代码。关闭前请导出副本。",
+    "review": "粘贴回复或从 AI 卡片中选择回复。导出前检查并编辑。",
+    "prior": "录制于较早的工作模式预览版本。上方步骤介绍更新后的体验；新的录屏正在准备中。"
+  },
+  "ZH_TW": {
+    "heading": "使用方法",
+    "steps": [
+      "您想完成什麼？ 撰寫 · 修訂 · 分析 · 除錯 · 建立 · 自訂任務",
+      "選擇文件或程式碼，附加檔案或貼上來源。",
+      "描述任務、選擇 AI 並準備提示。",
+      "複製提示，開啟 AI 並貼上。將回覆複製回工作區。",
+      "比較（選用）",
+      "檢閱並編輯結果、選擇格式，然後匯出。"
+    ],
+    "session": "草稿僅保留在本次工作階段。",
+    "local": "不會自動儲存或執行程式碼。關閉前請匯出副本。",
+    "review": "貼上回覆或從 AI 卡片選取回覆。匯出前先檢閱並編輯。",
+    "prior": "錄製於較早的工作模式預覽版本。上方步驟介紹更新後的體驗；新的錄影正在準備中。"
+  },
+  "JA": {
+    "heading": "使い方",
+    "steps": [
+      "何を達成したいですか？ 執筆 · 改訂 · 分析 · デバッグ · 作成 · カスタムタスク",
+      "文書またはコードを選び、ファイルを添付するかソースを貼り付けます。",
+      "タスクを説明し、AI を選び、プロンプトを準備します。",
+      "プロンプトをコピーし、AI を開いて貼り付けます。回答を作業画面にコピーします。",
+      "比較（任意）",
+      "結果を確認・編集し、形式を選んで書き出します。"
+    ],
+    "session": "下書きはこのセッション内でのみ保持されます。",
+    "local": "自動保存やコード実行はありません。閉じる前にコピーを書き出してください。",
+    "review": "回答を貼り付けるか、AI カードから選択します。書き出す前に確認・編集してください。",
+    "prior": "以前のワークモードのプレビューを収録したものです。上の手順は更新後の体験を説明しています。新しい収録を準備中です。"
+  },
+  "KO": {
+    "heading": "사용 방법",
+    "steps": [
+      "무엇을 완성하고 싶으신가요? 작성 · 수정 · 분석 · 디버깅 · 생성 · 맞춤 작업",
+      "문서 또는 코드를 선택하고 파일을 첨부하거나 원본을 붙여넣으세요.",
+      "작업을 설명하고 AI를 선택한 다음 프롬프트를 준비하세요.",
+      "프롬프트를 복사하고 AI를 열어 붙여넣으세요. 응답을 작업으로 다시 복사하세요.",
+      "비교(선택 사항)",
+      "결과를 검토하고 편집한 뒤 형식을 선택해 내보내세요."
+    ],
+    "session": "초안은 현재 세션에만 보관됩니다.",
+    "local": "자동 저장이나 코드 실행이 없습니다. 닫기 전에 사본을 내보내세요.",
+    "review": "응답을 붙여넣거나 AI 카드에서 선택하세요. 내보내기 전에 검토하고 편집하세요.",
+    "prior": "이전 작업 모드 미리보기에서 녹화했습니다. 위 단계는 업데이트된 기능을 설명하며 새 녹화를 준비 중입니다."
+  },
+  "AR": {
+    "heading": "كيف يعمل",
+    "steps": [
+      "ما الذي تريد إنجازه؟ كتابة · مراجعة · تحليل · تصحيح الأخطاء · إنشاء · مهمة مخصصة",
+      "اختر مستندًا أو كودًا وأرفق ملفًا أو الصق المصدر.",
+      "صِف المهمة واختر ذكاءً اصطناعيًا وحضّر الموجه.",
+      "انسخ الموجه وافتح الذكاء الاصطناعي والصقه هناك. انسخ الرد إلى العمل.",
+      "المقارنة (اختياري)",
+      "راجع النتيجة وحررها، واختر الصيغة، ثم صدّرها."
+    ],
+    "session": "تُحفظ المسودة في هذه الجلسة فقط.",
+    "local": "لا حفظ تلقائيًا ولا تنفيذ للكود. صدّر نسخة قبل الإغلاق.",
+    "review": "الصق ردًا أو اختر واحدًا من بطاقات الذكاء الاصطناعي. راجع وحرر قبل التصدير.",
+    "prior": "سُجّل في معاينة سابقة لوضع العمل. تصف الخطوات أعلاه التجربة المحدّثة؛ ويجري إعداد تسجيلات جديدة."
+  },
+  "HI": {
+    "heading": "यह कैसे काम करता है",
+    "steps": [
+      "आप क्या पूरा करना चाहते हैं? लिखें · संशोधित करें · विश्लेषण करें · डीबग करें · बनाएँ · कस्टम कार्य",
+      "दस्तावेज़ या कोड चुनें और फ़ाइल जोड़ें या स्रोत चिपकाएँ।",
+      "कार्य बताएँ, AI चुनें और प्रॉम्प्ट तैयार करें।",
+      "प्रॉम्प्ट कॉपी करें, AI खोलें और वहाँ चिपकाएँ। उत्तर को वापस कार्य में कॉपी करें।",
+      "तुलना करें (वैकल्पिक)",
+      "परिणाम की समीक्षा और संपादन करें, प्रारूप चुनें और निर्यात करें।"
+    ],
+    "session": "मसौदा केवल इस सत्र में रखा जाता है।",
+    "local": "स्वचालित सहेजना या कोड चलाना नहीं होता। बंद करने से पहले एक प्रति निर्यात करें।",
+    "review": "उत्तर चिपकाएँ या AI कार्ड से चुनें। निर्यात से पहले समीक्षा और संपादन करें।",
+    "prior": "कार्य मोड के पुराने पूर्वावलोकन में रिकॉर्ड किया गया। ऊपर के चरण अपडेट किए गए अनुभव का वर्णन करते हैं; नई रिकॉर्डिंग तैयार की जा रही हैं।"
+  },
+  "BN": {
+    "heading": "এটি কীভাবে কাজ করে",
+    "steps": [
+      "আপনি কী সম্পন্ন করতে চান? লিখুন · সংশোধন করুন · বিশ্লেষণ করুন · ডিবাগ করুন · তৈরি করুন · নিজস্ব কাজ",
+      "নথি বা কোড বেছে নিয়ে ফাইল সংযুক্ত করুন বা উৎস পেস্ট করুন।",
+      "কাজটি বর্ণনা করুন, AI বেছে নিন ও প্রম্পট প্রস্তুত করুন।",
+      "প্রম্পট কপি করুন, AI খুলে পেস্ট করুন। উত্তরটি কাজে ফিরে কপি করুন।",
+      "তুলনা (ঐচ্ছিক)",
+      "ফলাফল পর্যালোচনা ও সম্পাদনা করুন, ফরম্যাট বেছে নিয়ে রপ্তানি করুন।"
+    ],
+    "session": "খসড়া শুধু এই সেশনে রাখা হয়।",
+    "local": "স্বয়ংক্রিয় সংরক্ষণ বা কোড চালানো হয় না। বন্ধ করার আগে একটি কপি রপ্তানি করুন।",
+    "review": "উত্তর পেস্ট করুন বা AI কার্ড থেকে বেছে নিন। রপ্তানির আগে পর্যালোচনা ও সম্পাদনা করুন।",
+    "prior": "কাজের মোডের আগের প্রিভিউতে রেকর্ড করা। ওপরের ধাপগুলি হালনাগাদ অভিজ্ঞতা বর্ণনা করে; নতুন রেকর্ডিং প্রস্তুত হচ্ছে।"
+  },
+  "TR": {
+    "heading": "Nasıl çalışır",
+    "steps": [
+      "Neyi başarmak istiyorsunuz? Yaz · Gözden geçir · Analiz et · Hata ayıkla · Oluştur · Özel görev",
+      "Belge veya Kod'u seçin, dosya ekleyin veya kaynağı yapıştırın.",
+      "Görevi açıklayın, yapay zekâ seçin ve istemi hazırlayın.",
+      "İstemi kopyalayın, yapay zekâyı açıp yapıştırın. Yanıtı Çalışma'ya geri kopyalayın.",
+      "Karşılaştır (isteğe bağlı)",
+      "Sonucu inceleyip düzenleyin, biçim seçin ve dışa aktarın."
+    ],
+    "session": "Taslak yalnızca bu oturumda tutulur.",
+    "local": "Otomatik kayıt veya kod çalıştırma yoktur. Kapatmadan önce bir kopya dışa aktarın.",
+    "review": "Bir yanıt yapıştırın veya yapay zekâ kartlarından seçin. Dışa aktarmadan önce inceleyip düzenleyin.",
+    "prior": "Çalışma modunun önceki önizlemesinde kaydedildi. Yukarıdaki adımlar güncellenen deneyimi açıklar; yeni kayıtlar hazırlanıyor."
+  },
+  "PL": {
+    "heading": "Jak to działa",
+    "steps": [
+      "Co chcesz osiągnąć? Napisz · Popraw · Analizuj · Debuguj · Utwórz · Własne zadanie",
+      "Wybierz Dokument lub Kod, dołącz plik lub wklej źródło.",
+      "Opisz zadanie, wybierz AI i przygotuj polecenie.",
+      "Skopiuj polecenie, otwórz AI i wklej je tam. Skopiuj odpowiedź z powrotem do Pracy.",
+      "Porównaj (opcjonalnie)",
+      "Sprawdź i edytuj wynik, wybierz format i wyeksportuj."
+    ],
+    "session": "Szkic zachowany tylko w tej sesji.",
+    "local": "Bez automatycznego zapisu i uruchamiania kodu. Wyeksportuj kopię przed zamknięciem.",
+    "review": "Wklej odpowiedź lub wybierz ją z kart AI. Sprawdź i edytuj przed eksportem.",
+    "prior": "Nagrano we wcześniejszej wersji podglądu trybu pracy. Powyższe kroki opisują zaktualizowane działanie; trwają przygotowania nowych nagrań."
+  },
+  "SV": {
+    "heading": "Så fungerar det",
+    "steps": [
+      "Vad vill du åstadkomma? Skriv · Revidera · Analysera · Felsök · Skapa · Egen uppgift",
+      "Välj Dokument eller Kod och bifoga en fil eller klistra in källan.",
+      "Beskriv uppgiften, välj en AI och förbered prompten.",
+      "Kopiera prompten, öppna AI:n och klistra in den. Kopiera svaret tillbaka till Arbete.",
+      "Jämför (valfritt)",
+      "Granska och redigera resultatet, välj format och exportera."
+    ],
+    "session": "Utkast sparas endast i denna session.",
+    "local": "Ingen automatisk lagring eller kodkörning. Exportera en kopia innan du stänger.",
+    "review": "Klistra in ett svar eller välj ett från AI-korten. Granska och redigera före export.",
+    "prior": "Inspelat i en tidigare förhandsversion av arbetsläget. Stegen ovan beskriver den uppdaterade upplevelsen; nya inspelningar förbereds."
+  },
+  "NO": {
+    "heading": "Slik fungerer det",
+    "steps": [
+      "Hva vil du oppnå? Skriv · Revider · Analyser · Feilsøk · Opprett · Egen oppgave",
+      "Velg Dokument eller Kode og legg ved en fil eller lim inn kilden.",
+      "Beskriv oppgaven, velg en KI og klargjør ledeteksten.",
+      "Kopier ledeteksten, åpne KI-en og lim den inn. Kopier svaret tilbake til Arbeid.",
+      "Sammenlign (valgfritt)",
+      "Gjennomgå og rediger resultatet, velg format og eksporter."
+    ],
+    "session": "Utkast beholdes bare i denne økten.",
+    "local": "Ingen automatisk lagring eller kodekjøring. Eksporter en kopi før du lukker.",
+    "review": "Lim inn et svar eller velg fra KI-kortene. Gjennomgå og rediger før eksport.",
+    "prior": "Spilt inn i en tidligere forhåndsvisning av arbeidsmodus. Trinnene over beskriver den oppdaterte opplevelsen; nye opptak forberedes."
+  },
+  "DA": {
+    "heading": "Sådan fungerer det",
+    "steps": [
+      "Hvad vil du opnå? Skriv · Revidér · Analysér · Fejlfind · Opret · Egen opgave",
+      "Vælg Dokument eller Kode, og vedhæft en fil eller indsæt kilden.",
+      "Beskriv opgaven, vælg en AI, og klargør prompten.",
+      "Kopiér prompten, åbn AI'en, og indsæt den. Kopiér svaret tilbage til Arbejde.",
+      "Sammenlign (valgfrit)",
+      "Gennemgå og rediger resultatet, vælg format, og eksportér."
+    ],
+    "session": "Kladden bevares kun i denne session.",
+    "local": "Ingen automatisk lagring eller kørsel af kode. Eksportér en kopi før lukning.",
+    "review": "Indsæt et svar eller vælg fra AI-kortene. Gennemgå og rediger før eksport.",
+    "prior": "Optaget i en tidligere forhåndsvisning af arbejdstilstanden. Trinnene ovenfor beskriver den opdaterede oplevelse; nye optagelser forberedes."
+  },
+  "FI": {
+    "heading": "Näin se toimii",
+    "steps": [
+      "Mitä haluat saada aikaan? Kirjoita · Muokkaa · Analysoi · Korjaa virheet · Luo · Oma tehtävä",
+      "Valitse Asiakirja tai Koodi ja liitä tiedosto tai lähdeteksti.",
+      "Kuvaile tehtävä, valitse tekoäly ja valmistele kehote.",
+      "Kopioi kehote, avaa tekoäly ja liitä se sinne. Kopioi vastaus takaisin Työhön.",
+      "Vertaa (valinnainen)",
+      "Tarkista ja muokkaa tulos, valitse muoto ja vie."
+    ],
+    "session": "Luonnos säilyy vain tässä istunnossa.",
+    "local": "Ei automaattista tallennusta tai koodin suoritusta. Vie kopio ennen sulkemista.",
+    "review": "Liitä vastaus tai valitse se tekoälykorteista. Tarkista ja muokkaa ennen vientiä.",
+    "prior": "Tallennettu Työtilan aiemmassa esikatseluversiossa. Yllä olevat vaiheet kuvaavat päivitettyä käyttökokemusta; uusia tallenteita valmistellaan."
+  },
+  "HE": {
+    "heading": "איך זה עובד",
+    "steps": [
+      "מה ברצונך להשיג? כתיבה · שכתוב · ניתוח · איתור באגים · יצירה · משימה מותאמת",
+      "בחרו מסמך או קוד וצרפו קובץ או הדביקו את המקור.",
+      "תארו את המשימה, בחרו AI והכינו את ההנחיה.",
+      "העתיקו את ההנחיה, פתחו AI והדביקו אותה. העתיקו את התשובה בחזרה לעבודה.",
+      "השוואה (אופציונלי)",
+      "בדקו וערכו את התוצאה, בחרו פורמט וייצאו."
+    ],
+    "session": "הטיוטה נשמרת בהפעלה זו בלבד.",
+    "local": "אין שמירה אוטומטית או הרצת קוד. ייצאו עותק לפני הסגירה.",
+    "review": "הדביקו תשובה או בחרו אחת מכרטיסי ה־AI. בדקו וערכו לפני הייצוא.",
+    "prior": "הוקלט בתצוגה מקדימה קודמת של מצב העבודה. השלבים שלמעלה מתארים את החוויה המעודכנת; הקלטות חדשות בהכנה."
+  },
+  "ID": {
+    "heading": "Cara kerjanya",
+    "steps": [
+      "Apa yang ingin Anda capai? Tulis · Revisi · Analisis · Debug · Buat · Tugas khusus",
+      "Pilih Dokumen atau Kode, lalu lampirkan file atau tempel sumber.",
+      "Jelaskan tugas, pilih AI, dan siapkan prompt.",
+      "Salin prompt, buka AI dan tempel di sana. Salin jawaban kembali ke Pekerjaan.",
+      "Bandingkan (opsional)",
+      "Tinjau dan edit hasilnya, pilih format, lalu ekspor."
+    ],
+    "session": "Draf disimpan hanya dalam sesi ini.",
+    "local": "Tidak ada penyimpanan otomatis atau eksekusi kode. Ekspor salinan sebelum menutup.",
+    "review": "Tempel jawaban atau pilih dari kartu AI. Tinjau dan edit sebelum mengekspor.",
+    "prior": "Direkam pada pratinjau Mode Kerja sebelumnya. Langkah di atas menjelaskan pengalaman yang diperbarui; rekaman baru sedang disiapkan."
+  },
+  "MS": {
+    "heading": "Cara ia berfungsi",
+    "steps": [
+      "Apakah yang ingin anda capai? Tulis · Semak semula · Analisis · Nyahpepijat · Cipta · Tugasan tersuai",
+      "Pilih Dokumen atau Kod, lampirkan fail atau tampal sumber.",
+      "Terangkan tugas, pilih AI dan sediakan prom.",
+      "Salin prom, buka AI dan tampal di sana. Salin jawapan kembali ke Kerja.",
+      "Bandingkan (pilihan)",
+      "Semak dan edit hasil, pilih format, kemudian eksport."
+    ],
+    "session": "Draf dikekalkan dalam sesi ini sahaja.",
+    "local": "Tiada penyimpanan automatik atau pelaksanaan kod. Eksport salinan sebelum menutup.",
+    "review": "Tampal jawapan atau pilih daripada kad AI. Semak dan edit sebelum eksport.",
+    "prior": "Dirakam pada pratonton Mod Kerja terdahulu. Langkah di atas menerangkan pengalaman yang dikemas kini; rakaman baharu sedang disediakan."
+  },
+  "TH": {
+    "heading": "วิธีการทำงาน",
+    "steps": [
+      "คุณต้องการทำอะไรให้สำเร็จ? เขียน · ปรับปรุง · วิเคราะห์ · แก้จุดบกพร่อง · สร้าง · งานที่กำหนดเอง",
+      "เลือกเอกสารหรือโค้ดแล้วแนบไฟล์หรือวางแหล่งข้อมูล",
+      "อธิบายงาน เลือก AI และเตรียมพรอมต์",
+      "คัดลอกพรอมต์ เปิด AI แล้ววาง คัดลอกคำตอบกลับมายังงาน",
+      "เปรียบเทียบ (ไม่บังคับ)",
+      "ตรวจสอบและแก้ไขผลลัพธ์ เลือกรูปแบบ แล้วส่งออก"
+    ],
+    "session": "เก็บฉบับร่างไว้เฉพาะในเซสชันนี้",
+    "local": "ไม่มีการบันทึกอัตโนมัติหรือเรียกใช้โค้ด ส่งออกสำเนาก่อนปิด",
+    "review": "วางคำตอบหรือเลือกจากการ์ด AI ตรวจสอบและแก้ไขก่อนส่งออก",
+    "prior": "บันทึกจากโหมดงานรุ่นตัวอย่างก่อนหน้า ขั้นตอนด้านบนอธิบายประสบการณ์ที่อัปเดตแล้ว กำลังเตรียมวิดีโอใหม่"
+  },
+  "VI": {
+    "heading": "Cách hoạt động",
+    "steps": [
+      "Bạn muốn hoàn thành việc gì? Viết · Chỉnh sửa · Phân tích · Gỡ lỗi · Tạo · Tác vụ tùy chỉnh",
+      "Chọn Tài liệu hoặc Mã, đính kèm tệp hoặc dán nguồn.",
+      "Mô tả nhiệm vụ, chọn AI và chuẩn bị lời nhắc.",
+      "Sao chép lời nhắc, mở AI và dán vào đó. Sao chép câu trả lời về Công việc.",
+      "So sánh (tùy chọn)",
+      "Xem lại và chỉnh sửa kết quả, chọn định dạng rồi xuất."
+    ],
+    "session": "Bản nháp chỉ được giữ trong phiên này.",
+    "local": "Không tự động lưu hoặc chạy mã. Xuất một bản sao trước khi đóng.",
+    "review": "Dán câu trả lời hoặc chọn từ các thẻ AI. Xem lại và chỉnh sửa trước khi xuất.",
+    "prior": "Ghi lại từ bản xem trước Chế độ Công việc trước đây. Các bước trên mô tả trải nghiệm cập nhật; video mới đang được chuẩn bị."
+  },
+  "UK": {
+    "heading": "Як це працює",
+    "steps": [
+      "Чого ви хочете досягти? Написати · Доопрацювати · Проаналізувати · Налагодити · Створити · Власне завдання",
+      "Виберіть Документ або Код і прикріпіть файл чи вставте джерело.",
+      "Опишіть завдання, виберіть ШІ та підготуйте запит.",
+      "Скопіюйте запит, відкрийте ШІ та вставте його. Скопіюйте відповідь назад у Роботу.",
+      "Порівняти (необов’язково)",
+      "Перевірте та відредагуйте результат, виберіть формат і експортуйте."
+    ],
+    "session": "Чернетка зберігається лише в цьому сеансі.",
+    "local": "Без автоматичного збереження або виконання коду. Експортуйте копію перед закриттям.",
+    "review": "Вставте відповідь або виберіть її з карток ШІ. Перевірте й відредагуйте перед експортом.",
+    "prior": "Записано в попередній версії перегляду робочого режиму. Кроки вище описують оновлений досвід; готуються нові записи."
+  },
+  "CS": {
+    "heading": "Jak to funguje",
+    "steps": [
+      "Čeho chcete dosáhnout? Psát · Přepracovat · Analyzovat · Ladit · Vytvořit · Vlastní úkol",
+      "Vyberte Dokument nebo Kód a přiložte soubor či vložte zdroj.",
+      "Popište úkol, vyberte AI a připravte zadání.",
+      "Zkopírujte zadání, otevřete AI a vložte jej. Odpověď zkopírujte zpět do Práce.",
+      "Porovnat (volitelné)",
+      "Zkontrolujte a upravte výsledek, vyberte formát a exportujte."
+    ],
+    "session": "Koncept zůstává pouze v této relaci.",
+    "local": "Bez automatického ukládání nebo spouštění kódu. Před zavřením exportujte kopii.",
+    "review": "Vložte odpověď nebo vyberte z karet AI. Před exportem ji zkontrolujte a upravte.",
+    "prior": "Zaznamenáno v dřívější ukázce pracovního režimu. Výše uvedené kroky popisují aktualizovanou podobu; nové záznamy se připravují."
+  },
+  "RO": {
+    "heading": "Cum funcționează",
+    "steps": [
+      "Ce doriți să realizați? Scriere · Revizuire · Analiză · Depanare · Creare · Sarcină personalizată",
+      "Alege Document sau Cod și atașează un fișier ori lipește sursa.",
+      "Descrie sarcina, alege un AI și pregătește promptul.",
+      "Copiază promptul, deschide AI și lipește-l. Copiază răspunsul înapoi în Lucru.",
+      "Comparați (opțional)",
+      "Verifică și editează rezultatul, alege formatul și exportă."
+    ],
+    "session": "Schița este păstrată doar în această sesiune.",
+    "local": "Fără salvare automată sau executare de cod. Exportă o copie înainte de închidere.",
+    "review": "Lipește un răspuns sau alege unul din cardurile AI. Verifică și editează înainte de export.",
+    "prior": "Înregistrat într-o versiune anterioară de previzualizare a modului de lucru. Pașii de mai sus descriu experiența actualizată; se pregătesc înregistrări noi."
+  },
+  "HU": {
+    "heading": "Hogyan működik",
+    "steps": [
+      "Mit szeretne elérni? Írás · Átdolgozás · Elemzés · Hibakeresés · Létrehozás · Egyéni feladat",
+      "Válaszd a Dokumentum vagy Kód típust, csatolj fájlt vagy illeszd be a forrást.",
+      "Írd le a feladatot, válassz AI-t, és készítsd elő a promptot.",
+      "Másold a promptot, nyisd meg az AI-t és illeszd be. Másold vissza a választ a Munka nézetbe.",
+      "Összehasonlítás (opcionális)",
+      "Ellenőrizd és szerkeszd az eredményt, válassz formátumot, majd exportáld."
+    ],
+    "session": "A piszkozat csak ebben a munkamenetben marad meg.",
+    "local": "Nincs automatikus mentés vagy kódfuttatás. Bezárás előtt exportálj másolatot.",
+    "review": "Illessz be egy választ, vagy válassz az AI-kártyákról. Exportálás előtt ellenőrizd és szerkeszd.",
+    "prior": "A munkamód korábbi előnézetében készült felvétel. A fenti lépések a frissített élményt mutatják be; az új felvételek készülnek."
+  },
+  "SK": {
+    "heading": "Ako to funguje",
+    "steps": [
+      "Čo chcete dosiahnuť? Písať · Prepracovať · Analyzovať · Ladiť · Vytvoriť · Vlastná úloha",
+      "Vyberte Dokument alebo Kód a priložte súbor alebo vložte zdroj.",
+      "Opíšte úlohu, vyberte AI a pripravte zadanie.",
+      "Skopírujte zadanie, otvorte AI a vložte ho. Odpoveď skopírujte späť do Práce.",
+      "Porovnať (voliteľné)",
+      "Skontrolujte a upravte výsledok, vyberte formát a exportujte."
+    ],
+    "session": "Koncept sa uchová len v tejto relácii.",
+    "local": "Bez automatického ukladania alebo vykonávania kódu. Pred zatvorením exportujte kópiu.",
+    "review": "Vložte odpoveď alebo vyberte z kariet AI. Pred exportom ju skontrolujte a upravte.",
+    "prior": "Zaznamenané v predchádzajúcej ukážke pracovného režimu. Vyššie uvedené kroky opisujú aktualizované prostredie; pripravujú sa nové záznamy."
+  },
+  "HR": {
+    "heading": "Kako funkcionira",
+    "steps": [
+      "Što želite postići? Napisati · Preraditi · Analizirati · Otkloniti pogreške · Izraditi · Prilagođeni zadatak",
+      "Odaberite Dokument ili Kod i priložite datoteku ili zalijepite izvor.",
+      "Opišite zadatak, odaberite AI i pripremite upit.",
+      "Kopirajte upit, otvorite AI i zalijepite ga. Kopirajte odgovor natrag u Rad.",
+      "Usporedite (neobavezno)",
+      "Pregledajte i uredite rezultat, odaberite format i izvezite."
+    ],
+    "session": "Skica se čuva samo u ovoj sesiji.",
+    "local": "Nema automatskog spremanja ni izvršavanja koda. Izvezite kopiju prije zatvaranja.",
+    "review": "Zalijepite odgovor ili odaberite s AI kartica. Pregledajte i uredite prije izvoza.",
+    "prior": "Snimljeno u ranijem pregledu radnog načina. Gornji koraci opisuju ažurirano iskustvo; pripremaju se nove snimke."
+  },
+  "CA": {
+    "heading": "Com funciona",
+    "steps": [
+      "Què vols aconseguir? Escriure · Revisar · Analitzar · Depurar · Crear · Tasca personalitzada",
+      "Tria Document o Codi i adjunta un fitxer o enganxa la font.",
+      "Descriu la tasca, tria una IA i prepara el prompt.",
+      "Copia el prompt, obre la IA i enganxa'l. Copia la resposta de tornada a Feina.",
+      "Compara (opcional)",
+      "Revisa i edita el resultat, tria un format i exporta."
+    ],
+    "session": "L'esborrany només es conserva en aquesta sessió.",
+    "local": "Sense desament automàtic ni execució de codi. Exporta una còpia abans de tancar.",
+    "review": "Enganxa una resposta o tria'n una de les targetes d'IA. Revisa i edita abans d'exportar.",
+    "prior": "Enregistrat en una previsualització anterior del mode de treball. Els passos anteriors descriuen l’experiència actualitzada; s’estan preparant enregistraments nous."
+  },
+  "AF": {
+    "heading": "Hoe dit werk",
+    "steps": [
+      "Wat wil jy bereik? Skryf · Hersien · Ontleed · Ontfout · Skep · Pasgemaakte taak",
+      "Kies Dokument of Kode en heg 'n lêer aan of plak die bron.",
+      "Beskryf die taak, kies 'n KI en berei die opdrag voor.",
+      "Kopieer die opdrag, maak die KI oop en plak dit. Kopieer die antwoord terug na Werk.",
+      "Vergelyk (opsioneel)",
+      "Hersien en wysig die resultaat, kies 'n formaat en voer uit."
+    ],
+    "session": "Konsep word slegs in hierdie sessie behou.",
+    "local": "Geen outomatiese stoor of kode-uitvoering nie. Voer 'n kopie uit voordat jy toemaak.",
+    "review": "Plak 'n antwoord of kies een uit die KI-kaarte. Hersien en wysig voor uitvoer.",
+    "prior": "Opgeneem in ’n vorige voorskou van Werkmodus. Die stappe hierbo beskryf die bygewerkte ervaring; nuwe opnames word voorberei."
+  },
+  "SW": {
+    "heading": "Jinsi inavyofanya kazi",
+    "steps": [
+      "Unataka kukamilisha nini? Andika · Rekebisha · Changanua · Ondoa hitilafu · Unda · Kazi maalum",
+      "Chagua Hati au Msimbo na ambatisha faili au bandika chanzo.",
+      "Eleza jukumu, chagua AI na andaa ombi.",
+      "Nakili ombi, fungua AI na ubandike. Nakili jibu kurudi kwenye Kazi.",
+      "Linganisha (hiari)",
+      "Kagua na uhariri matokeo, chagua umbizo, kisha hamisha."
+    ],
+    "session": "Rasimu inahifadhiwa katika kipindi hiki tu.",
+    "local": "Hakuna kuhifadhi kiotomatiki au kuendesha msimbo. Hamisha nakala kabla ya kufunga.",
+    "review": "Bandika jibu au chagua kutoka kadi za AI. Kagua na uhariri kabla ya kuhamisha.",
+    "prior": "Ilirekodiwa katika hakikisho la awali la Hali ya Kazi. Hatua zilizo juu zinaeleza matumizi yaliyosasishwa; rekodi mpya zinaandaliwa."
+  },
+  "HA": {
+    "heading": "Yadda yake aiki",
+    "steps": [
+      "Me kake son cim ma? Rubuta · Gyara · Nazarta · Gyara kurakuran lamba · Ƙirƙira · Aiki na musamman",
+      "Zaɓi Takarda ko Lamba sannan haɗa fayil ko liƙa tushe.",
+      "Bayyana aiki, zaɓi AI kuma shirya umarni.",
+      "Kwafi umarni, buɗe AI ka liƙa shi. Kwafi amsar zuwa Aiki.",
+      "Kwatanta (na zaɓi)",
+      "Duba kuma gyara sakamako, zaɓi tsari, sannan fitar."
+    ],
+    "session": "Ana riƙe da daftarin a wannan zaman kawai.",
+    "local": "Ba a adana kai tsaye ko gudanar da lamba. Fitar da kwafi kafin rufewa.",
+    "review": "Liƙa amsa ko zaɓi daga katunan AI. Duba kuma gyara kafin fitarwa.",
+    "prior": "An ɗauki bidiyon a tsohon samfotin Yanayin Aiki. Matakan da ke sama suna bayyana sabon tsarin; ana shirya sabbin bidiyoyi."
+  },
+  "AM": {
+    "heading": "እንዴት ይሰራል",
+    "steps": [
+      "ምን ማከናወን ይፈልጋሉ? መጻፍ · ማሻሻል · መተንተን · ስህተት ማረም · መፍጠር · ብጁ ተግባር",
+      "ሰነድ ወይም ኮድ ይምረጡ እና ፋይል ያያይዙ ወይም ምንጩን ይለጥፉ።",
+      "ተግባሩን ይግለጹ፣ AI ይምረጡና ጥያቄውን ያዘጋጁ።",
+      "ጥያቄውን ይቅዱ፣ AI ይክፈቱ እና ይለጥፉ። ምላሹን ወደ ሥራ ይመልሱ።",
+      "ያወዳድሩ (አማራጭ)",
+      "ውጤቱን ይገምግሙና ያርትዑ፣ ቅርጸቱን ይምረጡና ይላኩ።"
+    ],
+    "session": "ረቂቁ የሚቆየው በዚህ ክፍለ ጊዜ ብቻ ነው።",
+    "local": "በራስ-ሰር ማስቀመጥ ወይም ኮድ ማስኬድ የለም። ከመዝጋትዎ በፊት ቅጂ ይላኩ።",
+    "review": "ምላሽ ይለጥፉ ወይም ከ AI ካርዶች ይምረጡ። ከመላክዎ በፊት ይገምግሙና ያርትዑ።",
+    "prior": "በቀድሞው የሥራ ሁነታ ቅድመ ዕይታ ላይ ተቀርጿል። ከላይ ያሉት ደረጃዎች የተዘመነውን ተሞክሮ ይገልጻሉ፤ አዳዲስ ቅጂዎች እየተዘጋጁ ነው።"
+  }
+}

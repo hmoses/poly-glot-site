@@ -1,5 +1,6 @@
 'use strict';
 const assert=require('node:assert/strict'),{chromium,webkit}=require('playwright'),{copy,providers}=require('../assets/js/work-mode-docs.js'),base=(process.env.PG_TEST_URL||'http://127.0.0.1:8896/').replace(/\/$/,'')+'/';
+const walk=require('../assets/js/work-walkthrough-preview.json');
 const slug=l=>({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase());
 (async()=>{assert.equal(Object.keys(copy).length,38);assert.equal(providers.length,8);const outcomeRows=Object.values(copy).map(r=>r[1]);assert.equal(new Set(outcomeRows).size,38);for(const row of Object.values(copy)){assert(row[1].includes("Live Compare"));assert(row[3].includes("Live Compare"));}
 for(const [engine,width] of [[chromium,390],[webkit,1280]]){
@@ -34,8 +35,12 @@ for(const [engine,width] of [[chromium,390],[webkit,1280]]){
   assert(!(await p.locator('head meta[name=description]').getAttribute('content')).includes('15 tools'));
   await p.goto(base+(l==='EN'?'web-preview.html':'lang/'+slug(l)+'/web-preview.html'),{waitUntil:'domcontentloaded'});
   const section=p.locator('#web-work-mode');assert.equal(await section.locator('h2').innerText(),row[0]);
-  assert.equal(await section.locator('a').count(),8);assert.equal(await section.locator('video').count(),2);assert.equal(await section.locator('video track[srclang=en]').count(),2);assert.equal(await section.locator('img').count(),7);
+  assert.equal(await section.locator('a').count(),8);assert.equal(await section.locator('video').count(),2);assert.equal(await section.locator('video track[srclang=en]').count(),2);assert.equal(await section.locator('img').count(),8);
   assert((await section.innerText()).includes(row[1]));
+  assert.equal(await section.locator('#work-how-it-works-title').innerText(),walk[l].heading);
+  assert.deepEqual(await section.locator('#work-how-it-works ol li').allTextContents(),walk[l].steps);
+  assert((await section.locator('#work-how-it-works').innerText()).includes(walk[l].session));
+  assert.equal(await section.locator('#work-preview-media-status span[lang=en]').innerText(),'English');
   assert.equal(await p.locator('details').filter({has:p.locator('summary',{hasText:row[0]})}).count(),1);
   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+2));
   console.log('PASS',engine.name(),width,l);
