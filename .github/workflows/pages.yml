@@ -101,6 +101,7 @@ jobs:
           curl --silent --fail http://127.0.0.1:8897/ >/dev/null
           python scripts/test-interactive-standard-compare.py http://127.0.0.1:8897/
           PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-work-mode-docs.cjs
+          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-expanded-work-site.cjs
           PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-work-preview-walkthrough.cjs
           PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-ai-work-naming.cjs
       - name: Generate social preview with official icon

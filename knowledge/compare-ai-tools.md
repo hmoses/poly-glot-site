@@ -62,3 +62,13 @@ Official provider guidance (availability varies):
 - HuggingChat general chat; [ML Intern](https://huggingface.co/docs/chat-ui/ml-intern/getting-started) is specialized and uses paid compute.
 
 These provider features are not included in Poly-Glot subscriptions and may require separate provider access or fees.
+
+## AI Work expansion — staged, not released
+
+- Consumer AI Work prepares the reviewed task and opens the supported provider. Choose the provider's Work/Cowork/Canvas/Computer or chat feature if available, paste and submit there, then paste the result into Poly-Glot. Provider account, device, plan, region and fees apply; there is no automatic consumer-agent activation.
+- Live Compare is separate model-response streaming via the user's OpenRouter API key. It is not agent or tool execution. Most models need credits; free models have limits.
+- Planned local Work projects use encrypted storage and portable encrypted .pgwork files. Save or resume deliberately; transfer manually to another supported device and unlock with the same passphrase. Automatic cloud sync is not enabled.
+- Reusable workflows store reviewed instructions and field definitions, not sources, results or credentials; loading a draft never submits it automatically.
+- Staged document and code deliverables support PDF/DOCX editable extracted text and new-layout output, CSV and code formats. Original page layout/images are not preserved; scanned PDF needs OCR, incomplete extraction needs review, and spreadsheet formulas may require neutralization. Some PDF fonts cannot render every character; use Print/Save as PDF or DOCX.
+- Direct API agent jobs are gated until real provider and hosted verification succeeds; use provider handoff instead. API agent jobs are separate from a consumer subscription and separate provider API fees may apply.
+- MCP assisted Work is a proposed expansion: the host may use its tools after explicit user direction; the server returns prepared instructions and a reviewed text/Markdown draft. No server-side model, code or file execution, Live Compare streaming, private project persistence or API keys. External actions require the host's own authorization. Host capabilities vary.

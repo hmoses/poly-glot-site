@@ -1,0 +1,66 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const {copy,expanded,providers}=require('../assets/js/work-mode-docs.js');
+const expected=require('../assets/js/expanded-work-preview.json');
+assert.deepEqual(expanded,expected);
+assert.equal(Object.keys(expanded).length,38);
+assert.deepEqual(Object.keys(expanded).sort(),Object.keys(copy).sort());
+assert.equal(providers.length,8);
+const slug=l=>({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase());
+const file=l=>l==='EN'?'web-preview.html':'lang/'+slug(l)+'/web-preview.html';
+for(const [l,rows] of Object.entries(expanded)){
+  assert.equal(rows.length,6);
+  assert.equal(rows[0].length,3);
+  assert.equal(rows[2].length,4);
+  assert.equal(rows[4].length,7);
+  for(const row of rows)for(const v of row)assert(v.trim(),l);
+  assert(rows[1][0].includes('OpenRouter'));
+  assert(rows[4][0].includes('PDF / DOCX / CSV'));
+  assert(l==='EN'||rows[2][2]!==expanded.EN[2][2],l+' encryption localized');
+  assert(l==='EN'||rows[5][1]!==expanded.EN[5][1],l+' unavailable localized');
+  const html=fs.readFileSync(path.resolve(__dirname,'..',file(l)),'utf8');
+  assert.equal((html.match(/id="expanded-work-preview"/g)||[]).length,1,l);
+  assert(html.includes('id="web-work-mode"'),l+' previous demo retained');
+}
+assert(expanded.EN[2][2].includes('No automatic sync'));
+assert(expanded.EN[2][3].includes('same passphrase'));
+assert(expanded.EN[3][2].includes('not source, results or credentials'));
+assert(expanded.EN[4][1].includes('not preserved'));
+assert(expanded.EN[4][2].includes('OCR'));
+assert(expanded.EN[4][4].includes('formulas'));
+assert(expanded.EN[5][1].includes('Not available yet'));
+const {chromium,webkit}=require('playwright');
+const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8898/').replace(/\/$/,'')+'/';
+(async()=>{
+for(const [engine,width] of [[chromium,390],[webkit,1280]]){
+ const browser=await engine.launch();try{
+ const c=await browser.newContext({viewport:{width,height:844},reducedMotion:'reduce',serviceWorkers:'block'});
+ await c.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+ const p=await c.newPage();
+ for(const [l,rows] of Object.entries(expanded)){
+  await p.goto(base+file(l),{waitUntil:'domcontentloaded'});
+  const section=p.locator('#expanded-work-preview');
+  assert.equal(await section.locator('h2').innerText(),copy[l][0],l);
+  assert.deepEqual(await section.locator('article h3').allTextContents(),rows.map(r=>r[0]),l);
+  assert.deepEqual(await section.locator('article p').allTextContents(),rows.flatMap(r=>r.slice(1)),l);
+  assert(await section.evaluate(el=>el.scrollWidth<=el.clientWidth+2),l+' expanded card overflow');
+  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+2),l+' page overflow');
+  assert.equal(await p.locator('#web-work-mode video').count(),3,l+' existing media retained');
+ }
+ await p.goto(base,{waitUntil:'domcontentloaded'});
+ await p.waitForFunction(()=>window.PGWorkModeDocs&&window.PGChatUpdates&&window._pgI18n);
+ for(const [l,rows] of Object.entries(expanded)){
+  await p.evaluate(code=>window._pgI18n.setLang(code,''),l);
+  await p.waitForFunction(({l,heading})=>PGWorkModeDocs.key()===l&&document.querySelector('[data-pg-expanded] h3')?.textContent===heading,{l,heading:copy[l][0]});
+  const answer=await p.evaluate(l=>PGChatUpdates.answerTopic('work mode',l,''),l);
+  for(const v of rows.flat())assert(answer.includes(v),l+' chatbot: '+v);
+  assert.equal(await p.evaluate(l=>PGChatUpdates.lookup('OpenRouter API key',l),l),'live compare');
+  assert.equal(await p.evaluate(l=>PGChatUpdates.lookup('API agent job',l),l),'work mode');
+ }
+ await p.goto(base+'mcp-integrations.html',{waitUntil:'domcontentloaded'});
+ await p.waitForFunction(()=>window.PGWorkModeDocs&&document.querySelector('#pg-work-mode-mcp-docs [data-pg-expanded] h3'));
+ assert.equal(await p.locator('#pg-work-mode-mcp-docs [data-pg-expanded] h3').count(),1);
+ console.log('PASS',engine.name(),width,'38 localized previews and FAQ/chatbot switches; MCP planned expansion, existing demo media/routing retained');
+ }finally{await browser.close()}
+}
+})().catch(e=>{console.error(e);process.exitCode=1});
