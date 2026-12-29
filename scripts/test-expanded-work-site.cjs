@@ -1,6 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {copy,expanded,providers}=require('../assets/js/work-mode-docs.js');
+const captured=require('../assets/img/web-preview/expanded-work/localized/manifest.json');
 const expected=require('../assets/js/expanded-work-preview.json');
 assert.deepEqual(expanded,expected);
 assert.equal(Object.keys(expanded).length,38);
@@ -49,7 +50,7 @@ for(const [engine,width] of [[chromium,390],[webkit,1280]]){
   assert.equal(await section.locator('video').count(),1,l+' new actual recording');
   assert.equal(await section.locator('figure img').count(),4,l+' actual work screenshots');
   for(const img of await section.locator('figure img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(e=>e.decode());assert.equal(await img.evaluate(e=>e.naturalWidth),1280);assert.equal(await img.evaluate(e=>e.naturalHeight),720);}
-  const v=section.locator('video');assert.equal(await v.getAttribute('controls'),'');assert((await v.locator('source').getAttribute('src')).endsWith('/expanded-work-preview.mp4'));
+  const v=section.locator('video');assert.equal(await v.getAttribute('controls'),'');assert((await v.locator('source').getAttribute('src')).endsWith('/localized/'+l+'/'+captured.locales[l].video));
   if(l==='EN'){await v.evaluate(e=>{e.preload='metadata';e.load()});await p.waitForFunction(()=>document.querySelector('#expanded-work-preview video').readyState>=1);assert.equal(await v.evaluate(e=>e.videoWidth),1920);assert.equal(await v.evaluate(e=>e.videoHeight),1080);}
 
  }

@@ -59,7 +59,7 @@ jobs:
           npm install --no-save playwright
           npx playwright install --with-deps chromium webkit
           node scripts/test-current-ui-preview.cjs
-          python3 -m http.server 8897 --bind 127.0.0.1 > /tmp/polyglot-site-test.log 2>&1 &
+          node scripts/serve-regression-http.cjs "$PWD" 8897 > /tmp/polyglot-site-test.log 2>&1 &
           SERVER_PID=$!
           trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
@@ -74,6 +74,7 @@ jobs:
           node scripts/test-all-preview-playback.cjs
           node scripts/test-web-preview-lightbox.cjs
           node scripts/test-web-coming-soon-browser.cjs
+          node scripts/test-work-coming-soon.cjs
           node scripts/test-web-preview-language-menu.cjs
           node scripts/test-premium-redesign.cjs
           node scripts/test-compare-response-transition.cjs
@@ -94,7 +95,7 @@ jobs:
       - name: Verify Manual Compare capture taps and 38 localized practice workflows
         run: |
           python -m pip install --disable-pip-version-check Pillow
-          python3 -m http.server 8897 --bind 127.0.0.1 > /tmp/polyglot-manual-compare-test.log 2>&1 &
+          node scripts/serve-regression-http.cjs "$PWD" 8897 > /tmp/polyglot-manual-compare-test.log 2>&1 &
           SERVER_PID=$!
           trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
