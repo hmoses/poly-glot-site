@@ -8,7 +8,7 @@
       "Rozwiązywanie problemów z połączeniami, uwierzytelnianiem i narzędziami Poly-Glot MCP"
     ],
     "intro": [
-      "Krok po kroku poprawki dla zdalnych, strumieniowych połączeń HTTP w ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf i innych kompatybilnych klientach MCP. Wszyscy klienci korzystają z tego samego serwera Poly-Glot z 15 narzędziami obejmującymi szablony, porównania, niestandardowe modele i języki."
+      "Krok po kroku poprawki dla zdalnych, strumieniowych połączeń HTTP w ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf i innych kompatybilnych klientach MCP. Wszyscy klienci korzystają z tego samego serwera Poly-Glot z 17 narzędziami obejmującymi szablony, porównania, niestandardowe modele i języki."
     ],
     "endpointLabel": [
       "Produkcyjny adres URL MCP — użyj dokładnie tego adresu HTTPS"
@@ -94,7 +94,7 @@
       "Nie znaleziono żadnych narzędzi, stara lista narzędzi lub narzędzie nie zostało rozpoznane"
     ],
     "error4Body": [
-      "Włącz łącznik i narzędzia odświeżania lub ponownego skanowania. Obecny serwer dokumentuje 15 narzędzi. Nieaktualne podsumowania katalogów nie powodują zmiany rejestru aktywnych narzędzi. Próbować",
+      "Włącz łącznik i narzędzia odświeżania lub ponownego skanowania. Obecny serwer dokumentuje 17 narzędzi. Nieaktualne podsumowania katalogów nie powodują zmiany rejestru aktywnych narzędzi. Próbować",
       "; sprawdź, czy Twój klient MCP może wykryć narzędzia zdalne."
     ],
     "error5Title": [
@@ -132,7 +132,7 @@
       "Które narzędzie MCP powinienem przetestować?"
     ],
     "toolsIntro": [
-      "Przetestuj najmniejszą operację tylko do odczytu przed akcją Wyślij. Grupy te obejmują wszystkie 15 narzędzi Poly-Glot MCP."
+      "Przetestuj najmniejszą operację tylko do odczytu przed akcją Wyślij. Grupy te obejmują wszystkie 17 narzędzi Poly-Glot MCP."
     ],
     "groupCore": [
       "Odkrycie, status i obszar roboczy"

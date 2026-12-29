@@ -55,11 +55,11 @@ jobs:
                   button.click()
                   actual=page.evaluate('navigator.clipboard.readText()')
                   assert actual=='https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp',(width,lang,actual)
-                  assert page.locator('#pg-mcp-tools .pg-tool-code-row .pg-code-copy').count()==15,'All tool names must be copyable'
-                  assert page.locator('#pg-mcp-tools code').count()==15,'All 15 tool names remain visible'
+                  assert page.locator('#pg-mcp-tools .pg-tool-code-row .pg-code-copy').count()==17,'All tool names must be copyable'
+                  assert page.locator('#pg-mcp-tools code').count()==17,'All 17 tool names remain visible'
                   # Verify 15 buttons, full native tool ids, visible labels and card geometry.
                   tool_copy=page.locator('#pg-mcp-tools .pg-tool-code-row')
-                  assert tool_copy.count()==15,(width,lang,'missing tool-copy controls')
+                  assert tool_copy.count()==17,(width,lang,'missing tool-copy controls')
                   for card in tool_copy.all():
                       box=card.evaluate("""el=>{
                         const code=el.querySelector('code').getBoundingClientRect();

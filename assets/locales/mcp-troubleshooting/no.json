@@ -8,7 +8,7 @@
       "Feilsøking av Poly-Glot MCP-tilkoblinger, autentisering og verktøy"
     ],
     "intro": [
-      "Trinn-for-trinn-fikser for eksterne streambare HTTP-tilkoblinger i ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf og andre kompatible MCP-klienter. Alle klienter bruker den samme Poly-Glot-serveren, med 15 verktøy på tvers av maler, sammenligning, tilpassede modeller og språk."
+      "Trinn-for-trinn-fikser for eksterne streambare HTTP-tilkoblinger i ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf og andre kompatible MCP-klienter. Alle klienter bruker den samme Poly-Glot-serveren, med 17 verktøy på tvers av maler, sammenligning, tilpassede modeller og språk."
     ],
     "endpointLabel": [
       "Produksjons-MCP URL – bruk denne nøyaktige HTTPS-adressen"
@@ -93,7 +93,7 @@
       "Ingen verktøy funnet, gammel verktøyliste eller verktøy ikke gjenkjent"
     ],
     "error4Body": [
-      "Aktiver koblingen og oppdater eller skann verktøy på nytt. Den nåværende serveren dokumenterer 15 verktøy. Utdaterte katalogsammendrag endrer ikke live-verktøyregisteret. Prøve",
+      "Aktiver koblingen og oppdater eller skann verktøy på nytt. Den nåværende serveren dokumenterer 17 verktøy. Utdaterte katalogsammendrag endrer ikke live-verktøyregisteret. Prøve",
       "; sjekk at MCP-klienten din kan oppdage eksterne verktøy."
     ],
     "error5Title": [
@@ -131,7 +131,7 @@
       "Hvilket MCP-verktøy bør jeg teste?"
     ],
     "toolsIntro": [
-      "Test den minste skrivebeskyttede operasjonen før en Send-handling. Disse gruppene dekker alle 15 Poly-Glot MCP-verktøy."
+      "Test den minste skrivebeskyttede operasjonen før en Send-handling. Disse gruppene dekker alle 17 Poly-Glot MCP-verktøy."
     ],
     "groupCore": [
       "Oppdagelse, status og arbeidsområde"

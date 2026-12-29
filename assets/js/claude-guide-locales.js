@@ -91,23 +91,24 @@ function apply(lang,bundle){
   var setupEN="See the MCP setup section on the Poly-Glot homepage for the production endpoint and integration overview.";
   var translated=isLocalized?[
    string(tech.mcpIntro)||[tech.homeMcp,tr.intro].map(string).filter(Boolean).join(" "),
-   string(tech.mcpCount)||"15 MCP: 7 "+string(tr.groupCore)+" · 4 "+string(tr.groupCustom)+" · 4 "+string(tr.groupLanguage)+". "+string(tr.toolsIntro),
+   string(tech.mcpCount)||"17 MCP: 7 "+string(tr.groupCore)+" · 4 "+string(tr.groupCustom)+" · 4 "+string(tr.groupLanguage)+". "+string(tr.toolsIntro),
    string(sub[compatibilityEN])||[tr.quick2,tr.quick3].map(string).filter(Boolean).join(" "),
    string(sub[setupEN])||string(tr.setupLink)
   ]:[];
   // Dedicated reviewed FAQ answers for the Traditional Chinese storefront.
   if(lang==="ZH_TW"){
    translated[0]="Poly-Glot 提供託管式 Streamable HTTP MCP（模型上下文協定）伺服器，可搜尋範本、建立提示詞、準備 AI 比較、連接自訂模型（BYOM）、處理語言與音訊，以及查詢訂閱狀態。唯讀查詢不會啟動試用；傳送操作與受限工具會由伺服器驗證存取權限。";
-   translated[1]="目前的 Poly-Glot MCP 伺服器提供 15 種工具：7 種核心工具、4 種自訂模型（BYOM）工具，以及 4 種語言與音訊工具。工具是否出現取決於用戶端的 MCP 支援與權限；部分操作需要經過驗證的有效試用或 Pro 訂閱。";
+   translated[1]="目前的 Poly-Glot MCP 伺服器提供 17 種工具：7 種核心工具、4 種自訂模型（BYOM）工具，以及 4 種語言與音訊工具。工具是否出現取決於用戶端的 MCP 支援與權限；部分操作需要經過驗證的有效試用或 Pro 訂閱。";
    translated[2]="不是所有 AI 助理都能連接。用戶端必須支援遠端 Streamable HTTP MCP，並能完成連線、授權及工具權限設定。";
    translated[3]="請參閱 Poly-Glot 首頁的 MCP 設定區域，取得正式版端點網址、相容性說明與整合指南。";
   }
   if(lang==="ZH"){
    translated[0]="Poly-Glot 提供托管式 Streamable HTTP MCP（模型上下文协议）服务器，用于搜索模板、构建提示词、准备 AI 比较、自定义模型（BYOM）、语言与音频处理以及查看订阅状态。只读操作不会启动试用；发送操作和受限工具由服务器验证权限。";
-   translated[1]="当前 Poly-Glot MCP 服务器提供 15 个工具：7 个核心工具、4 个自定义模型（BYOM）工具，以及 4 个语言与音频工具。工具是否可用取决于客户端支持和权限；部分操作要求已验证的有效试用或 Pro 订阅。";
+   translated[1]="当前 Poly-Glot MCP 服务器提供 17 个工具：7 个核心工具、4 个自定义模型（BYOM）工具，以及 4 个语言与音频工具。工具是否可用取决于客户端支持和权限；部分操作要求已验证的有效试用或 Pro 订阅。";
    translated[2]="并非所有 AI 助手都能连接。客户端必须支持远程 Streamable HTTP MCP，并完成身份验证和工具授权。";
    translated[3]="请查看 Poly-Glot 首页的 MCP 设置区域，获取正式版端点、兼容性和接入说明。";
   }
+  if(isLocalized&&window.PGWorkModeDocs)translated[1]="MCP 1.12.0 · 17 (7 + 4 + 4 + 2). "+window.PGWorkModeDocs.copy[lang][3];
   faq.forEach(function(article,index){
    var p=article.querySelector(":scope > p");if(!p)return;
    if(!original.has(p))original.set(p,p.textContent);

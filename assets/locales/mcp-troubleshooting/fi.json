@@ -8,7 +8,7 @@
       "Poly-Glot MCP -yhteyksien, todennusten ja työkalujen vianetsintä"
     ],
     "intro": [
-      "Vaiheittaiset korjaukset Streamable HTTP-etäyhteyksiin ChatGPT-, Claude-, Cursor-, Goose-, VS Code-, Windsurf- ja muissa yhteensopivissa MCP-asiakkaissa. Kaikki asiakkaat käyttävät samaa Poly-Glot-palvelinta, jossa on 15 työkalua mallien, vertailun, mukautettujen mallien ja kielten välillä."
+      "Vaiheittaiset korjaukset Streamable HTTP-etäyhteyksiin ChatGPT-, Claude-, Cursor-, Goose-, VS Code-, Windsurf- ja muissa yhteensopivissa MCP-asiakkaissa. Kaikki asiakkaat käyttävät samaa Poly-Glot-palvelinta, jossa on 17 työkalua mallien, vertailun, mukautettujen mallien ja kielten välillä."
     ],
     "endpointLabel": [
       "Tuotannon MCP-URL-osoite — käytä juuri tätä HTTPS-osoitetta"
@@ -93,7 +93,7 @@
       "Työkaluja ei löytynyt, vanha työkaluluettelo tai työkalua ei tunnistettu"
     ],
     "error4Body": [
-      "Ota liitin käyttöön ja päivitä tai tarkista työkalut uudelleen. Nykyinen palvelin dokumentoi 15 työkalua. Vanhentuneet hakemistojen yhteenvedot eivät muuta live-työkalun rekisteriä. Yrittää",
+      "Ota liitin käyttöön ja päivitä tai tarkista työkalut uudelleen. Nykyinen palvelin dokumentoi 17 työkalua. Vanhentuneet hakemistojen yhteenvedot eivät muuta live-työkalun rekisteriä. Yrittää",
       "; Tarkista, että MCP-asiakassi löytää etätyökaluja."
     ],
     "error5Title": [
@@ -131,7 +131,7 @@
       "Mitä MCP-työkalua minun pitäisi testata?"
     ],
     "toolsIntro": [
-      "Testaa pienin vain luku -toiminto ennen lähetystoimintoa. Nämä ryhmät kattavat kaikki 15 Poly-Glot MCP -työkalua."
+      "Testaa pienin vain luku -toiminto ennen lähetystoimintoa. Nämä ryhmät kattavat kaikki 17 Poly-Glot MCP -työkalua."
     ],
     "groupCore": [
       "Löytö, tila ja työtila"

@@ -73,7 +73,7 @@ with sync_playwright() as p:
         catalog_path=ROOT/"assets/locales/subpages"/(code.lower()+".json")
         catalog=json.loads(catalog_path.read_text(encoding="utf-8"))
         note="If your client displays the MCP template widget, choose Use in this chat to request a follow-up message in the current client, or copy the prompt. Comparison preparation does not send prompts to other AI services or collect replies."
-        exact="Use the same production Poly-Glot MCP server across compatible clients, with 2,075 prompt templates, 15 tools, 38 languages, and Compare Mode."
+        exact="Use the same production Poly-Glot MCP server across compatible clients, with 2,075 prompt templates, 17 tools, 38 languages, and Compare Mode."
         expected_note=note if code=="EN" else catalog[note]
         expected_count=exact if code=="EN" else catalog[exact]
         page.wait_for_function("(t)=>document.querySelector('[data-mcp-widget-followup]')?.textContent===t",arg=expected_note,timeout=12000)

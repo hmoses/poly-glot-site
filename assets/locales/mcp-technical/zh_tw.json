@@ -37,6 +37,6 @@
     "templatesPro": "沒有付費訂閱需要瀏覽或使用有限的免費級別. 一個驗證帳戶是必要的,以啓動試用或使用限制發送操作. Pro 鎖定限制模板,比較模式和無限發送,以及可用的 BYOM 和 MCP 語言處理功能。",
     "languagesCount": "Poly-Glot 支持 38 個名爲界面語言,包括右向左的阿拉伯語和希伯來語,以及獨立的輸出語言控制。",
     "mcpIntro": "Poly-Glot 提供一個託管的 Streamable HTTP Model Context Protocol 服務器,包含模板發現、快速構建、比較準備、BYOM、語言和音頻處理以及訂閱狀態的工具。",
-    "mcpCount": "目前的 MCP 服務器代碼記錄 15 個工具:七個核心工具,四個 BYOM 工具和四個語言和音頻工具。"
+    "mcpCount": "MCP 1.12.0 · 17 (7 + 4 + 4 + 2). MCP 工作模式已在相容且授權的主機中提供：prepare_work 準備任務，review_work 回傳可編輯草稿。主機 AI 執行任務；您審核並匯出。依用戶端支援提供 38 語言小工具或協定文字。須有 Apple 授權試用或已驗證 Pro。"
   }
 }

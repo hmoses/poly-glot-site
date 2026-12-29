@@ -8,7 +8,7 @@
       "Fehlerbehebung bei Poly-Glot MCP-Verbindungen, Authentifizierung und Tools"
     ],
     "intro": [
-      "Schrittweise Korrekturen für Remote-Streamable-HTTP-Verbindungen in ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf und anderen kompatiblen MCP-Clients. Alle Kunden nutzen denselben Poly-Glot-Server mit 15 Tools für Vorlagen, Vergleiche, benutzerdefinierte Modelle und Sprachen."
+      "Schrittweise Korrekturen für Remote-Streamable-HTTP-Verbindungen in ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf und anderen kompatiblen MCP-Clients. Alle Kunden nutzen denselben Poly-Glot-Server mit 17 Tools für Vorlagen, Vergleiche, benutzerdefinierte Modelle und Sprachen."
     ],
     "endpointLabel": [
       "Produktions-MCP-URL – verwenden Sie genau diese HTTPS-Adresse"
@@ -95,7 +95,7 @@
       "Keine Werkzeuge gefunden, alte Werkzeugliste oder Werkzeug nicht erkannt"
     ],
     "error4Body": [
-      "Aktivieren Sie den Connector und aktualisieren oder scannen Sie die Tools erneut. Der aktuelle Server dokumentiert 15 Tools. Veraltete Verzeichniszusammenfassungen ändern die Live-Tool-Registrierung nicht. Versuchen",
+      "Aktivieren Sie den Connector und aktualisieren oder scannen Sie die Tools erneut. Der aktuelle Server dokumentiert 17 Tools. Veraltete Verzeichniszusammenfassungen ändern die Live-Tool-Registrierung nicht. Versuchen",
       "; Überprüfen Sie, ob Ihr MCP-Client Remote-Tools erkennen kann."
     ],
     "error5Title": [
@@ -133,7 +133,7 @@
       "Welches MCP-Tool sollte ich testen?"
     ],
     "toolsIntro": [
-      "Testen Sie den kleinsten schreibgeschützten Vorgang vor einer Sendeaktion. Diese Gruppen decken alle 15 Poly-Glot MCP-Tools ab."
+      "Testen Sie den kleinsten schreibgeschützten Vorgang vor einer Sendeaktion. Diese Gruppen decken alle 17 Poly-Glot MCP-Tools ab."
     ],
     "groupCore": [
       "Entdeckung, Status und Arbeitsbereich"

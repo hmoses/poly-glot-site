@@ -37,6 +37,6 @@
     "templatesPro": "Geen betaalabonnement is vereis om te browse of gebruik die beperkte gratis vlak. 'n bevestigde rekening is nodig om 'n proef te begin of gebruik beperkte Send aksies. Pro ontlokke beperkte templates, vergelyk modus en onbeperkte sendings, plus goedgekeurde BYOM en MCP taalverwerkingsfunksie.",
     "languagesCount": "Poly-Glot ondersteun 38 naamlike interface taal, insluitend rechter tot linker Arabiese en Hebreeuse, en onafhanklike output-taal beheers. MCP taal deteksie, vertaling, lokalisasie en transcriptie is gesonder beperkte verwerkingstool wat 'n aktiwite pro- of Pro-abonnement vereis.",
     "mcpIntro": "Poly-Glot bied 'n gehaaste Streamable HTTP Model Context Protocol server met gereedskap vir template ontdekking, prompt bou, vergelyking voorbereiding, BYOM, taal en audio verwerking, en abonnementsstatus. lees-only ontdekking begin nie 'n proef; Send en beperkte tools gebruik verifieer server-side reëls.",
-    "mcpCount": "Die huidige MCP-serverscode registreer 15 gereedskap: sewe kerntool, vier BYOM-tool en vier taal-en audio-tools. Ontdeking hang af van kliënt ondersteuning en toestemmings; Sommige gereedskapsaksies vereis 'n authentieke proef of Pro rekening."
+    "mcpCount": "MCP 1.12.0 · 17 (7 + 4 + 4 + 2). MCP-werksmodus is beskikbaar in versoenbare gemagtigde gashere: prepare_work berei die taak voor, review_work lewer ’n redigeerbare konsep. Die gasheer-KI voer die taak uit; jy hersien en voer uit. Legstuk in 38 tale of protokolteks volgens kliënt. Apple-gemagtigde proeflopie of geverifieerde Pro vereis."
   }
 }

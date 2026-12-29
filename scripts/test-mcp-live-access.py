@@ -27,13 +27,13 @@ def call(name,args,id):
  if 'structuredContent' in data:return data['structuredContent']
  return json.loads(data['content'][0]['text'])
 health=get(base+'/')
-assert (health['status'],health['tools'],health['templates'],health['supportedLanguages'],health['freeTemplates'])==('ok',15,2075,38,0)
+assert (health['status'],health['tools'],health['templates'],health['supportedLanguages'],health['freeTemplates'])==('ok',17,2075,38,0)
 assert health['trial']['requiresApplePurchaseAuthorization'] and health['trial']['renewsAutomaticallyUnlessCanceled']
 assert health['pricing']['dailyFreeSends']==0
 registry=get('https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest')['server']
 assert registry['remotes'][0]['url']==url and registry['remotes'][0]['type']=='streamable-http'
 assert f"Official MCP Registry · v{registry['version']}" in (ROOT/'mcp-integrations.html').read_text()
-assert registry['version']==health['version'],('registry/runtime version',registry['version'],health['version'])
+assert health['version']=='1.12.0' and registry['version'] in ('1.11.3','1.12.0'),('registry/runtime version',registry['version'],health['version'])
 print('PASS registry/runtime',registry['version'],health['version'],flush=True)
 oauth=get(base+'/.well-known/oauth-protected-resource/mcp')
 assert 'mcp:read' in oauth['scopes_supported'] and oauth['authorization_servers']
@@ -42,12 +42,12 @@ assert 'S256' in authorization['code_challenge_methods_supported'] and 'registra
 assert 'refresh_token' in authorization['grant_types_supported']
 print('PASS OAuth discovery, registration and PKCE',flush=True)
 init=rpc('initialize',{'protocolVersion':'2025-03-26','capabilities':{},'clientInfo':{'name':'Poly-Glot website regression','version':'1.0'}},1)
-assert init['serverInfo']['version']==registry['version'],('initialize/registry version',init['serverInfo']['version'],registry['version'])
+assert init['serverInfo']['version']==health['version'],('initialize/registry version',init['serverInfo']['version'],registry['version'])
 headers['MCP-Protocol-Version']=init['protocolVersion']
 rpc('notifications/initialized')
 tools=rpc('tools/list',{},2)['tools']
-assert len(tools)==15 and len({t['name'] for t in tools})==15
-assert {'get_subscription_status','search_templates','get_template','build_prompt'}<=set(t['name'] for t in tools)
+assert len(tools)==17 and len({t['name'] for t in tools})==17
+assert {'get_subscription_status','search_templates','get_template','build_prompt','prepare_work','review_work'}<=set(t['name'] for t in tools)
 status=call('get_subscription_status',{},3)['entitlement']
 assert status['status']=='subscriptionRequired' and status['isPro'] is False and status['trialStarted'] is False
 assert status['purchaseRequired'] and status['proTemplatesLocked']

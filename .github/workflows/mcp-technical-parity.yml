@@ -44,8 +44,8 @@ jobs:
           const docs=fs.readFileSync('connect.html','utf8');
           const en=JSON.parse(fs.readFileSync('assets/locales/mcp-technical/en.json','utf8')).strings;
           const tools=[...server.matchAll(/registerAppTool\(server,\s*"([^"]+)"/g),...server.matchAll(/server\.registerTool\(\s*"([^"]+)"/g),...cross.matchAll(/registerTool\(\s*"([^"]+)"/g)].map(m=>m[1]);
-          assert.equal(tools.length,15,'Backend does not register 15 tools: '+tools.join(', '));
-          assert.equal(new Set(tools).size,15,'Duplicate backend tool names');
+          assert.equal(tools.length,17,'Backend does not register 17 tools: '+tools.join(', '));
+          assert.equal(new Set(tools).size,17,'Duplicate backend tool names');
           for(const tool of tools)assert.ok(docs.includes(tool),'Missing documented tool '+tool);
           const roster=languages.slice(languages.indexOf('SUPPORTED_LANGUAGES'),languages.indexOf('].map',languages.indexOf('SUPPORTED_LANGUAGES')));
           const codes=[...roster.matchAll(/\["(\w+)","[^"]+","[^"]+"\]/g)].map(m=>m[1]);
@@ -63,14 +63,14 @@ jobs:
             const html=fs.readFileSync(page,'utf8');
             assert.ok(html.includes('assets/js/mcp-technical-accuracy.js?v=20261010-tech-v4'),page+' missing current localized corrections');
           }
-          for(const [key,term] of [['termsPrivacy','operational metadata'],['termsCompare','does not itself'],['pricingTrial','does not automatically'],['mcpCount','15 tools'],['templatesPro','verified account'],['languagesCount','38 named']]){
+          for(const [key,term] of [['termsPrivacy','operational metadata'],['termsCompare','does not itself'],['pricingTrial','does not automatically'],['mcpCount','17 tools'],['templatesPro','verified account'],['languagesCount','38 named']]){
             assert.ok(en[key]?.includes(term),'Missing verified technical claim '+key);
           }
           assert.ok(en.homeMcp.includes('does not automatically contact'));
           assert.ok(en.compareExample.includes('does not automatically'));
           assert.ok(en.freeAnswer.includes('account verification'));
           assert.ok(en.privacyServices.includes('Google Analytics'));
-          console.log('PASS backend 15 tools',tools);
+          console.log('PASS backend 17 tools',tools);
           console.log('PASS backend 38 languages',codes);
           console.log('PASS endpoint, auth, comparison semantics, tool gating, privacy');
           JS
@@ -108,7 +108,7 @@ jobs:
                   assert page.locator('a[href="mcp-integrations.html#mcp-troubleshooting"]').count()==1
                   assert page.locator('[data-pg-tech="chatIntro"]').inner_text().strip()
                   assert page.locator('[data-pg-tech="freeAnswer"]').inner_text().strip()
-                  assert page.locator('table.tools-table tbody tr').count()==15
+                  assert page.locator('table.tools-table tbody tr').count()==17
                   if code!='EN':
                       assert page.locator('[data-pg-tech="chatIntro"]').inner_text().strip()!='Connect Poly-Glot as a remote MCP app or custom connector when supported by your ChatGPT account or workspace. Availability and authorization depend on your plan and settings.'
                   print('PASS translated connection guide',code,flush=True)

@@ -1,10 +1,10 @@
-/** Single source for all 15 MCP tool-card descriptions.
+/** Single source for all 17 MCP tool-card descriptions.
  * Seven original descriptions reuse i18n.js. Eight additional descriptions reuse
  * the existing complete 37-translation MCP catalog. Tool IDs stay untranslated.
  * DOM selectors survive the copy-button wrapper used by code-copy.js.
  */
 (function(w,d){'use strict';
-var TOOLS=['search_templates','get_template','build_prompt','prepare_compare','get_language_options','get_subscription_status','open_workspace','transcribe_audio','detect_language','translate_text','localize_text','get_custom_model_capabilities','validate_custom_model','run_custom_model','prepare_custom_compare'];
+var TOOLS=['search_templates','get_template','build_prompt','prepare_compare','get_language_options','get_subscription_status','open_workspace','transcribe_audio','detect_language','translate_text','localize_text','get_custom_model_capabilities','validate_custom_model','run_custom_model','prepare_custom_compare','prepare_work','review_work'];
 var EN=[
 'Search 2,000+ templates','View template details','Fill & generate prompts','Compare across 2–8 AIs',
 '38 supported languages','Check your plan','Launch full workspace',
@@ -14,9 +14,9 @@ var EN=[
 'Show Bring Your Own Model capabilities and requirements',
 'Validate a developer-supplied custom model endpoint',
 'Run a Poly-Glot prompt against a custom model endpoint',
-'Prepare Compare Mode with built-in AI providers and custom models'
+'Prepare Compare Mode with built-in AI providers and custom models','Prepare a document or code task for the host AI.','Review an editable draft and export text or Markdown.'
 ];
-var TITLES={"EN":"15 Tools Available","ES":"15 herramientas disponibles","FR":"15 outils disponibles","DE":"15 Tools verfügbar","IT":"15 strumenti disponibili","PT":"15 ferramentas disponíveis","NL":"15 beschikbare tools","RU":"15 доступных инструментов","ZH":"15 项可用工具","ZH_TW":"15 個可用工具","JA":"利用可能なツール 15 個","KO":"사용 가능한 도구 15개","AR":"15 أداة متاحة","HI":"15 उपकरण उपलब्ध","BN":"১৫টি টুল উপলব্ধ","TR":"15 araç mevcut","PL":"15 dostępnych narzędzi","SV":"15 tillgängliga verktyg","NO":"15 tilgjengelige verktøy","DA":"15 tilgængelige værktøjer","FI":"15 työkalua käytettävissä","EL":"15 διαθέσιμα εργαλεία","HE":"15 כלים זמינים","ID":"15 alat tersedia","MS":"15 alat tersedia","TH":"เครื่องมือที่มีให้ใช้ 15 รายการ","VI":"15 công cụ có sẵn","UK":"Доступно 15 інструментів","CS":"15 dostupných nástrojů","RO":"15 instrumente disponibile","HU":"15 elérhető eszköz","SK":"15 dostupných nástrojov","HR":"15 dostupnih alata","CA":"15 eines disponibles","AF":"15 beskikbare nutsmiddels","SW":"Zana 15 zinapatikana","HA":"Akwai kayan aiki 15","AM":"15 መሣሪያዎች ይገኛሉ"};
+var TITLES={"EN":"17 Tools Available","ES":"17 herramientas disponibles","FR":"17 outils disponibles","DE":"17 Tools verfügbar","IT":"17 strumenti disponibili","PT":"17 ferramentas disponíveis","NL":"17 beschikbare tools","RU":"17 доступных инструментов","ZH":"17 项可用工具","ZH_TW":"17 個可用工具","JA":"利用可能なツール 17 個","KO":"사용 가능한 도구 17개","AR":"17 أداة متاحة","HI":"17 उपकरण उपलब्ध","BN":"১৭টি টুল উপলব্ধ","TR":"17 araç mevcut","PL":"17 dostępnych narzędzi","SV":"17 tillgängliga verktyg","NO":"17 tilgjengelige verktøy","DA":"17 tilgængelige værktøjer","FI":"17 työkalua käytettävissä","EL":"17 διαθέσιμα εργαλεία","HE":"17 כלים זמינים","ID":"17 alat tersedia","MS":"17 alat tersedia","TH":"เครื่องมือที่มีให้ใช้ 17 รายการ","VI":"17 công cụ có sẵn","UK":"Доступно 17 інструментів","CS":"17 dostupných nástrojů","RO":"17 instrumente disponibile","HU":"17 elérhető eszköz","SK":"17 dostupných nástrojov","HR":"17 dostupnih alata","CA":"17 eines disponibles","AF":"17 beskikbare nutsmiddels","SW":"Zana 17 zinapatikana","HA":"Akwai kayan aiki 17","AM":"17 መሣሪያዎች ይገኛሉ"};
 var OPEN_LISTING={"EN":"Open listing →","ES":"Abrir ficha →","FR":"Ouvrir la fiche →","DE":"Eintrag öffnen →","IT":"Apri la scheda →","PT":"Abrir lista →","NL":"Vermelding openen →","RU":"Открыть запись →","ZH":"打开条目 →","ZH_TW":"開啟目錄條目 →","JA":"掲載ページを開く →","KO":"등록 페이지 열기 →","AR":"فتح القائمة ←","HI":"लिस्टिंग खोलें →","BN":"তালিকা খুলুন →","TR":"Listeyi aç →","PL":"Otwórz wpis →","SV":"Öppna listning →","NO":"Åpne oppføring →","DA":"Åbn opslag →","FI":"Avaa listaus →","EL":"Άνοιγμα καταχώρισης →","HE":"פתיחת רישום ←","ID":"Buka daftar →","MS":"Buka senarai →","TH":"เปิดรายการ →","VI":"Mở danh sách →","UK":"Відкрити запис →","CS":"Otevřít záznam →","RO":"Deschide lista →","HU":"Bejegyzés megnyitása →","SK":"Otvoriť záznam →","HR":"Otvori popis →","CA":"Obre la fitxa →","AF":"Maak lys oop →","SW":"Fungua orodha →","HA":"Buɗe jerin →","AM":"ዝርዝሩን ክፈት →"};
 var cards=[],root=null,scheduled=false,observer=null;
 function locale(){
@@ -24,6 +24,7 @@ function locale(){
  return String(raw||'EN').toUpperCase().replace(/-/g,'_');
 }
 function lookup(code,index){
+ if(index>=15)return w.PGWorkModeDocs?.copy?.[code]?.[index-10]||EN[index];
  if(code==='EN')return EN[index];
  var dict=w._pgI18n&&w._pgI18n.dictionary||{},table=dict[code]||dict[code.replace('_','-')]||{};
  if(index<7){
@@ -41,7 +42,7 @@ function init(){
   var code=Array.from(root.querySelectorAll('.pg-mcp-motion-card code')).find(function(el){return el.textContent.trim()===name;});
   return code&&code.closest('.pg-mcp-motion-card');
  });
- if(cards.some(function(card){return !card;}))w.console&&console.warn('Poly-Glot: not all 15 MCP tool cards were found');
+ if(cards.some(function(card){return !card;}))w.console&&console.warn('Poly-Glot: not all 17 MCP tool cards were found');
  if('MutationObserver' in w){
   observer=new MutationObserver(function(){schedule();});
   observer.observe(root,{subtree:true,childList:true,characterData:true});
@@ -62,7 +63,7 @@ function apply(){
  var header=d.getElementById('pg-mcp-tools-summary'),title=header&&header.querySelector('.pg-mcp-tools-toggle-title');
  var dictionary=w._pgI18n&&w._pgI18n.dictionary||{};
  var table=dictionary[code]||dictionary[code.replace('_','-')]||{};
- var label=TITLES[code]||'15 Tools Available';
+ var label=TITLES[code]||'17 Tools Available';
  if(title&&title.textContent!==label)title.textContent=label;
  // Directory listing descriptions and CTAs use the same supported interface locales.
  var listing=d.getElementById('mcp-listings');

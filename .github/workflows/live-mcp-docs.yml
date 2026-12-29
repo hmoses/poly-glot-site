@@ -30,7 +30,7 @@ jobs:
               status=json.load(response)
           print('Production health',json.dumps({k:status.get(k) for k in ('status','version','endpoint','tools','templates','freeTemplates','supportedLanguages','trial')},ensure_ascii=False),flush=True)
           assert status.get('status')=='ok',status
-          assert status.get('tools')==15,('Production tool count mismatch',status.get('tools'))
+          assert status.get('tools')==17,('Production tool count mismatch',status.get('tools'))
           assert status.get('supportedLanguages')==38,status
           assert status.get('endpoint')=='/mcp',status
           assert status.get('templates')==2075,status

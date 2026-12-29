@@ -37,6 +37,6 @@
     "templatesPro": "Ingen betalt abonnement er påkrævet for at surfe eller bruge den begrænsede gratis niveau. En verifiseret konto er nødvendigt for at starte en prøve eller bruge begränsede Send-aktioner. Pro blokerer begrensede malerier, sammenligningsmodus og ubegrænsed sendinger samt kvalificerede BYOM og MCP sprogbehandling funktioner.",
     "languagesCount": "Poly-Glot understøtter 38 navngivne grænseflader, herunder højre til venstre arabisk og hebraisk, og uafhængige udgangsspråkkontroller. MCP sprogdetektion, oversættelse, lokalisering og transkription er separate begrænsede behandlingsværktøjer, der kræver en aktiv prøve eller Pro abonnement.",
     "mcpIntro": "Poly-Glot giver en hostet Streamable HTTP Model Context Protocol server med værktøjer til templateopdagelse, promptbygning, sammenligningsforberedelse, BYOM, sprog og lydbehandling, og abonnementsstatus.",
-    "mcpCount": "Den nuværende MCP-serverkode registrerer 15 værktøjer: syv kerneværktøje, fire BYOM-værktøj og fire sprog- og lydværktøy. Discovery afhænger af kundesupport og tilladelser; nogle værktøjsaktioner kræver en autentiseret prøve eller Pro konto."
+    "mcpCount": "MCP 1.12.0 · 17 (7 + 4 + 4 + 2). MCP-arbejdstilstand findes i kompatible autoriserede værter: prepare_work forbereder opgaven, review_work returnerer en redigerbar kladde. Værtens AI udfører opgaven; du gennemgår og eksporterer. Widget på 38 sprog eller protokoltekst afhængigt af klienten. Apple-godkendt prøveperiode eller verificeret Pro kræves."
   }
 }

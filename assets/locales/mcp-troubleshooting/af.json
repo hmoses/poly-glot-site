@@ -8,7 +8,7 @@
       "Foutsporing van Poly-Glot MCP-verbindings, verifikasie en gereedskap"
     ],
     "intro": [
-      "Stap-vir-stap regstellings vir afgeleë stroombare HTTP-verbindings in ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf en ander versoenbare MCP-kliënte. Alle kliënte gebruik dieselfde Poly-Glot-bediener, met 15 gereedskap oor sjablone, vergelyking, pasgemaakte modelle en tale."
+      "Stap-vir-stap regstellings vir afgeleë stroombare HTTP-verbindings in ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf en ander versoenbare MCP-kliënte. Alle kliënte gebruik dieselfde Poly-Glot-bediener, met 17 gereedskap oor sjablone, vergelyking, pasgemaakte modelle en tale."
     ],
     "endpointLabel": [
       "Produksie MCP URL - gebruik hierdie presiese HTTPS adres"
@@ -94,7 +94,7 @@
       "Geen gereedskap gevind nie, ou gereedskaplys of instrument word nie herken nie"
     ],
     "error4Body": [
-      "Aktiveer die verbinding en verfris of herskandeer nutsgoed. Die huidige bediener dokumenteer 15 gereedskap. Verouderde gidsopsommings verander nie die regstreekse instrumentregister nie. Probeer",
+      "Aktiveer die verbinding en verfris of herskandeer nutsgoed. Die huidige bediener dokumenteer 17 gereedskap. Verouderde gidsopsommings verander nie die regstreekse instrumentregister nie. Probeer",
       "; maak seker dat jou MCP-kliënt afgeleë gereedskap kan ontdek."
     ],
     "error5Title": [
@@ -132,7 +132,7 @@
       "Watter MCP-instrument moet ek toets?"
     ],
     "toolsIntro": [
-      "Toets die kleinste leesalleen-bewerking voor 'n Stuur-aksie. Hierdie groepe dek al 15 Poly-Glot MCP-gereedskap."
+      "Toets die kleinste leesalleen-bewerking voor 'n Stuur-aksie. Hierdie groepe dek al 17 Poly-Glot MCP-gereedskap."
     ],
     "groupCore": [
       "Ontdekking, status en werkspasie"

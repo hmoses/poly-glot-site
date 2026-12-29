@@ -8,7 +8,7 @@
       "Resolució de problemes de connexions, autenticació i eines de Poly-Glot MCP"
     ],
     "intro": [
-      "Correccions pas a pas per a connexions HTTP Streamable remotes a ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf i altres clients MCP compatibles. Tots els clients utilitzen el mateix servidor Poly-Glot, amb 15 eines entre plantilles, comparacions, models personalitzats i idiomes."
+      "Correccions pas a pas per a connexions HTTP Streamable remotes a ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf i altres clients MCP compatibles. Tots els clients utilitzen el mateix servidor Poly-Glot, amb 17 eines entre plantilles, comparacions, models personalitzats i idiomes."
     ],
     "endpointLabel": [
       "URL MCP de producció: utilitzeu aquesta adreça HTTPS exacta"
@@ -94,7 +94,7 @@
       "No s'han trobat eines, llista d'eines antiga o eina no reconeguda"
     ],
     "error4Body": [
-      "Activeu el connector i actualitzeu o torneu a escanejar les eines. El servidor actual documenta 15 eines. Els resums de directoris obsolets no canvien el registre de l'eina en directe. Prova",
+      "Activeu el connector i actualitzeu o torneu a escanejar les eines. El servidor actual documenta 17 eines. Els resums de directoris obsolets no canvien el registre de l'eina en directe. Prova",
       "; comproveu que el vostre client MCP pugui descobrir eines remotes."
     ],
     "error5Title": [
@@ -132,7 +132,7 @@
       "Quina eina MCP he de provar?"
     ],
     "toolsIntro": [
-      "Proveu l'operació de només lectura més petita abans d'una acció d'enviament. Aquests grups cobreixen les 15 eines MCP de Poly-Glot."
+      "Proveu l'operació de només lectura més petita abans d'una acció d'enviament. Aquests grups cobreixen les 17 eines MCP de Poly-Glot."
     ],
     "groupCore": [
       "Descobriment, estat i espai de treball"

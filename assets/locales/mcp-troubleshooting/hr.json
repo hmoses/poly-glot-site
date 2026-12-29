@@ -8,7 +8,7 @@
       "Rješavanje problema Poly-Glot MCP veza, autentifikacije i alata"
     ],
     "intro": [
-      "Korak po korak popravci za udaljene Streamable HTTP veze u ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf i drugim kompatibilnim MCP klijentima. Svi klijenti koriste isti Poly-Glot poslužitelj, s 15 alata za različite predloške, usporedbu, prilagođene modele i jezike."
+      "Korak po korak popravci za udaljene Streamable HTTP veze u ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf i drugim kompatibilnim MCP klijentima. Svi klijenti koriste isti Poly-Glot poslužitelj, s 17 alata za različite predloške, usporedbu, prilagođene modele i jezike."
     ],
     "endpointLabel": [
       "Proizvodni MCP URL — koristite točnu HTTPS adresu"
@@ -94,7 +94,7 @@
       "Alati nisu pronađeni, stari popis alata ili alat nije prepoznat"
     ],
     "error4Body": [
-      "Omogućite konektor i alate za osvježavanje ili ponovno skeniranje. Trenutačni poslužitelj dokumentira 15 alata. Zastarjeli sažeci imenika ne mijenjaju živi registar alata. Probati",
+      "Omogućite konektor i alate za osvježavanje ili ponovno skeniranje. Trenutačni poslužitelj dokumentira 17 alata. Zastarjeli sažeci imenika ne mijenjaju živi registar alata. Probati",
       "; provjerite može li vaš MCP klijent otkriti udaljene alate."
     ],
     "error5Title": [
@@ -132,7 +132,7 @@
       "Koji MCP alat trebam testirati?"
     ],
     "toolsIntro": [
-      "Testirajte najmanju operaciju samo za čitanje prije akcije slanja. Ove grupe pokrivaju svih 15 Poly-Glot MCP alata."
+      "Testirajte najmanju operaciju samo za čitanje prije akcije slanja. Ove grupe pokrivaju svih 17 Poly-Glot MCP alata."
     ],
     "groupCore": [
       "Otkriće, status i radni prostor"

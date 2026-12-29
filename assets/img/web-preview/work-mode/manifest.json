@@ -1,0 +1,113 @@
+{
+  "sourceRevision": "3723f6f",
+  "sampleOnly": true,
+  "externalAIRequests": 0,
+  "videos": {
+    "work-document-manual.mp4": {
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "duration": 34.6667,
+      "silent": true
+    },
+    "work-code-live-preview.mp4": {
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "duration": 25.8667,
+      "silent": true
+    }
+  },
+  "files": {
+    "work-android.png": {
+      "sha256": "87729e5010b8ea4613efd1c57e105668954fa3a32cdce6d4248716afcb4d5cc0",
+      "bytes": 72797,
+      "dimensions": [
+        412,
+        915
+      ]
+    },
+    "work-code-live-preview.jpg": {
+      "sha256": "860cb66d248e9c79e173cd1a578423dc0915965b117c43460e39ad63c4a8d837",
+      "bytes": 332784,
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "work-code-live-preview.mp4": {
+      "sha256": "995267c5cb444370191b1fdf5fe36e98a3e882ba74dfd4360fa79b391060c65a",
+      "bytes": 1430216
+    },
+    "work-code-live-preview.vtt": {
+      "sha256": "03550547ea7e8498bb6c88086c9f731e508e2a311e3d85e4c359363f24e6e8a0",
+      "bytes": 314
+    },
+    "work-desktop-result.png": {
+      "sha256": "ebe09fa37ec8af46a4d9466e11bf3dab625779138ac470db876e1070091ad3e1",
+      "bytes": 168626,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "work-desktop.png": {
+      "sha256": "121a0911162c4f487d9ee2cfd8ff5c5808360e13c85f1b95c19023738fa03e75",
+      "bytes": 181520,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "work-document-manual.jpg": {
+      "sha256": "4863014349461ec290342a36b1f0a0476d8f2fd52ac0d59cfae1b4b9ea15cf81",
+      "bytes": 362536,
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "work-document-manual.mp4": {
+      "sha256": "06ed6f19760cda6e429e3cc49dcb7d00f4eaa7528558674edd7e6cddfb9519a0",
+      "bytes": 1508857
+    },
+    "work-document-manual.vtt": {
+      "sha256": "76b723d9eb3f6b5dd8fb1be3f44ab5f59d51be96088ea7350256e278e962c7a8",
+      "bytes": 437
+    },
+    "work-duo-landscape.png": {
+      "sha256": "62a4a6c9ac4d7d8e6087937256ae0e879a5869d0caae8211ec71678a1e65475f",
+      "bytes": 124952,
+      "dimensions": [
+        1116,
+        864
+      ]
+    },
+    "work-iphone.png": {
+      "sha256": "73d9655f232f6b4327f8f18c600268ebceca45f3c90b52c33321b1ad6ddf29cf",
+      "bytes": 70065,
+      "dimensions": [
+        390,
+        844
+      ]
+    },
+    "work-provider-specific-guide.png": {
+      "sha256": "4492c4ea7855e9e107304c34323fee658e0870c7ec046cc667c52e9bd30ee17f",
+      "bytes": 174537,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "work-tablet.png": {
+      "sha256": "829a44676b5af64149009a10728787f4120d63b4f1cc95879dce12fd80a12782",
+      "bytes": 105104,
+      "dimensions": [
+        820,
+        1180
+      ]
+    }
+  }
+}

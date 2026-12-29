@@ -8,7 +8,7 @@
       "Problemen met Poly-Glot MCP-verbindingen, authenticatie en tools oplossen"
     ],
     "intro": [
-      "Stapsgewijze oplossingen voor externe Streamable HTTP-verbindingen in ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf en andere compatibele MCP-clients. Alle clients gebruiken dezelfde Poly-Glot-server met 15 tools voor sjablonen, vergelijken, aangepaste modellen en talen."
+      "Stapsgewijze oplossingen voor externe Streamable HTTP-verbindingen in ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf en andere compatibele MCP-clients. Alle clients gebruiken dezelfde Poly-Glot-server met 17 tools voor sjablonen, vergelijken, aangepaste modellen en talen."
     ],
     "endpointLabel": [
       "Productie-URL van de MCP-server — gebruik precies dit HTTPS-adres"
@@ -94,7 +94,7 @@
       "Geen tools gevonden, verouderde toollijst of tool niet herkend"
     ],
     "error4Body": [
-      "Schakel de connector in en vernieuw de tools of scan ze opnieuw. De huidige serverdocumentatie beschrijft 15 tools. Verouderde samenvattingen in directory's veranderen het actuele toolregister niet. Probeer",
+      "Schakel de connector in en vernieuw de tools of scan ze opnieuw. De huidige serverdocumentatie beschrijft 17 tools. Verouderde samenvattingen in directory's veranderen het actuele toolregister niet. Probeer",
       "; controleer of je MCP-client externe tools kan vinden."
     ],
     "error5Title": [
@@ -132,7 +132,7 @@
       "Welke MCP-tool kan ik het beste testen?"
     ],
     "toolsIntro": [
-      "Test eerst de kleinst mogelijke alleen-lezen-actie, voordat je iets verstuurt. De volgende groepen bevatten alle 15 Poly-Glot MCP-tools."
+      "Test eerst de kleinst mogelijke alleen-lezen-actie, voordat je iets verstuurt. De volgende groepen bevatten alle 17 Poly-Glot MCP-tools."
     ],
     "groupCore": [
       "Ontdekken, status en werkruimte"

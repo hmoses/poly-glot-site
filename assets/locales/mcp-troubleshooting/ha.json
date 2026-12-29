@@ -8,7 +8,7 @@
       "Shirya matsala Poly-Glot MCP haɗin gwiwa, tantancewa da kayan aiki"
     ],
     "intro": [
-      "Gyara-mataki-mataki don hanyoyin haɗin HTTP masu rafi mai nisa a cikin ChatGPT, Claude, Cursor, Goose, Lambar VS, Windsurf da sauran abokan cinikin MCP masu jituwa. Duk abokan ciniki suna amfani da uwar garken Poly-Glot iri ɗaya, tare da kayan aikin 15 a cikin samfura, kwatance, ƙirar al'ada, da harsuna."
+      "Gyara-mataki-mataki don hanyoyin haɗin HTTP masu rafi mai nisa a cikin ChatGPT, Claude, Cursor, Goose, Lambar VS, Windsurf da sauran abokan cinikin MCP masu jituwa. Duk abokan ciniki suna amfani da uwar garken Poly-Glot iri ɗaya, tare da kayan aikin 17 a cikin samfura, kwatance, ƙirar al'ada, da harsuna."
     ],
     "endpointLabel": [
       "Samar da URL na MCP - yi amfani da ainihin adireshin HTTPS"
@@ -93,7 +93,7 @@
       "Babu kayan aikin da aka samo, tsohuwar lissafin kayan aiki ko kayan aiki ba a gane su ba"
     ],
     "error4Body": [
-      "Kunna mai haɗawa kuma sabunta ko sake duba kayan aikin. Sabar na yanzu tana tattara kayan aikin 15. Takaitattun kundin adireshi ba sa canza wurin yin rijistar kayan aiki kai tsaye. Gwada",
+      "Kunna mai haɗawa kuma sabunta ko sake duba kayan aikin. Sabar na yanzu tana tattara kayan aikin 17. Takaitattun kundin adireshi ba sa canza wurin yin rijistar kayan aiki kai tsaye. Gwada",
       "; duba cewa abokin ciniki na MCP zai iya gano kayan aikin nesa."
     ],
     "error5Title": [
@@ -131,7 +131,7 @@
       "Wane kayan aikin MCP zan gwada?"
     ],
     "toolsIntro": [
-      "Gwada ƙaramin aikin karantawa kawai kafin aikin Aika. Waɗannan ƙungiyoyi sun ƙunshi duk kayan aikin MCP 15 Poly-Glot."
+      "Gwada ƙaramin aikin karantawa kawai kafin aikin Aika. Waɗannan ƙungiyoyi sun ƙunshi duk kayan aikin MCP 17 Poly-Glot."
     ],
     "groupCore": [
       "Ganowa, matsayi da filin aiki"

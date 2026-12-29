@@ -8,7 +8,7 @@
       "Menyelesaikan masalah sambungan, pengesahan dan alat MCP Poly-Glot"
     ],
     "intro": [
-      "Pembetulan langkah demi langkah untuk sambungan HTTP Boleh Strim jauh dalam ChatGPT, Claude, Kursor, Angsa, Kod VS, Windsurf dan pelanggan MCP yang serasi yang lain. Semua pelanggan menggunakan pelayan Poly-Glot yang sama, dengan 15 alatan merentas templat, perbandingan, model tersuai dan bahasa."
+      "Pembetulan langkah demi langkah untuk sambungan HTTP Boleh Strim jauh dalam ChatGPT, Claude, Kursor, Angsa, Kod VS, Windsurf dan pelanggan MCP yang serasi yang lain. Semua pelanggan menggunakan pelayan Poly-Glot yang sama, dengan 17 alatan merentas templat, perbandingan, model tersuai dan bahasa."
     ],
     "endpointLabel": [
       "URL MCP Pengeluaran — gunakan alamat HTTPS yang tepat ini"
@@ -93,7 +93,7 @@
       "Tiada alat ditemui, senarai alat lama atau alat tidak dikenali"
     ],
     "error4Body": [
-      "Dayakan penyambung dan muat semula atau imbas semula alatan. Pelayan semasa mendokumenkan 15 alatan. Ringkasan direktori yang lapuk tidak mengubah pendaftaran alat langsung. Cubalah",
+      "Dayakan penyambung dan muat semula atau imbas semula alatan. Pelayan semasa mendokumenkan 17 alatan. Ringkasan direktori yang lapuk tidak mengubah pendaftaran alat langsung. Cubalah",
       "; semak bahawa klien MCP anda boleh menemui alatan jauh."
     ],
     "error5Title": [
@@ -131,7 +131,7 @@
       "Alat MCP yang manakah harus saya uji?"
     ],
     "toolsIntro": [
-      "Uji operasi baca sahaja terkecil sebelum tindakan Hantar. Kumpulan ini merangkumi kesemua 15 alatan MCP Poly-Glot."
+      "Uji operasi baca sahaja terkecil sebelum tindakan Hantar. Kumpulan ini merangkumi kesemua 17 alatan MCP Poly-Glot."
     ],
     "groupCore": [
       "Penemuan, status dan ruang kerja"

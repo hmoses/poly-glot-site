@@ -8,7 +8,7 @@
       "Khắc phục sự cố kết nối, xác thực và công cụ Poly-Glot MCP"
     ],
     "intro": [
-      "Các bản sửa lỗi từng bước cho các kết nối HTTP có thể phát trực tuyến từ xa trong ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf và các ứng dụng khách MCP tương thích khác. Tất cả khách hàng đều sử dụng cùng một máy chủ Poly-Glot, với 15 công cụ trên các mẫu, so sánh, mô hình tùy chỉnh và ngôn ngữ."
+      "Các bản sửa lỗi từng bước cho các kết nối HTTP có thể phát trực tuyến từ xa trong ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf và các ứng dụng khách MCP tương thích khác. Tất cả khách hàng đều sử dụng cùng một máy chủ Poly-Glot, với 17 công cụ trên các mẫu, so sánh, mô hình tùy chỉnh và ngôn ngữ."
     ],
     "endpointLabel": [
       "URL MCP sản xuất - sử dụng địa chỉ HTTPS chính xác này"
@@ -93,7 +93,7 @@
       "Không tìm thấy công cụ nào, danh sách công cụ cũ hoặc công cụ không được nhận dạng"
     ],
     "error4Body": [
-      "Kích hoạt trình kết nối và các công cụ làm mới hoặc quét lại. Máy chủ hiện tại ghi lại 15 công cụ. Tóm tắt thư mục lỗi thời không thay đổi sổ đăng ký công cụ trực tiếp. Thử",
+      "Kích hoạt trình kết nối và các công cụ làm mới hoặc quét lại. Máy chủ hiện tại ghi lại 17 công cụ. Tóm tắt thư mục lỗi thời không thay đổi sổ đăng ký công cụ trực tiếp. Thử",
       "; kiểm tra xem máy khách MCP của bạn có thể khám phá các công cụ từ xa không."
     ],
     "error5Title": [
@@ -131,7 +131,7 @@
       "Tôi nên kiểm tra công cụ MCP nào?"
     ],
     "toolsIntro": [
-      "Kiểm tra thao tác chỉ đọc nhỏ nhất trước hành động Gửi. Các nhóm này bao gồm tất cả 15 công cụ MCP Poly-Glot."
+      "Kiểm tra thao tác chỉ đọc nhỏ nhất trước hành động Gửi. Các nhóm này bao gồm tất cả 17 công cụ MCP Poly-Glot."
     ],
     "groupCore": [
       "Khám phá, trạng thái và không gian làm việc"
