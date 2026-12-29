@@ -75,6 +75,7 @@ jobs:
           node scripts/test-web-preview-lightbox.cjs
           node scripts/test-web-coming-soon-browser.cjs
           node scripts/test-work-coming-soon.cjs
+          node scripts/test-ai-work-chunked-menu.cjs
           node scripts/test-web-preview-language-menu.cjs
           node scripts/test-premium-redesign.cjs
           node scripts/test-compare-response-transition.cjs
