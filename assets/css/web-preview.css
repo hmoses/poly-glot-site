@@ -52,3 +52,6 @@ html.pg-web-lightbox-open{overflow:hidden}
 #work-how-it-works,#work-localized-demo,#work-localized-shots,#work-localized-shots figure{min-width:0;max-width:100%}
 #work-localized-demo video{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#000;border-radius:9px}
 #work-localized-shots img{display:block;max-width:100%;height:auto}
+
+#expanded-work-preview > video{display:block;width:100%;max-width:100%;height:auto;border-radius:12px;margin:12px 0 18px;background:#101421}
+#expanded-work-preview figure img{display:block;width:100%;height:auto;object-fit:contain}

@@ -46,6 +46,12 @@ for(const [engine,width] of [[chromium,390],[webkit,1280]]){
   assert(await section.evaluate(el=>el.scrollWidth<=el.clientWidth+2),l+' expanded card overflow');
   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+2),l+' page overflow');
   assert.equal(await p.locator('#web-work-mode video').count(),3,l+' existing media retained');
+  assert.equal(await section.locator('video').count(),1,l+' new actual recording');
+  assert.equal(await section.locator('figure img').count(),4,l+' actual work screenshots');
+  for(const img of await section.locator('figure img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(e=>e.decode());assert.equal(await img.evaluate(e=>e.naturalWidth),1280);assert.equal(await img.evaluate(e=>e.naturalHeight),720);}
+  const v=section.locator('video');assert.equal(await v.getAttribute('controls'),'');assert((await v.locator('source').getAttribute('src')).endsWith('/expanded-work-preview.mp4'));
+  if(l==='EN'){await v.evaluate(e=>{e.preload='metadata';e.load()});await p.waitForFunction(()=>document.querySelector('#expanded-work-preview video').readyState>=1);assert.equal(await v.evaluate(e=>e.videoWidth),1920);assert.equal(await v.evaluate(e=>e.videoHeight),1080);}
+
  }
  await p.goto(base,{waitUntil:'domcontentloaded'});
  await p.waitForFunction(()=>window.PGWorkModeDocs&&window.PGChatUpdates&&window._pgI18n);
