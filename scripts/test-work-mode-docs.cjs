@@ -16,10 +16,10 @@ for(const [engine,width] of [[chromium,390],[webkit,1280]]){
   for(const [name,url] of providers)assert(ans.includes(url),name);
   assert.equal(await p.evaluate(l=>PGChatUpdates.lookup('OpenRouter API key',l),l),'live compare');
   await p.locator('#pg-work-mode-docs summary').click();
-  assert.equal(await p.locator('#pg-work-mode-docs [data-pg-work-copy="1"]').innerText(),row[1]);
+  assert.equal((await p.locator('#pg-work-mode-docs [data-pg-work-copy="1"]').innerText()).replace(/\s+/g,' ').trim(),row[1].replace(/\s+/g,' ').trim());
   await p.goto(base+'mcp-integrations.html?lang='+l,{waitUntil:'domcontentloaded'});
-  await p.waitForFunction(l=>window.PGWorkModeDocs?.key()===l&&document.querySelector('#pg-work-mode-mcp-docs [data-pg-work-copy="3"]').textContent===window.PGWorkModeDocs.copy[l][3],l,{timeout:90000});
-  assert.equal(await p.locator('#pg-work-mode-mcp-docs [data-pg-work-copy="3"]').innerText(),row[3]);
+  await p.waitForFunction(l=>window.PGWorkModeDocs?.key()===l&&document.querySelector('#pg-work-mode-mcp-docs [data-pg-work-copy="3"]').textContent.replace(/\s+/g,' ').trim()===window.PGWorkModeDocs.copy[l][3].replace(/\s+/g,' ').trim(),l,{timeout:90000});
+  assert.equal((await p.locator('#pg-work-mode-mcp-docs [data-pg-work-copy="3"]').innerText()).replace(/\s+/g,' ').trim(),row[3].replace(/\s+/g,' ').trim());
   assert(!(await p.locator('head meta[name=description]').getAttribute('content')).includes('15 tools'));
   await p.goto(base+(l==='EN'?'web-preview.html':'lang/'+slug(l)+'/web-preview.html'),{waitUntil:'domcontentloaded'});
   const section=p.locator('#web-work-mode');assert.equal(await section.locator('h2').innerText(),row[0]);

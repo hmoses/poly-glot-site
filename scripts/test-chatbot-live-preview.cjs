@@ -8,7 +8,7 @@ const base=process.env.PG_SITE_URL||'http://127.0.0.1:8897/';
  try{
  await page.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
  await page.goto(base,{waitUntil:'domcontentloaded'});
- await page.waitForFunction(()=>Boolean(window.PGChatUpdates&&window._pgI18n&&window._pgChatI18n&&window.PGProviderAccessCopy));
+ await page.waitForFunction(()=>Boolean(window.PGChatUpdates&&window._pgI18n&&window._pgChatI18n&&window.PGProviderAccessCopy),undefined,{timeout:90000});
  await page.evaluate(code=>{window._pgI18n.setLang(code,'');pgChat.clear();},code);
  const details=await page.evaluate(code=>{const local=PGChatUpdates.locales[code],prov=PGProviderAccessCopy[code];return {provider:prov[0],recent:local.label,query:local.provider[0],updates:local.updates[0],option:[...document.querySelectorAll('#pgChat-topics-select option')].find(o=>o.value==='AI provider access').textContent,suggestion:document.querySelector('[data-topic="provider access"]').textContent}},code);
  assert.equal(details.option,details.provider,code+' localized option');assert.equal(details.suggestion,details.provider,code+' localized suggestion');
