@@ -121,6 +121,16 @@ Standard Compare uses your chosen AI apps or browser services: copy answers back
 
 Ask Any AI obtains an answer. AI Work is designed to finish deliverables: choose an outcome, import or paste source, choose an AI, explicitly submit, compare returned results, select a result, review, edit and export. Provider-specific capabilities, plans and availability vary. Native apps plan verified app detection and browser fallback; web uses browser destinations. AI Work will not auto-submit, execute code, launch agents automatically. Optional Live Compare in native/web Work uses supported OpenRouter models and separate API credentials/charges; MCP Work itself does not invoke Live Compare. The live remote MCP runtime 1.12.0 registers 17 tools, including prepare_work and review_work, with OAuth and verified Apple trial or Pro access. Native and web AI Work remain coming soon. Official provider guidance: https://hmoses.github.io/poly-glot-site/knowledge/compare-ai-tools.md
 
+## AI Work expansion — staged, not released
+
+- Consumer AI Work prepares the reviewed task and opens the supported provider. Choose the provider's Work/Cowork/Canvas/Computer or chat feature if available, paste and submit there, then paste the result into Poly-Glot. Provider account, device, plan, region and fees apply; there is no automatic consumer-agent activation.
+- Live Compare is separate model-response streaming via the user's OpenRouter API key. It is not agent or tool execution. Most models need credits; free models have limits.
+- Planned local Work projects use encrypted storage and portable encrypted .pgwork files. Save or resume deliberately; transfer manually to another supported device and unlock with the same passphrase. Automatic cloud sync is not enabled.
+- Reusable workflows store reviewed instructions and field definitions, not sources, results or credentials; loading a draft never submits it automatically.
+- Staged document and code deliverables support PDF/DOCX editable extracted text and new-layout output, CSV and code formats. Original page layout/images are not preserved; scanned PDF needs OCR, incomplete extraction needs review, and spreadsheet formulas may require neutralization. Some PDF fonts cannot render every character; use Print/Save as PDF or DOCX.
+- Direct API agent jobs are gated until real provider and hosted verification succeeds; use provider handoff instead. API agent jobs are separate from a consumer subscription and separate provider API fees may apply.
+- MCP assisted Work is a proposed expansion: the host may use its tools after explicit user direction; the server returns prepared instructions and a reviewed text/Markdown draft. No server-side model, code or file execution, Live Compare streaming, private project persistence or API keys. External actions require the host's own authorization. Host capabilities vary.
+
 <!-- PG_WEB_PREVIEW_REF_START -->
 ## Browser workspace informational preview (coming soon)
 

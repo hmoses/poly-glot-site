@@ -1,0 +1,610 @@
+{
+  "EN": {
+    "heading": "How it works",
+    "previous": "Previous",
+    "next": "Next",
+    "steps": [
+      "What do you want to accomplish? Write · Revise · Analyze · Debug · Create · Custom task",
+      "Choose Document or Code and attach a file or paste your source. Drop a code file from VS Code or paste code here",
+      "Describe the task, choose an AI and prepare the prompt. Use your existing AI subscriptions. Open the provider’s Work interface where available, then paste and submit your task.",
+      "Copy task → Open workspace. Choose this feature in the provider if available, then paste and send your task there. Availability, sign-in, plans, limits and costs depend on the provider; Poly-Glot does not include these features. Return to Work and paste the reply.",
+      "Compare (optional) · Paste a reply or choose one from the AI cards. Review and edit before export.",
+      "Review and edit the result, select a format, then export.",
+      "Save project · Resume project · Export encrypted project · Import encrypted project · .pgwork · Encrypted on this device. No automatic sync.",
+      "New workflow · Load draft · Save only reusable instructions, not source, results or credentials. Review before saving on this device."
+    ],
+    "historical": "Recorded on an earlier AI Work preview."
+  },
+  "ES": {
+    "heading": "Cómo funciona",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "steps": [
+      "¿Qué quieres lograr? Redactar · Revisar · Analizar · Depurar · Crear · Tarea personalizada",
+      "Elige Documento o Código y adjunta un archivo o pega la fuente. Arrastra un archivo de código desde VS Code o pega código aquí",
+      "Describe la tarea, elige una IA y prepara el prompt. Usa tus suscripciones de IA existentes. Abre la interfaz Work del proveedor, si está disponible, pega tu tarea y envíala.",
+      "Copiar tarea → Abrir espacio de trabajo. Elige esta función en el proveedor si está disponible y pega y envía allí tu tarea. La disponibilidad, el acceso, los planes, los límites y los costes dependen del proveedor; Poly-Glot no incluye estas funciones. Vuelve a Trabajo y pega la respuesta.",
+      "Comparar (opcional) · Pega una respuesta o elige una de las tarjetas de IA. Revisa y edita antes de exportar.",
+      "Revisa y edita el resultado, selecciona un formato y exporta.",
+      "Guardar proyecto · Reanudar proyecto · Exportar proyecto cifrado · Importar proyecto cifrado · .pgwork · Cifrado en este dispositivo. Sin sincronización automática.",
+      "Nuevo flujo · Cargar borrador · Guarda solo instrucciones reutilizables, no fuentes, resultados ni credenciales. Revisa antes de guardar en este dispositivo."
+    ],
+    "historical": "Grabado en una vista previa anterior del Trabajo con IA."
+  },
+  "FR": {
+    "heading": "Comment ça marche",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "steps": [
+      "Que souhaitez-vous accomplir ? Rédiger · Réviser · Analyser · Déboguer · Créer · Tâche personnalisée",
+      "Choisissez Document ou Code et joignez un fichier ou collez la source. Déposez un fichier de code depuis VS Code ou collez le code ici",
+      "Décrivez la tâche, choisissez une IA et préparez le prompt. Utilisez vos abonnements IA existants. Ouvrez l’espace Work du fournisseur, s’il est disponible, puis collez et envoyez votre tâche.",
+      "Copier la tâche → Ouvrir l’espace de travail. Choisissez cette fonction chez le fournisseur si elle est disponible, puis collez et envoyez votre tâche. La disponibilité, la connexion, les offres, les limites et les coûts dépendent du fournisseur ; Poly-Glot n’inclut pas ces fonctions. Revenez à Travail et collez la réponse.",
+      "Comparer (facultatif) · Collez une réponse ou choisissez-en une dans les cartes IA. Révisez et modifiez avant d’exporter.",
+      "Révisez et modifiez le résultat, choisissez un format, puis exportez.",
+      "Enregistrer le projet · Reprendre le projet · Exporter le projet chiffré · Importer le projet chiffré · .pgwork · Chiffré sur cet appareil. Pas de synchronisation automatique.",
+      "Nouveau flux · Charger le brouillon · Enregistrez uniquement les instructions réutilisables, pas les sources, résultats ou identifiants. Vérifiez avant d’enregistrer sur cet appareil."
+    ],
+    "historical": "Enregistré avec une version précédente du Travail avec l’IA."
+  },
+  "DE": {
+    "heading": "So funktioniert es",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "steps": [
+      "Was möchten Sie erreichen? Schreiben · Überarbeiten · Analysieren · Debuggen · Erstellen · Eigene Aufgabe",
+      "Wählen Sie Dokument oder Code und hängen Sie eine Datei an oder fügen Sie die Quelle ein. Codedatei aus VS Code ablegen oder Code hier einfügen",
+      "Beschreiben Sie die Aufgabe, wählen Sie eine KI und bereiten Sie den Prompt vor. Nutzen Sie Ihre bestehenden KI-Abonnements. Öffnen Sie, sofern verfügbar, die Work-Oberfläche des Anbieters, fügen Sie Ihre Aufgabe ein und senden Sie sie ab.",
+      "Aufgabe kopieren → Arbeitsbereich öffnen. Wähle diese Funktion beim Anbieter, falls verfügbar, und füge dort deine Aufgabe ein und sende sie. Verfügbarkeit, Anmeldung, Tarife, Limits und Kosten hängen vom Anbieter ab; Poly-Glot enthält diese Funktionen nicht. Kehren Sie zu Arbeit zurück und fügen Sie die Antwort ein.",
+      "Vergleichen (optional) · Fügen Sie eine Antwort ein oder wählen Sie eine KI-Karte aus. Prüfen und bearbeiten Sie vor dem Export.",
+      "Prüfen und bearbeiten Sie das Ergebnis, wählen Sie ein Format und exportieren Sie.",
+      "Projekt speichern · Projekt fortsetzen · Verschlüsseltes Projekt exportieren · Verschlüsseltes Projekt importieren · .pgwork · Auf diesem Gerät verschlüsselt. Keine automatische Synchronisierung.",
+      "Neuer Arbeitsablauf · Entwurf laden · Speichere nur wiederverwendbare Anweisungen, keine Quellen, Ergebnisse oder Zugangsdaten. Prüfe alles vor dem Speichern auf diesem Gerät."
+    ],
+    "historical": "Aufgenommen in einer früheren KI-Arbeit-Vorschau."
+  },
+  "IT": {
+    "heading": "Come funziona",
+    "previous": "Indietro",
+    "next": "Avanti",
+    "steps": [
+      "Che cosa vuoi ottenere? Scrivere · Revisionare · Analizzare · Correggere il codice · Creare · Attività personalizzata",
+      "Scegli Documento o Codice e allega un file o incolla la fonte. Trascina un file di codice da VS Code o incolla il codice qui",
+      "Descrivi l’attività, scegli un’IA e prepara il prompt. Usa i tuoi abbonamenti IA esistenti. Apri l’interfaccia Work del fornitore, se disponibile, quindi incolla e invia il tuo compito.",
+      "Copia attività → Apri area di lavoro. Se disponibile, scegli questa funzione nel servizio, quindi incolla e invia l’attività. Disponibilità, accesso, piani, limiti e costi dipendono dal fornitore; Poly-Glot non include queste funzioni. Torna a Lavoro e incolla la risposta.",
+      "Confrontare (facoltativo) · Incolla una risposta o scegline una dalle schede IA. Rivedi e modifica prima di esportare.",
+      "Rivedi e modifica il risultato, seleziona un formato ed esporta.",
+      "Salva progetto · Riprendi progetto · Esporta progetto cifrato · Importa progetto cifrato · .pgwork · Cifrato su questo dispositivo. Nessuna sincronizzazione automatica.",
+      "Nuovo flusso · Carica bozza · Salva solo istruzioni riutilizzabili, non fonti, risultati o credenziali. Verifica prima di salvare su questo dispositivo."
+    ],
+    "historical": "Registrato in un'anteprima precedente della Lavoro con IA."
+  },
+  "PT": {
+    "heading": "Como funciona",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "steps": [
+      "O que você quer realizar? Escrever · Revisar · Analisar · Depurar · Criar · Tarefa personalizada",
+      "Escolha Documento ou Código e anexe um ficheiro ou cole a fonte. Arraste um arquivo de código do VS Code ou cole o código aqui",
+      "Descreva a tarefa, escolha uma IA e prepare a instrução. Use suas assinaturas de IA existentes. Abra a interface Work do provedor, se disponível, cole sua tarefa e envie.",
+      "Copiar tarefa → Abrir espaço de trabalho. Escolha esta função no serviço, se disponível, e cole e envie sua tarefa. A disponibilidade, o início de sessão, os planos, os limites e os custos dependem do fornecedor; Poly-Glot não inclui estas funcionalidades. Volte a Trabalho e cole a resposta.",
+      "Comparar (opcional) · Cole uma resposta ou escolha uma dos cartões de IA. Reveja e edite antes de exportar.",
+      "Reveja e edite o resultado, selecione um formato e exporte.",
+      "Guardar projeto · Retomar projeto · Exportar projeto cifrado · Importar projeto cifrado · .pgwork · Cifrado neste dispositivo. Sem sincronização automática.",
+      "Novo fluxo · Carregar rascunho · Salve apenas instruções reutilizáveis, não fontes, resultados ou credenciais. Revise antes de salvar neste dispositivo."
+    ],
+    "historical": "Gravado em uma prévia anterior do Trabalho com IA."
+  },
+  "NL": {
+    "heading": "Hoe het werkt",
+    "previous": "Vorige",
+    "next": "Volgende",
+    "steps": [
+      "Wat wilt u bereiken? Schrijven · Herzien · Analyseren · Debuggen · Maken · Eigen taak",
+      "Kies Document of Code en voeg een bestand toe of plak de bron. Sleep een codebestand uit VS Code of plak hier code",
+      "Beschrijf de taak, kies een AI en bereid de prompt voor. Gebruik je bestaande AI-abonnementen. Open de Work-interface van de aanbieder indien beschikbaar, plak je taak en verstuur deze.",
+      "Taak kopiëren → Werkruimte openen. Kies deze functie bij de aanbieder indien beschikbaar, plak de taak en verstuur deze daar. Beschikbaarheid, aanmelding, abonnementen, limieten en kosten hangen af van de aanbieder; Poly-Glot bevat deze functies niet. Ga terug naar Werk en plak het antwoord.",
+      "Vergelijken (optioneel) · Plak een antwoord of kies er een op de AI-kaarten. Controleer en bewerk vóór export.",
+      "Controleer en bewerk het resultaat, kies een formaat en exporteer.",
+      "Project opslaan · Project hervatten · Versleuteld project exporteren · Versleuteld project importeren · .pgwork · Versleuteld op dit apparaat. Geen automatische synchronisatie.",
+      "Nieuwe workflow · Concept laden · Sla alleen herbruikbare instructies op, geen bronnen, resultaten of inloggegevens. Controleer dit vóór opslag op dit apparaat."
+    ],
+    "historical": "Opgenomen in een eerdere preview van de AI-werk."
+  },
+  "RU": {
+    "heading": "Как это работает",
+    "previous": "Назад",
+    "next": "Далее",
+    "steps": [
+      "Чего вы хотите достичь? Написать · Доработать · Проанализировать · Отладить · Создать · Своя задача",
+      "Выберите Документ или Код и прикрепите файл либо вставьте источник. Перетащите файл кода из VS Code или вставьте код сюда",
+      "Опишите задачу, выберите ИИ и подготовьте запрос. Используйте свои действующие подписки на ИИ. Откройте интерфейс Work провайдера, если он доступен, вставьте и отправьте задачу.",
+      "Копировать задачу → Открыть рабочую область. Выберите эту функцию у поставщика, если она доступна, вставьте и отправьте задачу. Доступность, вход, тарифы, лимиты и стоимость зависят от поставщика; Poly-Glot не включает эти функции. Вернитесь в Работу и вставьте ответ.",
+      "Сравнить (необязательно) · Вставьте ответ или выберите его на карточке ИИ. Проверьте и отредактируйте перед экспортом.",
+      "Проверьте и отредактируйте результат, выберите формат и экспортируйте.",
+      "Сохранить проект · Продолжить проект · Экспортировать зашифрованный проект · Импортировать зашифрованный проект · .pgwork · Зашифровано на этом устройстве. Автосинхронизации нет.",
+      "Новый процесс · Загрузить черновик · Сохраняйте только повторно используемые инструкции, а не источники, результаты или учётные данные. Проверьте перед сохранением на этом устройстве."
+    ],
+    "historical": "Записано в предыдущей предварительной версии Работа с ИИ."
+  },
+  "ZH": {
+    "heading": "使用方法",
+    "previous": "上一步",
+    "next": "下一步",
+    "steps": [
+      "您希望完成什么？ 撰写 · 修订 · 分析 · 调试 · 创建 · 自定义任务",
+      "选择文档或代码，附加文件或粘贴源内容。 从 VS Code 拖入代码文件，或在此粘贴代码",
+      "描述任务，选择 AI 并准备提示。 使用您现有的 AI 订阅。打开提供商的 Work 界面（如有），然后粘贴并提交任务。",
+      "复制任务 → 打开工作区. 如果服务提供此功能，请选择该功能，然后在其中粘贴并发送任务。 可用性、登录、套餐、限制和费用取决于提供商；Poly-Glot 不包含这些功能。返回工作并粘贴回复。",
+      "比较（可选） · 粘贴回复或从 AI 卡片中选择回复。导出前检查并编辑。",
+      "检查并编辑结果，选择格式，然后导出。",
+      "保存项目 · 继续项目 · 导出加密项目 · 导入加密项目 · .pgwork · 仅在此设备加密保存，不自动同步。",
+      "新建工作流程 · 加载草稿 · 仅保存可复用指令，不保存源内容、结果或凭据。保存到此设备前请检查。"
+    ],
+    "historical": "录制于较早的AI 工作预览版本。"
+  },
+  "ZH_TW": {
+    "heading": "使用方法",
+    "previous": "上一步",
+    "next": "下一步",
+    "steps": [
+      "您想完成什麼？ 撰寫 · 修訂 · 分析 · 除錯 · 建立 · 自訂任務",
+      "選擇文件或程式碼，附加檔案或貼上來源。 從 VS Code 拖入程式碼檔案，或在此貼上程式碼",
+      "描述任務、選擇 AI 並準備提示。 使用您現有的 AI 訂閱。開啟供應商的 Work 介面（如有），然後貼上並提交任務。",
+      "複製任務 → 開啟工作區. 如果服務提供此功能，請選取該功能，然後在其中貼上並傳送任務。 可用性、登入、方案、限制與費用取決於提供者；Poly-Glot 不包含這些功能。返回工作並貼上回覆。",
+      "比較（選用） · 貼上回覆或從 AI 卡片選取回覆。匯出前先檢閱並編輯。",
+      "檢閱並編輯結果、選擇格式，然後匯出。",
+      "儲存專案 · 繼續專案 · 匯出加密專案 · 匯入加密專案 · .pgwork · 僅在此裝置加密儲存，不自動同步。",
+      "新增工作流程 · 載入草稿 · 僅儲存可重複使用的指示，不儲存來源、結果或憑證。儲存至此裝置前請先檢查。"
+    ],
+    "historical": "錄製於較早的AI 工作預覽版本。"
+  },
+  "JA": {
+    "heading": "使い方",
+    "previous": "戻る",
+    "next": "次へ",
+    "steps": [
+      "何を達成したいですか？ 執筆 · 改訂 · 分析 · デバッグ · 作成 · カスタムタスク",
+      "文書またはコードを選び、ファイルを添付するかソースを貼り付けます。 VS Code からコードファイルをドロップするか、ここにコードを貼り付け",
+      "タスクを説明し、AI を選び、プロンプトを準備します。 既存の AI サブスクリプションを使用してください。提供元の Work 画面が利用可能なら開き、タスクを貼り付けて送信します。",
+      "タスクをコピー → ワークスペースを開く. AIサービスでこの機能が利用可能な場合は選択し、タスクを貼り付けて送信してください。 提供状況、ログイン、プラン、制限、料金は提供元によって異なり、Poly-Glotにこれらの機能は含まれません。作業に戻って回答を貼り付けます。",
+      "比較（任意） · 回答を貼り付けるか、AI カードから選択します。書き出す前に確認・編集してください。",
+      "結果を確認・編集し、形式を選んで書き出します。",
+      "プロジェクトを保存 · プロジェクトを再開 · 暗号化プロジェクトをエクスポート · 暗号化プロジェクトをインポート · .pgwork · この端末で暗号化します。自動同期はありません。",
+      "新規ワークフロー · 下書きを読み込む · 再利用できる指示のみを保存し、ソース、結果、認証情報は保存しません。この端末に保存する前に確認してください。"
+    ],
+    "historical": "以前のAI 作業のプレビューを収録したものです。"
+  },
+  "KO": {
+    "heading": "사용 방법",
+    "previous": "이전",
+    "next": "다음",
+    "steps": [
+      "무엇을 완성하고 싶으신가요? 작성 · 수정 · 분석 · 디버깅 · 생성 · 맞춤 작업",
+      "문서 또는 코드를 선택하고 파일을 첨부하거나 원본을 붙여넣으세요. VS Code에서 코드 파일을 끌어오거나 여기에 코드 붙여넣기",
+      "작업을 설명하고 AI를 선택한 다음 프롬프트를 준비하세요. 기존 AI 구독을 사용하세요. 제공업체의 Work 인터페이스가 있으면 열고 작업을 붙여넣어 제출하세요.",
+      "작업 복사 → 작업 공간 열기. 제공업체에서 이 기능을 사용할 수 있으면 선택한 후 작업을 붙여넣고 전송하세요. 사용 가능 여부, 로그인, 요금제, 제한 및 비용은 제공업체에 따라 다르며 Poly-Glot에는 이러한 기능이 포함되지 않습니다. 작업으로 돌아와 답변을 붙여넣으세요.",
+      "비교(선택 사항) · 응답을 붙여넣거나 AI 카드에서 선택하세요. 내보내기 전에 검토하고 편집하세요.",
+      "결과를 검토하고 편집한 뒤 형식을 선택해 내보내세요.",
+      "프로젝트 저장 · 프로젝트 계속 · 암호화 프로젝트 내보내기 · 암호화 프로젝트 가져오기 · .pgwork · 이 기기에 암호화합니다. 자동 동기화는 하지 않습니다.",
+      "새 워크플로 · 초안 불러오기 · 소스, 결과 또는 인증 정보가 아닌 재사용 가능한 지침만 저장합니다. 이 기기에 저장하기 전에 검토하세요."
+    ],
+    "historical": "이전 AI 작업 미리보기에서 녹화했습니다."
+  },
+  "AR": {
+    "heading": "كيف يعمل",
+    "previous": "السابق",
+    "next": "التالي",
+    "steps": [
+      "ما الذي تريد إنجازه؟ كتابة · مراجعة · تحليل · تصحيح الأخطاء · إنشاء · مهمة مخصصة",
+      "اختر مستندًا أو كودًا وأرفق ملفًا أو الصق المصدر. أفلت ملف كود من VS Code أو الصق الكود هنا",
+      "صِف المهمة واختر ذكاءً اصطناعيًا وحضّر الموجه. استخدم اشتراكات الذكاء الاصطناعي الحالية. افتح واجهة Work لدى المزود إن توفرت، ثم الصق مهمتك وأرسلها.",
+      "نسخ المهمة → فتح مساحة العمل. اختر هذه الميزة لدى مزود الخدمة إن كانت متاحة، ثم الصق مهمتك وأرسلها هناك. يعتمد التوفر وتسجيل الدخول والخطط والحدود والتكاليف على المزود؛ ولا يتضمن Poly-Glot هذه الميزات. ارجع إلى العمل والصق الرد.",
+      "المقارنة (اختياري) · الصق ردًا أو اختر واحدًا من بطاقات الذكاء الاصطناعي. راجع وحرر قبل التصدير.",
+      "راجع النتيجة وحررها، واختر الصيغة، ثم صدّرها.",
+      "حفظ المشروع · استئناف المشروع · تصدير مشروع مشفر · استيراد مشروع مشفر · .pgwork · مشفر على هذا الجهاز. لا مزامنة تلقائية.",
+      "سير عمل جديد · تحميل المسودة · احفظ التعليمات القابلة لإعادة الاستخدام فقط، وليس المصادر أو النتائج أو بيانات الاعتماد. راجعها قبل الحفظ على هذا الجهاز."
+    ],
+    "historical": "سُجّل في معاينة سابقة لالعمل بالذكاء الاصطناعي."
+  },
+  "HI": {
+    "heading": "यह कैसे काम करता है",
+    "previous": "पिछला",
+    "next": "अगला",
+    "steps": [
+      "आप क्या पूरा करना चाहते हैं? लिखें · संशोधित करें · विश्लेषण करें · डीबग करें · बनाएँ · कस्टम कार्य",
+      "दस्तावेज़ या कोड चुनें और फ़ाइल जोड़ें या स्रोत चिपकाएँ। VS Code से कोड फ़ाइल छोड़ें या यहाँ कोड पेस्ट करें",
+      "कार्य बताएँ, AI चुनें और प्रॉम्प्ट तैयार करें। अपने मौजूदा AI सब्सक्रिप्शन इस्तेमाल करें। उपलब्ध होने पर प्रदाता का Work इंटरफ़ेस खोलें, फिर अपना कार्य पेस्ट करके भेजें।",
+      "कार्य कॉपी करें → कार्यस्थल खोलें. यदि उपलब्ध हो, तो प्रदाता में यह सुविधा चुनें और वहाँ अपना कार्य पेस्ट करके भेजें। उपलब्धता, साइन-इन, योजनाएँ, सीमाएँ और लागत प्रदाता पर निर्भर हैं; Poly-Glot में ये सुविधाएँ शामिल नहीं हैं। कार्य पर वापस आकर उत्तर पेस्ट करें।",
+      "तुलना करें (वैकल्पिक) · उत्तर चिपकाएँ या AI कार्ड से चुनें। निर्यात से पहले समीक्षा और संपादन करें।",
+      "परिणाम की समीक्षा और संपादन करें, प्रारूप चुनें और निर्यात करें।",
+      "परियोजना सहेजें · परियोजना जारी रखें · एन्क्रिप्टेड परियोजना निर्यात करें · एन्क्रिप्टेड परियोजना आयात करें · .pgwork · इस डिवाइस पर एन्क्रिप्टेड। स्वचालित सिंक नहीं।",
+      "नया कार्यप्रवाह · ड्राफ़्ट लोड करें · केवल पुनः उपयोग योग्य निर्देश सहेजें, स्रोत, परिणाम या क्रेडेंशियल नहीं। इस डिवाइस पर सहेजने से पहले समीक्षा करें।"
+    ],
+    "historical": "AI कार्य के पुराने पूर्वावलोकन में रिकॉर्ड किया गया।"
+  },
+  "BN": {
+    "heading": "এটি কীভাবে কাজ করে",
+    "previous": "আগের",
+    "next": "পরের",
+    "steps": [
+      "আপনি কী সম্পন্ন করতে চান? লিখুন · সংশোধন করুন · বিশ্লেষণ করুন · ডিবাগ করুন · তৈরি করুন · নিজস্ব কাজ",
+      "নথি বা কোড বেছে নিয়ে ফাইল সংযুক্ত করুন বা উৎস পেস্ট করুন। VS Code থেকে কোড ফাইল ড্রপ করুন বা এখানে কোড পেস্ট করুন",
+      "কাজটি বর্ণনা করুন, AI বেছে নিন ও প্রম্পট প্রস্তুত করুন। বিদ্যমান AI সাবস্ক্রিপশন ব্যবহার করুন। উপলব্ধ হলে প্রদানকারীর Work ইন্টারফেস খুলে আপনার কাজ পেস্ট করে পাঠান।",
+      "কাজ কপি করুন → কর্মক্ষেত্র খুলুন. সুবিধাটি থাকলে সেবাদাতার কাছে সেটি বেছে নিয়ে সেখানে কাজটি পেস্ট করে পাঠান। প্রাপ্যতা, সাইন-ইন, প্ল্যান, সীমা ও খরচ প্রদানকারীর ওপর নির্ভর করে; Poly-Glot এই সুবিধাগুলো অন্তর্ভুক্ত করে না। কাজে ফিরে উত্তর পেস্ট করুন।",
+      "তুলনা (ঐচ্ছিক) · উত্তর পেস্ট করুন বা AI কার্ড থেকে বেছে নিন। রপ্তানির আগে পর্যালোচনা ও সম্পাদনা করুন।",
+      "ফলাফল পর্যালোচনা ও সম্পাদনা করুন, ফরম্যাট বেছে নিয়ে রপ্তানি করুন।",
+      "প্রকল্প সংরক্ষণ · প্রকল্প আবার চালু করুন · এনক্রিপ্টেড প্রকল্প রপ্তানি · এনক্রিপ্টেড প্রকল্প আমদানি · .pgwork · এই ডিভাইসে এনক্রিপ্ট করা। স্বয়ংক্রিয় সিঙ্ক নেই।",
+      "নতুন কর্মপ্রবাহ · খসড়া লোড করুন · শুধু পুনঃব্যবহারযোগ্য নির্দেশনা সংরক্ষণ করুন, উৎস, ফলাফল বা পরিচয়পত্র নয়। এই ডিভাইসে সংরক্ষণের আগে পর্যালোচনা করুন।"
+    ],
+    "historical": "AI কাজের আগের প্রিভিউতে রেকর্ড করা।"
+  },
+  "TR": {
+    "heading": "Nasıl çalışır",
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "steps": [
+      "Neyi başarmak istiyorsunuz? Yaz · Gözden geçir · Analiz et · Hata ayıkla · Oluştur · Özel görev",
+      "Belge veya Kod'u seçin, dosya ekleyin veya kaynağı yapıştırın. VS Code'dan kod dosyası bırakın veya kodu buraya yapıştırın",
+      "Görevi açıklayın, yapay zekâ seçin ve istemi hazırlayın. Mevcut yapay zekâ aboneliklerinizi kullanın. Varsa sağlayıcının Work arayüzünü açın, görevinizi yapıştırıp gönderin.",
+      "Görevi kopyala → Çalışma alanını aç. Varsa sağlayıcıda bu özelliği seçin, görevinizi oraya yapıştırıp gönderin. Kullanılabilirlik, oturum açma, planlar, sınırlar ve ücretler sağlayıcıya bağlıdır; Poly-Glot bu özellikleri içermez. İş bölümüne dönüp yanıtı yapıştırın.",
+      "Karşılaştır (isteğe bağlı) · Bir yanıt yapıştırın veya yapay zekâ kartlarından seçin. Dışa aktarmadan önce inceleyip düzenleyin.",
+      "Sonucu inceleyip düzenleyin, biçim seçin ve dışa aktarın.",
+      "Projeyi kaydet · Projeyi sürdür · Şifreli projeyi dışa aktar · Şifreli projeyi içe aktar · .pgwork · Bu cihazda şifrelenir. Otomatik eşitleme yoktur.",
+      "Yeni iş akışı · Taslağı yükle · Yalnızca yeniden kullanılabilir talimatları kaydedin; kaynakları, sonuçları veya kimlik bilgilerini kaydetmeyin. Bu cihazda kaydetmeden önce inceleyin."
+    ],
+    "historical": "Yapay zekâ ile çalışmanun önceki önizlemesinde kaydedildi."
+  },
+  "PL": {
+    "heading": "Jak to działa",
+    "previous": "Wstecz",
+    "next": "Dalej",
+    "steps": [
+      "Co chcesz osiągnąć? Napisz · Popraw · Analizuj · Debuguj · Utwórz · Własne zadanie",
+      "Wybierz Dokument lub Kod, dołącz plik lub wklej źródło. Upuść plik kodu z VS Code lub wklej kod tutaj",
+      "Opisz zadanie, wybierz AI i przygotuj polecenie. Korzystaj z dotychczasowych subskrypcji AI. Otwórz interfejs Work dostawcy, jeśli jest dostępny, wklej zadanie i je wyślij.",
+      "Kopiuj zadanie → Otwórz obszar roboczy. Wybierz tę funkcję u dostawcy, jeśli jest dostępna, a następnie wklej i wyślij zadanie. Dostępność, logowanie, plany, limity i koszty zależą od dostawcy; Poly-Glot nie obejmuje tych funkcji. Wróć do Pracy i wklej odpowiedź.",
+      "Porównaj (opcjonalnie) · Wklej odpowiedź lub wybierz ją z kart AI. Sprawdź i edytuj przed eksportem.",
+      "Sprawdź i edytuj wynik, wybierz format i wyeksportuj.",
+      "Zapisz projekt · Wznów projekt · Eksportuj zaszyfrowany projekt · Importuj zaszyfrowany projekt · .pgwork · Zaszyfrowane na tym urządzeniu. Bez automatycznej synchronizacji.",
+      "Nowy przepływ · Wczytaj szkic · Zapisuj tylko instrukcje wielokrotnego użytku, nie źródła, wyniki ani dane logowania. Sprawdź przed zapisaniem na tym urządzeniu."
+    ],
+    "historical": "Nagrano we wcześniejszej wersji podglądu Praca z AI."
+  },
+  "SV": {
+    "heading": "Så fungerar det",
+    "previous": "Föregående",
+    "next": "Nästa",
+    "steps": [
+      "Vad vill du åstadkomma? Skriv · Revidera · Analysera · Felsök · Skapa · Egen uppgift",
+      "Välj Dokument eller Kod och bifoga en fil eller klistra in källan. Släpp en kodfil från VS Code eller klistra in kod här",
+      "Beskriv uppgiften, välj en AI och förbered prompten. Använd dina befintliga AI-prenumerationer. Öppna leverantörens Work-gränssnitt om det finns, klistra in uppgiften och skicka den.",
+      "Kopiera uppgift → Öppna arbetsyta. Välj funktionen hos leverantören om den är tillgänglig, klistra sedan in och skicka uppgiften. Tillgänglighet, inloggning, abonnemang, gränser och kostnader beror på leverantören; dessa funktioner ingår inte i Poly-Glot. Gå tillbaka till Arbete och klistra in svaret.",
+      "Jämför (valfritt) · Klistra in ett svar eller välj ett från AI-korten. Granska och redigera före export.",
+      "Granska och redigera resultatet, välj format och exportera.",
+      "Spara projekt · Återuppta projekt · Exportera krypterat projekt · Importera krypterat projekt · .pgwork · Krypterat på denna enhet. Ingen automatisk synkronisering.",
+      "Nytt arbetsflöde · Läs in utkast · Spara endast återanvändbara instruktioner, inte källor, resultat eller autentiseringsuppgifter. Granska innan du sparar på enheten."
+    ],
+    "historical": "Inspelat i en tidigare förhandsversion av AI-arbete."
+  },
+  "NO": {
+    "heading": "Slik fungerer det",
+    "previous": "Forrige",
+    "next": "Neste",
+    "steps": [
+      "Hva vil du oppnå? Skriv · Revider · Analyser · Feilsøk · Opprett · Egen oppgave",
+      "Velg Dokument eller Kode og legg ved en fil eller lim inn kilden. Slipp en kodefil fra VS Code eller lim inn kode her",
+      "Beskriv oppgaven, velg en KI og klargjør ledeteksten. Bruk dine eksisterende KI-abonnementer. Åpne leverandørens Work-grensesnitt hvis det er tilgjengelig, lim inn oppgaven og send den.",
+      "Kopier oppgave → Åpne arbeidsområde. Velg funksjonen hos leverandøren hvis tilgjengelig, lim inn og send oppgaven der. Tilgjengelighet, innlogging, abonnementer, grenser og kostnader avhenger av leverandøren; disse funksjonene inngår ikke i Poly-Glot. Gå tilbake til Arbeid og lim inn svaret.",
+      "Sammenlign (valgfritt) · Lim inn et svar eller velg fra KI-kortene. Gjennomgå og rediger før eksport.",
+      "Gjennomgå og rediger resultatet, velg format og eksporter.",
+      "Lagre prosjekt · Fortsett prosjekt · Eksporter kryptert prosjekt · Importer kryptert prosjekt · .pgwork · Kryptert på denne enheten. Ingen automatisk synkronisering.",
+      "Ny arbeidsflyt · Last inn utkast · Lagre bare gjenbrukbare instruksjoner, ikke kilder, resultater eller påloggingsopplysninger. Se gjennom før lagring på denne enheten."
+    ],
+    "historical": "Spilt inn i en tidligere forhåndsvisning av KI-arbeid."
+  },
+  "DA": {
+    "heading": "Sådan fungerer det",
+    "previous": "Forrige",
+    "next": "Næste",
+    "steps": [
+      "Hvad vil du opnå? Skriv · Revidér · Analysér · Fejlfind · Opret · Egen opgave",
+      "Vælg Dokument eller Kode, og vedhæft en fil eller indsæt kilden. Slip en kodefil fra VS Code, eller indsæt kode her",
+      "Beskriv opgaven, vælg en AI, og klargør prompten. Brug dine eksisterende AI-abonnementer. Åbn udbyderens Work-grænseflade, hvis den er tilgængelig, indsæt opgaven og send den.",
+      "Kopiér opgave → Åbn arbejdsområde. Vælg funktionen hos udbyderen, hvis den er tilgængelig, og indsæt og send opgaven der. Tilgængelighed, login, abonnementer, grænser og priser afhænger af udbyderen; Poly-Glot indeholder ikke disse funktioner. Gå tilbage til Arbejde og indsæt svaret.",
+      "Sammenlign (valgfrit) · Indsæt et svar eller vælg fra AI-kortene. Gennemgå og rediger før eksport.",
+      "Gennemgå og rediger resultatet, vælg format, og eksportér.",
+      "Gem projekt · Genoptag projekt · Eksportér krypteret projekt · Importér krypteret projekt · .pgwork · Krypteret på denne enhed. Ingen automatisk synkronisering.",
+      "Ny arbejdsgang · Indlæs kladde · Gem kun genanvendelige instruktioner, ikke kilder, resultater eller legitimationsoplysninger. Gennemgå før lagring på denne enhed."
+    ],
+    "historical": "Optaget i en tidligere forhåndsvisning af AI-arbejde."
+  },
+  "FI": {
+    "heading": "Näin se toimii",
+    "previous": "Edellinen",
+    "next": "Seuraava",
+    "steps": [
+      "Mitä haluat saada aikaan? Kirjoita · Muokkaa · Analysoi · Korjaa virheet · Luo · Oma tehtävä",
+      "Valitse Asiakirja tai Koodi ja liitä tiedosto tai lähdeteksti. Pudota kooditiedosto VS Codesta tai liitä koodi tähän",
+      "Kuvaile tehtävä, valitse tekoäly ja valmistele kehote. Käytä nykyisiä tekoälytilauksiasi. Avaa palveluntarjoajan Work-näkymä, jos se on saatavilla, liitä tehtävä ja lähetä se.",
+      "Kopioi tehtävä → Avaa työtila. Valitse toiminto palvelussa, jos se on käytettävissä, ja liitä sekä lähetä tehtävä siellä. Saatavuus, kirjautuminen, tilaukset, rajoitukset ja hinnat riippuvat palveluntarjoajasta; Poly-Glot ei sisällä näitä ominaisuuksia. Palaa Työhön ja liitä vastaus.",
+      "Vertaa (valinnainen) · Liitä vastaus tai valitse se tekoälykorteista. Tarkista ja muokkaa ennen vientiä.",
+      "Tarkista ja muokkaa tulos, valitse muoto ja vie.",
+      "Tallenna projekti · Jatka projektia · Vie salattu projekti · Tuo salattu projekti · .pgwork · Salattu tällä laitteella. Ei automaattista synkronointia.",
+      "Uusi työnkulku · Lataa luonnos · Tallenna vain uudelleenkäytettäviä ohjeita, ei lähteitä, tuloksia tai tunnuksia. Tarkista ennen tallennusta tälle laitteelle."
+    ],
+    "historical": "Tallennettu Tekoälytyö aiemmassa esikatseluversiossa."
+  },
+  "EL": {
+    "heading": "Πώς λειτουργεί",
+    "previous": "Πίσω",
+    "next": "Επόμενο",
+    "steps": [
+      "Τι θέλετε να πετύχετε; Γράψτε · Αναθεωρήστε · Αναλύστε · Διορθώστε σφάλματα · Δημιουργήστε · Προσαρμοσμένη εργασία",
+      "Επιλέξτε Έγγραφο ή Κώδικα και επισυνάψτε αρχείο ή επικολλήστε την πηγή. Σύρετε αρχείο κώδικα από το VS Code ή επικολλήστε κώδικα εδώ",
+      "Περιγράψτε την εργασία, επιλέξτε ΤΝ και προετοιμάστε την προτροπή. Χρησιμοποιήστε τις υπάρχουσες συνδρομές AI. Ανοίξτε το περιβάλλον Work του παρόχου, όπου διατίθεται, και επικολλήστε και υποβάλετε την εργασία σας.",
+      "Αντιγραφή εργασίας → Άνοιγμα χώρου εργασίας. Επιλέξτε τη λειτουργία στον πάροχο, αν είναι διαθέσιμη, και επικολλήστε και στείλτε εκεί την εργασία. Η διαθεσιμότητα, η σύνδεση, τα προγράμματα, τα όρια και το κόστος εξαρτώνται από τον πάροχο· το Poly-Glot δεν περιλαμβάνει αυτές τις λειτουργίες. Επιστρέψτε στην Εργασία και επικολλήστε την απάντηση.",
+      "Συγκρίνετε (προαιρετικά) · Επικολλήστε μια απάντηση ή επιλέξτε από τις κάρτες ΤΝ. Ελέγξτε και επεξεργαστείτε πριν την εξαγωγή.",
+      "Ελέγξτε και επεξεργαστείτε το αποτέλεσμα, επιλέξτε μορφή και εξαγάγετε.",
+      "Αποθήκευση έργου · Συνέχιση έργου · Εξαγωγή κρυπτογραφημένου έργου · Εισαγωγή κρυπτογραφημένου έργου · .pgwork · Κρυπτογράφηση σε αυτή τη συσκευή. Χωρίς αυτόματο συγχρονισμό.",
+      "Νέα ροή εργασίας · Φόρτωση προσχεδίου · Αποθηκεύστε μόνο επαναχρησιμοποιήσιμες οδηγίες, όχι πηγές, αποτελέσματα ή διαπιστευτήρια. Ελέγξτε πριν από την αποθήκευση σε αυτήν τη συσκευή."
+    ],
+    "historical": "Καταγράφηκε σε προηγούμενη προεπισκόπηση της Εργασία με AI."
+  },
+  "HE": {
+    "heading": "איך זה עובד",
+    "previous": "הקודם",
+    "next": "הבא",
+    "steps": [
+      "מה ברצונך להשיג? כתיבה · שכתוב · ניתוח · איתור באגים · יצירה · משימה מותאמת",
+      "בחרו מסמך או קוד וצרפו קובץ או הדביקו את המקור. גרור קובץ קוד מ-VS Code או הדבק כאן קוד",
+      "תארו את המשימה, בחרו AI והכינו את ההנחיה. השתמשו במינויי ה-AI הקיימים שלכם. פתחו את ממשק Work של הספק אם זמין, הדביקו את המשימה ושלחו אותה.",
+      "העתקת משימה → פתיחת סביבת עבודה. בחרו בתכונה אצל הספק אם היא זמינה, והדביקו ושלחו שם את המשימה. הזמינות, ההתחברות, המסלולים, המגבלות והעלויות תלויים בספק; Poly-Glot אינה כוללת תכונות אלה. חזרו לעבודה והדביקו את התשובה.",
+      "השוואה (אופציונלי) · הדביקו תשובה או בחרו אחת מכרטיסי ה־AI. בדקו וערכו לפני הייצוא.",
+      "בדקו וערכו את התוצאה, בחרו פורמט וייצאו.",
+      "שמירת פרויקט · המשך פרויקט · ייצוא פרויקט מוצפן · ייבוא פרויקט מוצפן · .pgwork · מוצפן במכשיר זה. ללא סנכרון אוטומטי.",
+      "תהליך עבודה חדש · טען טיוטה · שמור רק הוראות לשימוש חוזר, לא מקורות, תוצאות או פרטי גישה. בדוק לפני שמירה במכשיר זה."
+    ],
+    "historical": "הוקלט בתצוגה מקדימה קודמת של עבודה עם AI."
+  },
+  "ID": {
+    "heading": "Cara kerjanya",
+    "previous": "Sebelumnya",
+    "next": "Berikutnya",
+    "steps": [
+      "Apa yang ingin Anda capai? Tulis · Revisi · Analisis · Debug · Buat · Tugas khusus",
+      "Pilih Dokumen atau Kode, lalu lampirkan file atau tempel sumber. Jatuhkan file kode dari VS Code atau tempel kode di sini",
+      "Jelaskan tugas, pilih AI, dan siapkan prompt. Gunakan langganan AI yang sudah Anda miliki. Buka antarmuka Work penyedia jika tersedia, lalu tempel dan kirim tugas Anda.",
+      "Salin tugas → Buka ruang kerja. Pilih fitur ini di layanan jika tersedia, lalu tempel dan kirim tugas di sana. Ketersediaan, masuk, paket, batas, dan biaya bergantung pada penyedia; Poly-Glot tidak mencakup fitur ini. Kembali ke Pekerjaan dan tempel balasan.",
+      "Bandingkan (opsional) · Tempel jawaban atau pilih dari kartu AI. Tinjau dan edit sebelum mengekspor.",
+      "Tinjau dan edit hasilnya, pilih format, lalu ekspor.",
+      "Simpan proyek · Lanjutkan proyek · Ekspor proyek terenkripsi · Impor proyek terenkripsi · .pgwork · Dienkripsi di perangkat ini. Tidak ada sinkronisasi otomatis.",
+      "Alur kerja baru · Muat draf · Simpan hanya petunjuk yang dapat digunakan kembali, bukan sumber, hasil, atau kredensial. Tinjau sebelum menyimpan di perangkat ini."
+    ],
+    "historical": "Direkam pada pratinjau Kerja dengan AI sebelumnya."
+  },
+  "MS": {
+    "heading": "Cara ia berfungsi",
+    "previous": "Sebelumnya",
+    "next": "Seterusnya",
+    "steps": [
+      "Apakah yang ingin anda capai? Tulis · Semak semula · Analisis · Nyahpepijat · Cipta · Tugasan tersuai",
+      "Pilih Dokumen atau Kod, lampirkan fail atau tampal sumber. Lepaskan fail kod dari VS Code atau tampal kod di sini",
+      "Terangkan tugas, pilih AI dan sediakan prom. Gunakan langganan AI sedia ada. Buka antara muka Work penyedia jika tersedia, kemudian tampal dan hantar tugasan anda.",
+      "Salin tugas → Buka ruang kerja. Pilih ciri ini dalam perkhidmatan jika tersedia, kemudian tampal dan hantar tugas di sana. Ketersediaan, log masuk, pelan, had dan kos bergantung pada penyedia; Poly-Glot tidak merangkumi ciri ini. Kembali ke Kerja dan tampal balasan.",
+      "Bandingkan (pilihan) · Tampal jawapan atau pilih daripada kad AI. Semak dan edit sebelum eksport.",
+      "Semak dan edit hasil, pilih format, kemudian eksport.",
+      "Simpan projek · Sambung projek · Eksport projek disulitkan · Import projek disulitkan · .pgwork · Disulitkan pada peranti ini. Tiada penyegerakan automatik.",
+      "Aliran kerja baharu · Muatkan draf · Simpan hanya arahan boleh guna semula, bukan sumber, hasil atau kelayakan akses. Semak sebelum menyimpan pada peranti ini."
+    ],
+    "historical": "Dirakam pada pratonton Kerja dengan AI terdahulu."
+  },
+  "TH": {
+    "heading": "วิธีการทำงาน",
+    "previous": "ก่อนหน้า",
+    "next": "ถัดไป",
+    "steps": [
+      "คุณต้องการทำอะไรให้สำเร็จ? เขียน · ปรับปรุง · วิเคราะห์ · แก้จุดบกพร่อง · สร้าง · งานที่กำหนดเอง",
+      "เลือกเอกสารหรือโค้ดแล้วแนบไฟล์หรือวางแหล่งข้อมูล ลากไฟล์โค้ดจาก VS Code หรือวางโค้ดที่นี่",
+      "อธิบายงาน เลือก AI และเตรียมพรอมต์ ใช้การสมัครสมาชิก AI ที่มีอยู่ เปิดอินเทอร์เฟซ Work ของผู้ให้บริการหากมี แล้ววางและส่งงานของคุณ",
+      "คัดลอกงาน → เปิดพื้นที่ทำงาน. เลือกฟีเจอร์นี้ในบริการหากมีให้ใช้ จากนั้นวางและส่งงานที่นั่น ความพร้อมใช้งาน การเข้าสู่ระบบ แพ็กเกจ ข้อจำกัด และค่าใช้จ่ายขึ้นอยู่กับผู้ให้บริการ โดย Poly-Glot ไม่รวมคุณสมบัติเหล่านี้ กลับไปที่งานแล้ววางคำตอบ",
+      "เปรียบเทียบ (ไม่บังคับ) · วางคำตอบหรือเลือกจากการ์ด AI ตรวจสอบและแก้ไขก่อนส่งออก",
+      "ตรวจสอบและแก้ไขผลลัพธ์ เลือกรูปแบบ แล้วส่งออก",
+      "บันทึกโครงการ · ทำโครงการต่อ · ส่งออกโครงการที่เข้ารหัส · นำเข้าโครงการที่เข้ารหัส · .pgwork · เข้ารหัสบนอุปกรณ์นี้ ไม่มีการซิงค์อัตโนมัติ",
+      "เวิร์กโฟลว์ใหม่ · โหลดฉบับร่าง · บันทึกเฉพาะคำสั่งที่ใช้ซ้ำได้ ไม่บันทึกแหล่งข้อมูล ผลลัพธ์ หรือข้อมูลรับรอง ตรวจสอบก่อนบันทึกบนอุปกรณ์นี้"
+    ],
+    "historical": "บันทึกจากงานด้วย AIรุ่นตัวอย่างก่อนหน้า"
+  },
+  "VI": {
+    "heading": "Cách hoạt động",
+    "previous": "Trước",
+    "next": "Tiếp",
+    "steps": [
+      "Bạn muốn hoàn thành việc gì? Viết · Chỉnh sửa · Phân tích · Gỡ lỗi · Tạo · Tác vụ tùy chỉnh",
+      "Chọn Tài liệu hoặc Mã, đính kèm tệp hoặc dán nguồn. Thả tệp mã từ VS Code hoặc dán mã tại đây",
+      "Mô tả nhiệm vụ, chọn AI và chuẩn bị lời nhắc. Dùng các gói đăng ký AI hiện có. Mở giao diện Work của nhà cung cấp nếu có, rồi dán và gửi nhiệm vụ của bạn.",
+      "Sao chép nhiệm vụ → Mở không gian làm việc. Chọn tính năng này ở nhà cung cấp nếu có, rồi dán và gửi nhiệm vụ tại đó. Tính khả dụng, đăng nhập, gói, giới hạn và chi phí tùy nhà cung cấp; Poly-Glot không bao gồm các tính năng này. Quay lại Công việc và dán câu trả lời.",
+      "So sánh (tùy chọn) · Dán câu trả lời hoặc chọn từ các thẻ AI. Xem lại và chỉnh sửa trước khi xuất.",
+      "Xem lại và chỉnh sửa kết quả, chọn định dạng rồi xuất.",
+      "Lưu dự án · Tiếp tục dự án · Xuất dự án đã mã hóa · Nhập dự án đã mã hóa · .pgwork · Mã hóa trên thiết bị này. Không tự động đồng bộ.",
+      "Quy trình mới · Tải bản nháp · Chỉ lưu hướng dẫn có thể dùng lại, không lưu nguồn, kết quả hay thông tin xác thực. Kiểm tra trước khi lưu trên thiết bị này."
+    ],
+    "historical": "Ghi lại từ bản xem trước Công việc với AI trước đây."
+  },
+  "UK": {
+    "heading": "Як це працює",
+    "previous": "Назад",
+    "next": "Далі",
+    "steps": [
+      "Чого ви хочете досягти? Написати · Доопрацювати · Проаналізувати · Налагодити · Створити · Власне завдання",
+      "Виберіть Документ або Код і прикріпіть файл чи вставте джерело. Перетягніть файл коду з VS Code або вставте код сюди",
+      "Опишіть завдання, виберіть ШІ та підготуйте запит. Використовуйте наявні підписки на ШІ. Відкрийте інтерфейс Work постачальника, якщо він доступний, вставте й надішліть завдання.",
+      "Копіювати завдання → Відкрити робочий простір. Виберіть цю функцію в постачальника, якщо доступна, вставте й надішліть завдання. Доступність, вхід, плани, ліміти й вартість залежать від постачальника; Poly-Glot не містить цих функцій. Поверніться до Роботи й вставте відповідь.",
+      "Порівняти (необов’язково) · Вставте відповідь або виберіть її з карток ШІ. Перевірте й відредагуйте перед експортом.",
+      "Перевірте та відредагуйте результат, виберіть формат і експортуйте.",
+      "Зберегти проєкт · Продовжити проєкт · Експортувати зашифрований проєкт · Імпортувати зашифрований проєкт · .pgwork · Зашифровано на цьому пристрої. Без автоматичної синхронізації.",
+      "Новий процес · Завантажити чернетку · Зберігайте лише повторно використовувані інструкції, а не джерела, результати чи облікові дані. Перевірте перед збереженням на цьому пристрої."
+    ],
+    "historical": "Записано в попередній версії перегляду Робота зі ШІ."
+  },
+  "CS": {
+    "heading": "Jak to funguje",
+    "previous": "Zpět",
+    "next": "Další",
+    "steps": [
+      "Čeho chcete dosáhnout? Psát · Přepracovat · Analyzovat · Ladit · Vytvořit · Vlastní úkol",
+      "Vyberte Dokument nebo Kód a přiložte soubor či vložte zdroj. Přetáhněte soubor kódu z VS Code nebo sem vložte kód",
+      "Popište úkol, vyberte AI a připravte zadání. Používejte stávající předplatná AI. Otevřete rozhraní Work poskytovatele, pokud je dostupné, vložte úkol a odešlete jej.",
+      "Kopírovat úkol → Otevřít pracovní prostor. Vyberte tuto funkci u poskytovatele, pokud je dostupná, a vložte a odešlete tam úkol. Dostupnost, přihlášení, tarify, limity a náklady závisí na poskytovateli; Poly-Glot tyto funkce nezahrnuje. Vraťte se do Práce a vložte odpověď.",
+      "Porovnat (volitelné) · Vložte odpověď nebo vyberte z karet AI. Před exportem ji zkontrolujte a upravte.",
+      "Zkontrolujte a upravte výsledek, vyberte formát a exportujte.",
+      "Uložit projekt · Pokračovat v projektu · Exportovat šifrovaný projekt · Importovat šifrovaný projekt · .pgwork · Zašifrováno na tomto zařízení. Bez automatické synchronizace.",
+      "Nový postup · Načíst koncept · Ukládejte pouze opakovaně použitelné pokyny, nikoli zdroje, výsledky nebo přihlašovací údaje. Před uložením na tomto zařízení vše zkontrolujte."
+    ],
+    "historical": "Zaznamenáno v dřívější ukázce Práce s AI."
+  },
+  "RO": {
+    "heading": "Cum funcționează",
+    "previous": "Înapoi",
+    "next": "Înainte",
+    "steps": [
+      "Ce doriți să realizați? Scriere · Revizuire · Analiză · Depanare · Creare · Sarcină personalizată",
+      "Alege Document sau Cod și atașează un fișier ori lipește sursa. Trageți un fișier de cod din VS Code sau lipiți codul aici",
+      "Descrie sarcina, alege un AI și pregătește promptul. Folosiți abonamentele AI existente. Deschideți interfața Work a furnizorului, dacă este disponibilă, apoi lipiți și trimiteți sarcina.",
+      "Copiază sarcina → Deschide spațiul de lucru. Alege această funcție la furnizor dacă este disponibilă, apoi lipește și trimite sarcina acolo. Disponibilitatea, autentificarea, planurile, limitele și costurile depind de furnizor; Poly-Glot nu include aceste funcționalități. Revino la Lucru și lipește răspunsul.",
+      "Comparați (opțional) · Lipește un răspuns sau alege unul din cardurile AI. Verifică și editează înainte de export.",
+      "Verifică și editează rezultatul, alege formatul și exportă.",
+      "Salvează proiectul · Reia proiectul · Exportă proiectul criptat · Importă proiectul criptat · .pgwork · Criptat pe acest dispozitiv. Fără sincronizare automată.",
+      "Flux nou · Încarcă ciorna · Salvează doar instrucțiuni reutilizabile, nu surse, rezultate sau date de autentificare. Verifică înainte de salvarea pe acest dispozitiv."
+    ],
+    "historical": "Înregistrat într-o versiune anterioară de previzualizare a Lucru cu IA."
+  },
+  "HU": {
+    "heading": "Hogyan működik",
+    "previous": "Előző",
+    "next": "Következő",
+    "steps": [
+      "Mit szeretne elérni? Írás · Átdolgozás · Elemzés · Hibakeresés · Létrehozás · Egyéni feladat",
+      "Válaszd a Dokumentum vagy Kód típust, csatolj fájlt vagy illeszd be a forrást. Húzzon ide kódfájlt a VS Code-ból vagy illesszen be kódot",
+      "Írd le a feladatot, válassz AI-t, és készítsd elő a promptot. Használd meglévő AI-előfizetéseidet. Nyisd meg a szolgáltató Work felületét, ha elérhető, majd illeszd be és küldd el a feladatot.",
+      "Feladat másolása → Munkaterület megnyitása. Válaszd ezt a funkciót a szolgáltatónál, ha elérhető, majd illeszd be és küldd el a feladatot. Az elérhetőség, bejelentkezés, csomagok, korlátok és költségek a szolgáltatótól függenek; a Poly-Glot nem tartalmazza ezeket a funkciókat. Térj vissza a Munkához, és illeszd be a választ.",
+      "Összehasonlítás (opcionális) · Illessz be egy választ, vagy válassz az AI-kártyákról. Exportálás előtt ellenőrizd és szerkeszd.",
+      "Ellenőrizd és szerkeszd az eredményt, válassz formátumot, majd exportáld.",
+      "Projekt mentése · Projekt folytatása · Titkosított projekt exportálása · Titkosított projekt importálása · .pgwork · Titkosítva ezen az eszközön. Nincs automatikus szinkronizálás.",
+      "Új munkafolyamat · Piszkozat betöltése · Csak újrahasználható utasításokat ments, ne forrásokat, eredményeket vagy hitelesítő adatokat. Ellenőrizd mentés előtt ezen az eszközön."
+    ],
+    "historical": "A Munka AI-val korábbi előnézetében készült felvétel."
+  },
+  "SK": {
+    "heading": "Ako to funguje",
+    "previous": "Späť",
+    "next": "Ďalej",
+    "steps": [
+      "Čo chcete dosiahnuť? Písať · Prepracovať · Analyzovať · Ladiť · Vytvoriť · Vlastná úloha",
+      "Vyberte Dokument alebo Kód a priložte súbor alebo vložte zdroj. Presuňte súbor kódu z VS Code alebo sem vložte kód",
+      "Opíšte úlohu, vyberte AI a pripravte zadanie. Používajte existujúce predplatné AI. Otvorte rozhranie Work poskytovateľa, ak je dostupné, vložte úlohu a odošlite ju.",
+      "Kopírovať úlohu → Otvoriť pracovný priestor. Vyberte túto funkciu u poskytovateľa, ak je dostupná, a vložte a odošlite tam úlohu. Dostupnosť, prihlásenie, tarify, limity a náklady závisia od poskytovateľa; Poly-Glot tieto funkcie nezahŕňa. Vráťte sa do Práce a vložte odpoveď.",
+      "Porovnať (voliteľné) · Vložte odpoveď alebo vyberte z kariet AI. Pred exportom ju skontrolujte a upravte.",
+      "Skontrolujte a upravte výsledok, vyberte formát a exportujte.",
+      "Uložiť projekt · Pokračovať v projekte · Exportovať šifrovaný projekt · Importovať šifrovaný projekt · .pgwork · Zašifrované na tomto zariadení. Bez automatickej synchronizácie.",
+      "Nový postup · Načítať koncept · Ukladajte iba opakovane použiteľné pokyny, nie zdroje, výsledky ani prihlasovacie údaje. Pred uložením na tomto zariadení ich skontrolujte."
+    ],
+    "historical": "Zaznamenané v predchádzajúcej ukážke Práca s AI."
+  },
+  "HR": {
+    "heading": "Kako funkcionira",
+    "previous": "Prethodno",
+    "next": "Sljedeće",
+    "steps": [
+      "Što želite postići? Napisati · Preraditi · Analizirati · Otkloniti pogreške · Izraditi · Prilagođeni zadatak",
+      "Odaberite Dokument ili Kod i priložite datoteku ili zalijepite izvor. Povucite datoteku koda iz VS Codea ili ovdje zalijepite kôd",
+      "Opišite zadatak, odaberite AI i pripremite upit. Koristite postojeće AI pretplate. Otvorite sučelje Work pružatelja ako je dostupno, zalijepite zadatak i pošaljite ga.",
+      "Kopiraj zadatak → Otvori radni prostor. Odaberi ovu značajku kod pružatelja ako je dostupna, zatim zalijepi i pošalji zadatak. Dostupnost, prijava, paketi, ograničenja i troškovi ovise o pružatelju; Poly-Glot ne uključuje te značajke. Vratite se u Rad i zalijepite odgovor.",
+      "Usporedite (neobavezno) · Zalijepite odgovor ili odaberite s AI kartica. Pregledajte i uredite prije izvoza.",
+      "Pregledajte i uredite rezultat, odaberite format i izvezite.",
+      "Spremi projekt · Nastavi projekt · Izvezi šifrirani projekt · Uvezi šifrirani projekt · .pgwork · Šifrirano na ovom uređaju. Nema automatske sinkronizacije.",
+      "Novi tijek rada · Učitaj skicu · Spremi samo upute za ponovnu uporabu, ne izvore, rezultate ili vjerodajnice. Pregledaj prije spremanja na ovaj uređaj."
+    ],
+    "historical": "Snimljeno u ranijem pregledu Rad s AI-jem."
+  },
+  "CA": {
+    "heading": "Com funciona",
+    "previous": "Anterior",
+    "next": "Següent",
+    "steps": [
+      "Què vols aconseguir? Escriure · Revisar · Analitzar · Depurar · Crear · Tasca personalitzada",
+      "Tria Document o Codi i adjunta un fitxer o enganxa la font. Arrossega un fitxer de codi de VS Code o enganxa codi aquí",
+      "Descriu la tasca, tria una IA i prepara el prompt. Utilitza les teves subscripcions d’IA existents. Obre la interfície Work del proveïdor, si està disponible, enganxa-hi la tasca i envia-la.",
+      "Copia la tasca → Obre l’espai de treball. Tria aquesta funció al proveïdor si està disponible i enganxa i envia-hi la tasca. La disponibilitat, l’inici de sessió, els plans, els límits i els costos depenen del proveïdor; Poly-Glot no inclou aquestes funcions. Torna a Treball i enganxa la resposta.",
+      "Compara (opcional) · Enganxa una resposta o tria'n una de les targetes d'IA. Revisa i edita abans d'exportar.",
+      "Revisa i edita el resultat, tria un format i exporta.",
+      "Desa el projecte · Reprèn el projecte · Exporta el projecte xifrat · Importa el projecte xifrat · .pgwork · Xifrat en aquest dispositiu. Sense sincronització automàtica.",
+      "Flux nou · Carrega l’esborrany · Desa només instruccions reutilitzables, no fonts, resultats ni credencials. Revisa abans de desar en aquest dispositiu."
+    ],
+    "historical": "Enregistrat en una previsualització anterior del Treball amb IA."
+  },
+  "AF": {
+    "heading": "Hoe dit werk",
+    "previous": "Vorige",
+    "next": "Volgende",
+    "steps": [
+      "Wat wil jy bereik? Skryf · Hersien · Ontleed · Ontfout · Skep · Pasgemaakte taak",
+      "Kies Dokument of Kode en heg 'n lêer aan of plak die bron. Sleep ’n kodelêer uit VS Code of plak kode hier",
+      "Beskryf die taak, kies 'n KI en berei die opdrag voor. Gebruik jou bestaande KI-intekeninge. Maak die verskaffer se Work-koppelvlak oop indien beskikbaar, plak jou taak en stuur dit.",
+      "Kopieer taak → Maak werkruimte oop. Kies die funksie by die verskaffer indien beskikbaar, plak en stuur jou taak daar. Beskikbaarheid, aanmelding, planne, perke en koste hang van die verskaffer af; Poly-Glot sluit nie hierdie kenmerke in nie. Keer terug na Werk en plak die antwoord.",
+      "Vergelyk (opsioneel) · Plak 'n antwoord of kies een uit die KI-kaarte. Hersien en wysig voor uitvoer.",
+      "Hersien en wysig die resultaat, kies 'n formaat en voer uit.",
+      "Stoor projek · Hervat projek · Voer geënkripteerde projek uit · Voer geënkripteerde projek in · .pgwork · Geënkripteer op hierdie toestel. Geen outomatiese sinkronisering nie.",
+      "Nuwe werkvloei · Laai konsep · Stoor slegs herbruikbare instruksies, nie bronne, resultate of aanmeldbesonderhede nie. Hersien voor berging op hierdie toestel."
+    ],
+    "historical": "Opgeneem in ’n vorige voorskou van KI-werk."
+  },
+  "SW": {
+    "heading": "Jinsi inavyofanya kazi",
+    "previous": "Iliyotangulia",
+    "next": "Inayofuata",
+    "steps": [
+      "Unataka kukamilisha nini? Andika · Rekebisha · Changanua · Ondoa hitilafu · Unda · Kazi maalum",
+      "Chagua Hati au Msimbo na ambatisha faili au bandika chanzo. Dondosha faili ya msimbo kutoka VS Code au bandika msimbo hapa",
+      "Eleza jukumu, chagua AI na andaa ombi. Tumia usajili wako wa AI uliopo. Fungua kiolesura cha Work cha mtoa huduma kikipatikana, kisha bandika na utume kazi yako.",
+      "Nakili kazi → Fungua eneo la kazi. Chagua kipengele hiki kwa mtoa huduma kikipatikana, kisha bandika na utume kazi yako huko. Upatikanaji, kuingia, mipango, mipaka na gharama hutegemea mtoa huduma; Poly-Glot haijumuishi vipengele hivi. Rudi kwenye Kazi na ubandike jibu.",
+      "Linganisha (hiari) · Bandika jibu au chagua kutoka kadi za AI. Kagua na uhariri kabla ya kuhamisha.",
+      "Kagua na uhariri matokeo, chagua umbizo, kisha hamisha.",
+      "Hifadhi mradi · Endelea na mradi · Hamisha mradi uliosimbwa · Leta mradi uliosimbwa · .pgwork · Umesimbwa kwenye kifaa hiki. Hakuna usawazishaji wa kiotomatiki.",
+      "Mtiririko mpya · Pakia rasimu · Hifadhi maagizo yanayoweza kutumiwa tena pekee, si vyanzo, matokeo au taarifa za kuingia. Kagua kabla ya kuhifadhi kwenye kifaa hiki."
+    ],
+    "historical": "Ilirekodiwa katika hakikisho la awali la Kazi na AI."
+  },
+  "HA": {
+    "heading": "Yadda yake aiki",
+    "previous": "Na baya",
+    "next": "Na gaba",
+    "steps": [
+      "Me kake son cim ma? Rubuta · Gyara · Nazarta · Gyara kurakuran lamba · Ƙirƙira · Aiki na musamman",
+      "Zaɓi Takarda ko Lamba sannan haɗa fayil ko liƙa tushe. Jefa fayil ɗin lamba daga VS Code ko liƙa lamba a nan",
+      "Bayyana aiki, zaɓi AI kuma shirya umarni. Yi amfani da rajistar AI da kake da ita. Buɗe manhajar Work ta mai bayarwa idan akwai, sannan liƙa ka aika aikinka.",
+      "Kwafi aiki → Buɗe wurin aiki. Zaɓi wannan fasalin a wurin mai bayarwa idan yana nan, sannan liƙa ka aika aikinka a can. Samuwa, shiga, tsare-tsare, iyakoki da kuɗi sun dogara ga mai bayarwa; Poly-Glot ba ya haɗa waɗannan fasalolin. Koma Aiki ka liƙa amsar.",
+      "Kwatanta (na zaɓi) · Liƙa amsa ko zaɓi daga katunan AI. Duba kuma gyara kafin fitarwa.",
+      "Duba kuma gyara sakamako, zaɓi tsari, sannan fitar.",
+      "Ajiye aiki · Ci gaba da aiki · Fitar da aikin da aka ɓoye · Shigo da aikin da aka ɓoye · .pgwork · An ɓoye a wannan na’ura. Babu daidaitawa ta atomatik.",
+      "Sabon tsarin aiki · Loda daftari · Ajiye umarnin da za a sake amfani da su kawai, ba tushe, sakamako ko bayanan shiga ba. Duba kafin adanawa a wannan na’ura."
+    ],
+    "historical": "An ɗauki bidiyon a tsohon samfotin Aiki da AI."
+  },
+  "AM": {
+    "heading": "እንዴት ይሰራል",
+    "previous": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "steps": [
+      "ምን ማከናወን ይፈልጋሉ? መጻፍ · ማሻሻል · መተንተን · ስህተት ማረም · መፍጠር · ብጁ ተግባር",
+      "ሰነድ ወይም ኮድ ይምረጡ እና ፋይል ያያይዙ ወይም ምንጩን ይለጥፉ። ከ VS Code የኮድ ፋይል ጎትተው ይጣሉ ወይም ኮድ እዚህ ይለጥፉ",
+      "ተግባሩን ይግለጹ፣ AI ይምረጡና ጥያቄውን ያዘጋጁ። ያሉዎትን የ AI ደንበኝነቶች ይጠቀሙ። የአቅራቢው Work በይነገጽ ካለ ይክፈቱ፣ ከዚያ ስራዎን ለጥፈው ያስገቡ።",
+      "ተግባሩን ቅዳ → የሥራ ቦታ ክፈት. ይህ ባህሪ በአቅራቢው ካለ ምረጥ፣ ተግባርህን እዚያ ለጥፍና ላክ። መገኘት፣ መግባት፣ ዕቅዶች፣ ገደቦችና ወጪዎች በአቅራቢው ይወሰናሉ፤ Poly-Glot እነዚህን ባህሪያት አያካትትም። ወደ ሥራ ተመልሰው መልሱን ይለጥፉ።",
+      "ያወዳድሩ (አማራጭ) · ምላሽ ይለጥፉ ወይም ከ AI ካርዶች ይምረጡ። ከመላክዎ በፊት ይገምግሙና ያርትዑ።",
+      "ውጤቱን ይገምግሙና ያርትዑ፣ ቅርጸቱን ይምረጡና ይላኩ።",
+      "ፕሮጀክት አስቀምጥ · ፕሮጀክት ቀጥል · የተመሰጠረ ፕሮጀክት ላክ · የተመሰጠረ ፕሮጀክት አስገባ · .pgwork · በዚህ መሣሪያ ላይ የተመሰጠረ። ራስ-ሰር ማመሳሰል የለም።",
+      "አዲስ የሥራ ሂደት · ረቂቅ ጫን · እንደገና የሚጠቅሙ መመሪያዎችን ብቻ አስቀምጥ፤ ምንጮችን፣ ውጤቶችን ወይም የመግቢያ መረጃን አታስቀምጥ። በዚህ መሣሪያ ከማስቀመጥ በፊት ገምግም።"
+    ],
+    "historical": "በቀድሞው ሥራ ከ AI ጋር ቅድመ ዕይታ ላይ ተቀርጿል።"
+  }
+}

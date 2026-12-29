@@ -52,3 +52,34 @@ html.pg-web-lightbox-open{overflow:hidden}
 #work-how-it-works,#work-localized-demo,#work-localized-shots,#work-localized-shots figure{min-width:0;max-width:100%}
 #work-localized-demo video{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#000;border-radius:9px}
 #work-localized-shots img{display:block;max-width:100%;height:auto}
+
+#expanded-work-preview > video{display:block;width:100%;max-width:100%;height:auto;border-radius:12px;margin:12px 0 18px;background:#101421}
+#expanded-work-preview figure img{display:block;width:100%;height:auto;object-fit:contain}
+
+/* Actual browser close-ups, one task at a time, no tiny full-modal simulation. */
+.pg-expanded-work-guide{border:1px solid var(--pg-preview-line,#414964);border-radius:14px;padding:clamp(12px,2vw,22px);background:#151b2a;margin:16px 0 24px;min-width:0;overflow-wrap:anywhere}
+.pg-expanded-work-guide h3{margin:0 0 8px}.pg-expanded-work-guide [data-guide-caption]{min-height:3em;margin:8px 0;color:inherit;line-height:1.45}
+.pg-expanded-work-guide .pg-guide-nav{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;margin:10px 0}
+.pg-expanded-work-guide button{font:inherit;color:#e7e9f6;background:#202940;border:1px solid #8170dc;border-radius:10px;min-height:44px;padding:8px 12px;cursor:pointer;white-space:normal;overflow-wrap:anywhere}
+.pg-expanded-work-guide button:disabled{opacity:.45;cursor:default}.pg-expanded-work-guide button[aria-current=step]{border:2px solid #facc15;color:#facc15}
+.pg-expanded-work-guide button:focus-visible{outline:3px solid #bba5ff;outline-offset:2px}
+.pg-expanded-work-guide .pg-guide-steps{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:12px 0}
+.pg-expanded-work-guide .pg-guide-steps button{padding:6px}
+.pg-expanded-work-guide picture{display:block;max-width:100%;border:1px solid #56617d;border-radius:12px;background:#101421;overflow:hidden;margin:0 auto}
+.pg-expanded-work-guide picture img{display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:700px){.pg-expanded-work-guide{padding:10px}.pg-expanded-work-guide .pg-guide-steps{grid-template-columns:repeat(4,minmax(0,1fr))}.pg-expanded-work-guide picture{max-width:440px}.pg-expanded-work-guide [data-guide-caption]{min-height:0}}
+@media(prefers-color-scheme:light){.pg-expanded-work-guide{background:#f0f2fb;color:#172034}.pg-expanded-work-guide button{background:#fff;color:#2d235a}.pg-expanded-work-guide button[aria-current=step]{color:#795500;border-color:#ad8215}}
+
+.pg-ai-work-coming-soon{box-sizing:border-box;max-width:1100px;margin:22px auto;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px;border:1px solid #7362c0;border-radius:18px;background:linear-gradient(145deg,#111827,#201b38);color:#e9eaf7;overflow-wrap:anywhere}
+.pg-ai-work-coming-soon h2{font-size:clamp(1.5rem,3.3vw,2.25rem);margin:0 0 12px;color:#f4edff}
+.pg-ai-work-coming-soon p{line-height:1.5;margin:8px 0 16px}
+.pg-ai-work-coming-soon figure{margin:0;min-width:0}.pg-ai-work-coming-soon video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#111827;object-fit:contain;border-radius:10px;border:1px solid #50516e}.pg-ai-work-coming-soon figcaption{font-size:.85rem;color:#c6bfdb;margin-top:6px}
+.pg-ai-work-coming-soon .pg-web-preview-link{display:inline-flex;min-height:44px;align-items:center;gap:6px;color:#fff}
+@media(max-width:700px){.pg-ai-work-coming-soon{grid-template-columns:minmax(0,1fr);gap:12px;margin:16px 10px}.pg-ai-work-coming-soon h2{font-size:1.5rem}}
+
+.pg-work-coming-cues{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:0;margin:12px 0 16px}
+.pg-work-coming-cues li{display:flex;align-items:center;gap:7px;min-width:0;font-size:.9rem;border:1px solid #7362c055;border-radius:8px;padding:8px;overflow-wrap:anywhere}
+.pg-work-coming-cues li span:first-child{flex:none}
+.pg-expanded-work-guide .pg-guide-steps button{display:flex;align-items:center;justify-content:center;gap:5px;min-height:44px;min-width:0}
+.pg-guide-step-icon{font-size:1rem;line-height:1;flex:none}
+@media(max-width:360px){.pg-work-coming-cues li{padding:6px;font-size:.8rem}.pg-expanded-work-guide .pg-guide-steps button{padding:4px;gap:3px}}

@@ -1,0 +1,1408 @@
+{
+  "EN": [
+    [
+      "AI app features",
+      "Copy task → Open workspace. Choose this feature in the provider if available, then paste and send your task there. Availability, sign-in, plans, limits and costs depend on the provider; Poly-Glot does not include these features. Return to Work and paste the reply.",
+      "Use existing AI subscriptions or supported free browser AI services. Sign in directly with each provider; you do not need to buy the same AI subscription again. Poly-Glot web is one separate subscription; provider and API costs remain separate."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Enter your OpenRouter API key and choose models. Your prompt goes to OpenRouter and selected providers; they may charge you. Poly-Glot supplies no API credits.",
+      "Most Live Compare models currently require OpenRouter credits. Loading models is free; free models have usage limits. Standard Compare needs no OpenRouter credits. Prices and availability can change.",
+      "Creating an OpenRouter API key is free. Model usage may incur charges."
+    ],
+    [
+      "Work projects",
+      "Save project · Resume project · Export encrypted project · Import encrypted project · .pgwork",
+      "Encrypted on this device. No automatic sync.",
+      "Use the same passphrase to import the encrypted project on another device."
+    ],
+    [
+      "Reusable workflows",
+      "New workflow · Load draft",
+      "Save only reusable instructions, not source, results or credentials. Review before saving on this device."
+    ],
+    [
+      "Export format · PDF / DOCX / CSV · Code",
+      "Text extracted. Original page layout and images are not preserved.",
+      "No extractable text. Use OCR or choose a text-based PDF.",
+      "Some pages have no extractable text. Check completeness.",
+      "Spreadsheet formulas detected. Export as text or explicitly neutralize formulas.",
+      "This PDF font cannot render every character. Use Print / Save as PDF or DOCX.",
+      "DOCX/PDF output has a new layout."
+    ],
+    [
+      "API agent job",
+      "Not available yet. Use provider handoff instead."
+    ]
+  ],
+  "EL": [
+    [
+      "Λειτουργίες εφαρμογών AI",
+      "Αντιγραφή εργασίας → Άνοιγμα χώρου εργασίας. Επιλέξτε τη λειτουργία στον πάροχο, αν είναι διαθέσιμη, και επικολλήστε και στείλτε εκεί την εργασία. Η διαθεσιμότητα, η σύνδεση, τα προγράμματα, τα όρια και το κόστος εξαρτώνται από τον πάροχο· το Poly-Glot δεν περιλαμβάνει αυτές τις λειτουργίες. Επιστρέψτε στην Εργασία και επικολλήστε την απάντηση.",
+      "Χρησιμοποιήστε τις υπάρχουσες συνδρομές AI ή υποστηριζόμενες δωρεάν υπηρεσίες AI στον browser. Συνδεθείτε απευθείας σε κάθε πάροχο· δεν χρειάζεται να αγοράσετε ξανά την ίδια συνδρομή AI. Το Poly-Glot web έχει ξεχωριστή συνδρομή· οι χρεώσεις παρόχων και API είναι χωριστές."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Εισαγάγετε το κλειδί API OpenRouter και επιλέξτε μοντέλα. Το αίτημα αποστέλλεται στο OpenRouter και στους επιλεγμένους παρόχους, που μπορεί να χρεώσουν. Το Poly-Glot δεν παρέχει πιστώσεις API.",
+      "Τα περισσότερα μοντέλα ζωντανής σύγκρισης απαιτούν προς το παρόν πιστώσεις OpenRouter. Η φόρτωση της λίστας μοντέλων είναι δωρεάν· τα δωρεάν μοντέλα έχουν όρια χρήσης. Η τυπική σύγκριση δεν απαιτεί πιστώσεις OpenRouter. Οι τιμές και η διαθεσιμότητα μπορεί να αλλάξουν.",
+      "Η δημιουργία κλειδιού API OpenRouter είναι δωρεάν. Η χρήση μοντέλων ενδέχεται να έχει χρεώσεις."
+    ],
+    [
+      "Έργα εργασίας",
+      "Αποθήκευση έργου · Συνέχιση έργου · Εξαγωγή κρυπτογραφημένου έργου · Εισαγωγή κρυπτογραφημένου έργου · .pgwork",
+      "Κρυπτογράφηση σε αυτή τη συσκευή. Χωρίς αυτόματο συγχρονισμό.",
+      "Χρησιμοποιήστε την ίδια φράση πρόσβασης για εισαγωγή σε άλλη συσκευή."
+    ],
+    [
+      "Επαναχρησιμοποιήσιμες ροές εργασίας",
+      "Νέα ροή εργασίας · Φόρτωση προσχεδίου",
+      "Αποθηκεύστε μόνο επαναχρησιμοποιήσιμες οδηγίες, όχι πηγές, αποτελέσματα ή διαπιστευτήρια. Ελέγξτε πριν από την αποθήκευση σε αυτήν τη συσκευή."
+    ],
+    [
+      "Μορφή εξαγωγής · PDF / DOCX / CSV · Κώδικας",
+      "Το κείμενο εξήχθη. Η αρχική διάταξη σελίδας και οι εικόνες δεν διατηρούνται.",
+      "Δεν υπάρχει εξαγώγιμο κείμενο. Χρησιμοποιήστε OCR ή επιλέξτε PDF κειμένου.",
+      "Ορισμένες σελίδες δεν έχουν εξαγώγιμο κείμενο. Ελέγξτε την πληρότητα.",
+      "Εντοπίστηκαν τύποι υπολογιστικού φύλλου. Εξαγάγετε ως κείμενο ή εξουδετερώστε ρητά τους τύπους.",
+      "Αυτή η γραμματοσειρά PDF δεν εμφανίζει όλους τους χαρακτήρες. Χρησιμοποιήστε Εκτύπωση / Αποθήκευση ως PDF ή DOCX.",
+      "Το DOCX/PDF έχει νέα διάταξη."
+    ],
+    [
+      "Εργασία πράκτορα API",
+      "Δεν είναι ακόμη διαθέσιμη. Χρησιμοποιήστε παράδοση στον πάροχο."
+    ]
+  ],
+  "ES": [
+    [
+      "Funciones de las apps de IA",
+      "Copiar tarea → Abrir espacio de trabajo. Elige esta función en el proveedor si está disponible y pega y envía allí tu tarea. La disponibilidad, el acceso, los planes, los límites y los costes dependen del proveedor; Poly-Glot no incluye estas funciones. Vuelve a Trabajo y pega la respuesta.",
+      "Usa tus suscripciones de IA actuales o servicios de IA gratuitos compatibles en el navegador. Inicia sesión directamente con cada proveedor; no tienes que comprar otra vez la misma suscripción de IA. Poly-Glot web tiene una suscripción independiente; los costes del proveedor y de API son aparte."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Introduce tu clave API de OpenRouter y elige modelos. Tu mensaje se envía a OpenRouter y a los proveedores elegidos; pueden cobrarte. Poly-Glot no aporta créditos API.",
+      "Actualmente, la mayoría de los modelos de comparación en vivo requieren créditos de OpenRouter. Cargar modelos es gratis; los gratuitos tienen límites. La comparación estándar no requiere créditos de OpenRouter. Los precios y la disponibilidad pueden cambiar.",
+      "Crear una clave API de OpenRouter es gratis. El uso de modelos puede generar cargos."
+    ],
+    [
+      "Proyectos de trabajo",
+      "Guardar proyecto · Reanudar proyecto · Exportar proyecto cifrado · Importar proyecto cifrado · .pgwork",
+      "Cifrado en este dispositivo. Sin sincronización automática.",
+      "Usa la misma frase de contraseña para importar el proyecto cifrado en otro dispositivo."
+    ],
+    [
+      "Flujos de trabajo reutilizables",
+      "Nuevo flujo · Cargar borrador",
+      "Guarda solo instrucciones reutilizables, no fuentes, resultados ni credenciales. Revisa antes de guardar en este dispositivo."
+    ],
+    [
+      "Formato de exportación · PDF / DOCX / CSV · Código",
+      "Texto extraído. No se conservan el diseño de página ni las imágenes originales.",
+      "No se puede extraer texto. Usa OCR o elige un PDF de texto.",
+      "Algunas páginas no tienen texto extraíble. Comprueba que esté completo.",
+      "Se detectaron fórmulas de hoja de cálculo. Exporta como texto o neutralízalas explícitamente.",
+      "Esta fuente PDF no admite todos los caracteres. Usa Imprimir / Guardar como PDF o DOCX.",
+      "El archivo DOCX/PDF tiene un diseño nuevo."
+    ],
+    [
+      "Trabajo de agente API",
+      "Aún no disponible. Usa la transferencia al proveedor."
+    ]
+  ],
+  "FR": [
+    [
+      "Fonctions des apps d’IA",
+      "Copier la tâche → Ouvrir l’espace de travail. Choisissez cette fonction chez le fournisseur si elle est disponible, puis collez et envoyez votre tâche. La disponibilité, la connexion, les offres, les limites et les coûts dépendent du fournisseur ; Poly-Glot n’inclut pas ces fonctions. Revenez à Travail et collez la réponse.",
+      "Utilisez vos abonnements IA existants ou les services IA gratuits compatibles dans le navigateur. Connectez-vous directement auprès de chaque fournisseur ; inutile de racheter le même abonnement IA. Poly-Glot web a son propre abonnement ; les frais du fournisseur et de l’API restent distincts."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Saisissez votre clé API OpenRouter et choisissez des modèles. Votre demande est envoyée à OpenRouter et aux fournisseurs choisis, qui peuvent vous facturer. Poly-Glot ne fournit aucun crédit API.",
+      "La plupart des modèles de comparaison en direct nécessitent actuellement des crédits OpenRouter. Le chargement des modèles est gratuit ; les modèles gratuits ont des limites. La comparaison standard ne nécessite aucun crédit OpenRouter. Les prix et la disponibilité peuvent changer.",
+      "La création d’une clé API OpenRouter est gratuite. L’utilisation des modèles peut être facturée."
+    ],
+    [
+      "Projets de travail",
+      "Enregistrer le projet · Reprendre le projet · Exporter le projet chiffré · Importer le projet chiffré · .pgwork",
+      "Chiffré sur cet appareil. Pas de synchronisation automatique.",
+      "Utilisez la même phrase secrète pour importer le projet chiffré sur un autre appareil."
+    ],
+    [
+      "Flux de travail réutilisables",
+      "Nouveau flux · Charger le brouillon",
+      "Enregistrez uniquement les instructions réutilisables, pas les sources, résultats ou identifiants. Vérifiez avant d’enregistrer sur cet appareil."
+    ],
+    [
+      "Format d’export · PDF / DOCX / CSV · Code",
+      "Texte extrait. La mise en page et les images d’origine ne sont pas conservées.",
+      "Aucun texte extractible. Utilisez l’OCR ou choisissez un PDF texte.",
+      "Certaines pages n’ont pas de texte extractible. Vérifiez l’intégralité.",
+      "Formules de tableur détectées. Exportez en texte ou neutralisez-les explicitement.",
+      "Cette police PDF ne peut pas afficher tous les caractères. Utilisez Imprimer / Enregistrer en PDF ou DOCX.",
+      "La mise en page DOCX/PDF est nouvelle."
+    ],
+    [
+      "Tâche agent API",
+      "Pas encore disponible. Utilisez le transfert au fournisseur."
+    ]
+  ],
+  "DE": [
+    [
+      "Funktionen der KI-Apps",
+      "Aufgabe kopieren → Arbeitsbereich öffnen. Wähle diese Funktion beim Anbieter, falls verfügbar, und füge dort deine Aufgabe ein und sende sie. Verfügbarkeit, Anmeldung, Tarife, Limits und Kosten hängen vom Anbieter ab; Poly-Glot enthält diese Funktionen nicht. Kehren Sie zu Arbeit zurück und fügen Sie die Antwort ein.",
+      "Nutzen Sie Ihre bestehenden KI-Abonnements oder unterstützte kostenlose KI-Browserdienste. Melden Sie sich direkt beim Anbieter an; Sie müssen dasselbe KI-Abonnement nicht erneut kaufen. Poly-Glot Web hat ein separates Abonnement; Anbieter- und API-Kosten bleiben getrennt."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Gib deinen OpenRouter-API-Schlüssel ein und wähle Modelle. Deine Anfrage geht an OpenRouter und die gewählten Anbieter; Kosten sind möglich. Poly-Glot stellt kein API-Guthaben bereit.",
+      "Die meisten Live-Vergleichsmodelle benötigen derzeit OpenRouter-Guthaben. Das Laden der Modelle ist kostenlos; kostenlose Modelle haben Limits. Der Standardvergleich benötigt kein OpenRouter-Guthaben. Preise und Verfügbarkeit können sich ändern.",
+      "Das Erstellen eines OpenRouter-API-Schlüssels ist kostenlos. Die Modellnutzung kann Kosten verursachen."
+    ],
+    [
+      "Arbeitsprojekte",
+      "Projekt speichern · Projekt fortsetzen · Verschlüsseltes Projekt exportieren · Verschlüsseltes Projekt importieren · .pgwork",
+      "Auf diesem Gerät verschlüsselt. Keine automatische Synchronisierung.",
+      "Verwenden Sie dieselbe Passphrase, um das verschlüsselte Projekt auf einem anderen Gerät zu importieren."
+    ],
+    [
+      "Wiederverwendbare Arbeitsabläufe",
+      "Neuer Arbeitsablauf · Entwurf laden",
+      "Speichere nur wiederverwendbare Anweisungen, keine Quellen, Ergebnisse oder Zugangsdaten. Prüfe alles vor dem Speichern auf diesem Gerät."
+    ],
+    [
+      "Exportformat · PDF / DOCX / CSV · Code",
+      "Text extrahiert. Das ursprüngliche Seitenlayout und Bilder bleiben nicht erhalten.",
+      "Kein extrahierbarer Text. Verwende OCR oder eine textbasierte PDF-Datei.",
+      "Einige Seiten enthalten keinen extrahierbaren Text. Prüfe die Vollständigkeit.",
+      "Tabellenformeln erkannt. Exportiere als Text oder neutralisiere Formeln ausdrücklich.",
+      "Diese PDF-Schrift kann nicht alle Zeichen darstellen. Nutze Drucken / Als PDF speichern oder DOCX.",
+      "DOCX/PDF verwendet ein neues Layout."
+    ],
+    [
+      "API-Agentenauftrag",
+      "Noch nicht verfügbar. Verwenden Sie die Anbieterübergabe."
+    ]
+  ],
+  "IT": [
+    [
+      "Funzioni delle app IA",
+      "Copia attività → Apri area di lavoro. Se disponibile, scegli questa funzione nel servizio, quindi incolla e invia l’attività. Disponibilità, accesso, piani, limiti e costi dipendono dal fornitore; Poly-Glot non include queste funzioni. Torna a Lavoro e incolla la risposta.",
+      "Usa i tuoi abbonamenti IA esistenti o i servizi IA gratuiti compatibili nel browser. Accedi direttamente a ogni fornitore; non devi riacquistare lo stesso abbonamento IA. Poly-Glot web ha un abbonamento separato; i costi di provider e API sono distinti."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Inserisci la chiave API OpenRouter e scegli i modelli. La richiesta va a OpenRouter e ai fornitori scelti, che possono addebitarti costi. Poly-Glot non fornisce crediti API.",
+      "La maggior parte dei modelli del confronto in tempo reale richiede attualmente crediti OpenRouter. Caricare i modelli è gratuito; i modelli gratuiti hanno limiti. Il confronto standard non richiede crediti OpenRouter. Prezzi e disponibilità possono cambiare.",
+      "Creare una chiave API OpenRouter è gratuito. L’uso dei modelli può comportare costi."
+    ],
+    [
+      "Progetti di lavoro",
+      "Salva progetto · Riprendi progetto · Esporta progetto cifrato · Importa progetto cifrato · .pgwork",
+      "Cifrato su questo dispositivo. Nessuna sincronizzazione automatica.",
+      "Usa la stessa frase segreta per importare il progetto cifrato su un altro dispositivo."
+    ],
+    [
+      "Flussi di lavoro riutilizzabili",
+      "Nuovo flusso · Carica bozza",
+      "Salva solo istruzioni riutilizzabili, non fonti, risultati o credenziali. Verifica prima di salvare su questo dispositivo."
+    ],
+    [
+      "Formato di esportazione · PDF / DOCX / CSV · Codice",
+      "Testo estratto. Impaginazione e immagini originali non vengono conservate.",
+      "Nessun testo estraibile. Usa OCR o scegli un PDF testuale.",
+      "Alcune pagine non contengono testo estraibile. Verifica la completezza.",
+      "Rilevate formule del foglio di calcolo. Esporta come testo o neutralizza le formule esplicitamente.",
+      "Questo font PDF non può visualizzare tutti i caratteri. Usa Stampa / Salva come PDF o DOCX.",
+      "Il file DOCX/PDF ha una nuova impaginazione."
+    ],
+    [
+      "Attività agente API",
+      "Non ancora disponibile. Usa il passaggio al provider."
+    ]
+  ],
+  "PT": [
+    [
+      "Funcionalidades das apps de IA",
+      "Copiar tarefa → Abrir espaço de trabalho. Escolha esta função no serviço, se disponível, e cole e envie sua tarefa. A disponibilidade, o início de sessão, os planos, os limites e os custos dependem do fornecedor; Poly-Glot não inclui estas funcionalidades. Volte a Trabalho e cole a resposta.",
+      "Use suas assinaturas de IA existentes ou serviços de IA gratuitos compatíveis no navegador. Entre diretamente em cada provedor; não é necessário comprar novamente a mesma assinatura de IA. O Poly-Glot web tem uma assinatura separada; custos de provedores e API são separados."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Insira sua chave API OpenRouter e escolha modelos. Seu pedido vai ao OpenRouter e aos provedores escolhidos, que podem cobrar. Poly-Glot não fornece créditos API.",
+      "Atualmente, a maioria dos modelos da Comparação ao vivo exige créditos do OpenRouter. Carregar modelos é grátis; modelos gratuitos têm limites. A comparação padrão não exige créditos do OpenRouter. Preços e disponibilidade podem mudar.",
+      "Criar uma chave API do OpenRouter é gratuito. O uso dos modelos pode gerar cobranças."
+    ],
+    [
+      "Projetos de trabalho",
+      "Guardar projeto · Retomar projeto · Exportar projeto cifrado · Importar projeto cifrado · .pgwork",
+      "Cifrado neste dispositivo. Sem sincronização automática.",
+      "Use a mesma frase-passe para importar o projeto cifrado noutro dispositivo."
+    ],
+    [
+      "Fluxos de trabalho reutilizáveis",
+      "Novo fluxo · Carregar rascunho",
+      "Salve apenas instruções reutilizáveis, não fontes, resultados ou credenciais. Revise antes de salvar neste dispositivo."
+    ],
+    [
+      "Formato de exportação · PDF / DOCX / CSV · Código",
+      "Texto extraído. O layout e as imagens originais não são preservados.",
+      "Não há texto extraível. Use OCR ou escolha um PDF de texto.",
+      "Algumas páginas não têm texto extraível. Verifique se está completo.",
+      "Fórmulas de planilha detectadas. Exporte como texto ou neutralize as fórmulas explicitamente.",
+      "Esta fonte PDF não renderiza todos os caracteres. Use Imprimir / Salvar como PDF ou DOCX.",
+      "O DOCX/PDF tem um novo layout."
+    ],
+    [
+      "Tarefa de agente API",
+      "Ainda indisponível. Use o encaminhamento ao provedor."
+    ]
+  ],
+  "NL": [
+    [
+      "Functies van AI-apps",
+      "Taak kopiëren → Werkruimte openen. Kies deze functie bij de aanbieder indien beschikbaar, plak de taak en verstuur deze daar. Beschikbaarheid, aanmelding, abonnementen, limieten en kosten hangen af van de aanbieder; Poly-Glot bevat deze functies niet. Ga terug naar Werk en plak het antwoord.",
+      "Gebruik uw bestaande AI-abonnementen of ondersteunde gratis AI-diensten in de browser. Meld u rechtstreeks aan bij elke aanbieder; u hoeft hetzelfde AI-abonnement niet opnieuw te kopen. Poly-Glot web heeft een apart abonnement; aanbieder- en API-kosten blijven gescheiden."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Voer je OpenRouter-API-sleutel in en kies modellen. Je prompt gaat naar OpenRouter en de gekozen aanbieders, die kosten kunnen rekenen. Poly-Glot biedt geen API-tegoed.",
+      "De meeste modellen voor live vergelijken vereisen momenteel OpenRouter-tegoed. Modellen laden is gratis; gratis modellen hebben limieten. Standaard vergelijken vereist geen OpenRouter-tegoed. Prijzen en beschikbaarheid kunnen veranderen.",
+      "Een OpenRouter-API-sleutel maken is gratis. Voor modelgebruik kunnen kosten gelden."
+    ],
+    [
+      "Werkprojecten",
+      "Project opslaan · Project hervatten · Versleuteld project exporteren · Versleuteld project importeren · .pgwork",
+      "Versleuteld op dit apparaat. Geen automatische synchronisatie.",
+      "Gebruik dezelfde wachtzin om het versleutelde project op een ander apparaat te importeren."
+    ],
+    [
+      "Herbruikbare workflows",
+      "Nieuwe workflow · Concept laden",
+      "Sla alleen herbruikbare instructies op, geen bronnen, resultaten of inloggegevens. Controleer dit vóór opslag op dit apparaat."
+    ],
+    [
+      "Exportformaat · PDF / DOCX / CSV · Code",
+      "Tekst geëxtraheerd. Oorspronkelijke pagina-indeling en afbeeldingen blijven niet behouden.",
+      "Geen extraheerbare tekst. Gebruik OCR of kies een tekst-PDF.",
+      "Sommige pagina’s bevatten geen extraheerbare tekst. Controleer de volledigheid.",
+      "Spreadsheetformules gedetecteerd. Exporteer als tekst of neutraliseer de formules expliciet.",
+      "Dit PDF-lettertype kan niet alle tekens weergeven. Kies Afdrukken / Opslaan als PDF of DOCX.",
+      "DOCX/PDF heeft een nieuwe indeling."
+    ],
+    [
+      "API-agenttaak",
+      "Nog niet beschikbaar. Gebruik overdracht naar de provider."
+    ]
+  ],
+  "RU": [
+    [
+      "Функции приложений ИИ",
+      "Копировать задачу → Открыть рабочую область. Выберите эту функцию у поставщика, если она доступна, вставьте и отправьте задачу. Доступность, вход, тарифы, лимиты и стоимость зависят от поставщика; Poly-Glot не включает эти функции. Вернитесь в Работу и вставьте ответ.",
+      "Используйте существующие подписки на ИИ или поддерживаемые бесплатные ИИ-сервисы в браузере. Входите напрямую у каждого поставщика; не нужно снова покупать ту же подписку. Веб-версия Poly-Glot имеет отдельную подписку; расходы на поставщиков и API отдельные."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Введите ключ API OpenRouter и выберите модели. Запрос поступит в OpenRouter и выбранным поставщикам; они могут взимать плату. Poly-Glot не предоставляет кредиты API.",
+      "Большинство моделей для сравнения в реальном времени сейчас требуют кредитов OpenRouter. Загрузка моделей бесплатна; у бесплатных моделей есть ограничения. Для обычного сравнения кредиты OpenRouter не нужны. Цены и доступность могут измениться.",
+      "Создание API-ключа OpenRouter бесплатно. Использование моделей может быть платным."
+    ],
+    [
+      "Рабочие проекты",
+      "Сохранить проект · Продолжить проект · Экспортировать зашифрованный проект · Импортировать зашифрованный проект · .pgwork",
+      "Зашифровано на этом устройстве. Автосинхронизации нет.",
+      "Используйте ту же парольную фразу для импорта зашифрованного проекта на другом устройстве."
+    ],
+    [
+      "Повторно используемые рабочие процессы",
+      "Новый процесс · Загрузить черновик",
+      "Сохраняйте только повторно используемые инструкции, а не источники, результаты или учётные данные. Проверьте перед сохранением на этом устройстве."
+    ],
+    [
+      "Формат экспорта · PDF / DOCX / CSV · Код",
+      "Текст извлечён. Исходная разметка страниц и изображения не сохраняются.",
+      "Нет извлекаемого текста. Используйте OCR или выберите текстовый PDF.",
+      "Некоторые страницы не содержат извлекаемого текста. Проверьте полноту.",
+      "Обнаружены формулы таблиц. Экспортируйте как текст или явно нейтрализуйте формулы.",
+      "Этот шрифт PDF не поддерживает все символы. Используйте Печать / Сохранить как PDF или DOCX.",
+      "DOCX/PDF имеет новую разметку."
+    ],
+    [
+      "Задача API-агента",
+      "Пока недоступно. Используйте передачу провайдеру."
+    ]
+  ],
+  "ZH": [
+    [
+      "AI 应用功能",
+      "复制任务 → 打开工作区. 如果服务提供此功能，请选择该功能，然后在其中粘贴并发送任务。 可用性、登录、套餐、限制和费用取决于提供商；Poly-Glot 不包含这些功能。返回工作并粘贴回复。",
+      "使用现有 AI 订阅或受支持的免费浏览器 AI 服务。直接登录各提供商，无需重复购买同一 AI 订阅。Poly-Glot 网页版是独立订阅；提供商和 API 费用另计。"
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "输入 OpenRouter API 密钥并选择模型。提示词将发送给 OpenRouter 和所选提供商，可能产生费用。Poly-Glot 不提供 API 额度。",
+      "目前大多数实时比较模型需要 OpenRouter 余额。加载模型列表免费；免费模型有使用限制。标准比较不需要 OpenRouter 余额。价格和可用性可能变化。",
+      "创建 OpenRouter API 密钥免费。使用模型可能产生费用。"
+    ],
+    [
+      "工作项目",
+      "保存项目 · 继续项目 · 导出加密项目 · 导入加密项目 · .pgwork",
+      "仅在此设备加密保存，不自动同步。",
+      "在其他设备导入加密项目时使用相同的口令短语。"
+    ],
+    [
+      "可复用工作流程",
+      "新建工作流程 · 加载草稿",
+      "仅保存可复用指令，不保存源内容、结果或凭据。保存到此设备前请检查。"
+    ],
+    [
+      "导出格式 · PDF / DOCX / CSV · 代码",
+      "已提取文本。不保留原始页面布局和图像。",
+      "无可提取文本。请使用 OCR 或选择文本型 PDF。",
+      "部分页面无可提取文本。请检查完整性。",
+      "检测到电子表格公式。请导出为文本或明确将公式转换为安全文本。",
+      "此 PDF 字体无法呈现所有字符。请使用打印/另存为 PDF 或 DOCX。",
+      "DOCX/PDF 使用新布局。"
+    ],
+    [
+      "API 智能体任务",
+      "暂不可用。请改用服务商交接。"
+    ]
+  ],
+  "ZH_TW": [
+    [
+      "AI 應用程式功能",
+      "複製任務 → 開啟工作區. 如果服務提供此功能，請選取該功能，然後在其中貼上並傳送任務。 可用性、登入、方案、限制與費用取決於提供者；Poly-Glot 不包含這些功能。返回工作並貼上回覆。",
+      "使用現有 AI 訂閱或受支援的免費瀏覽器 AI 服務。直接登入各提供商，無需重複購買同一 AI 訂閱。Poly-Glot 網頁版是獨立訂閱；提供商和 API 費用另計。"
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "輸入 OpenRouter API 金鑰並選擇模型。提示詞會傳送給 OpenRouter 和所選供應商，可能產生費用。Poly-Glot 不提供 API 額度。",
+      "目前大多數即時比較模型需要 OpenRouter 餘額。載入模型清單免費；免費模型有使用限制。標準比較不需要 OpenRouter 餘額。價格和可用性可能變動。",
+      "建立 OpenRouter API 金鑰免費。使用模型可能產生費用。"
+    ],
+    [
+      "工作專案",
+      "儲存專案 · 繼續專案 · 匯出加密專案 · 匯入加密專案 · .pgwork",
+      "僅在此裝置加密儲存，不自動同步。",
+      "在其他裝置匯入加密專案時使用相同的通關密語。"
+    ],
+    [
+      "可重複使用的工作流程",
+      "新增工作流程 · 載入草稿",
+      "僅儲存可重複使用的指示，不儲存來源、結果或憑證。儲存至此裝置前請先檢查。"
+    ],
+    [
+      "匯出格式 · PDF / DOCX / CSV · 程式碼",
+      "已擷取文字。不保留原始頁面版面與圖片。",
+      "無可擷取文字。請使用 OCR 或選擇文字型 PDF。",
+      "部分頁面無可擷取文字。請檢查完整性。",
+      "偵測到試算表公式。請匯出為文字或明確將公式轉為安全文字。",
+      "此 PDF 字型無法呈現所有字元。請使用列印／儲存為 PDF 或 DOCX。",
+      "DOCX/PDF 使用新的版面。"
+    ],
+    [
+      "API 代理任務",
+      "尚未開放。請改用服務商交接。"
+    ]
+  ],
+  "JA": [
+    [
+      "AIアプリの機能",
+      "タスクをコピー → ワークスペースを開く. AIサービスでこの機能が利用可能な場合は選択し、タスクを貼り付けて送信してください。 提供状況、ログイン、プラン、制限、料金は提供元によって異なり、Poly-Glotにこれらの機能は含まれません。作業に戻って回答を貼り付けます。",
+      "既存の AI サブスクリプションや対応する無料のブラウザ AI サービスを利用できます。各プロバイダーに直接ログインしてください。同じ AI 契約を買い直す必要はありません。Poly-Glot ウェブ版は別契約で、プロバイダーと API の料金も別です。"
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "OpenRouter の API キーを入力し、モデルを選択します。プロンプトは OpenRouter と選択した提供元に送信され、料金が発生する場合があります。Poly-Glot は API クレジットを提供しません。",
+      "現在、ライブ比較のほとんどのモデルには OpenRouter クレジットが必要です。モデルの読み込みは無料ですが、無料モデルには利用制限があります。標準比較には OpenRouter クレジットは不要です。価格と提供状況は変わることがあります。",
+      "OpenRouter API キーの作成は無料です。モデルの使用には料金がかかる場合があります。"
+    ],
+    [
+      "作業プロジェクト",
+      "プロジェクトを保存 · プロジェクトを再開 · 暗号化プロジェクトをエクスポート · 暗号化プロジェクトをインポート · .pgwork",
+      "この端末で暗号化します。自動同期はありません。",
+      "別の端末に暗号化プロジェクトを読み込む際は同じパスフレーズを使用してください。"
+    ],
+    [
+      "再利用できるワークフロー",
+      "新規ワークフロー · 下書きを読み込む",
+      "再利用できる指示のみを保存し、ソース、結果、認証情報は保存しません。この端末に保存する前に確認してください。"
+    ],
+    [
+      "書き出し形式 · PDF / DOCX / CSV · コード",
+      "テキストを抽出しました。元のページ構成や画像は保持されません。",
+      "抽出できるテキストがありません。OCR を使用するか、テキスト形式の PDF を選んでください。",
+      "一部のページには抽出できるテキストがありません。内容を確認してください。",
+      "表計算の数式を検出しました。テキストとして書き出すか、明示的に数式を無効化してください。",
+      "この PDF フォントはすべての文字を表示できません。印刷／PDF として保存、または DOCX を使用してください。",
+      "DOCX/PDF は新しいレイアウトで作成されます。"
+    ],
+    [
+      "API エージェントのタスク",
+      "まだ利用できません。プロバイダーへの引き継ぎを使用してください。"
+    ]
+  ],
+  "KO": [
+    [
+      "AI 앱 기능",
+      "작업 복사 → 작업 공간 열기. 제공업체에서 이 기능을 사용할 수 있으면 선택한 후 작업을 붙여넣고 전송하세요. 사용 가능 여부, 로그인, 요금제, 제한 및 비용은 제공업체에 따라 다르며 Poly-Glot에는 이러한 기능이 포함되지 않습니다. 작업으로 돌아와 답변을 붙여넣으세요.",
+      "기존 AI 구독이나 지원되는 무료 브라우저 AI 서비스를 사용하세요. 각 제공업체에 직접 로그인하면 같은 AI 구독을 다시 구매할 필요가 없습니다. Poly-Glot 웹은 별도 구독이며 제공업체 및 API 비용도 별도입니다."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "OpenRouter API 키를 입력하고 모델을 선택하세요. 프롬프트는 OpenRouter와 선택한 제공업체에 전송되며 요금이 발생할 수 있습니다. Poly-Glot은 API 크레딧을 제공하지 않습니다.",
+      "현재 실시간 비교의 대부분 모델에는 OpenRouter 크레딧이 필요합니다. 모델 불러오기는 무료이며 무료 모델에는 사용량 제한이 있습니다. 일반 비교에는 OpenRouter 크레딧이 필요하지 않습니다. 가격과 제공 여부는 바뀔 수 있습니다.",
+      "OpenRouter API 키 생성은 무료입니다. 모델 사용 시 요금이 발생할 수 있습니다."
+    ],
+    [
+      "작업 프로젝트",
+      "프로젝트 저장 · 프로젝트 계속 · 암호화 프로젝트 내보내기 · 암호화 프로젝트 가져오기 · .pgwork",
+      "이 기기에 암호화합니다. 자동 동기화는 하지 않습니다.",
+      "다른 기기에 암호화 프로젝트를 가져올 때 동일한 암호 문구를 사용하세요."
+    ],
+    [
+      "재사용 가능한 워크플로",
+      "새 워크플로 · 초안 불러오기",
+      "소스, 결과 또는 인증 정보가 아닌 재사용 가능한 지침만 저장합니다. 이 기기에 저장하기 전에 검토하세요."
+    ],
+    [
+      "내보내기 형식 · PDF / DOCX / CSV · 코드",
+      "텍스트를 추출했습니다. 원래 페이지 레이아웃과 이미지는 유지되지 않습니다.",
+      "추출 가능한 텍스트가 없습니다. OCR을 사용하거나 텍스트 기반 PDF를 선택하세요.",
+      "일부 페이지에 추출 가능한 텍스트가 없습니다. 누락 여부를 확인하세요.",
+      "스프레드시트 수식이 감지되었습니다. 텍스트로 내보내거나 명시적으로 수식을 무력화하세요.",
+      "이 PDF 글꼴은 모든 문자를 표시할 수 없습니다. 인쇄 / PDF로 저장 또는 DOCX를 사용하세요.",
+      "DOCX/PDF에 새 레이아웃이 적용됩니다."
+    ],
+    [
+      "API 에이전트 작업",
+      "아직 사용할 수 없습니다. 공급자 인계 기능을 사용하세요."
+    ]
+  ],
+  "AR": [
+    [
+      "ميزات تطبيقات الذكاء الاصطناعي",
+      "نسخ المهمة → فتح مساحة العمل. اختر هذه الميزة لدى مزود الخدمة إن كانت متاحة، ثم الصق مهمتك وأرسلها هناك. يعتمد التوفر وتسجيل الدخول والخطط والحدود والتكاليف على المزود؛ ولا يتضمن Poly-Glot هذه الميزات. ارجع إلى العمل والصق الرد.",
+      "استخدم اشتراكات الذكاء الاصطناعي الحالية أو خدمات الذكاء الاصطناعي المجانية المدعومة في المتصفح. سجّل الدخول مباشرة لدى كل مزوّد؛ لا تحتاج إلى شراء الاشتراك نفسه مرة أخرى. اشتراك Poly-Glot للويب منفصل، وكذلك رسوم المزوّد وواجهة API."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "أدخل مفتاح API الخاص بـ OpenRouter واختر النماذج. يُرسل طلبك إلى OpenRouter والمزودين المختارين وقد يفرضون رسومًا. لا يوفر Poly-Glot رصيد API.",
+      "تتطلب معظم نماذج المقارنة المباشرة حاليًا رصيد OpenRouter. تحميل قائمة النماذج مجاني، وللنماذج المجانية حدود استخدام. لا تتطلب المقارنة العادية رصيد OpenRouter. قد تتغير الأسعار والتوفر.",
+      "إنشاء مفتاح API من OpenRouter مجاني. قد تترتب رسوم على استخدام النماذج."
+    ],
+    [
+      "مشاريع العمل",
+      "حفظ المشروع · استئناف المشروع · تصدير مشروع مشفر · استيراد مشروع مشفر · .pgwork",
+      "مشفر على هذا الجهاز. لا مزامنة تلقائية.",
+      "استخدم عبارة المرور نفسها لاستيراد المشروع المشفر على جهاز آخر."
+    ],
+    [
+      "سير عمل قابل لإعادة الاستخدام",
+      "سير عمل جديد · تحميل المسودة",
+      "احفظ التعليمات القابلة لإعادة الاستخدام فقط، وليس المصادر أو النتائج أو بيانات الاعتماد. راجعها قبل الحفظ على هذا الجهاز."
+    ],
+    [
+      "صيغة التصدير · PDF / DOCX / CSV · كود",
+      "تم استخراج النص. لا يتم الاحتفاظ بتخطيط الصفحات والصور الأصلية.",
+      "لا يوجد نص قابل للاستخراج. استخدم OCR أو اختر PDF نصيًا.",
+      "بعض الصفحات لا تحتوي على نص قابل للاستخراج. تحقق من الاكتمال.",
+      "تم اكتشاف صيغ جداول البيانات. صدّر كنص أو حيّد الصيغ صراحةً.",
+      "لا يستطيع خط PDF عرض كل الأحرف. استخدم الطباعة / الحفظ كملف PDF أو DOCX.",
+      "ملف DOCX/PDF بتخطيط جديد."
+    ],
+    [
+      "مهمة وكيل API",
+      "غير متاح بعد. استخدم التحويل إلى المزود."
+    ]
+  ],
+  "HI": [
+    [
+      "AI ऐप की सुविधाएँ",
+      "कार्य कॉपी करें → कार्यस्थल खोलें. यदि उपलब्ध हो, तो प्रदाता में यह सुविधा चुनें और वहाँ अपना कार्य पेस्ट करके भेजें। उपलब्धता, साइन-इन, योजनाएँ, सीमाएँ और लागत प्रदाता पर निर्भर हैं; Poly-Glot में ये सुविधाएँ शामिल नहीं हैं। कार्य पर वापस आकर उत्तर पेस्ट करें।",
+      "अपनी मौजूदा AI सदस्यताएँ या समर्थित मुफ़्त ब्राउज़र AI सेवाएँ उपयोग करें। हर प्रदाता में सीधे साइन इन करें; वही AI सदस्यता फिर से खरीदने की ज़रूरत नहीं है। Poly-Glot वेब की अलग सदस्यता है; प्रदाता और API की लागत अलग है।"
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "अपनी OpenRouter API कुंजी डालें और मॉडल चुनें। प्रॉम्प्ट OpenRouter और चुने गए प्रदाताओं को भेजा जाएगा; शुल्क लग सकता है। Poly-Glot API क्रेडिट नहीं देता।",
+      "फ़िलहाल लाइव तुलना के अधिकांश मॉडलों को OpenRouter क्रेडिट चाहिए। मॉडल सूची लोड करना मुफ़्त है; मुफ़्त मॉडलों की उपयोग सीमाएँ हैं। सामान्य तुलना के लिए OpenRouter क्रेडिट नहीं चाहिए। कीमतें और उपलब्धता बदल सकती हैं।",
+      "OpenRouter API कुंजी बनाना मुफ़्त है। मॉडल इस्तेमाल करने पर शुल्क लग सकता है।"
+    ],
+    [
+      "कार्य परियोजनाएँ",
+      "परियोजना सहेजें · परियोजना जारी रखें · एन्क्रिप्टेड परियोजना निर्यात करें · एन्क्रिप्टेड परियोजना आयात करें · .pgwork",
+      "इस डिवाइस पर एन्क्रिप्टेड। स्वचालित सिंक नहीं।",
+      "दूसरे डिवाइस पर एन्क्रिप्टेड परियोजना आयात करने के लिए वही पासफ़्रेज़ उपयोग करें।"
+    ],
+    [
+      "पुनः उपयोग योग्य कार्यप्रवाह",
+      "नया कार्यप्रवाह · ड्राफ़्ट लोड करें",
+      "केवल पुनः उपयोग योग्य निर्देश सहेजें, स्रोत, परिणाम या क्रेडेंशियल नहीं। इस डिवाइस पर सहेजने से पहले समीक्षा करें।"
+    ],
+    [
+      "निर्यात प्रारूप · PDF / DOCX / CSV · कोड",
+      "पाठ निकाला गया। मूल पृष्ठ लेआउट और चित्र सुरक्षित नहीं रहते।",
+      "निकालने योग्य पाठ नहीं है। OCR इस्तेमाल करें या पाठ-आधारित PDF चुनें।",
+      "कुछ पृष्ठों में निकालने योग्य पाठ नहीं है। पूर्णता जाँचें।",
+      "स्प्रेडशीट फ़ॉर्मूले मिले। पाठ के रूप में निर्यात करें या फ़ॉर्मूले स्पष्ट रूप से निष्क्रिय करें।",
+      "यह PDF फ़ॉन्ट सभी अक्षर नहीं दिखा सकता। प्रिंट / PDF के रूप में सहेजें या DOCX चुनें।",
+      "DOCX/PDF में नया लेआउट है।"
+    ],
+    [
+      "API एजेंट कार्य",
+      "अभी उपलब्ध नहीं। प्रदाता को सौंपें।"
+    ]
+  ],
+  "BN": [
+    [
+      "AI অ্যাপের সুবিধাসমূহ",
+      "কাজ কপি করুন → কর্মক্ষেত্র খুলুন. সুবিধাটি থাকলে সেবাদাতার কাছে সেটি বেছে নিয়ে সেখানে কাজটি পেস্ট করে পাঠান। প্রাপ্যতা, সাইন-ইন, প্ল্যান, সীমা ও খরচ প্রদানকারীর ওপর নির্ভর করে; Poly-Glot এই সুবিধাগুলো অন্তর্ভুক্ত করে না। কাজে ফিরে উত্তর পেস্ট করুন।",
+      "বিদ্যমান AI সাবস্ক্রিপশন বা সমর্থিত বিনামূল্যের ব্রাউজার AI পরিষেবা ব্যবহার করুন। প্রতিটি প্রদানকারীর কাছে সরাসরি সাইন ইন করুন; একই AI সাবস্ক্রিপশন আবার কিনতে হবে না। Poly-Glot ওয়েবের আলাদা সাবস্ক্রিপশন; প্রদানকারী ও API খরচ পৃথক।"
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "OpenRouter API কী লিখুন এবং মডেল বাছুন। প্রম্পট OpenRouter ও নির্বাচিত প্রদানকারীদের কাছে যাবে; তারা ফি নিতে পারে। Poly-Glot API ক্রেডিট দেয় না।",
+      "বর্তমানে লাইভ তুলনার অধিকাংশ মডেলে OpenRouter ক্রেডিট লাগে। মডেলের তালিকা লোড করা বিনামূল্যে; বিনামূল্যের মডেলে ব্যবহারসীমা আছে। সাধারণ তুলনায় OpenRouter ক্রেডিট লাগে না। মূল্য ও প্রাপ্যতা পরিবর্তিত হতে পারে।",
+      "OpenRouter API কী তৈরি করা বিনামূল্যে। মডেল ব্যবহারে খরচ হতে পারে।"
+    ],
+    [
+      "কাজের প্রকল্প",
+      "প্রকল্প সংরক্ষণ · প্রকল্প আবার চালু করুন · এনক্রিপ্টেড প্রকল্প রপ্তানি · এনক্রিপ্টেড প্রকল্প আমদানি · .pgwork",
+      "এই ডিভাইসে এনক্রিপ্ট করা। স্বয়ংক্রিয় সিঙ্ক নেই।",
+      "অন্য ডিভাইসে এনক্রিপ্টেড প্রকল্প আমদানির জন্য একই পাসফ্রেজ ব্যবহার করুন।"
+    ],
+    [
+      "পুনঃব্যবহারযোগ্য কর্মপ্রবাহ",
+      "নতুন কর্মপ্রবাহ · খসড়া লোড করুন",
+      "শুধু পুনঃব্যবহারযোগ্য নির্দেশনা সংরক্ষণ করুন, উৎস, ফলাফল বা পরিচয়পত্র নয়। এই ডিভাইসে সংরক্ষণের আগে পর্যালোচনা করুন।"
+    ],
+    [
+      "রপ্তানি ফরম্যাট · PDF / DOCX / CSV · কোড",
+      "পাঠ্য বের করা হয়েছে। মূল পৃষ্ঠার বিন্যাস ও ছবি রাখা হয় না।",
+      "বের করার মতো পাঠ্য নেই। OCR ব্যবহার করুন বা পাঠ্যভিত্তিক PDF বেছে নিন।",
+      "কিছু পৃষ্ঠায় বের করার মতো পাঠ্য নেই। সম্পূর্ণতা যাচাই করুন।",
+      "স্প্রেডশিট সূত্র শনাক্ত হয়েছে। পাঠ্য হিসেবে রপ্তানি করুন বা সূত্র স্পষ্টভাবে নিষ্ক্রিয় করুন।",
+      "এই PDF ফন্ট সব অক্ষর দেখাতে পারে না। মুদ্রণ / PDF হিসেবে সংরক্ষণ বা DOCX ব্যবহার করুন।",
+      "DOCX/PDF-এ নতুন বিন্যাস রয়েছে।"
+    ],
+    [
+      "API এজেন্ট কাজ",
+      "এখনও উপলব্ধ নয়। প্রদানকারীর কাছে হস্তান্তর করুন।"
+    ]
+  ],
+  "TR": [
+    [
+      "Yapay zekâ uygulaması özellikleri",
+      "Görevi kopyala → Çalışma alanını aç. Varsa sağlayıcıda bu özelliği seçin, görevinizi oraya yapıştırıp gönderin. Kullanılabilirlik, oturum açma, planlar, sınırlar ve ücretler sağlayıcıya bağlıdır; Poly-Glot bu özellikleri içermez. İş bölümüne dönüp yanıtı yapıştırın.",
+      "Mevcut yapay zekâ aboneliklerinizi veya desteklenen ücretsiz tarayıcı hizmetlerini kullanın. Her sağlayıcıda doğrudan oturum açın; aynı yapay zekâ aboneliğini yeniden satın almanız gerekmez. Poly-Glot web ayrı bir aboneliktir; sağlayıcı ve API maliyetleri ayrıdır."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "OpenRouter API anahtarını gir ve modelleri seç. İstemin OpenRouter ve seçilen sağlayıcılara gider; ücret alabilirler. Poly-Glot API kredisi sağlamaz.",
+      "Canlı karşılaştırma modellerinin çoğu şu anda OpenRouter kredisi gerektirir. Model listesini yüklemek ücretsizdir; ücretsiz modellerin kullanım sınırları vardır. Standart karşılaştırma OpenRouter kredisi gerektirmez. Fiyatlar ve kullanılabilirlik değişebilir.",
+      "OpenRouter API anahtarı oluşturmak ücretsizdir. Model kullanımı ücretli olabilir."
+    ],
+    [
+      "Çalışma projeleri",
+      "Projeyi kaydet · Projeyi sürdür · Şifreli projeyi dışa aktar · Şifreli projeyi içe aktar · .pgwork",
+      "Bu cihazda şifrelenir. Otomatik eşitleme yoktur.",
+      "Şifreli projeyi başka bir cihaza aktarmak için aynı parola cümlesini kullanın."
+    ],
+    [
+      "Yeniden kullanılabilir iş akışları",
+      "Yeni iş akışı · Taslağı yükle",
+      "Yalnızca yeniden kullanılabilir talimatları kaydedin; kaynakları, sonuçları veya kimlik bilgilerini kaydetmeyin. Bu cihazda kaydetmeden önce inceleyin."
+    ],
+    [
+      "Dışa aktarma biçimi · PDF / DOCX / CSV · Kod",
+      "Metin çıkarıldı. Özgün sayfa düzeni ve görseller korunmaz.",
+      "Çıkarılabilir metin yok. OCR kullanın veya metin tabanlı PDF seçin.",
+      "Bazı sayfalarda çıkarılabilir metin yok. Tamlığını kontrol edin.",
+      "Elektronik tablo formülleri algılandı. Metin olarak dışa aktarın veya formülleri açıkça etkisizleştirin.",
+      "Bu PDF yazı tipi tüm karakterleri gösteremez. Yazdır / PDF olarak kaydet veya DOCX kullanın.",
+      "DOCX/PDF yeni bir düzene sahip."
+    ],
+    [
+      "API aracı görevi",
+      "Henüz kullanılamıyor. Sağlayıcıya aktarımı kullanın."
+    ]
+  ],
+  "PL": [
+    [
+      "Funkcje aplikacji AI",
+      "Kopiuj zadanie → Otwórz obszar roboczy. Wybierz tę funkcję u dostawcy, jeśli jest dostępna, a następnie wklej i wyślij zadanie. Dostępność, logowanie, plany, limity i koszty zależą od dostawcy; Poly-Glot nie obejmuje tych funkcji. Wróć do Pracy i wklej odpowiedź.",
+      "Korzystaj z posiadanych subskrypcji AI lub obsługiwanych bezpłatnych usług AI w przeglądarce. Loguj się bezpośrednio u dostawców; nie musisz kupować ponownie tej samej subskrypcji AI. Poly-Glot web ma osobną subskrypcję; koszty dostawców i API są oddzielne."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Wpisz klucz API OpenRouter i wybierz modele. Polecenie trafi do OpenRouter i wybranych dostawców, którzy mogą pobrać opłaty. Poly-Glot nie zapewnia środków API.",
+      "Większość modeli porównania na żywo wymaga obecnie środków OpenRouter. Ładowanie listy modeli jest bezpłatne; darmowe modele mają limity. Standardowe porównanie nie wymaga środków OpenRouter. Ceny i dostępność mogą się zmieniać.",
+      "Utworzenie klucza API OpenRouter jest bezpłatne. Korzystanie z modeli może wiązać się z opłatami."
+    ],
+    [
+      "Projekty pracy",
+      "Zapisz projekt · Wznów projekt · Eksportuj zaszyfrowany projekt · Importuj zaszyfrowany projekt · .pgwork",
+      "Zaszyfrowane na tym urządzeniu. Bez automatycznej synchronizacji.",
+      "Użyj tej samej frazy hasłowej, aby zaimportować projekt na innym urządzeniu."
+    ],
+    [
+      "Przepływy pracy wielokrotnego użytku",
+      "Nowy przepływ · Wczytaj szkic",
+      "Zapisuj tylko instrukcje wielokrotnego użytku, nie źródła, wyniki ani dane logowania. Sprawdź przed zapisaniem na tym urządzeniu."
+    ],
+    [
+      "Format eksportu · PDF / DOCX / CSV · Kod",
+      "Wyodrębniono tekst. Oryginalny układ stron i obrazy nie są zachowywane.",
+      "Brak tekstu do wyodrębnienia. Użyj OCR lub wybierz tekstowy PDF.",
+      "Niektóre strony nie zawierają tekstu do wyodrębnienia. Sprawdź kompletność.",
+      "Wykryto formuły arkusza. Eksportuj jako tekst lub jawnie zneutralizuj formuły.",
+      "Ta czcionka PDF nie wyświetla wszystkich znaków. Użyj Drukuj / Zapisz jako PDF lub DOCX.",
+      "DOCX/PDF ma nowy układ."
+    ],
+    [
+      "Zadanie agenta API",
+      "Jeszcze niedostępne. Użyj przekazania do dostawcy."
+    ]
+  ],
+  "SV": [
+    [
+      "Funktioner i AI-appar",
+      "Kopiera uppgift → Öppna arbetsyta. Välj funktionen hos leverantören om den är tillgänglig, klistra sedan in och skicka uppgiften. Tillgänglighet, inloggning, abonnemang, gränser och kostnader beror på leverantören; dessa funktioner ingår inte i Poly-Glot. Gå tillbaka till Arbete och klistra in svaret.",
+      "Använd dina befintliga AI-prenumerationer eller kompatibla kostnadsfria AI-webbtjänster. Logga in direkt hos varje leverantör; du behöver inte köpa samma AI-prenumeration igen. Poly-Glot web har en separat prenumeration; leverantörs- och API-kostnader är separata."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Ange din OpenRouter-API-nyckel och välj modeller. Din fråga skickas till OpenRouter och valda leverantörer, som kan ta betalt. Poly-Glot ger inga API-krediter.",
+      "De flesta modeller för livejämförelse kräver för närvarande OpenRouter-krediter. Modellistan läses in gratis; gratis modeller har gränser. Standardjämförelse kräver inga OpenRouter-krediter. Priser och tillgänglighet kan ändras.",
+      "Det är gratis att skapa en OpenRouter API-nyckel. Modellanvändning kan medföra kostnader."
+    ],
+    [
+      "Arbetsprojekt",
+      "Spara projekt · Återuppta projekt · Exportera krypterat projekt · Importera krypterat projekt · .pgwork",
+      "Krypterat på denna enhet. Ingen automatisk synkronisering.",
+      "Använd samma lösenfras för att importera det krypterade projektet på en annan enhet."
+    ],
+    [
+      "Återanvändbara arbetsflöden",
+      "Nytt arbetsflöde · Läs in utkast",
+      "Spara endast återanvändbara instruktioner, inte källor, resultat eller autentiseringsuppgifter. Granska innan du sparar på enheten."
+    ],
+    [
+      "Exportformat · PDF / DOCX / CSV · Kod",
+      "Text extraherad. Ursprunglig sidlayout och bilder bevaras inte.",
+      "Ingen extraherbar text. Använd OCR eller välj en textbaserad PDF.",
+      "Vissa sidor saknar extraherbar text. Kontrollera fullständigheten.",
+      "Kalkylbladsformler upptäcktes. Exportera som text eller neutralisera formlerna uttryckligen.",
+      "Det här PDF-teckensnittet kan inte visa alla tecken. Använd Skriv ut / Spara som PDF eller DOCX.",
+      "DOCX/PDF har en ny layout."
+    ],
+    [
+      "API-agentuppgift",
+      "Inte tillgängligt ännu. Använd överlämning till leverantören."
+    ]
+  ],
+  "NO": [
+    [
+      "Funksjoner i KI-apper",
+      "Kopier oppgave → Åpne arbeidsområde. Velg funksjonen hos leverandøren hvis tilgjengelig, lim inn og send oppgaven der. Tilgjengelighet, innlogging, abonnementer, grenser og kostnader avhenger av leverandøren; disse funksjonene inngår ikke i Poly-Glot. Gå tilbake til Arbeid og lim inn svaret.",
+      "Bruk eksisterende AI-abonnementer eller støttede gratis AI-nettjenester. Logg inn direkte hos hver leverandør; du trenger ikke kjøpe samme AI-abonnement på nytt. Poly-Glot web har et eget abonnement; leverandør- og API-kostnader er separate."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Skriv inn OpenRouter API-nøkkelen og velg modeller. Spørsmålet sendes til OpenRouter og valgte leverandører, som kan ta betalt. Poly-Glot gir ingen API-kreditter.",
+      "De fleste modellene for direktesammenligning krever nå OpenRouter-kreditter. Modellisten lastes gratis; gratis modeller har bruksgrenser. Standard sammenligning krever ingen OpenRouter-kreditter. Priser og tilgjengelighet kan endres.",
+      "Det er gratis å opprette en OpenRouter API-nøkkel. Bruk av modeller kan medføre kostnader."
+    ],
+    [
+      "Arbeidsprosjekter",
+      "Lagre prosjekt · Fortsett prosjekt · Eksporter kryptert prosjekt · Importer kryptert prosjekt · .pgwork",
+      "Kryptert på denne enheten. Ingen automatisk synkronisering.",
+      "Bruk samme passordfrase til å importere prosjektet på en annen enhet."
+    ],
+    [
+      "Gjenbrukbare arbeidsflyter",
+      "Ny arbeidsflyt · Last inn utkast",
+      "Lagre bare gjenbrukbare instruksjoner, ikke kilder, resultater eller påloggingsopplysninger. Se gjennom før lagring på denne enheten."
+    ],
+    [
+      "Eksportformat · PDF / DOCX / CSV · Kode",
+      "Tekst hentet ut. Opprinnelig sideoppsett og bilder beholdes ikke.",
+      "Ingen tekst å hente ut. Bruk OCR eller velg en tekstbasert PDF.",
+      "Noen sider mangler tekst som kan hentes ut. Kontroller fullstendigheten.",
+      "Regnearkformler oppdaget. Eksporter som tekst eller nøytraliser formlene uttrykkelig.",
+      "Denne PDF-fonten kan ikke vise alle tegn. Bruk Skriv ut / Lagre som PDF eller DOCX.",
+      "DOCX/PDF har et nytt oppsett."
+    ],
+    [
+      "API-agentoppgave",
+      "Ikke tilgjengelig ennå. Bruk overlevering til leverandøren."
+    ]
+  ],
+  "DA": [
+    [
+      "Funktioner i AI-apps",
+      "Kopiér opgave → Åbn arbejdsområde. Vælg funktionen hos udbyderen, hvis den er tilgængelig, og indsæt og send opgaven der. Tilgængelighed, login, abonnementer, grænser og priser afhænger af udbyderen; Poly-Glot indeholder ikke disse funktioner. Gå tilbage til Arbejde og indsæt svaret.",
+      "Brug dine eksisterende AI-abonnementer eller understøttede gratis AI-tjenester i browseren. Log ind direkte hos hver udbyder; du behøver ikke købe det samme AI-abonnement igen. Poly-Glot web har et separat abonnement; udbyder- og API-omkostninger er adskilte."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Indtast din OpenRouter API-nøgle og vælg modeller. Din forespørgsel sendes til OpenRouter og valgte udbydere, som kan opkræve betaling. Poly-Glot leverer ingen API-kreditter.",
+      "De fleste modeller til live-sammenligning kræver i øjeblikket OpenRouter-kreditter. Modellisten indlæses gratis; gratis modeller har brugsgrænser. Standard-sammenligning kræver ingen OpenRouter-kreditter. Priser og tilgængelighed kan ændre sig.",
+      "Det er gratis at oprette en OpenRouter API-nøgle. Brug af modeller kan medføre omkostninger."
+    ],
+    [
+      "Arbejdsprojekter",
+      "Gem projekt · Genoptag projekt · Eksportér krypteret projekt · Importér krypteret projekt · .pgwork",
+      "Krypteret på denne enhed. Ingen automatisk synkronisering.",
+      "Brug samme adgangsfrase til at importere det krypterede projekt på en anden enhed."
+    ],
+    [
+      "Genanvendelige arbejdsgange",
+      "Ny arbejdsgang · Indlæs kladde",
+      "Gem kun genanvendelige instruktioner, ikke kilder, resultater eller legitimationsoplysninger. Gennemgå før lagring på denne enhed."
+    ],
+    [
+      "Eksportformat · PDF / DOCX / CSV · Kode",
+      "Teksten er udtrukket. Oprindeligt sidelayout og billeder bevares ikke.",
+      "Ingen tekst kan udtrækkes. Brug OCR eller vælg en tekstbaseret PDF.",
+      "Nogle sider har ingen udtrækkelig tekst. Kontrollér fuldstændigheden.",
+      "Regnearksformler registreret. Eksportér som tekst, eller neutralisér formlerne eksplicit.",
+      "Denne PDF-skrifttype kan ikke vise alle tegn. Brug Udskriv / Gem som PDF eller DOCX.",
+      "DOCX/PDF har et nyt layout."
+    ],
+    [
+      "API-agentopgave",
+      "Ikke tilgængelig endnu. Brug overdragelse til udbyderen."
+    ]
+  ],
+  "FI": [
+    [
+      "Tekoälysovellusten ominaisuudet",
+      "Kopioi tehtävä → Avaa työtila. Valitse toiminto palvelussa, jos se on käytettävissä, ja liitä sekä lähetä tehtävä siellä. Saatavuus, kirjautuminen, tilaukset, rajoitukset ja hinnat riippuvat palveluntarjoajasta; Poly-Glot ei sisällä näitä ominaisuuksia. Palaa Työhön ja liitä vastaus.",
+      "Käytä nykyisiä tekoälytilauksiasi tai tuettuja maksuttomia selaimen tekoälypalveluja. Kirjaudu suoraan palveluntarjoajalle; samaa tekoälytilausta ei tarvitse ostaa uudelleen. Poly-Glot-verkko on erillinen tilaus; palveluntarjoajan ja API:n kustannukset ovat erillisiä."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Anna OpenRouter API-avain ja valitse mallit. Kehote lähetetään OpenRouterille ja valituille palveluntarjoajille, jotka voivat veloittaa. Poly-Glot ei tarjoa API-saldoa.",
+      "Useimmat reaaliaikaisen vertailun mallit vaativat tällä hetkellä OpenRouter-krediittejä. Mallilistan lataaminen on ilmaista; ilmaismalleilla on rajoituksia. Tavallinen vertailu ei vaadi OpenRouter-krediittejä. Hinnat ja saatavuus voivat muuttua.",
+      "OpenRouter API -avaimen luominen on ilmaista. Mallien käyttö voi aiheuttaa maksuja."
+    ],
+    [
+      "Työprojektit",
+      "Tallenna projekti · Jatka projektia · Vie salattu projekti · Tuo salattu projekti · .pgwork",
+      "Salattu tällä laitteella. Ei automaattista synkronointia.",
+      "Tuo salattu projekti toisella laitteella samalla salalauseella."
+    ],
+    [
+      "Uudelleenkäytettävät työnkulut",
+      "Uusi työnkulku · Lataa luonnos",
+      "Tallenna vain uudelleenkäytettäviä ohjeita, ei lähteitä, tuloksia tai tunnuksia. Tarkista ennen tallennusta tälle laitteelle."
+    ],
+    [
+      "Vientimuoto · PDF / DOCX / CSV · Koodi",
+      "Teksti poimittu. Alkuperäinen sivuasettelu ja kuvat eivät säily.",
+      "Poimittavaa tekstiä ei ole. Käytä OCR:ää tai valitse tekstipohjainen PDF.",
+      "Joillakin sivuilla ei ole poimittavaa tekstiä. Tarkista kattavuus.",
+      "Taulukkolaskentakaavoja havaittu. Vie tekstinä tai neutraloi kaavat erikseen.",
+      "Tämä PDF-fontti ei voi näyttää kaikkia merkkejä. Käytä Tulosta / Tallenna PDF:nä tai DOCX:ää.",
+      "DOCX/PDF:ssä on uusi asettelu."
+    ],
+    [
+      "API-agenttitehtävä",
+      "Ei vielä saatavilla. Käytä palveluntarjoajalle siirtoa."
+    ]
+  ],
+  "HE": [
+    [
+      "תכונות של יישומי AI",
+      "העתקת משימה → פתיחת סביבת עבודה. בחרו בתכונה אצל הספק אם היא זמינה, והדביקו ושלחו שם את המשימה. הזמינות, ההתחברות, המסלולים, המגבלות והעלויות תלויים בספק; Poly-Glot אינה כוללת תכונות אלה. חזרו לעבודה והדביקו את התשובה.",
+      "אפשר להשתמש במינויי AI קיימים או בשירותי AI חינמיים נתמכים בדפדפן. יש להיכנס ישירות לכל ספק; אין צורך לקנות שוב אותו מינוי AI. ל-Poly-Glot בדפדפן מינוי נפרד, ועלויות הספק וה-API נפרדות."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "הזינו מפתח API של OpenRouter ובחרו מודלים. ההנחיה נשלחת ל-OpenRouter ולספקים שנבחרו, שעשויים לגבות תשלום. Poly-Glot אינו מספק זיכויי API.",
+      "רוב המודלים להשוואה בזמן אמת דורשים כעת יתרת זכות ב־OpenRouter. טעינת רשימת המודלים חינמית; למודלים חינמיים יש מגבלות שימוש. השוואה רגילה אינה דורשת יתרת זכות ב־OpenRouter. המחירים והזמינות עשויים להשתנות.",
+      "יצירת מפתח API של OpenRouter היא בחינם. השימוש במודלים עשוי להיות כרוך בתשלום."
+    ],
+    [
+      "פרויקטי עבודה",
+      "שמירת פרויקט · המשך פרויקט · ייצוא פרויקט מוצפן · ייבוא פרויקט מוצפן · .pgwork",
+      "מוצפן במכשיר זה. ללא סנכרון אוטומטי.",
+      "השתמשו באותו ביטוי סיסמה לייבוא הפרויקט המוצפן במכשיר אחר."
+    ],
+    [
+      "תהליכי עבודה לשימוש חוזר",
+      "תהליך עבודה חדש · טען טיוטה",
+      "שמור רק הוראות לשימוש חוזר, לא מקורות, תוצאות או פרטי גישה. בדוק לפני שמירה במכשיר זה."
+    ],
+    [
+      "פורמט ייצוא · PDF / DOCX / CSV · קוד",
+      "הטקסט חולץ. פריסת הדף והתמונות המקוריות אינן נשמרות.",
+      "אין טקסט שניתן לחלץ. השתמשו ב-OCR או בחרו PDF מבוסס טקסט.",
+      "בחלק מהעמודים אין טקסט שניתן לחלץ. בדקו שלמות.",
+      "זוהו נוסחאות גיליון. ייצאו כטקסט או נטרלו במפורש נוסחאות.",
+      "גופן PDF זה אינו יכול להציג את כל התווים. השתמשו בהדפסה / שמירה כ-PDF או ב-DOCX.",
+      "ל-DOCX/PDF יש פריסה חדשה."
+    ],
+    [
+      "משימת סוכן API",
+      "עדיין לא זמין. השתמשו בהעברה לספק."
+    ]
+  ],
+  "ID": [
+    [
+      "Fitur aplikasi AI",
+      "Salin tugas → Buka ruang kerja. Pilih fitur ini di layanan jika tersedia, lalu tempel dan kirim tugas di sana. Ketersediaan, masuk, paket, batas, dan biaya bergantung pada penyedia; Poly-Glot tidak mencakup fitur ini. Kembali ke Pekerjaan dan tempel balasan.",
+      "Gunakan langganan AI yang sudah Anda miliki atau layanan AI browser gratis yang didukung. Masuk langsung ke setiap penyedia; Anda tidak perlu membeli ulang langganan AI yang sama. Poly-Glot web memiliki langganan terpisah; biaya penyedia dan API juga terpisah."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Masukkan kunci API OpenRouter dan pilih model. Prompt dikirim ke OpenRouter dan penyedia terpilih, yang dapat mengenakan biaya. Poly-Glot tidak menyediakan kredit API.",
+      "Saat ini kebanyakan model perbandingan langsung memerlukan kredit OpenRouter. Memuat daftar model gratis; model gratis memiliki batas penggunaan. Perbandingan standar tidak memerlukan kredit OpenRouter. Harga dan ketersediaan dapat berubah.",
+      "Membuat kunci API OpenRouter gratis. Penggunaan model mungkin dikenakan biaya."
+    ],
+    [
+      "Proyek kerja",
+      "Simpan proyek · Lanjutkan proyek · Ekspor proyek terenkripsi · Impor proyek terenkripsi · .pgwork",
+      "Dienkripsi di perangkat ini. Tidak ada sinkronisasi otomatis.",
+      "Gunakan frasa sandi yang sama untuk mengimpor proyek terenkripsi di perangkat lain."
+    ],
+    [
+      "Alur kerja yang dapat digunakan kembali",
+      "Alur kerja baru · Muat draf",
+      "Simpan hanya petunjuk yang dapat digunakan kembali, bukan sumber, hasil, atau kredensial. Tinjau sebelum menyimpan di perangkat ini."
+    ],
+    [
+      "Format ekspor · PDF / DOCX / CSV · Kode",
+      "Teks diekstrak. Tata letak halaman dan gambar asli tidak dipertahankan.",
+      "Tidak ada teks yang dapat diekstrak. Gunakan OCR atau pilih PDF berbasis teks.",
+      "Sebagian halaman tidak memiliki teks yang dapat diekstrak. Periksa kelengkapan.",
+      "Rumus spreadsheet terdeteksi. Ekspor sebagai teks atau nonaktifkan rumus secara eksplisit.",
+      "Font PDF ini tidak dapat menampilkan semua karakter. Gunakan Cetak / Simpan sebagai PDF atau DOCX.",
+      "DOCX/PDF memiliki tata letak baru."
+    ],
+    [
+      "Tugas agen API",
+      "Belum tersedia. Gunakan pengalihan ke penyedia."
+    ]
+  ],
+  "MS": [
+    [
+      "Ciri aplikasi AI",
+      "Salin tugas → Buka ruang kerja. Pilih ciri ini dalam perkhidmatan jika tersedia, kemudian tampal dan hantar tugas di sana. Ketersediaan, log masuk, pelan, had dan kos bergantung pada penyedia; Poly-Glot tidak merangkumi ciri ini. Kembali ke Kerja dan tampal balasan.",
+      "Gunakan langganan AI sedia ada atau perkhidmatan AI pelayar percuma yang disokong. Log masuk terus ke setiap penyedia; anda tidak perlu membeli semula langganan AI yang sama. Poly-Glot web mempunyai langganan berasingan; kos penyedia dan API juga berasingan."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Masukkan kunci API OpenRouter dan pilih model. Prom dihantar kepada OpenRouter dan penyedia terpilih, yang mungkin mengenakan caj. Poly-Glot tidak menyediakan kredit API.",
+      "Kebanyakan model perbandingan langsung kini memerlukan kredit OpenRouter. Memuatkan senarai model adalah percuma; model percuma mempunyai had penggunaan. Perbandingan standard tidak memerlukan kredit OpenRouter. Harga dan ketersediaan boleh berubah.",
+      "Mencipta kunci API OpenRouter adalah percuma. Penggunaan model mungkin dikenakan caj."
+    ],
+    [
+      "Projek kerja",
+      "Simpan projek · Sambung projek · Eksport projek disulitkan · Import projek disulitkan · .pgwork",
+      "Disulitkan pada peranti ini. Tiada penyegerakan automatik.",
+      "Gunakan frasa laluan yang sama untuk mengimport projek pada peranti lain."
+    ],
+    [
+      "Aliran kerja boleh guna semula",
+      "Aliran kerja baharu · Muatkan draf",
+      "Simpan hanya arahan boleh guna semula, bukan sumber, hasil atau kelayakan akses. Semak sebelum menyimpan pada peranti ini."
+    ],
+    [
+      "Format eksport · PDF / DOCX / CSV · Kod",
+      "Teks diekstrak. Susun atur halaman dan imej asal tidak dikekalkan.",
+      "Tiada teks yang boleh diekstrak. Gunakan OCR atau pilih PDF berasaskan teks.",
+      "Sesetengah halaman tiada teks yang boleh diekstrak. Semak kelengkapan.",
+      "Formula hamparan dikesan. Eksport sebagai teks atau nyahaktifkan formula secara jelas.",
+      "Fon PDF ini tidak boleh memaparkan semua aksara. Gunakan Cetak / Simpan sebagai PDF atau DOCX.",
+      "DOCX/PDF mempunyai susun atur baharu."
+    ],
+    [
+      "Tugas ejen API",
+      "Belum tersedia. Gunakan penyerahan kepada penyedia."
+    ]
+  ],
+  "TH": [
+    [
+      "คุณสมบัติของแอป AI",
+      "คัดลอกงาน → เปิดพื้นที่ทำงาน. เลือกฟีเจอร์นี้ในบริการหากมีให้ใช้ จากนั้นวางและส่งงานที่นั่น ความพร้อมใช้งาน การเข้าสู่ระบบ แพ็กเกจ ข้อจำกัด และค่าใช้จ่ายขึ้นอยู่กับผู้ให้บริการ โดย Poly-Glot ไม่รวมคุณสมบัติเหล่านี้ กลับไปที่งานแล้ววางคำตอบ",
+      "ใช้การสมัคร AI ที่มีอยู่หรือบริการ AI ฟรีบนเบราว์เซอร์ที่รองรับ ลงชื่อเข้าใช้โดยตรงกับผู้ให้บริการแต่ละราย คุณไม่จำเป็นต้องซื้อการสมัคร AI เดิมอีกครั้ง Poly-Glot เว็บเป็นการสมัครแยกต่างหาก และค่าใช้จ่ายผู้ให้บริการและ API ก็แยกกัน"
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "ป้อนคีย์ API ของ OpenRouter และเลือกโมเดล พรอมต์จะส่งไปยัง OpenRouter และผู้ให้บริการที่เลือก ซึ่งอาจเรียกเก็บเงิน Poly-Glot ไม่ได้ให้เครดิต API",
+      "ขณะนี้โมเดลเปรียบเทียบแบบสดส่วนใหญ่ต้องใช้เครดิต OpenRouter การโหลดรายการโมเดลไม่มีค่าใช้จ่าย แต่โมเดลฟรีมีข้อจำกัดการใช้งาน การเปรียบเทียบมาตรฐานไม่ต้องใช้เครดิต OpenRouter ราคาและความพร้อมใช้งานอาจเปลี่ยนแปลงได้",
+      "การสร้างคีย์ API ของ OpenRouter ไม่มีค่าใช้จ่าย การใช้โมเดลอาจมีค่าบริการ"
+    ],
+    [
+      "โครงการงาน",
+      "บันทึกโครงการ · ทำโครงการต่อ · ส่งออกโครงการที่เข้ารหัส · นำเข้าโครงการที่เข้ารหัส · .pgwork",
+      "เข้ารหัสบนอุปกรณ์นี้ ไม่มีการซิงค์อัตโนมัติ",
+      "ใช้วลีรหัสผ่านเดิมเพื่อนำเข้าโครงการที่เข้ารหัสบนอุปกรณ์อื่น"
+    ],
+    [
+      "เวิร์กโฟลว์ที่นำกลับมาใช้ใหม่ได้",
+      "เวิร์กโฟลว์ใหม่ · โหลดฉบับร่าง",
+      "บันทึกเฉพาะคำสั่งที่ใช้ซ้ำได้ ไม่บันทึกแหล่งข้อมูล ผลลัพธ์ หรือข้อมูลรับรอง ตรวจสอบก่อนบันทึกบนอุปกรณ์นี้"
+    ],
+    [
+      "รูปแบบการส่งออก · PDF / DOCX / CSV · โค้ด",
+      "ดึงข้อความแล้ว ไม่รักษาเค้าโครงหน้าและภาพต้นฉบับ",
+      "ไม่มีข้อความที่ดึงได้ ใช้ OCR หรือเลือก PDF ที่เป็นข้อความ",
+      "บางหน้าไม่มีข้อความที่ดึงได้ ตรวจสอบความครบถ้วน",
+      "ตรวจพบสูตรสเปรดชีต ส่งออกเป็นข้อความหรือปิดการทำงานของสูตรอย่างชัดเจน",
+      "ฟอนต์ PDF นี้แสดงอักขระได้ไม่ครบ ใช้พิมพ์ / บันทึกเป็น PDF หรือ DOCX",
+      "DOCX/PDF มีเค้าโครงใหม่"
+    ],
+    [
+      "งานเอเจนต์ API",
+      "ยังไม่พร้อมใช้งาน โปรดใช้การส่งต่อไปยังผู้ให้บริการ"
+    ]
+  ],
+  "VI": [
+    [
+      "Tính năng ứng dụng AI",
+      "Sao chép nhiệm vụ → Mở không gian làm việc. Chọn tính năng này ở nhà cung cấp nếu có, rồi dán và gửi nhiệm vụ tại đó. Tính khả dụng, đăng nhập, gói, giới hạn và chi phí tùy nhà cung cấp; Poly-Glot không bao gồm các tính năng này. Quay lại Công việc và dán câu trả lời.",
+      "Sử dụng các gói đăng ký AI hiện có hoặc dịch vụ AI miễn phí được hỗ trợ trên trình duyệt. Đăng nhập trực tiếp với từng nhà cung cấp; bạn không cần mua lại cùng gói đăng ký AI. Poly-Glot web có gói riêng; phí nhà cung cấp và API được tính riêng."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Nhập khóa API OpenRouter và chọn mô hình. Lời nhắc được gửi tới OpenRouter và các nhà cung cấp đã chọn; họ có thể tính phí. Poly-Glot không cấp tín dụng API.",
+      "Hiện hầu hết mô hình so sánh trực tiếp cần tín dụng OpenRouter. Việc tải danh sách mô hình là miễn phí; mô hình miễn phí có giới hạn sử dụng. So sánh tiêu chuẩn không cần tín dụng OpenRouter. Giá và tính khả dụng có thể thay đổi.",
+      "Tạo khóa API OpenRouter là miễn phí. Việc sử dụng mô hình có thể phát sinh phí."
+    ],
+    [
+      "Dự án công việc",
+      "Lưu dự án · Tiếp tục dự án · Xuất dự án đã mã hóa · Nhập dự án đã mã hóa · .pgwork",
+      "Mã hóa trên thiết bị này. Không tự động đồng bộ.",
+      "Dùng cùng cụm mật khẩu để nhập dự án đã mã hóa trên thiết bị khác."
+    ],
+    [
+      "Quy trình tái sử dụng",
+      "Quy trình mới · Tải bản nháp",
+      "Chỉ lưu hướng dẫn có thể dùng lại, không lưu nguồn, kết quả hay thông tin xác thực. Kiểm tra trước khi lưu trên thiết bị này."
+    ],
+    [
+      "Định dạng xuất · PDF / DOCX / CSV · Mã",
+      "Đã trích xuất văn bản. Bố cục trang và hình ảnh gốc không được giữ lại.",
+      "Không có văn bản trích xuất được. Dùng OCR hoặc chọn PDF dạng văn bản.",
+      "Một số trang không có văn bản trích xuất được. Hãy kiểm tra độ đầy đủ.",
+      "Phát hiện công thức bảng tính. Xuất dưới dạng văn bản hoặc vô hiệu hóa công thức một cách rõ ràng.",
+      "Phông PDF này không thể hiển thị mọi ký tự. Dùng In / Lưu dưới dạng PDF hoặc DOCX.",
+      "DOCX/PDF có bố cục mới."
+    ],
+    [
+      "Tác vụ tác nhân API",
+      "Chưa khả dụng. Hãy chuyển giao cho nhà cung cấp."
+    ]
+  ],
+  "UK": [
+    [
+      "Функції застосунків ШІ",
+      "Копіювати завдання → Відкрити робочий простір. Виберіть цю функцію в постачальника, якщо доступна, вставте й надішліть завдання. Доступність, вхід, плани, ліміти й вартість залежать від постачальника; Poly-Glot не містить цих функцій. Поверніться до Роботи й вставте відповідь.",
+      "Використовуйте наявні підписки на ШІ або підтримувані безплатні сервіси ШІ в браузері. Входьте безпосередньо до кожного постачальника; не потрібно купувати ту саму підписку повторно. Вебверсія Poly-Glot має окрему підписку; витрати на постачальників і API окремі."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Введіть ключ API OpenRouter і виберіть моделі. Запит надсилається до OpenRouter та вибраних постачальників, які можуть стягувати плату. Poly-Glot не надає кредитів API.",
+      "Більшість моделей для порівняння в реальному часі зараз потребують кредитів OpenRouter. Завантаження списку моделей безкоштовне; безкоштовні моделі мають обмеження. Звичайне порівняння не потребує кредитів OpenRouter. Ціни й доступність можуть змінюватися.",
+      "Створення API-ключа OpenRouter безкоштовне. Використання моделей може бути платним."
+    ],
+    [
+      "Робочі проєкти",
+      "Зберегти проєкт · Продовжити проєкт · Експортувати зашифрований проєкт · Імпортувати зашифрований проєкт · .pgwork",
+      "Зашифровано на цьому пристрої. Без автоматичної синхронізації.",
+      "Використовуйте ту саму парольну фразу для імпорту на іншому пристрої."
+    ],
+    [
+      "Повторно використовувані робочі процеси",
+      "Новий процес · Завантажити чернетку",
+      "Зберігайте лише повторно використовувані інструкції, а не джерела, результати чи облікові дані. Перевірте перед збереженням на цьому пристрої."
+    ],
+    [
+      "Формат експорту · PDF / DOCX / CSV · Код",
+      "Текст видобуто. Початковий макет сторінок і зображення не зберігаються.",
+      "Немає тексту для видобування. Використайте OCR або виберіть текстовий PDF.",
+      "Деякі сторінки не мають тексту для видобування. Перевірте повноту.",
+      "Виявлено формули таблиць. Експортуйте як текст або явно нейтралізуйте формули.",
+      "Цей шрифт PDF не відображає всі символи. Використайте Друк / Зберегти як PDF або DOCX.",
+      "DOCX/PDF має новий макет."
+    ],
+    [
+      "Завдання API-агента",
+      "Ще недоступно. Використайте передавання провайдеру."
+    ]
+  ],
+  "CS": [
+    [
+      "Funkce aplikací AI",
+      "Kopírovat úkol → Otevřít pracovní prostor. Vyberte tuto funkci u poskytovatele, pokud je dostupná, a vložte a odešlete tam úkol. Dostupnost, přihlášení, tarify, limity a náklady závisí na poskytovateli; Poly-Glot tyto funkce nezahrnuje. Vraťte se do Práce a vložte odpověď.",
+      "Používejte stávající předplatná AI nebo podporované bezplatné AI služby v prohlížeči. Přihlašujte se přímo u každého poskytovatele; stejné předplatné AI nemusíte kupovat znovu. Poly-Glot web má samostatné předplatné; poplatky poskytovatelů a API jsou oddělené."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Zadejte klíč API OpenRouter a vyberte modely. Dotaz se odešle do OpenRouter a vybraným poskytovatelům, kteří mohou účtovat poplatky. Poly-Glot neposkytuje API kredit.",
+      "Většina modelů pro živé porovnávání aktuálně vyžaduje kredity OpenRouter. Načtení seznamu modelů je zdarma; bezplatné modely mají limity. Běžné porovnávání nevyžaduje kredity OpenRouter. Ceny a dostupnost se mohou měnit.",
+      "Vytvoření klíče API OpenRouter je zdarma. Používání modelů může být zpoplatněno."
+    ],
+    [
+      "Pracovní projekty",
+      "Uložit projekt · Pokračovat v projektu · Exportovat šifrovaný projekt · Importovat šifrovaný projekt · .pgwork",
+      "Zašifrováno na tomto zařízení. Bez automatické synchronizace.",
+      "Použijte stejnou heslovou frázi pro import šifrovaného projektu na jiném zařízení."
+    ],
+    [
+      "Opakovaně použitelné pracovní postupy",
+      "Nový postup · Načíst koncept",
+      "Ukládejte pouze opakovaně použitelné pokyny, nikoli zdroje, výsledky nebo přihlašovací údaje. Před uložením na tomto zařízení vše zkontrolujte."
+    ],
+    [
+      "Formát exportu · PDF / DOCX / CSV · Kód",
+      "Text extrahován. Původní rozvržení stránek a obrázky se nezachovají.",
+      "Žádný extrahovatelný text. Použijte OCR nebo vyberte textové PDF.",
+      "Některé stránky nemají extrahovatelný text. Zkontrolujte úplnost.",
+      "Zjištěny tabulkové vzorce. Exportujte jako text nebo vzorce výslovně neutralizujte.",
+      "Toto písmo PDF nedokáže zobrazit všechny znaky. Použijte Tisk / Uložit jako PDF nebo DOCX.",
+      "DOCX/PDF má nové rozvržení."
+    ],
+    [
+      "Úloha agenta API",
+      "Zatím nedostupné. Použijte předání poskytovateli."
+    ]
+  ],
+  "RO": [
+    [
+      "Funcționalități ale aplicațiilor IA",
+      "Copiază sarcina → Deschide spațiul de lucru. Alege această funcție la furnizor dacă este disponibilă, apoi lipește și trimite sarcina acolo. Disponibilitatea, autentificarea, planurile, limitele și costurile depind de furnizor; Poly-Glot nu include aceste funcționalități. Revino la Lucru și lipește răspunsul.",
+      "Utilizați abonamentele AI existente sau serviciile AI gratuite compatibile din browser. Autentificați-vă direct la fiecare furnizor; nu trebuie să cumpărați din nou același abonament AI. Poly-Glot web are un abonament separat; costurile furnizorilor și API sunt separate."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Introdu cheia API OpenRouter și alege modele. Promptul ajunge la OpenRouter și furnizorii aleși, care pot percepe taxe. Poly-Glot nu oferă credite API.",
+      "Majoritatea modelelor de comparare în timp real necesită în prezent credite OpenRouter. Încărcarea listei de modele este gratuită; modelele gratuite au limite. Compararea standard nu necesită credite OpenRouter. Prețurile și disponibilitatea se pot schimba.",
+      "Crearea unei chei API OpenRouter este gratuită. Utilizarea modelelor poate implica costuri."
+    ],
+    [
+      "Proiecte de lucru",
+      "Salvează proiectul · Reia proiectul · Exportă proiectul criptat · Importă proiectul criptat · .pgwork",
+      "Criptat pe acest dispozitiv. Fără sincronizare automată.",
+      "Folosește aceeași frază de acces pentru a importa proiectul pe alt dispozitiv."
+    ],
+    [
+      "Fluxuri de lucru reutilizabile",
+      "Flux nou · Încarcă ciorna",
+      "Salvează doar instrucțiuni reutilizabile, nu surse, rezultate sau date de autentificare. Verifică înainte de salvarea pe acest dispozitiv."
+    ],
+    [
+      "Format de export · PDF / DOCX / CSV · Cod",
+      "Text extras. Aspectul paginilor și imaginile originale nu sunt păstrate.",
+      "Nu există text extractibil. Folosește OCR sau alege un PDF bazat pe text.",
+      "Unele pagini nu au text extractibil. Verifică integralitatea.",
+      "Detectate formule de tabel. Exportă ca text sau neutralizează explicit formulele.",
+      "Acest font PDF nu poate afișa toate caracterele. Folosește Tipărește / Salvează ca PDF sau DOCX.",
+      "DOCX/PDF are un aspect nou."
+    ],
+    [
+      "Sarcină agent API",
+      "Încă indisponibilă. Folosiți transferul la furnizor."
+    ]
+  ],
+  "HU": [
+    [
+      "AI-alkalmazások funkciói",
+      "Feladat másolása → Munkaterület megnyitása. Válaszd ezt a funkciót a szolgáltatónál, ha elérhető, majd illeszd be és küldd el a feladatot. Az elérhetőség, bejelentkezés, csomagok, korlátok és költségek a szolgáltatótól függenek; a Poly-Glot nem tartalmazza ezeket a funkciókat. Térj vissza a Munkához, és illeszd be a választ.",
+      "Használja meglévő AI-előfizetéseit vagy a támogatott ingyenes böngészős AI-szolgáltatásokat. Jelentkezzen be közvetlenül az egyes szolgáltatóknál; ugyanazt az AI-előfizetést nem kell újra megvásárolnia. A Poly-Glot web külön előfizetés; a szolgáltatói és API-költségek különállóak."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Add meg az OpenRouter API-kulcsot, és válassz modelleket. A kérés az OpenRouterhez és a kiválasztott szolgáltatókhoz kerül; díjat számíthatnak fel. A Poly-Glot nem ad API-kreditet.",
+      "A legtöbb élő összehasonlítási modellhez jelenleg OpenRouter-kredit szükséges. A modelllista betöltése ingyenes; az ingyenes modellek használata korlátozott. A normál összehasonlításhoz nem kell OpenRouter-kredit. Az árak és az elérhetőség változhatnak.",
+      "Az OpenRouter API-kulcs létrehozása ingyenes. A modellek használata díjköteles lehet."
+    ],
+    [
+      "Munkaprojektek",
+      "Projekt mentése · Projekt folytatása · Titkosított projekt exportálása · Titkosított projekt importálása · .pgwork",
+      "Titkosítva ezen az eszközön. Nincs automatikus szinkronizálás.",
+      "A titkosított projekt másik eszközre importálásához használd ugyanazt a jelmondatot."
+    ],
+    [
+      "Újrahasználható munkafolyamatok",
+      "Új munkafolyamat · Piszkozat betöltése",
+      "Csak újrahasználható utasításokat ments, ne forrásokat, eredményeket vagy hitelesítő adatokat. Ellenőrizd mentés előtt ezen az eszközön."
+    ],
+    [
+      "Exportformátum · PDF / DOCX / CSV · Kód",
+      "A szöveg kinyerve. Az eredeti oldalkép és a képek nem maradnak meg.",
+      "Nincs kinyerhető szöveg. Használj OCR-t vagy válassz szöveges PDF-et.",
+      "Néhány oldalon nincs kinyerhető szöveg. Ellenőrizd a teljességet.",
+      "Táblázatképleteket észleltünk. Exportálj szövegként vagy kifejezetten semlegesítsd a képleteket.",
+      "Ez a PDF-betűtípus nem jelenít meg minden karaktert. Használd a Nyomtatás / Mentés PDF-ként vagy a DOCX lehetőséget.",
+      "A DOCX/PDF új elrendezést kap."
+    ],
+    [
+      "API-ügynökfeladat",
+      "Még nem érhető el. Használja a szolgáltatói átadást."
+    ]
+  ],
+  "SK": [
+    [
+      "Funkcie aplikácií AI",
+      "Kopírovať úlohu → Otvoriť pracovný priestor. Vyberte túto funkciu u poskytovateľa, ak je dostupná, a vložte a odošlite tam úlohu. Dostupnosť, prihlásenie, tarify, limity a náklady závisia od poskytovateľa; Poly-Glot tieto funkcie nezahŕňa. Vráťte sa do Práce a vložte odpoveď.",
+      "Používajte existujúce predplatné AI alebo podporované bezplatné AI služby v prehliadači. Prihlasujte sa priamo u každého poskytovateľa; rovnaké predplatné AI nemusíte kupovať znova. Poly-Glot web má samostatné predplatné; náklady poskytovateľov a API sú oddelené."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Zadajte kľúč API OpenRouter a vyberte modely. Požiadavka sa odošle do OpenRouter a vybraným poskytovateľom, ktorí môžu účtovať poplatky. Poly-Glot neposkytuje API kredit.",
+      "Väčšina modelov pre živé porovnávanie momentálne vyžaduje kredity OpenRouter. Načítanie zoznamu modelov je zdarma; bezplatné modely majú limity. Bežné porovnávanie nevyžaduje kredity OpenRouter. Ceny a dostupnosť sa môžu meniť.",
+      "Vytvorenie kľúča API OpenRouter je bezplatné. Používanie modelov môže byť spoplatnené."
+    ],
+    [
+      "Pracovné projekty",
+      "Uložiť projekt · Pokračovať v projekte · Exportovať šifrovaný projekt · Importovať šifrovaný projekt · .pgwork",
+      "Zašifrované na tomto zariadení. Bez automatickej synchronizácie.",
+      "Použite rovnakú heslovú frázu na import na inom zariadení."
+    ],
+    [
+      "Opakovane použiteľné pracovné postupy",
+      "Nový postup · Načítať koncept",
+      "Ukladajte iba opakovane použiteľné pokyny, nie zdroje, výsledky ani prihlasovacie údaje. Pred uložením na tomto zariadení ich skontrolujte."
+    ],
+    [
+      "Formát exportu · PDF / DOCX / CSV · Kód",
+      "Text extrahovaný. Pôvodné rozloženie strán a obrázky sa nezachovajú.",
+      "Žiadny extrahovateľný text. Použite OCR alebo vyberte textový PDF.",
+      "Niektoré strany nemajú extrahovateľný text. Skontrolujte úplnosť.",
+      "Zistené tabuľkové vzorce. Exportujte ako text alebo vzorce výslovne neutralizujte.",
+      "Toto písmo PDF nezobrazí všetky znaky. Použite Tlač / Uložiť ako PDF alebo DOCX.",
+      "DOCX/PDF má nové rozloženie."
+    ],
+    [
+      "Úloha agenta API",
+      "Zatiaľ nedostupné. Použite odovzdanie poskytovateľovi."
+    ]
+  ],
+  "HR": [
+    [
+      "Značajke AI aplikacija",
+      "Kopiraj zadatak → Otvori radni prostor. Odaberi ovu značajku kod pružatelja ako je dostupna, zatim zalijepi i pošalji zadatak. Dostupnost, prijava, paketi, ograničenja i troškovi ovise o pružatelju; Poly-Glot ne uključuje te značajke. Vratite se u Rad i zalijepite odgovor.",
+      "Upotrijebite postojeće AI pretplate ili podržane besplatne AI usluge u pregledniku. Prijavite se izravno kod svakog pružatelja; istu AI pretplatu ne morate kupiti ponovno. Poly-Glot web ima zasebnu pretplatu; troškovi pružatelja i API-ja su odvojeni."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Unesi API ključ OpenRouter i odaberi modele. Upit se šalje OpenRouteru i odabranim pružateljima, koji mogu naplatiti uslugu. Poly-Glot ne daje API kredite.",
+      "Većina modela za usporedbu uživo trenutačno zahtijeva OpenRouter kredite. Učitavanje popisa modela je besplatno; besplatni modeli imaju ograničenja. Standardna usporedba ne zahtijeva OpenRouter kredite. Cijene i dostupnost mogu se promijeniti.",
+      "Izrada OpenRouter API ključa je besplatna. Upotreba modela može se naplaćivati."
+    ],
+    [
+      "Radni projekti",
+      "Spremi projekt · Nastavi projekt · Izvezi šifrirani projekt · Uvezi šifrirani projekt · .pgwork",
+      "Šifrirano na ovom uređaju. Nema automatske sinkronizacije.",
+      "Upotrijebi istu zaporku za uvoz šifriranog projekta na drugom uređaju."
+    ],
+    [
+      "Višekratni tijekovi rada",
+      "Novi tijek rada · Učitaj skicu",
+      "Spremi samo upute za ponovnu uporabu, ne izvore, rezultate ili vjerodajnice. Pregledaj prije spremanja na ovaj uređaj."
+    ],
+    [
+      "Format izvoza · PDF / DOCX / CSV · Kod",
+      "Tekst je izdvojen. Izvorni raspored stranica i slike ne zadržavaju se.",
+      "Nema teksta za izdvajanje. Upotrijebite OCR ili odaberite tekstualni PDF.",
+      "Neke stranice nemaju tekst za izdvajanje. Provjerite potpunost.",
+      "Otkrivene su formule proračunske tablice. Izvezite kao tekst ili izričito neutralizirajte formule.",
+      "Ovaj PDF font ne može prikazati sve znakove. Upotrijebite Ispis / Spremi kao PDF ili DOCX.",
+      "DOCX/PDF ima novi raspored."
+    ],
+    [
+      "Zadatak API agenta",
+      "Još nije dostupno. Koristite predaju pružatelju."
+    ]
+  ],
+  "CA": [
+    [
+      "Funcions de les apps d’IA",
+      "Copia la tasca → Obre l’espai de treball. Tria aquesta funció al proveïdor si està disponible i enganxa i envia-hi la tasca. La disponibilitat, l’inici de sessió, els plans, els límits i els costos depenen del proveïdor; Poly-Glot no inclou aquestes funcions. Torna a Treball i enganxa la resposta.",
+      "Utilitza les subscripcions d’IA que ja tens o els serveis d’IA gratuïts compatibles al navegador. Inicia sessió directament amb cada proveïdor; no cal tornar a comprar la mateixa subscripció d’IA. Poly-Glot web té una subscripció independent; els costos de proveïdor i API són separats."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Introdueix la clau API d’OpenRouter i tria models. La petició s’envia a OpenRouter i als proveïdors triats, que poden cobrar. Poly-Glot no aporta crèdits API.",
+      "Actualment, la majoria de models de comparació en directe requereixen crèdits d’OpenRouter. Carregar la llista de models és gratuït; els models gratuïts tenen límits. La comparació estàndard no requereix crèdits d’OpenRouter. Els preus i la disponibilitat poden canviar.",
+      "Crear una clau API d’OpenRouter és gratuït. L’ús dels models pot comportar costos."
+    ],
+    [
+      "Projectes de treball",
+      "Desa el projecte · Reprèn el projecte · Exporta el projecte xifrat · Importa el projecte xifrat · .pgwork",
+      "Xifrat en aquest dispositiu. Sense sincronització automàtica.",
+      "Fes servir la mateixa frase de pas per importar el projecte xifrat en un altre dispositiu."
+    ],
+    [
+      "Fluxos de treball reutilitzables",
+      "Flux nou · Carrega l’esborrany",
+      "Desa només instruccions reutilitzables, no fonts, resultats ni credencials. Revisa abans de desar en aquest dispositiu."
+    ],
+    [
+      "Format d'exportació · PDF / DOCX / CSV · Codi",
+      "Text extret. No es conserven el disseny de pàgina ni les imatges originals.",
+      "No hi ha text extraïble. Fes servir OCR o tria un PDF de text.",
+      "Algunes pàgines no tenen text extraïble. Comprova que sigui complet.",
+      "S’han detectat fórmules de full de càlcul. Exporta com a text o neutralitza explícitament les fórmules.",
+      "Aquesta font PDF no pot mostrar tots els caràcters. Fes servir Imprimeix / Desa com a PDF o DOCX.",
+      "El DOCX/PDF té un disseny nou."
+    ],
+    [
+      "Tasca d’agent API",
+      "Encara no disponible. Feu servir el traspàs al proveïdor."
+    ]
+  ],
+  "AF": [
+    [
+      "KI-toepassingskenmerke",
+      "Kopieer taak → Maak werkruimte oop. Kies die funksie by die verskaffer indien beskikbaar, plak en stuur jou taak daar. Beskikbaarheid, aanmelding, planne, perke en koste hang van die verskaffer af; Poly-Glot sluit nie hierdie kenmerke in nie. Keer terug na Werk en plak die antwoord.",
+      "Gebruik jou bestaande KI-intekeninge of ondersteunde gratis KI-blaaierdienste. Meld direk by elke verskaffer aan; jy hoef nie dieselfde KI-intekening weer te koop nie. Poly-Glot web het ’n aparte intekening; verskaffer- en API-koste bly apart."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Voer jou OpenRouter API-sleutel in en kies modelle. Jou versoek gaan na OpenRouter en die gekose verskaffers, wat jou kan hef. Poly-Glot bied geen API-krediet nie.",
+      "Die meeste modelle vir regstreekse vergelyking benodig tans OpenRouter-krediete. Die laai van die modellys is gratis; gratis modelle het gebruiksperke. Standaardvergelyking vereis geen OpenRouter-krediete nie. Pryse en beskikbaarheid kan verander.",
+      "Dit is gratis om ’n OpenRouter API-sleutel te skep. Modelgebruik kan koste meebring."
+    ],
+    [
+      "Werkprojekte",
+      "Stoor projek · Hervat projek · Voer geënkripteerde projek uit · Voer geënkripteerde projek in · .pgwork",
+      "Geënkripteer op hierdie toestel. Geen outomatiese sinkronisering nie.",
+      "Gebruik dieselfde wagfrase om die projek op ’n ander toestel in te voer."
+    ],
+    [
+      "Herbruikbare werkvloeie",
+      "Nuwe werkvloei · Laai konsep",
+      "Stoor slegs herbruikbare instruksies, nie bronne, resultate of aanmeldbesonderhede nie. Hersien voor berging op hierdie toestel."
+    ],
+    [
+      "Uitvoerformaat · PDF / DOCX / CSV · Kode",
+      "Teks is onttrek. Oorspronklike bladsyuitleg en beelde word nie behou nie.",
+      "Geen onttrekbare teks nie. Gebruik OCR of kies ’n teksgebaseerde PDF.",
+      "Sommige bladsye bevat geen onttrekbare teks nie. Kontroleer volledigheid.",
+      "Sigbladformules bespeur. Voer uit as teks of neutraliseer die formules uitdruklik.",
+      "Hierdie PDF-lettertipe kan nie alle karakters vertoon nie. Gebruik Druk / Stoor as PDF of DOCX.",
+      "DOCX/PDF het ’n nuwe uitleg."
+    ],
+    [
+      "API-agenttaak",
+      "Nog nie beskikbaar nie. Gebruik oorhandiging aan verskaffer."
+    ]
+  ],
+  "SW": [
+    [
+      "Vipengele vya programu za AI",
+      "Nakili kazi → Fungua eneo la kazi. Chagua kipengele hiki kwa mtoa huduma kikipatikana, kisha bandika na utume kazi yako huko. Upatikanaji, kuingia, mipango, mipaka na gharama hutegemea mtoa huduma; Poly-Glot haijumuishi vipengele hivi. Rudi kwenye Kazi na ubandike jibu.",
+      "Tumia usajili wako uliopo wa AI au huduma za AI za bure zinazotumika kwenye kivinjari. Ingia moja kwa moja kwa kila mtoa huduma; huhitaji kununua usajili uleule wa AI tena. Poly-Glot web ina usajili tofauti; gharama za mtoa huduma na API ni tofauti."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Weka ufunguo wako wa API wa OpenRouter na uchague modeli. Ombi hutumwa kwa OpenRouter na watoa huduma uliochagua; wanaweza kukutoza. Poly-Glot haitoi salio la API.",
+      "Modeli nyingi za ulinganisho wa moja kwa moja kwa sasa zinahitaji salio la OpenRouter. Kupakia orodha ya modeli ni bure; modeli za bure zina mipaka ya matumizi. Ulinganisho wa kawaida hauhitaji salio la OpenRouter. Bei na upatikanaji vinaweza kubadilika.",
+      "Kuunda ufunguo wa API wa OpenRouter ni bure. Matumizi ya modeli yanaweza kutozwa ada."
+    ],
+    [
+      "Miradi ya kazi",
+      "Hifadhi mradi · Endelea na mradi · Hamisha mradi uliosimbwa · Leta mradi uliosimbwa · .pgwork",
+      "Umesimbwa kwenye kifaa hiki. Hakuna usawazishaji wa kiotomatiki.",
+      "Tumia kauli ileile ya siri kuleta mradi kwenye kifaa kingine."
+    ],
+    [
+      "Mtiririko wa kazi unaoweza kutumiwa tena",
+      "Mtiririko mpya · Pakia rasimu",
+      "Hifadhi maagizo yanayoweza kutumiwa tena pekee, si vyanzo, matokeo au taarifa za kuingia. Kagua kabla ya kuhifadhi kwenye kifaa hiki."
+    ],
+    [
+      "Umbizo la kuhamisha · PDF / DOCX / CSV · Msimbo",
+      "Maandishi yamechotwa. Mpangilio wa awali wa kurasa na picha hauhifadhiwi.",
+      "Hakuna maandishi yanayoweza kuchotwa. Tumia OCR au chagua PDF ya maandishi.",
+      "Baadhi ya kurasa hazina maandishi yanayoweza kuchotwa. Hakikisha ukamilifu.",
+      "Fomula za lahajedwali zimegunduliwa. Hamisha kama maandishi au zifanye zisifanye kazi kwa uwazi.",
+      "Fonti hii ya PDF haiwezi kuonyesha herufi zote. Tumia Chapisha / Hifadhi kama PDF au DOCX.",
+      "DOCX/PDF ina mpangilio mpya."
+    ],
+    [
+      "Kazi ya wakala wa API",
+      "Bado haipatikani. Tumia uhamisho kwa mtoa huduma."
+    ]
+  ],
+  "HA": [
+    [
+      "Fasalolin manhajojin AI",
+      "Kwafi aiki → Buɗe wurin aiki. Zaɓi wannan fasalin a wurin mai bayarwa idan yana nan, sannan liƙa ka aika aikinka a can. Samuwa, shiga, tsare-tsare, iyakoki da kuɗi sun dogara ga mai bayarwa; Poly-Glot ba ya haɗa waɗannan fasalolin. Koma Aiki ka liƙa amsar.",
+      "Yi amfani da rajistar AI da kake da ita ko sabis na AI kyauta da ake tallafawa a burauza. Shiga kai tsaye wurin kowane mai ba da sabis; ba sai ka sake sayen rajistar AI ɗin ba. Poly-Glot web tana da rajista dabam; kuɗin masu ba da sabis da API dabam suke."
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "Shigar da maɓallin API na OpenRouter ka zaɓi samfura. Ana aika buƙatarka zuwa OpenRouter da masu samarwa da ka zaɓa; za su iya cajin kuɗi. Poly-Glot ba ya bayar da kuɗin API.",
+      "Yawancin samfuran kwatanta kai tsaye a yanzu suna buƙatar kuɗin OpenRouter. Loda jerin samfuran kyauta ne; samfuran kyauta suna da iyakokin amfani. Kwatantawa ta yau da kullum ba ta buƙatar kuɗin OpenRouter. Farashi da samuwa na iya canzawa.",
+      "Ƙirƙirar maɓallin API na OpenRouter kyauta ne. Amfani da samfura na iya jawo kuɗi."
+    ],
+    [
+      "Ayyukan aiki",
+      "Ajiye aiki · Ci gaba da aiki · Fitar da aikin da aka ɓoye · Shigo da aikin da aka ɓoye · .pgwork",
+      "An ɓoye a wannan na’ura. Babu daidaitawa ta atomatik.",
+      "Yi amfani da jumlar sirri iri ɗaya don shigo da aikin a wata na’ura."
+    ],
+    [
+      "Tsarin aiki mai maimaituwa",
+      "Sabon tsarin aiki · Loda daftari",
+      "Ajiye umarnin da za a sake amfani da su kawai, ba tushe, sakamako ko bayanan shiga ba. Duba kafin adanawa a wannan na’ura."
+    ],
+    [
+      "Tsarin fitarwa · PDF / DOCX / CSV · Lamba",
+      "An cire rubutu. Ba a adana tsarin shafi da hotunan asali ba.",
+      "Babu rubutun da za a cire. Yi amfani da OCR ko zaɓi PDF mai rubutu.",
+      "Wasu shafuka ba su da rubutun da za a cire. Duba cikakken bayani.",
+      "An gano dabarun lissafi na maƙunsar bayanai. Fitar a matsayin rubutu ko kashe dabarun a sarari.",
+      "Wannan font ɗin PDF ba zai nuna dukkan haruffa ba. Yi amfani da Buga / Ajiye a matsayin PDF ko DOCX.",
+      "DOCX/PDF yana da sabon tsari."
+    ],
+    [
+      "Aikin wakilin API",
+      "Ba a samu ba tukuna. Yi amfani da miƙawa ga mai bayarwa."
+    ]
+  ],
+  "AM": [
+    [
+      "የAI መተግበሪያ ባህሪያት",
+      "ተግባሩን ቅዳ → የሥራ ቦታ ክፈት. ይህ ባህሪ በአቅራቢው ካለ ምረጥ፣ ተግባርህን እዚያ ለጥፍና ላክ። መገኘት፣ መግባት፣ ዕቅዶች፣ ገደቦችና ወጪዎች በአቅራቢው ይወሰናሉ፤ Poly-Glot እነዚህን ባህሪያት አያካትትም። ወደ ሥራ ተመልሰው መልሱን ይለጥፉ።",
+      "አስቀድሞ ያሉዎትን የAI ምዝገባዎች ወይም የሚደገፉ ነፃ የአሳሽ AI አገልግሎቶች ይጠቀሙ። በእያንዳንዱ አቅራቢ በቀጥታ ይግቡ፤ ተመሳሳይ የAI ምዝገባ እንደገና መግዛት አያስፈልግም። Poly-Glot web የተለየ ምዝገባ ነው፤ የአቅራቢ እና የAPI ወጪዎች የተለዩ ናቸው።"
+    ],
+    [
+      "Live Compare · OpenRouter",
+      "የ OpenRouter API ቁልፍዎን ያስገቡና ሞዴሎችን ይምረጡ። ጥያቄዎ ወደ OpenRouter እና የተመረጡ አቅራቢዎች ይላካል፤ ክፍያ ሊጠየቁ ይችላሉ። Poly-Glot API ክሬዲት አይሰጥም።",
+      "አብዛኛዎቹ የቀጥታ ንጽጽር ሞዴሎች በአሁኑ ጊዜ የ OpenRouter ክሬዲት ይፈልጋሉ። የሞዴሎችን ዝርዝር መጫን ነፃ ነው፤ ነፃ ሞዴሎች የአጠቃቀም ገደቦች አሏቸው። መደበኛ ንጽጽር የ OpenRouter ክሬዲት አይፈልግም። ዋጋና መገኘት ሊለወጡ ይችላሉ።",
+      "የ OpenRouter API ቁልፍ መፍጠር ነፃ ነው። ሞዴሎችን መጠቀም ክፍያ ሊያስከትል ይችላል።"
+    ],
+    [
+      "የሥራ ፕሮጀክቶች",
+      "ፕሮጀክት አስቀምጥ · ፕሮጀክት ቀጥል · የተመሰጠረ ፕሮጀክት ላክ · የተመሰጠረ ፕሮጀክት አስገባ · .pgwork",
+      "በዚህ መሣሪያ ላይ የተመሰጠረ። ራስ-ሰር ማመሳሰል የለም።",
+      "በሌላ መሣሪያ ለማስገባት ተመሳሳይ ሚስጥራዊ ሐረግ ተጠቀም።"
+    ],
+    [
+      "እንደገና የሚጠቅሙ የሥራ ሂደቶች",
+      "አዲስ የሥራ ሂደት · ረቂቅ ጫን",
+      "እንደገና የሚጠቅሙ መመሪያዎችን ብቻ አስቀምጥ፤ ምንጮችን፣ ውጤቶችን ወይም የመግቢያ መረጃን አታስቀምጥ። በዚህ መሣሪያ ከማስቀመጥ በፊት ገምግም።"
+    ],
+    [
+      "የመላኪያ ቅርጸት · PDF / DOCX / CSV · ኮድ",
+      "ጽሑፉ ተወስዷል። የመጀመሪያው የገጽ አቀማመጥና ምስሎች አይጠበቁም።",
+      "ሊወጣ የሚችል ጽሑፍ የለም። OCR ተጠቀም ወይም ጽሑፍ ያለው PDF ምረጥ።",
+      "አንዳንድ ገጾች ሊወጣ የሚችል ጽሑፍ የላቸውም። ሙሉነቱን አረጋግጥ።",
+      "የሰንጠረዥ ቀመሮች ተገኝተዋል። እንደ ጽሑፍ ላክ ወይም ቀመሮቹን በግልጽ አቦዝን።",
+      "ይህ የPDF ቅርጸ-ፊደል ሁሉንም ፊደላት ማሳየት አይችልም። አትም / እንደ PDF አስቀምጥ ወይም DOCX ተጠቀም።",
+      "DOCX/PDF አዲስ አቀማመጥ አለው።"
+    ],
+    [
+      "የAPI ወኪል ሥራ",
+      "ገና አይገኝም። ወደ አቅራቢው ማስተላለፍን ይጠቀሙ።"
+    ]
+  ]
+}

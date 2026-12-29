@@ -53,5 +53,5 @@ ${preview.callout(code,"../../")}
  write('lang/'+slug(code)+'/index.html',html);
 }
 const sitemap=read('sitemap.xml').replace(/\s*<!-- PG_LOCALES_START -->[\s\S]*?<!-- PG_LOCALES_END -->/,'').replace('</urlset>','\n  <!-- PG_LOCALES_START -->\n'+LANGS.filter(l=>l.code!=='EN').map(({code})=>'  <url><loc>'+href(code)+'</loc><changefreq>weekly</changefreq></url>').join('\n')+'\n  <!-- PG_LOCALES_END -->\n</urlset>');
-write('sitemap.xml',sitemap);preview.generate();
+write('sitemap.xml',sitemap);preview.generate();if(fs.existsSync(path.join(root,'assets/img/web-preview/expanded-work/localized/manifest.json')))require('./build-work-coming-soon.cjs').generate();
 console.log('Generated '+(LANGS.length-1)+' localized HTML landing pages and reciprocal alternate-language links.');

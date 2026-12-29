@@ -1,0 +1,420 @@
+{
+  "EN": {
+    "labels": [
+      "Task",
+      "Add source",
+      "Choose an AI",
+      "Compare (optional)",
+      "Review & edit",
+      "Finish & export"
+    ],
+    "provider": "Use your existing AI subscriptions. Open the supported AI app or browser, select Work where available, then paste and submit your task."
+  },
+  "ES": {
+    "labels": [
+      "Tarea",
+      "Añadir fuente",
+      "Elegir IA",
+      "Comparar (opcional)",
+      "Revisar y editar",
+      "Finalizar y exportar"
+    ],
+    "provider": "Usa tus suscripciones de IA. Abre la app de IA compatible o el navegador, elige la función de trabajo si está disponible y pega y envía la tarea."
+  },
+  "FR": {
+    "labels": [
+      "Tâche",
+      "Ajouter une source",
+      "Choisir une IA",
+      "Comparer (facultatif)",
+      "Réviser et modifier",
+      "Finaliser et exporter"
+    ],
+    "provider": "Utilisez vos abonnements IA existants. Ouvrez l’app IA compatible ou le navigateur, choisissez la fonction de travail si disponible, puis collez et envoyez la tâche."
+  },
+  "DE": {
+    "labels": [
+      "Aufgabe",
+      "Quelle hinzufügen",
+      "KI auswählen",
+      "Vergleichen (optional)",
+      "Prüfen und bearbeiten",
+      "Abschließen und exportieren"
+    ],
+    "provider": "Nutze deine bestehenden KI-Abos. Öffne die unterstützte KI-App oder den Browser, wähle ggf. die Arbeitsfunktion und füge die Aufgabe ein und sende sie."
+  },
+  "IT": {
+    "labels": [
+      "Attività",
+      "Aggiungere sorgente",
+      "Scegliere IA",
+      "Confrontare (facoltativo)",
+      "Rivedere e modificare",
+      "Completare ed esportare"
+    ],
+    "provider": "Usa i tuoi abbonamenti IA esistenti. Apri l’app IA supportata o il browser, scegli la funzione di lavoro se disponibile, quindi incolla e invia l’attività."
+  },
+  "PT": {
+    "labels": [
+      "Tarefa",
+      "Adicionar fonte",
+      "Escolher IA",
+      "Comparar (opcional)",
+      "Revisar e editar",
+      "Concluir e exportar"
+    ],
+    "provider": "Use suas assinaturas de IA existentes. Abra o app de IA compatível ou o navegador, escolha a função de trabalho se disponível, cole e envie a tarefa."
+  },
+  "NL": {
+    "labels": [
+      "Taak",
+      "Bron toevoegen",
+      "AI kiezen",
+      "Vergelijken (optioneel)",
+      "Controleren en bewerken",
+      "Afronden en exporteren"
+    ],
+    "provider": "Gebruik je bestaande AI-abonnementen. Open de ondersteunde AI-app of browser, kies de werkfunctie indien beschikbaar en plak en verstuur je taak."
+  },
+  "RU": {
+    "labels": [
+      "Задача",
+      "Добавить источник",
+      "Выбрать ИИ",
+      "Сравнить (необязательно)",
+      "Проверить и отредактировать",
+      "Завершить и экспортировать"
+    ],
+    "provider": "Используйте свои подписки на ИИ. Откройте поддерживаемое приложение ИИ или браузер, выберите рабочую функцию, если она доступна, вставьте и отправьте задачу."
+  },
+  "ZH": {
+    "labels": [
+      "任务",
+      "添加源材料",
+      "选择 AI",
+      "比较（可选）",
+      "审阅和编辑",
+      "完成并导出"
+    ],
+    "provider": "使用您已有的 AI 订阅。打开受支持的 AI 应用或浏览器，在可用时选择工作功能，然后粘贴并提交任务。"
+  },
+  "ZH_TW": {
+    "labels": [
+      "任務",
+      "加入來源資料",
+      "選擇 AI",
+      "比較（選用）",
+      "審閱與編輯",
+      "完成並匯出"
+    ],
+    "provider": "使用您已有的 AI 訂閱。開啟支援的 AI App 或瀏覽器，在可用時選擇工作功能，然後貼上並提交任務。"
+  },
+  "JA": {
+    "labels": [
+      "タスク",
+      "資料を追加",
+      "AI を選ぶ",
+      "比較（任意）",
+      "確認と編集",
+      "完了して書き出す"
+    ],
+    "provider": "既存の AI サブスクリプションを利用できます。対応する AI アプリまたはブラウザを開き、利用できる場合は作業機能を選択して、タスクを貼り付けて送信します。"
+  },
+  "KO": {
+    "labels": [
+      "과제",
+      "소스 추가",
+      "AI 선택",
+      "비교(선택 사항)",
+      "검토 및 편집",
+      "완료 및 내보내기"
+    ],
+    "provider": "기존 AI 구독을 사용하세요. 지원되는 AI 앱 또는 브라우저를 열고, 가능한 경우 작업 기능을 선택한 뒤 작업을 붙여넣고 제출하세요."
+  },
+  "AR": {
+    "labels": [
+      "المهمة",
+      "إضافة المصدر",
+      "اختيار الذكاء الاصطناعي",
+      "المقارنة (اختياري)",
+      "المراجعة والتحرير",
+      "الإنهاء والتصدير"
+    ],
+    "provider": "استخدم اشتراكات الذكاء الاصطناعي الحالية. افتح تطبيق الذكاء الاصطناعي المدعوم أو المتصفح، واختر ميزة العمل إن توفرت، ثم الصق المهمة وأرسلها."
+  },
+  "HI": {
+    "labels": [
+      "कार्य विवरण",
+      "स्रोत जोड़ें",
+      "AI चुनें",
+      "तुलना करें (वैकल्पिक)",
+      "समीक्षा और संपादन",
+      "पूरा करें और निर्यात करें"
+    ],
+    "provider": "अपनी मौजूदा AI सदस्यताएँ इस्तेमाल करें। समर्थित AI ऐप या ब्राउज़र खोलें, उपलब्ध होने पर काम की सुविधा चुनें, फिर टास्क पेस्ट करके भेजें।"
+  },
+  "BN": {
+    "labels": [
+      "কাজের বিবরণ",
+      "উৎস যোগ করুন",
+      "AI বেছে নিন",
+      "তুলনা (ঐচ্ছিক)",
+      "পর্যালোচনা ও সম্পাদনা",
+      "শেষ করুন ও রপ্তানি করুন"
+    ],
+    "provider": "আপনার বিদ্যমান AI সাবস্ক্রিপশন ব্যবহার করুন। সমর্থিত AI অ্যাপ বা ব্রাউজার খুলুন, থাকলে কাজের সুবিধাটি বেছে নিয়ে টাস্ক পেস্ট করে পাঠান।"
+  },
+  "TR": {
+    "labels": [
+      "Görev",
+      "Kaynak ekle",
+      "Yapay zekâ seç",
+      "Karşılaştır (isteğe bağlı)",
+      "İncele ve düzenle",
+      "Bitir ve dışa aktar"
+    ],
+    "provider": "Mevcut yapay zekâ aboneliklerinizi kullanın. Desteklenen yapay zekâ uygulamasını veya tarayıcıyı açın, varsa çalışma özelliğini seçin, görevi yapıştırıp gönderin."
+  },
+  "PL": {
+    "labels": [
+      "Zadanie",
+      "Dodaj źródło",
+      "Wybierz AI",
+      "Porównaj (opcjonalnie)",
+      "Sprawdź i edytuj",
+      "Zakończ i eksportuj"
+    ],
+    "provider": "Korzystaj z posiadanych subskrypcji AI. Otwórz obsługiwaną aplikację AI lub przeglądarkę, wybierz funkcję pracy, jeśli jest dostępna, wklej i wyślij zadanie."
+  },
+  "SV": {
+    "labels": [
+      "Uppgift",
+      "Lägg till källa",
+      "Välj AI",
+      "Jämför (valfritt)",
+      "Granska och redigera",
+      "Slutför och exportera"
+    ],
+    "provider": "Använd dina befintliga AI-prenumerationer. Öppna AI-appen som stöds eller webbläsaren, välj arbetsfunktionen om den finns och klistra in och skicka uppgiften."
+  },
+  "NO": {
+    "labels": [
+      "Oppgave",
+      "Legg til kilde",
+      "Velg KI",
+      "Sammenlign (valgfritt)",
+      "Gjennomgå og rediger",
+      "Fullfør og eksporter"
+    ],
+    "provider": "Bruk dine eksisterende AI-abonnementer. Åpne den støttede AI-appen eller nettleseren, velg arbeidsfunksjonen hvis tilgjengelig, lim inn og send oppgaven."
+  },
+  "DA": {
+    "labels": [
+      "Opgave",
+      "Tilføj kilde",
+      "Vælg AI",
+      "Sammenlign (valgfrit)",
+      "Gennemgå og rediger",
+      "Afslut og eksportér"
+    ],
+    "provider": "Brug dine eksisterende AI-abonnementer. Åbn den understøttede AI-app eller browseren, vælg arbejdsfunktionen hvis tilgængelig, og indsæt og send opgaven."
+  },
+  "FI": {
+    "labels": [
+      "Tehtävä",
+      "Lisää lähde",
+      "Valitse tekoäly",
+      "Vertaa (valinnainen)",
+      "Tarkista ja muokkaa",
+      "Viimeistele ja vie"
+    ],
+    "provider": "Käytä nykyisiä tekoälytilauksiasi. Avaa tuettu tekoälysovellus tai selain, valitse työtoiminto, jos käytettävissä, ja liitä ja lähetä tehtävä."
+  },
+  "EL": {
+    "labels": [
+      "Εργασία προς εκτέλεση",
+      "Προσθέστε πηγή",
+      "Επιλέξτε AI",
+      "Συγκρίνετε (προαιρετικά)",
+      "Ελέγξτε και επεξεργαστείτε",
+      "Ολοκληρώστε και εξαγάγετε"
+    ],
+    "provider": "Χρησιμοποιήστε τις υπάρχουσες συνδρομές AI. Ανοίξτε την υποστηριζόμενη εφαρμογή AI ή το πρόγραμμα περιήγησης, επιλέξτε τη λειτουργία εργασίας αν υπάρχει και επικολλήστε και στείλτε την εργασία."
+  },
+  "HE": {
+    "labels": [
+      "משימה",
+      "הוספת מקור",
+      "בחירת AI",
+      "השוואה (אופציונלי)",
+      "סקירה ועריכה",
+      "סיום וייצוא"
+    ],
+    "provider": "השתמשו במינויי ה-AI הקיימים שלכם. פתחו את אפליקציית ה-AI הנתמכת או הדפדפן, בחרו בתכונת העבודה אם היא זמינה, והדביקו ושלחו את המשימה."
+  },
+  "ID": {
+    "labels": [
+      "Tugas",
+      "Tambahkan sumber",
+      "Pilih AI",
+      "Bandingkan (opsional)",
+      "Tinjau dan edit",
+      "Selesaikan dan ekspor"
+    ],
+    "provider": "Gunakan langganan AI yang sudah Anda miliki. Buka aplikasi AI yang didukung atau browser, pilih fitur kerja jika tersedia, lalu tempel dan kirim tugas."
+  },
+  "MS": {
+    "labels": [
+      "Tugas",
+      "Tambah sumber",
+      "Pilih AI",
+      "Bandingkan (pilihan)",
+      "Semak dan sunting",
+      "Siapkan dan eksport"
+    ],
+    "provider": "Gunakan langganan AI sedia ada. Buka aplikasi AI yang disokong atau pelayar, pilih ciri kerja jika tersedia, kemudian tampal dan hantar tugas."
+  },
+  "TH": {
+    "labels": [
+      "งานที่ต้องการ",
+      "เพิ่มแหล่งข้อมูล",
+      "เลือก AI",
+      "เปรียบเทียบ (ไม่บังคับ)",
+      "ตรวจทานและแก้ไข",
+      "เสร็จสิ้นและส่งออก"
+    ],
+    "provider": "ใช้การสมัครสมาชิก AI ที่มีอยู่ เปิดแอป AI ที่รองรับหรือเบราว์เซอร์ เลือกฟีเจอร์การทำงานหากมี จากนั้นวางและส่งงาน"
+  },
+  "VI": {
+    "labels": [
+      "Nhiệm vụ",
+      "Thêm nguồn",
+      "Chọn AI",
+      "So sánh (tùy chọn)",
+      "Xem lại và chỉnh sửa",
+      "Hoàn thành và xuất"
+    ],
+    "provider": "Dùng các gói đăng ký AI hiện có. Mở ứng dụng AI được hỗ trợ hoặc trình duyệt, chọn tính năng làm việc nếu có, rồi dán và gửi nhiệm vụ."
+  },
+  "UK": {
+    "labels": [
+      "Завдання",
+      "Додати джерело",
+      "Вибрати ШІ",
+      "Порівняти (необов’язково)",
+      "Перевірити й редагувати",
+      "Завершити й експортувати"
+    ],
+    "provider": "Використовуйте свої наявні підписки на ШІ. Відкрийте підтримуваний застосунок ШІ або браузер, виберіть робочу функцію, якщо доступна, вставте й надішліть завдання."
+  },
+  "CS": {
+    "labels": [
+      "Úkol",
+      "Přidat zdroj",
+      "Vybrat AI",
+      "Porovnat (volitelné)",
+      "Zkontrolovat a upravit",
+      "Dokončit a exportovat"
+    ],
+    "provider": "Využijte stávající předplatná AI. Otevřete podporovanou aplikaci AI nebo prohlížeč, vyberte pracovní funkci, pokud je dostupná, vložte a odešlete úkol."
+  },
+  "RO": {
+    "labels": [
+      "Sarcină",
+      "Adăugați sursa",
+      "Alegeți AI",
+      "Comparați (opțional)",
+      "Verificați și editați",
+      "Finalizați și exportați"
+    ],
+    "provider": "Folosiți abonamentele AI existente. Deschideți aplicația AI acceptată sau browserul, alegeți funcția de lucru dacă este disponibilă, apoi lipiți și trimiteți sarcina."
+  },
+  "HU": {
+    "labels": [
+      "Feladat",
+      "Forrás hozzáadása",
+      "AI választása",
+      "Összehasonlítás (opcionális)",
+      "Ellenőrzés és szerkesztés",
+      "Befejezés és exportálás"
+    ],
+    "provider": "Használd meglévő AI-előfizetéseidet. Nyisd meg a támogatott AI-alkalmazást vagy a böngészőt, válaszd a munkafunkciót, ha elérhető, majd illeszd be és küldd el a feladatot."
+  },
+  "SK": {
+    "labels": [
+      "Úloha",
+      "Pridať zdroj",
+      "Vybrať AI",
+      "Porovnať (voliteľné)",
+      "Skontrolovať a upraviť",
+      "Dokončiť a exportovať"
+    ],
+    "provider": "Použite existujúce predplatné AI. Otvorte podporovanú aplikáciu AI alebo prehliadač, vyberte pracovnú funkciu, ak je dostupná, vložte a odošlite úlohu."
+  },
+  "HR": {
+    "labels": [
+      "Zadatak",
+      "Dodajte izvor",
+      "Odaberite AI",
+      "Usporedite (neobavezno)",
+      "Pregledajte i uredite",
+      "Dovršite i izvezite"
+    ],
+    "provider": "Koristite postojeće AI pretplate. Otvorite podržanu AI aplikaciju ili preglednik, odaberite radnu značajku ako je dostupna te zalijepite i pošaljite zadatak."
+  },
+  "CA": {
+    "labels": [
+      "Tasca",
+      "Afegeix una font",
+      "Tria la IA",
+      "Compara (opcional)",
+      "Revisa i edita",
+      "Acaba i exporta"
+    ],
+    "provider": "Fes servir les teves subscripcions d’IA. Obre l’app d’IA compatible o el navegador, tria la funció de treball si està disponible i enganxa i envia la tasca."
+  },
+  "AF": {
+    "labels": [
+      "Taak",
+      "Voeg bron by",
+      "Kies KI",
+      "Vergelyk (opsioneel)",
+      "Hersien en wysig",
+      "Voltooi en voer uit"
+    ],
+    "provider": "Gebruik jou bestaande KI-intekeninge. Maak die ondersteunde KI-app of blaaier oop, kies die werkfunksie indien beskikbaar, plak en stuur jou taak."
+  },
+  "SW": {
+    "labels": [
+      "Jukumu",
+      "Ongeza chanzo",
+      "Chagua AI",
+      "Linganisha (hiari)",
+      "Kagua na hariri",
+      "Kamilisha na hamisha"
+    ],
+    "provider": "Tumia usajili wako uliopo wa AI. Fungua programu ya AI inayotumika au kivinjari, chagua kipengele cha kazi kikipatikana, kisha bandika na utume kazi."
+  },
+  "HA": {
+    "labels": [
+      "Aikin da ake so",
+      "Ƙara tushe",
+      "Zaɓi AI",
+      "Kwatanta (na zaɓi)",
+      "Duba ka gyara",
+      "Kammala ka fitar"
+    ],
+    "provider": "Yi amfani da biyan kuɗin AI da kake da shi. Buɗe manhajar AI da ake tallafawa ko burauza, zaɓi fasalin aiki idan akwai, sannan manna ka aika aikin."
+  },
+  "AM": {
+    "labels": [
+      "ተግባር",
+      "ምንጭ ያክሉ",
+      "AI ይምረጡ",
+      "ያወዳድሩ (አማራጭ)",
+      "ይገምግሙ እና ያርትዑ",
+      "ያጠናቅቁ እና ይላኩ"
+    ],
+    "provider": "ያሉዎትን የAI ምዝገባዎች ይጠቀሙ። የሚደገፈውን የAI መተግበሪያ ወይም አሳሽ ይክፈቱ፣ ካለ የሥራ ባህሪውን ይምረጡ፣ ከዚያ ተግባርዎን ለጥፈው ይላኩ።"
+  }
+}

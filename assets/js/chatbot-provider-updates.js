@@ -15,8 +15,8 @@ function recent(l){l=key(l);const r=locales[l],f=w.PGProductFacts?.facts;
  return join('**'+r.label+'**',r.body,native,recovery.slice(0,4),f?.magic?.[l]?.slice(1,3),f?.live?.[l]?.slice(0,2));
 }
 function lookup(q,l){l=key(l);q=normalize(q);if(!q)return null;
- if(w.PGWorkModeDocs?.lookup(q,l))return 'work mode';
  const security=w.PGAISecurityCopy?.[l];if(security&&(q==='ai security'||q.includes(normalize(security[0]))||/prompt injection|prompt flood|request flood|flood of prompts|ddos|denial of service|malicious prompt|prompt attack/.test(q)))return 'ai security';
+ if(w.PGWorkModeDocs?.lookup(q,l))return 'work mode';
  const live=w.PGProductFacts?.facts?.live?.[l]?.[0];
  if(/\bopen\s*router\b|\bbyom\b|live compare|custom relay|\bfree models?\b|model pricing|api credits/.test(q)||(live&&q.includes(normalize(live))))return 'live compare';
  const apiFaq=normalize(d.querySelector?.('[data-pg-story="7"]')?.textContent);

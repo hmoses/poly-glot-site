@@ -48,8 +48,8 @@ assert.equal(codes.length,38);
       console.log('PASS',engine.name(),code,'homepage FAQ, live pricing, actual chatbot links and locale');
      }
      await page.evaluate(()=>{_pgI18n.setLang('EN','');pgChat.clear();});
-     await page.waitForTimeout(450);
-     await page.evaluate(()=>pgChat.ask('Do I need an API key?'));
+     await page.waitForFunction(()=>PGProductFacts.lang()==='EN'&&window._pgI18n.curLang()==='EN'&&PGChatUpdates.lookup('Do I need an API key?','EN')==='api');
+     await page.evaluate(()=>{pgChat.clear();pgChat.ask('Do I need an API key?');});
      await page.waitForFunction(()=>[...document.querySelectorAll('#pgChat-messages .pgChat-msg.bot .pgChat-text')].at(-1)?.textContent.includes('Standard Compare needs no OpenRouter credits'));
     }else{
      for(const code of codes){

@@ -1,0 +1,16 @@
+{
+  "recordedUiSource": "2972124ff438be6d03a78ca65323387ebd5fc647",
+  "associatedChatSource": "7788911f4921804350177a983d729b8ab8a2f7bf",
+  "chatOnlyDiff": [
+    "web-workspace/generate-support-facts.mjs",
+    "web-workspace/public/support-chat-data.js",
+    "web-workspace/public/support-web-details.js",
+    "web-workspace/support-chat-browser-test.mjs",
+    "web-workspace/support-chat.test.mjs"
+  ],
+  "captureManifestSHA256": "dc7057aab457a57bd59bd0ed7b7e8e580cc5473d8717979753fbb614387b10b0",
+  "actualCapturedAssets": 646,
+  "localeCount": 38,
+  "sampleOnly": true,
+  "externalAIRequests": 0
+}
