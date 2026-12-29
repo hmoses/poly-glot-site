@@ -1,0 +1,1876 @@
+{
+  "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53",
+  "sourceMode": "actual private web UI, clean local synthetic HTTPS per locale and flow",
+  "locales": [
+    "EL",
+    "AR",
+    "ZH",
+    "EN",
+    "ES",
+    "FR",
+    "DE",
+    "IT",
+    "PT",
+    "NL",
+    "RU",
+    "ZH_TW",
+    "JA",
+    "KO",
+    "HI",
+    "BN",
+    "TR",
+    "PL",
+    "SV",
+    "NO",
+    "DA",
+    "FI",
+    "HE",
+    "ID",
+    "MS",
+    "TH",
+    "VI",
+    "UK",
+    "CS",
+    "RO",
+    "HU",
+    "SK",
+    "HR",
+    "CA",
+    "AF",
+    "SW",
+    "HA",
+    "AM"
+  ],
+  "initialEmpty": true,
+  "localeSourceAndTaskVerified": true,
+  "localeReplyAndExactExportVerified": true,
+  "mockCalls": 76,
+  "external": [],
+  "errors": [],
+  "receipt": [
+    {
+      "name": "EL-manual",
+      "steps": [
+        {
+          "at": 0.775,
+          "label": "Γράψτε · Επιλέξτε Έγγραφο ή Κώδικα και επισυνάψτε αρχείο ή επικολλήστε την πηγή."
+        },
+        {
+          "at": 5.077,
+          "label": "Περιγράψτε την εργασία, επιλέξτε ΤΝ και προετοιμάστε την προτροπή."
+        },
+        {
+          "at": 15.176,
+          "label": "Αντιγράψτε την προτροπή, ανοίξτε την ΤΝ και επικολλήστε την. Επιστρέψτε στην Εργασία με AI και επικολλήστε την απάντηση. · Παράδειγμα — χωρίς αίτημα AI"
+        },
+        {
+          "at": 17.988,
+          "label": "Συγκρίνετε (προαιρετικά) · Επικολλήστε μια απάντηση ή επιλέξτε από τις κάρτες ΤΝ. Ελέγξτε και επεξεργαστείτε πριν την εξαγωγή."
+        },
+        {
+          "at": 19.343,
+          "label": "Ελέγξτε και επεξεργαστείτε το αποτέλεσμα, επιλέξτε μορφή και εξαγάγετε."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EL-live",
+      "steps": [
+        {
+          "at": 0.294,
+          "label": "Αναθεωρήστε · Επιλέξτε Έγγραφο ή Κώδικα και επισυνάψτε αρχείο ή επικολλήστε την πηγή."
+        },
+        {
+          "at": 4.795,
+          "label": "Ζωντανή σύγκριση · Παράδειγμα — χωρίς αίτημα AI"
+        },
+        {
+          "at": 11.767,
+          "label": "Συγκρίνετε (προαιρετικά) · Παράδειγμα — χωρίς αίτημα AI"
+        },
+        {
+          "at": 14.139,
+          "label": "Επικολλήστε μια απάντηση ή επιλέξτε από τις κάρτες ΤΝ. Ελέγξτε και επεξεργαστείτε πριν την εξαγωγή. · Ελέγξτε και επεξεργαστείτε το αποτέλεσμα, επιλέξτε μορφή και εξαγάγετε."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AR-manual",
+      "steps": [
+        {
+          "at": 0.493,
+          "label": "كتابة · اختر مستندًا أو كودًا وأرفق ملفًا أو الصق المصدر."
+        },
+        {
+          "at": 4.525,
+          "label": "صِف المهمة واختر ذكاءً اصطناعيًا وحضّر الموجه."
+        },
+        {
+          "at": 14.469,
+          "label": "انسخ الموجه وافتح الذكاء الاصطناعي والصقه هناك. ارجع إلى العمل بالذكاء الاصطناعي والصق الرد. · مثال — دون طلب للذكاء الاصطناعي"
+        },
+        {
+          "at": 17.609,
+          "label": "المقارنة (اختياري) · الصق ردًا أو اختر واحدًا من بطاقات الذكاء الاصطناعي. راجع وحرر قبل التصدير."
+        },
+        {
+          "at": 19.426,
+          "label": "راجع النتيجة وحررها، واختر الصيغة، ثم صدّرها."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AR-live",
+      "steps": [
+        {
+          "at": 0.791,
+          "label": "مراجعة · اختر مستندًا أو كودًا وأرفق ملفًا أو الصق المصدر."
+        },
+        {
+          "at": 5.017,
+          "label": "مقارنة مباشرة · مثال — دون طلب للذكاء الاصطناعي"
+        },
+        {
+          "at": 12.443,
+          "label": "المقارنة (اختياري) · مثال — دون طلب للذكاء الاصطناعي"
+        },
+        {
+          "at": 14.266,
+          "label": "الصق ردًا أو اختر واحدًا من بطاقات الذكاء الاصطناعي. راجع وحرر قبل التصدير. · راجع النتيجة وحررها، واختر الصيغة، ثم صدّرها."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH-manual",
+      "steps": [
+        {
+          "at": 0.593,
+          "label": "撰写 · 选择文档或代码，附加文件或粘贴源内容。"
+        },
+        {
+          "at": 4.652,
+          "label": "描述任务，选择 AI 并准备提示。"
+        },
+        {
+          "at": 15.122,
+          "label": "复制提示，打开 AI 并粘贴。 返回 AI 工作并粘贴回复。 · 示例 — 不发送 AI 请求"
+        },
+        {
+          "at": 17.718,
+          "label": "比较（可选） · 粘贴回复或从 AI 卡片中选择回复。导出前检查并编辑。"
+        },
+        {
+          "at": 19.062,
+          "label": "检查并编辑结果，选择格式，然后导出。"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH-live",
+      "steps": [
+        {
+          "at": 0.462,
+          "label": "修订 · 选择文档或代码，附加文件或粘贴源内容。"
+        },
+        {
+          "at": 4.063,
+          "label": "实时比较 · 示例 — 不发送 AI 请求"
+        },
+        {
+          "at": 11.893,
+          "label": "比较（可选） · 示例 — 不发送 AI 请求"
+        },
+        {
+          "at": 13.658,
+          "label": "粘贴回复或从 AI 卡片中选择回复。导出前检查并编辑。 · 检查并编辑结果，选择格式，然后导出。"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EN-manual",
+      "steps": [
+        {
+          "at": 1.249,
+          "label": "Write · Choose Document or Code and attach a file or paste your source."
+        },
+        {
+          "at": 5.601,
+          "label": "Describe the task, choose an AI and prepare the prompt."
+        },
+        {
+          "at": 16.06,
+          "label": "Copy the prompt, open the AI and paste it there. Return to AI Work and paste the reply. · Example — no AI request"
+        },
+        {
+          "at": 18.942,
+          "label": "Compare (optional) · Paste a reply or choose one from the AI cards. Review and edit before export."
+        },
+        {
+          "at": 20.429,
+          "label": "Review and edit the result, select a format, then export."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EN-live",
+      "steps": [
+        {
+          "at": 0.585,
+          "label": "Revise · Choose Document or Code and attach a file or paste your source."
+        },
+        {
+          "at": 4.929,
+          "label": "Live Compare · Example — no AI request"
+        },
+        {
+          "at": 12.863,
+          "label": "Compare (optional) · Example — no AI request"
+        },
+        {
+          "at": 15.038,
+          "label": "Paste a reply or choose one from the AI cards. Review and edit before export. · Review and edit the result, select a format, then export."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ES-manual",
+      "steps": [
+        {
+          "at": 0.52,
+          "label": "Redactar · Elige Documento o Código y adjunta un archivo o pega la fuente."
+        },
+        {
+          "at": 4.757,
+          "label": "Describe la tarea, elige una IA y prepara el prompt."
+        },
+        {
+          "at": 14.795,
+          "label": "Copia el prompt, abre la IA y pégalo allí. Vuelve a Trabajo con IA y pega la respuesta. · Ejemplo — sin solicitud a la IA"
+        },
+        {
+          "at": 18.077,
+          "label": "Comparar (opcional) · Pega una respuesta o elige una de las tarjetas de IA. Revisa y edita antes de exportar."
+        },
+        {
+          "at": 19.596,
+          "label": "Revisa y edita el resultado, selecciona un formato y exporta."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ES-live",
+      "steps": [
+        {
+          "at": 0.642,
+          "label": "Revisar · Elige Documento o Código y adjunta un archivo o pega la fuente."
+        },
+        {
+          "at": 4.831,
+          "label": "Comparación en directo · Ejemplo — sin solicitud a la IA"
+        },
+        {
+          "at": 12.094,
+          "label": "Comparar (opcional) · Ejemplo — sin solicitud a la IA"
+        },
+        {
+          "at": 14.251,
+          "label": "Pega una respuesta o elige una de las tarjetas de IA. Revisa y edita antes de exportar. · Revisa y edita el resultado, selecciona un formato y exporta."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FR-manual",
+      "steps": [
+        {
+          "at": 0.83,
+          "label": "Rédiger · Choisissez Document ou Code et joignez un fichier ou collez la source."
+        },
+        {
+          "at": 4.94,
+          "label": "Décrivez la tâche, choisissez une IA et préparez le prompt."
+        },
+        {
+          "at": 15.085,
+          "label": "Copiez le prompt, ouvrez l’IA et collez-le. Revenez à Travail avec l’IA et collez la réponse. · Exemple — aucune requête IA"
+        },
+        {
+          "at": 19.594,
+          "label": "Comparer (facultatif) · Collez une réponse ou choisissez-en une dans les cartes IA. Révisez et modifiez avant d’exporter."
+        },
+        {
+          "at": 21.251,
+          "label": "Révisez et modifiez le résultat, choisissez un format, puis exportez."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FR-live",
+      "steps": [
+        {
+          "at": 0.51,
+          "label": "Réviser · Choisissez Document ou Code et joignez un fichier ou collez la source."
+        },
+        {
+          "at": 4.604,
+          "label": "Comparaison en direct · Exemple — aucune requête IA"
+        },
+        {
+          "at": 12.053,
+          "label": "Comparer (facultatif) · Exemple — aucune requête IA"
+        },
+        {
+          "at": 14.28,
+          "label": "Collez une réponse ou choisissez-en une dans les cartes IA. Révisez et modifiez avant d’exporter. · Révisez et modifiez le résultat, choisissez un format, puis exportez."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DE-manual",
+      "steps": [
+        {
+          "at": 1.143,
+          "label": "Schreiben · Wählen Sie Dokument oder Code und hängen Sie eine Datei an oder fügen Sie die Quelle ein."
+        },
+        {
+          "at": 6.897,
+          "label": "Beschreiben Sie die Aufgabe, wählen Sie eine KI und bereiten Sie den Prompt vor."
+        },
+        {
+          "at": 21.097,
+          "label": "Kopieren Sie den Prompt, öffnen Sie die KI und fügen Sie ihn dort ein. Kehren Sie zu KI-Arbeit zurück und fügen Sie die Antwort ein. · Beispiel — keine KI-Anfrage"
+        },
+        {
+          "at": 25.726,
+          "label": "Vergleichen (optional) · Fügen Sie eine Antwort ein oder wählen Sie eine KI-Karte aus. Prüfen und bearbeiten Sie vor dem Export."
+        },
+        {
+          "at": 27.614,
+          "label": "Prüfen und bearbeiten Sie das Ergebnis, wählen Sie ein Format und exportieren Sie."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DE-live",
+      "steps": [
+        {
+          "at": 0.969,
+          "label": "Überarbeiten · Wählen Sie Dokument oder Code und hängen Sie eine Datei an oder fügen Sie die Quelle ein."
+        },
+        {
+          "at": 6.098,
+          "label": "Live-Vergleich · Beispiel — keine KI-Anfrage"
+        },
+        {
+          "at": 15.737,
+          "label": "Vergleichen (optional) · Beispiel — keine KI-Anfrage"
+        },
+        {
+          "at": 18.482,
+          "label": "Fügen Sie eine Antwort ein oder wählen Sie eine KI-Karte aus. Prüfen und bearbeiten Sie vor dem Export. · Prüfen und bearbeiten Sie das Ergebnis, wählen Sie ein Format und exportieren Sie."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "IT-manual",
+      "steps": [
+        {
+          "at": 0.853,
+          "label": "Scrivere · Scegli Documento o Codice e allega un file o incolla la fonte."
+        },
+        {
+          "at": 6.991,
+          "label": "Descrivi l’attività, scegli un’IA e prepara il prompt."
+        },
+        {
+          "at": 21.735,
+          "label": "Copia il prompt, apri l’IA e incollalo. Torna a Lavoro con IA e incolla la risposta. · Esempio — nessuna richiesta IA"
+        },
+        {
+          "at": 24.784,
+          "label": "Confrontare (facoltativo) · Incolla una risposta o scegline una dalle schede IA. Rivedi e modifica prima di esportare."
+        },
+        {
+          "at": 26.284,
+          "label": "Rivedi e modifica il risultato, seleziona un formato ed esporta."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "IT-live",
+      "steps": [
+        {
+          "at": 0.463,
+          "label": "Revisionare · Scegli Documento o Codice e allega un file o incolla la fonte."
+        },
+        {
+          "at": 6.344,
+          "label": "Confronto in tempo reale · Esempio — nessuna richiesta IA"
+        },
+        {
+          "at": 16.037,
+          "label": "Confrontare (facoltativo) · Esempio — nessuna richiesta IA"
+        },
+        {
+          "at": 18.381,
+          "label": "Incolla una risposta o scegline una dalle schede IA. Rivedi e modifica prima di esportare. · Rivedi e modifica il risultato, seleziona un formato ed esporta."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PT-manual",
+      "steps": [
+        {
+          "at": 0.907,
+          "label": "Escrever · Escolha Documento ou Código e anexe um ficheiro ou cole a fonte."
+        },
+        {
+          "at": 6.924,
+          "label": "Descreva a tarefa, escolha uma IA e prepare a instrução."
+        },
+        {
+          "at": 20.434,
+          "label": "Copie a instrução, abra a IA e cole-a. Volte a Trabalho com IA e cole a resposta. · Exemplo — sem pedido à IA"
+        },
+        {
+          "at": 23.772,
+          "label": "Comparar (opcional) · Cole uma resposta ou escolha uma dos cartões de IA. Reveja e edite antes de exportar."
+        },
+        {
+          "at": 25.594,
+          "label": "Reveja e edite o resultado, selecione um formato e exporte."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PT-live",
+      "steps": [
+        {
+          "at": 0.628,
+          "label": "Revisar · Escolha Documento ou Código e anexe um ficheiro ou cole a fonte."
+        },
+        {
+          "at": 6.398,
+          "label": "Comparação em tempo real · Exemplo — sem pedido à IA"
+        },
+        {
+          "at": 16.075,
+          "label": "Comparar (opcional) · Exemplo — sem pedido à IA"
+        },
+        {
+          "at": 18.82,
+          "label": "Cole uma resposta ou escolha uma dos cartões de IA. Reveja e edite antes de exportar. · Reveja e edite o resultado, selecione um formato e exporte."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NL-manual",
+      "steps": [
+        {
+          "at": 0.826,
+          "label": "Schrijven · Kies Document of Code en voeg een bestand toe of plak de bron."
+        },
+        {
+          "at": 6.057,
+          "label": "Beschrijf de taak, kies een AI en bereid de prompt voor."
+        },
+        {
+          "at": 17.963,
+          "label": "Kopieer de prompt, open de AI en plak hem daar. Ga terug naar AI-werk en plak het antwoord. · Voorbeeld — geen AI-verzoek"
+        },
+        {
+          "at": 21.315,
+          "label": "Vergelijken (optioneel) · Plak een antwoord of kies er een op de AI-kaarten. Controleer en bewerk vóór export."
+        },
+        {
+          "at": 23.152,
+          "label": "Controleer en bewerk het resultaat, kies een formaat en exporteer."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NL-live",
+      "steps": [
+        {
+          "at": 0.551,
+          "label": "Herzien · Kies Document of Code en voeg een bestand toe of plak de bron."
+        },
+        {
+          "at": 6.665,
+          "label": "Live vergelijken · Voorbeeld — geen AI-verzoek"
+        },
+        {
+          "at": 17.253,
+          "label": "Vergelijken (optioneel) · Voorbeeld — geen AI-verzoek"
+        },
+        {
+          "at": 20.289,
+          "label": "Plak een antwoord of kies er een op de AI-kaarten. Controleer en bewerk vóór export. · Controleer en bewerk het resultaat, kies een formaat en exporteer."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RU-manual",
+      "steps": [
+        {
+          "at": 0.78,
+          "label": "Написать · Выберите Документ или Код и прикрепите файл либо вставьте источник."
+        },
+        {
+          "at": 5.486,
+          "label": "Опишите задачу, выберите ИИ и подготовьте запрос."
+        },
+        {
+          "at": 18.623,
+          "label": "Скопируйте запрос, откройте ИИ и вставьте его. Вернитесь в Работу с ИИ и вставьте ответ. · Пример — без запроса к ИИ"
+        },
+        {
+          "at": 22.676,
+          "label": "Сравнить (необязательно) · Вставьте ответ или выберите его на карточке ИИ. Проверьте и отредактируйте перед экспортом."
+        },
+        {
+          "at": 24.661,
+          "label": "Проверьте и отредактируйте результат, выберите формат и экспортируйте."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RU-live",
+      "steps": [
+        {
+          "at": 0.571,
+          "label": "Доработать · Выберите Документ или Код и прикрепите файл либо вставьте источник."
+        },
+        {
+          "at": 6.563,
+          "label": "Сравнение в реальном времени · Пример — без запроса к ИИ"
+        },
+        {
+          "at": 16.341,
+          "label": "Сравнить (необязательно) · Пример — без запроса к ИИ"
+        },
+        {
+          "at": 18.298,
+          "label": "Вставьте ответ или выберите его на карточке ИИ. Проверьте и отредактируйте перед экспортом. · Проверьте и отредактируйте результат, выберите формат и экспортируйте."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH_TW-manual",
+      "steps": [
+        {
+          "at": 0.584,
+          "label": "撰寫 · 選擇文件或程式碼，附加檔案或貼上來源。"
+        },
+        {
+          "at": 5.25,
+          "label": "描述任務、選擇 AI 並準備提示。"
+        },
+        {
+          "at": 17.92,
+          "label": "複製提示，開啟 AI 並貼上。 返回 AI 工作並貼上回覆。 · 範例 — 不傳送 AI 請求"
+        },
+        {
+          "at": 22.124,
+          "label": "比較（選用） · 貼上回覆或從 AI 卡片選取回覆。匯出前先檢閱並編輯。"
+        },
+        {
+          "at": 24.427,
+          "label": "檢閱並編輯結果、選擇格式，然後匯出。"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH_TW-live",
+      "steps": [
+        {
+          "at": 0.763,
+          "label": "修訂 · 選擇文件或程式碼，附加檔案或貼上來源。"
+        },
+        {
+          "at": 6.816,
+          "label": "即時比較 · 範例 — 不傳送 AI 請求"
+        },
+        {
+          "at": 16.192,
+          "label": "比較（選用） · 範例 — 不傳送 AI 請求"
+        },
+        {
+          "at": 18.398,
+          "label": "貼上回覆或從 AI 卡片選取回覆。匯出前先檢閱並編輯。 · 檢閱並編輯結果、選擇格式，然後匯出。"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "JA-manual",
+      "steps": [
+        {
+          "at": 0.703,
+          "label": "執筆 · 文書またはコードを選び、ファイルを添付するかソースを貼り付けます。"
+        },
+        {
+          "at": 6.559,
+          "label": "タスクを説明し、AI を選び、プロンプトを準備します。"
+        },
+        {
+          "at": 20.973,
+          "label": "プロンプトをコピーし、AI を開いて貼り付けます。 AI 作業に戻って回答を貼り付けます。 · 例 — AI リクエストなし"
+        },
+        {
+          "at": 24.771,
+          "label": "比較（任意） · 回答を貼り付けるか、AI カードから選択します。書き出す前に確認・編集してください。"
+        },
+        {
+          "at": 26.858,
+          "label": "結果を確認・編集し、形式を選んで書き出します。"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "JA-live",
+      "steps": [
+        {
+          "at": 0.963,
+          "label": "改訂 · 文書またはコードを選び、ファイルを添付するかソースを貼り付けます。"
+        },
+        {
+          "at": 7.276,
+          "label": "リアルタイム比較 · 例 — AI リクエストなし"
+        },
+        {
+          "at": 16.653,
+          "label": "比較（任意） · 例 — AI リクエストなし"
+        },
+        {
+          "at": 18.881,
+          "label": "回答を貼り付けるか、AI カードから選択します。書き出す前に確認・編集してください。 · 結果を確認・編集し、形式を選んで書き出します。"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "KO-manual",
+      "steps": [
+        {
+          "at": 1.018,
+          "label": "작성 · 문서 또는 코드를 선택하고 파일을 첨부하거나 원본을 붙여넣으세요."
+        },
+        {
+          "at": 7.21,
+          "label": "작업을 설명하고 AI를 선택한 다음 프롬프트를 준비하세요."
+        },
+        {
+          "at": 22.184,
+          "label": "프롬프트를 복사하고 AI를 열어 붙여넣으세요. AI 작업으로 돌아와 답변을 붙여넣으세요. · 예시 — AI 요청 없음"
+        },
+        {
+          "at": 25.846,
+          "label": "비교(선택 사항) · 응답을 붙여넣거나 AI 카드에서 선택하세요. 내보내기 전에 검토하고 편집하세요."
+        },
+        {
+          "at": 27.884,
+          "label": "결과를 검토하고 편집한 뒤 형식을 선택해 내보내세요."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "KO-live",
+      "steps": [
+        {
+          "at": 0.685,
+          "label": "수정 · 문서 또는 코드를 선택하고 파일을 첨부하거나 원본을 붙여넣으세요."
+        },
+        {
+          "at": 5.81,
+          "label": "실시간 비교 · 예시 — AI 요청 없음"
+        },
+        {
+          "at": 15.516,
+          "label": "비교(선택 사항) · 예시 — AI 요청 없음"
+        },
+        {
+          "at": 17.994,
+          "label": "응답을 붙여넣거나 AI 카드에서 선택하세요. 내보내기 전에 검토하고 편집하세요. · 결과를 검토하고 편집한 뒤 형식을 선택해 내보내세요."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HI-manual",
+      "steps": [
+        {
+          "at": 0.984,
+          "label": "लिखें · दस्तावेज़ या कोड चुनें और फ़ाइल जोड़ें या स्रोत चिपकाएँ।"
+        },
+        {
+          "at": 6.353,
+          "label": "कार्य बताएँ, AI चुनें और प्रॉम्प्ट तैयार करें।"
+        },
+        {
+          "at": 18.918,
+          "label": "प्रॉम्प्ट कॉपी करें, AI खोलें और वहाँ चिपकाएँ। AI कार्य पर वापस आकर उत्तर पेस्ट करें। · उदाहरण — कोई AI अनुरोध नहीं"
+        },
+        {
+          "at": 22.35,
+          "label": "तुलना करें (वैकल्पिक) · उत्तर चिपकाएँ या AI कार्ड से चुनें। निर्यात से पहले समीक्षा और संपादन करें।"
+        },
+        {
+          "at": 24.078,
+          "label": "परिणाम की समीक्षा और संपादन करें, प्रारूप चुनें और निर्यात करें।"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HI-live",
+      "steps": [
+        {
+          "at": 0.73,
+          "label": "संशोधित करें · दस्तावेज़ या कोड चुनें और फ़ाइल जोड़ें या स्रोत चिपकाएँ।"
+        },
+        {
+          "at": 5.68,
+          "label": "लाइव तुलना · उदाहरण — कोई AI अनुरोध नहीं"
+        },
+        {
+          "at": 15.748,
+          "label": "तुलना करें (वैकल्पिक) · उदाहरण — कोई AI अनुरोध नहीं"
+        },
+        {
+          "at": 18.409,
+          "label": "उत्तर चिपकाएँ या AI कार्ड से चुनें। निर्यात से पहले समीक्षा और संपादन करें। · परिणाम की समीक्षा और संपादन करें, प्रारूप चुनें और निर्यात करें।"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "BN-manual",
+      "steps": [
+        {
+          "at": 1.844,
+          "label": "লিখুন · নথি বা কোড বেছে নিয়ে ফাইল সংযুক্ত করুন বা উৎস পেস্ট করুন।"
+        },
+        {
+          "at": 7.074,
+          "label": "কাজটি বর্ণনা করুন, AI বেছে নিন ও প্রম্পট প্রস্তুত করুন।"
+        },
+        {
+          "at": 21.829,
+          "label": "প্রম্পট কপি করুন, AI খুলে পেস্ট করুন। AI কাজে ফিরে উত্তর পেস্ট করুন। · উদাহরণ — কোনো AI অনুরোধ নয়"
+        },
+        {
+          "at": 26.726,
+          "label": "তুলনা (ঐচ্ছিক) · উত্তর পেস্ট করুন বা AI কার্ড থেকে বেছে নিন। রপ্তানির আগে পর্যালোচনা ও সম্পাদনা করুন।"
+        },
+        {
+          "at": 28.756,
+          "label": "ফলাফল পর্যালোচনা ও সম্পাদনা করুন, ফরম্যাট বেছে নিয়ে রপ্তানি করুন।"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "BN-live",
+      "steps": [
+        {
+          "at": 1.903,
+          "label": "সংশোধন করুন · নথি বা কোড বেছে নিয়ে ফাইল সংযুক্ত করুন বা উৎস পেস্ট করুন।"
+        },
+        {
+          "at": 7.743,
+          "label": "সরাসরি তুলনা · উদাহরণ — কোনো AI অনুরোধ নয়"
+        },
+        {
+          "at": 18.819,
+          "label": "তুলনা (ঐচ্ছিক) · উদাহরণ — কোনো AI অনুরোধ নয়"
+        },
+        {
+          "at": 21.391,
+          "label": "উত্তর পেস্ট করুন বা AI কার্ড থেকে বেছে নিন। রপ্তানির আগে পর্যালোচনা ও সম্পাদনা করুন। · ফলাফল পর্যালোচনা ও সম্পাদনা করুন, ফরম্যাট বেছে নিয়ে রপ্তানি করুন।"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TR-manual",
+      "steps": [
+        {
+          "at": 1.2,
+          "label": "Yaz · Belge veya Kod'u seçin, dosya ekleyin veya kaynağı yapıştırın."
+        },
+        {
+          "at": 7.525,
+          "label": "Görevi açıklayın, yapay zekâ seçin ve istemi hazırlayın."
+        },
+        {
+          "at": 22.242,
+          "label": "İstemi kopyalayın, yapay zekâyı açıp yapıştırın. Yapay zekâ ile çalışma bölümüne dönüp yanıtı yapıştırın. · Örnek — AI isteği yok"
+        },
+        {
+          "at": 26.431,
+          "label": "Karşılaştır (isteğe bağlı) · Bir yanıt yapıştırın veya yapay zekâ kartlarından seçin. Dışa aktarmadan önce inceleyip düzenleyin."
+        },
+        {
+          "at": 28.419,
+          "label": "Sonucu inceleyip düzenleyin, biçim seçin ve dışa aktarın."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TR-live",
+      "steps": [
+        {
+          "at": 1.31,
+          "label": "Gözden geçir · Belge veya Kod'u seçin, dosya ekleyin veya kaynağı yapıştırın."
+        },
+        {
+          "at": 7.635,
+          "label": "Canlı karşılaştırma · Örnek — AI isteği yok"
+        },
+        {
+          "at": 18.434,
+          "label": "Karşılaştır (isteğe bağlı) · Örnek — AI isteği yok"
+        },
+        {
+          "at": 21.575,
+          "label": "Bir yanıt yapıştırın veya yapay zekâ kartlarından seçin. Dışa aktarmadan önce inceleyip düzenleyin. · Sonucu inceleyip düzenleyin, biçim seçin ve dışa aktarın."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PL-manual",
+      "steps": [
+        {
+          "at": 1.408,
+          "label": "Napisz · Wybierz Dokument lub Kod, dołącz plik lub wklej źródło."
+        },
+        {
+          "at": 7.216,
+          "label": "Opisz zadanie, wybierz AI i przygotuj polecenie."
+        },
+        {
+          "at": 22.865,
+          "label": "Skopiuj polecenie, otwórz AI i wklej je tam. Wróć do Pracy z AI i wklej odpowiedź. · Przykład — bez zapytania do AI"
+        },
+        {
+          "at": 27.572,
+          "label": "Porównaj (opcjonalnie) · Wklej odpowiedź lub wybierz ją z kart AI. Sprawdź i edytuj przed eksportem."
+        },
+        {
+          "at": 29.7,
+          "label": "Sprawdź i edytuj wynik, wybierz format i wyeksportuj."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PL-live",
+      "steps": [
+        {
+          "at": 1.425,
+          "label": "Popraw · Wybierz Dokument lub Kod, dołącz plik lub wklej źródło."
+        },
+        {
+          "at": 7.189,
+          "label": "Porównanie na żywo · Przykład — bez zapytania do AI"
+        },
+        {
+          "at": 17.688,
+          "label": "Porównaj (opcjonalnie) · Przykład — bez zapytania do AI"
+        },
+        {
+          "at": 20.529,
+          "label": "Wklej odpowiedź lub wybierz ją z kart AI. Sprawdź i edytuj przed eksportem. · Sprawdź i edytuj wynik, wybierz format i wyeksportuj."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SV-manual",
+      "steps": [
+        {
+          "at": 2.178,
+          "label": "Skriv · Välj Dokument eller Kod och bifoga en fil eller klistra in källan."
+        },
+        {
+          "at": 7.868,
+          "label": "Beskriv uppgiften, välj en AI och förbered prompten."
+        },
+        {
+          "at": 21.567,
+          "label": "Kopiera prompten, öppna AI:n och klistra in den. Gå tillbaka till AI-arbete och klistra in svaret. · Exempel — ingen AI-förfrågan"
+        },
+        {
+          "at": 25.061,
+          "label": "Jämför (valfritt) · Klistra in ett svar eller välj ett från AI-korten. Granska och redigera före export."
+        },
+        {
+          "at": 26.903,
+          "label": "Granska och redigera resultatet, välj format och exportera."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SV-live",
+      "steps": [
+        {
+          "at": 0.824,
+          "label": "Revidera · Välj Dokument eller Kod och bifoga en fil eller klistra in källan."
+        },
+        {
+          "at": 6.88,
+          "label": "Jämförelse i realtid · Exempel — ingen AI-förfrågan"
+        },
+        {
+          "at": 16.901,
+          "label": "Jämför (valfritt) · Exempel — ingen AI-förfrågan"
+        },
+        {
+          "at": 19.775,
+          "label": "Klistra in ett svar eller välj ett från AI-korten. Granska och redigera före export. · Granska och redigera resultatet, välj format och exportera."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NO-manual",
+      "steps": [
+        {
+          "at": 1.83,
+          "label": "Skriv · Velg Dokument eller Kode og legg ved en fil eller lim inn kilden."
+        },
+        {
+          "at": 8.313,
+          "label": "Beskriv oppgaven, velg en KI og klargjør ledeteksten."
+        },
+        {
+          "at": 22.932,
+          "label": "Kopier ledeteksten, åpne KI-en og lim den inn. Gå tilbake til KI-arbeid og lim inn svaret. · Eksempel — ingen AI-forespørsel"
+        },
+        {
+          "at": 27.215,
+          "label": "Sammenlign (valgfritt) · Lim inn et svar eller velg fra KI-kortene. Gjennomgå og rediger før eksport."
+        },
+        {
+          "at": 29.972,
+          "label": "Gjennomgå og rediger resultatet, velg format og eksporter."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NO-live",
+      "steps": [
+        {
+          "at": 1.489,
+          "label": "Revider · Velg Dokument eller Kode og legg ved en fil eller lim inn kilden."
+        },
+        {
+          "at": 8.138,
+          "label": "Sammenligning i sanntid · Eksempel — ingen AI-forespørsel"
+        },
+        {
+          "at": 18.261,
+          "label": "Sammenlign (valgfritt) · Eksempel — ingen AI-forespørsel"
+        },
+        {
+          "at": 20.586,
+          "label": "Lim inn et svar eller velg fra KI-kortene. Gjennomgå og rediger før eksport. · Gjennomgå og rediger resultatet, velg format og eksporter."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DA-manual",
+      "steps": [
+        {
+          "at": 1.324,
+          "label": "Skriv · Vælg Dokument eller Kode, og vedhæft en fil eller indsæt kilden."
+        },
+        {
+          "at": 7.574,
+          "label": "Beskriv opgaven, vælg en AI, og klargør prompten."
+        },
+        {
+          "at": 23.407,
+          "label": "Kopiér prompten, åbn AI'en, og indsæt den. Gå tilbage til AI-arbejde og indsæt svaret. · Eksempel — ingen AI-anmodning"
+        },
+        {
+          "at": 26.901,
+          "label": "Sammenlign (valgfrit) · Indsæt et svar eller vælg fra AI-kortene. Gennemgå og rediger før eksport."
+        },
+        {
+          "at": 28.692,
+          "label": "Gennemgå og rediger resultatet, vælg format, og eksportér."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DA-live",
+      "steps": [
+        {
+          "at": 1.347,
+          "label": "Revidér · Vælg Dokument eller Kode, og vedhæft en fil eller indsæt kilden."
+        },
+        {
+          "at": 8.389,
+          "label": "Sammenligning i realtid · Eksempel — ingen AI-anmodning"
+        },
+        {
+          "at": 20.211,
+          "label": "Sammenlign (valgfrit) · Eksempel — ingen AI-anmodning"
+        },
+        {
+          "at": 22.74,
+          "label": "Indsæt et svar eller vælg fra AI-kortene. Gennemgå og rediger før eksport. · Gennemgå og rediger resultatet, vælg format, og eksportér."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FI-manual",
+      "steps": [
+        {
+          "at": 1.495,
+          "label": "Kirjoita · Valitse Asiakirja tai Koodi ja liitä tiedosto tai lähdeteksti."
+        },
+        {
+          "at": 7.706,
+          "label": "Kuvaile tehtävä, valitse tekoäly ja valmistele kehote."
+        },
+        {
+          "at": 21.14,
+          "label": "Kopioi kehote, avaa tekoäly ja liitä se sinne. Palaa Tekoälytyöhön ja liitä vastaus. · Esimerkki — ei tekoälypyyntöä"
+        },
+        {
+          "at": 25.307,
+          "label": "Vertaa (valinnainen) · Liitä vastaus tai valitse se tekoälykorteista. Tarkista ja muokkaa ennen vientiä."
+        },
+        {
+          "at": 27.263,
+          "label": "Tarkista ja muokkaa tulos, valitse muoto ja vie."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FI-live",
+      "steps": [
+        {
+          "at": 1.252,
+          "label": "Muokkaa · Valitse Asiakirja tai Koodi ja liitä tiedosto tai lähdeteksti."
+        },
+        {
+          "at": 7.216,
+          "label": "Reaaliaikainen vertailu · Esimerkki — ei tekoälypyyntöä"
+        },
+        {
+          "at": 18.199,
+          "label": "Vertaa (valinnainen) · Esimerkki — ei tekoälypyyntöä"
+        },
+        {
+          "at": 20.526,
+          "label": "Liitä vastaus tai valitse se tekoälykorteista. Tarkista ja muokkaa ennen vientiä. · Tarkista ja muokkaa tulos, valitse muoto ja vie."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HE-manual",
+      "steps": [
+        {
+          "at": 1.812,
+          "label": "כתיבה · בחרו מסמך או קוד וצרפו קובץ או הדביקו את המקור."
+        },
+        {
+          "at": 6.128,
+          "label": "תארו את המשימה, בחרו AI והכינו את ההנחיה."
+        },
+        {
+          "at": 17.98,
+          "label": "העתיקו את ההנחיה, פתחו AI והדביקו אותה. חזרו לעבודה עם AI והדביקו את התשובה. · דוגמה — ללא בקשת AI"
+        },
+        {
+          "at": 21.565,
+          "label": "השוואה (אופציונלי) · הדביקו תשובה או בחרו אחת מכרטיסי ה־AI. בדקו וערכו לפני הייצוא."
+        },
+        {
+          "at": 22.955,
+          "label": "בדקו וערכו את התוצאה, בחרו פורמט וייצאו."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HE-live",
+      "steps": [
+        {
+          "at": 0.818,
+          "label": "שכתוב · בחרו מסמך או קוד וצרפו קובץ או הדביקו את המקור."
+        },
+        {
+          "at": 4.737,
+          "label": "השוואה בזמן אמת · דוגמה — ללא בקשת AI"
+        },
+        {
+          "at": 12.164,
+          "label": "השוואה (אופציונלי) · דוגמה — ללא בקשת AI"
+        },
+        {
+          "at": 14.536,
+          "label": "הדביקו תשובה או בחרו אחת מכרטיסי ה־AI. בדקו וערכו לפני הייצוא. · בדקו וערכו את התוצאה, בחרו פורמט וייצאו."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ID-manual",
+      "steps": [
+        {
+          "at": 2.71,
+          "label": "Tulis · Pilih Dokumen atau Kode, lalu lampirkan file atau tempel sumber."
+        },
+        {
+          "at": 8.577,
+          "label": "Jelaskan tugas, pilih AI, dan siapkan prompt."
+        },
+        {
+          "at": 20.745,
+          "label": "Salin prompt, buka AI dan tempel di sana. Kembali ke Kerja dengan AI dan tempel balasan. · Contoh — tanpa permintaan AI"
+        },
+        {
+          "at": 23.589,
+          "label": "Bandingkan (opsional) · Tempel jawaban atau pilih dari kartu AI. Tinjau dan edit sebelum mengekspor."
+        },
+        {
+          "at": 24.897,
+          "label": "Tinjau dan edit hasilnya, pilih format, lalu ekspor."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ID-live",
+      "steps": [
+        {
+          "at": 1.528,
+          "label": "Revisi · Pilih Dokumen atau Kode, lalu lampirkan file atau tempel sumber."
+        },
+        {
+          "at": 6.874,
+          "label": "Perbandingan langsung · Contoh — tanpa permintaan AI"
+        },
+        {
+          "at": 15.466,
+          "label": "Bandingkan (opsional) · Contoh — tanpa permintaan AI"
+        },
+        {
+          "at": 17.491,
+          "label": "Tempel jawaban atau pilih dari kartu AI. Tinjau dan edit sebelum mengekspor. · Tinjau dan edit hasilnya, pilih format, lalu ekspor."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "MS-manual",
+      "steps": [
+        {
+          "at": 1.609,
+          "label": "Tulis · Pilih Dokumen atau Kod, lampirkan fail atau tampal sumber."
+        },
+        {
+          "at": 6.667,
+          "label": "Terangkan tugas, pilih AI dan sediakan prom."
+        },
+        {
+          "at": 20.916,
+          "label": "Salin prom, buka AI dan tampal di sana. Kembali ke Kerja dengan AI dan tampal balasan. · Contoh — tiada permintaan AI"
+        },
+        {
+          "at": 23.976,
+          "label": "Bandingkan (pilihan) · Tampal jawapan atau pilih daripada kad AI. Semak dan edit sebelum eksport."
+        },
+        {
+          "at": 25.427,
+          "label": "Semak dan edit hasil, pilih format, kemudian eksport."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "MS-live",
+      "steps": [
+        {
+          "at": 0.581,
+          "label": "Semak semula · Pilih Dokumen atau Kod, lampirkan fail atau tampal sumber."
+        },
+        {
+          "at": 4.874,
+          "label": "Perbandingan langsung · Contoh — tiada permintaan AI"
+        },
+        {
+          "at": 12.413,
+          "label": "Bandingkan (pilihan) · Contoh — tiada permintaan AI"
+        },
+        {
+          "at": 14.104,
+          "label": "Tampal jawapan atau pilih daripada kad AI. Semak dan edit sebelum eksport. · Semak dan edit hasil, pilih format, kemudian eksport."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TH-manual",
+      "steps": [
+        {
+          "at": 0.857,
+          "label": "เขียน · เลือกเอกสารหรือโค้ดแล้วแนบไฟล์หรือวางแหล่งข้อมูล"
+        },
+        {
+          "at": 5.113,
+          "label": "อธิบายงาน เลือก AI และเตรียมพรอมต์"
+        },
+        {
+          "at": 15.418,
+          "label": "คัดลอกพรอมต์ เปิด AI แล้ววาง กลับไปที่งานด้วย AI แล้ววางคำตอบ · ตัวอย่าง — ไม่มีคำขอ AI"
+        },
+        {
+          "at": 18.018,
+          "label": "เปรียบเทียบ (ไม่บังคับ) · วางคำตอบหรือเลือกจากการ์ด AI ตรวจสอบและแก้ไขก่อนส่งออก"
+        },
+        {
+          "at": 19.321,
+          "label": "ตรวจสอบและแก้ไขผลลัพธ์ เลือกรูปแบบ แล้วส่งออก"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TH-live",
+      "steps": [
+        {
+          "at": 0.306,
+          "label": "ปรับปรุง · เลือกเอกสารหรือโค้ดแล้วแนบไฟล์หรือวางแหล่งข้อมูล"
+        },
+        {
+          "at": 4.294,
+          "label": "เปรียบเทียบแบบเรียลไทม์ · ตัวอย่าง — ไม่มีคำขอ AI"
+        },
+        {
+          "at": 12.048,
+          "label": "เปรียบเทียบ (ไม่บังคับ) · ตัวอย่าง — ไม่มีคำขอ AI"
+        },
+        {
+          "at": 13.885,
+          "label": "วางคำตอบหรือเลือกจากการ์ด AI ตรวจสอบและแก้ไขก่อนส่งออก · ตรวจสอบและแก้ไขผลลัพธ์ เลือกรูปแบบ แล้วส่งออก"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "VI-manual",
+      "steps": [
+        {
+          "at": 0.349,
+          "label": "Viết · Chọn Tài liệu hoặc Mã, đính kèm tệp hoặc dán nguồn."
+        },
+        {
+          "at": 4.738,
+          "label": "Mô tả nhiệm vụ, chọn AI và chuẩn bị lời nhắc."
+        },
+        {
+          "at": 15.193,
+          "label": "Sao chép lời nhắc, mở AI và dán vào đó. Quay lại Công việc với AI và dán câu trả lời. · Ví dụ — không gửi yêu cầu AI"
+        },
+        {
+          "at": 18.693,
+          "label": "So sánh (tùy chọn) · Dán câu trả lời hoặc chọn từ các thẻ AI. Xem lại và chỉnh sửa trước khi xuất."
+        },
+        {
+          "at": 20.58,
+          "label": "Xem lại và chỉnh sửa kết quả, chọn định dạng rồi xuất."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "VI-live",
+      "steps": [
+        {
+          "at": 0.315,
+          "label": "Chỉnh sửa · Chọn Tài liệu hoặc Mã, đính kèm tệp hoặc dán nguồn."
+        },
+        {
+          "at": 4.576,
+          "label": "So sánh trực tiếp · Ví dụ — không gửi yêu cầu AI"
+        },
+        {
+          "at": 11.769,
+          "label": "So sánh (tùy chọn) · Ví dụ — không gửi yêu cầu AI"
+        },
+        {
+          "at": 13.689,
+          "label": "Dán câu trả lời hoặc chọn từ các thẻ AI. Xem lại và chỉnh sửa trước khi xuất. · Xem lại và chỉnh sửa kết quả, chọn định dạng rồi xuất."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "UK-manual",
+      "steps": [
+        {
+          "at": 0.401,
+          "label": "Написати · Виберіть Документ або Код і прикріпіть файл чи вставте джерело."
+        },
+        {
+          "at": 3.96,
+          "label": "Опишіть завдання, виберіть ШІ та підготуйте запит."
+        },
+        {
+          "at": 12.924,
+          "label": "Скопіюйте запит, відкрийте ШІ та вставте його. Поверніться до Роботи зі ШІ й вставте відповідь. · Приклад — без запиту до ШІ"
+        },
+        {
+          "at": 15.414,
+          "label": "Порівняти (необов’язково) · Вставте відповідь або виберіть її з карток ШІ. Перевірте й відредагуйте перед експортом."
+        },
+        {
+          "at": 16.739,
+          "label": "Перевірте та відредагуйте результат, виберіть формат і експортуйте."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "UK-live",
+      "steps": [
+        {
+          "at": 0.198,
+          "label": "Доопрацювати · Виберіть Документ або Код і прикріпіть файл чи вставте джерело."
+        },
+        {
+          "at": 4.155,
+          "label": "Порівняння в реальному часі · Приклад — без запиту до ШІ"
+        },
+        {
+          "at": 11.496,
+          "label": "Порівняти (необов’язково) · Приклад — без запиту до ШІ"
+        },
+        {
+          "at": 13.493,
+          "label": "Вставте відповідь або виберіть її з карток ШІ. Перевірте й відредагуйте перед експортом. · Перевірте та відредагуйте результат, виберіть формат і експортуйте."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CS-manual",
+      "steps": [
+        {
+          "at": 0.381,
+          "label": "Psát · Vyberte Dokument nebo Kód a přiložte soubor či vložte zdroj."
+        },
+        {
+          "at": 4.517,
+          "label": "Popište úkol, vyberte AI a připravte zadání."
+        },
+        {
+          "at": 15.308,
+          "label": "Zkopírujte zadání, otevřete AI a vložte jej. Vraťte se do Práce s AI a vložte odpověď. · Příklad — bez požadavku na AI"
+        },
+        {
+          "at": 18.21,
+          "label": "Porovnat (volitelné) · Vložte odpověď nebo vyberte z karet AI. Před exportem ji zkontrolujte a upravte."
+        },
+        {
+          "at": 19.528,
+          "label": "Zkontrolujte a upravte výsledek, vyberte formát a exportujte."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CS-live",
+      "steps": [
+        {
+          "at": 0.3,
+          "label": "Přepracovat · Vyberte Dokument nebo Kód a přiložte soubor či vložte zdroj."
+        },
+        {
+          "at": 4.054,
+          "label": "Porovnání v reálném čase · Příklad — bez požadavku na AI"
+        },
+        {
+          "at": 11.1,
+          "label": "Porovnat (volitelné) · Příklad — bez požadavku na AI"
+        },
+        {
+          "at": 12.9,
+          "label": "Vložte odpověď nebo vyberte z karet AI. Před exportem ji zkontrolujte a upravte. · Zkontrolujte a upravte výsledek, vyberte formát a exportujte."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RO-manual",
+      "steps": [
+        {
+          "at": 0.342,
+          "label": "Scriere · Alege Document sau Cod și atașează un fișier ori lipește sursa."
+        },
+        {
+          "at": 5.651,
+          "label": "Descrie sarcina, alege un AI și pregătește promptul."
+        },
+        {
+          "at": 15.515,
+          "label": "Copiază promptul, deschide AI și lipește-l. Revino la Lucru cu IA și lipește răspunsul. · Exemplu — fără cerere AI"
+        },
+        {
+          "at": 17.872,
+          "label": "Comparați (opțional) · Lipește un răspuns sau alege unul din cardurile AI. Verifică și editează înainte de export."
+        },
+        {
+          "at": 19.142,
+          "label": "Verifică și editează rezultatul, alege formatul și exportă."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RO-live",
+      "steps": [
+        {
+          "at": 0.247,
+          "label": "Revizuire · Alege Document sau Cod și atașează un fișier ori lipește sursa."
+        },
+        {
+          "at": 4.02,
+          "label": "Comparare în timp real · Exemplu — fără cerere AI"
+        },
+        {
+          "at": 10.657,
+          "label": "Comparați (opțional) · Exemplu — fără cerere AI"
+        },
+        {
+          "at": 12.54,
+          "label": "Lipește un răspuns sau alege unul din cardurile AI. Verifică și editează înainte de export. · Verifică și editează rezultatul, alege formatul și exportă."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HU-manual",
+      "steps": [
+        {
+          "at": 0.337,
+          "label": "Írás · Válaszd a Dokumentum vagy Kód típust, csatolj fájlt vagy illeszd be a forrást."
+        },
+        {
+          "at": 4.201,
+          "label": "Írd le a feladatot, válassz AI-t, és készítsd elő a promptot."
+        },
+        {
+          "at": 14.575,
+          "label": "Másold a promptot, nyisd meg az AI-t és illeszd be. Térj vissza a Munka AI-val módhoz, és illeszd be a választ. · Példa — nincs AI-kérés"
+        },
+        {
+          "at": 17.43,
+          "label": "Összehasonlítás (opcionális) · Illessz be egy választ, vagy válassz az AI-kártyákról. Exportálás előtt ellenőrizd és szerkeszd."
+        },
+        {
+          "at": 19.005,
+          "label": "Ellenőrizd és szerkeszd az eredményt, válassz formátumot, majd exportáld."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HU-live",
+      "steps": [
+        {
+          "at": 0.352,
+          "label": "Átdolgozás · Válaszd a Dokumentum vagy Kód típust, csatolj fájlt vagy illeszd be a forrást."
+        },
+        {
+          "at": 6.463,
+          "label": "Valós idejű összehasonlítás · Példa — nincs AI-kérés"
+        },
+        {
+          "at": 18.869,
+          "label": "Összehasonlítás (opcionális) · Példa — nincs AI-kérés"
+        },
+        {
+          "at": 21.708,
+          "label": "Illessz be egy választ, vagy válassz az AI-kártyákról. Exportálás előtt ellenőrizd és szerkeszd. · Ellenőrizd és szerkeszd az eredményt, válassz formátumot, majd exportáld."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SK-manual",
+      "steps": [
+        {
+          "at": 0.475,
+          "label": "Písať · Vyberte Dokument alebo Kód a priložte súbor alebo vložte zdroj."
+        },
+        {
+          "at": 6.316,
+          "label": "Opíšte úlohu, vyberte AI a pripravte zadanie."
+        },
+        {
+          "at": 18.202,
+          "label": "Skopírujte zadanie, otvorte AI a vložte ho. Vráťte sa do Práce s AI a vložte odpoveď. · Príklad — bez požiadavky na AI"
+        },
+        {
+          "at": 21.257,
+          "label": "Porovnať (voliteľné) · Vložte odpoveď alebo vyberte z kariet AI. Pred exportom ju skontrolujte a upravte."
+        },
+        {
+          "at": 23.564,
+          "label": "Skontrolujte a upravte výsledok, vyberte formát a exportujte."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SK-live",
+      "steps": [
+        {
+          "at": 0.313,
+          "label": "Prepracovať · Vyberte Dokument alebo Kód a priložte súbor alebo vložte zdroj."
+        },
+        {
+          "at": 6.67,
+          "label": "Porovnanie v reálnom čase · Príklad — bez požiadavky na AI"
+        },
+        {
+          "at": 16.408,
+          "label": "Porovnať (voliteľné) · Príklad — bez požiadavky na AI"
+        },
+        {
+          "at": 19.347,
+          "label": "Vložte odpoveď alebo vyberte z kariet AI. Pred exportom ju skontrolujte a upravte. · Skontrolujte a upravte výsledok, vyberte formát a exportujte."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HR-manual",
+      "steps": [
+        {
+          "at": 0.321,
+          "label": "Napisati · Odaberite Dokument ili Kod i priložite datoteku ili zalijepite izvor."
+        },
+        {
+          "at": 4.063,
+          "label": "Opišite zadatak, odaberite AI i pripremite upit."
+        },
+        {
+          "at": 17.815,
+          "label": "Kopirajte upit, otvorite AI i zalijepite ga. Vratite se u Rad s AI-jem i zalijepite odgovor. · Primjer — bez AI zahtjeva"
+        },
+        {
+          "at": 21.548,
+          "label": "Usporedite (neobavezno) · Zalijepite odgovor ili odaberite s AI kartica. Pregledajte i uredite prije izvoza."
+        },
+        {
+          "at": 23.452,
+          "label": "Pregledajte i uredite rezultat, odaberite format i izvezite."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HR-live",
+      "steps": [
+        {
+          "at": 0.517,
+          "label": "Preraditi · Odaberite Dokument ili Kod i priložite datoteku ili zalijepite izvor."
+        },
+        {
+          "at": 5.138,
+          "label": "Usporedba uživo · Primjer — bez AI zahtjeva"
+        },
+        {
+          "at": 15.863,
+          "label": "Usporedite (neobavezno) · Primjer — bez AI zahtjeva"
+        },
+        {
+          "at": 18.127,
+          "label": "Zalijepite odgovor ili odaberite s AI kartica. Pregledajte i uredite prije izvoza. · Pregledajte i uredite rezultat, odaberite format i izvezite."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CA-manual",
+      "steps": [
+        {
+          "at": 0.438,
+          "label": "Escriure · Tria Document o Codi i adjunta un fitxer o enganxa la font."
+        },
+        {
+          "at": 6.511,
+          "label": "Descriu la tasca, tria una IA i prepara el prompt."
+        },
+        {
+          "at": 20.252,
+          "label": "Copia el prompt, obre la IA i enganxa'l. Torna a Treball amb IA i enganxa la resposta. · Exemple — sense sol·licitud d’IA"
+        },
+        {
+          "at": 22.916,
+          "label": "Compara (opcional) · Enganxa una resposta o tria'n una de les targetes d'IA. Revisa i edita abans d'exportar."
+        },
+        {
+          "at": 25.064,
+          "label": "Revisa i edita el resultat, tria un format i exporta."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CA-live",
+      "steps": [
+        {
+          "at": 0.456,
+          "label": "Revisar · Tria Document o Codi i adjunta un fitxer o enganxa la font."
+        },
+        {
+          "at": 6.438,
+          "label": "Comparació en directe · Exemple — sense sol·licitud d’IA"
+        },
+        {
+          "at": 15.752,
+          "label": "Compara (opcional) · Exemple — sense sol·licitud d’IA"
+        },
+        {
+          "at": 18.148,
+          "label": "Enganxa una resposta o tria'n una de les targetes d'IA. Revisa i edita abans d'exportar. · Revisa i edita el resultat, tria un format i exporta."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AF-manual",
+      "steps": [
+        {
+          "at": 0.614,
+          "label": "Skryf · Kies Dokument of Kode en heg 'n lêer aan of plak die bron."
+        },
+        {
+          "at": 8.879,
+          "label": "Beskryf die taak, kies 'n KI en berei die opdrag voor."
+        },
+        {
+          "at": 24.275,
+          "label": "Kopieer die opdrag, maak die KI oop en plak dit. Keer terug na KI-werk en plak die antwoord. · Voorbeeld — geen KI-versoek"
+        },
+        {
+          "at": 27.623,
+          "label": "Vergelyk (opsioneel) · Plak 'n antwoord of kies een uit die KI-kaarte. Hersien en wysig voor uitvoer."
+        },
+        {
+          "at": 29.64,
+          "label": "Hersien en wysig die resultaat, kies 'n formaat en voer uit."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AF-live",
+      "steps": [
+        {
+          "at": 0.424,
+          "label": "Hersien · Kies Dokument of Kode en heg 'n lêer aan of plak die bron."
+        },
+        {
+          "at": 5.065,
+          "label": "Regstreekse vergelyking · Voorbeeld — geen KI-versoek"
+        },
+        {
+          "at": 16.971,
+          "label": "Vergelyk (opsioneel) · Voorbeeld — geen KI-versoek"
+        },
+        {
+          "at": 19.626,
+          "label": "Plak 'n antwoord of kies een uit die KI-kaarte. Hersien en wysig voor uitvoer. · Hersien en wysig die resultaat, kies 'n formaat en voer uit."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SW-manual",
+      "steps": [
+        {
+          "at": 0.469,
+          "label": "Andika · Chagua Hati au Msimbo na ambatisha faili au bandika chanzo."
+        },
+        {
+          "at": 5.039,
+          "label": "Eleza jukumu, chagua AI na andaa ombi."
+        },
+        {
+          "at": 17.338,
+          "label": "Nakili ombi, fungua AI na ubandike. Rudi kwenye Kazi na AI na ubandike jibu. · Mfano — hakuna ombi la AI"
+        },
+        {
+          "at": 20.365,
+          "label": "Linganisha (hiari) · Bandika jibu au chagua kutoka kadi za AI. Kagua na uhariri kabla ya kuhamisha."
+        },
+        {
+          "at": 22.299,
+          "label": "Kagua na uhariri matokeo, chagua umbizo, kisha hamisha."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SW-live",
+      "steps": [
+        {
+          "at": 0.478,
+          "label": "Rekebisha · Chagua Hati au Msimbo na ambatisha faili au bandika chanzo."
+        },
+        {
+          "at": 5.177,
+          "label": "Ulinganisho wa moja kwa moja · Mfano — hakuna ombi la AI"
+        },
+        {
+          "at": 14.207,
+          "label": "Linganisha (hiari) · Mfano — hakuna ombi la AI"
+        },
+        {
+          "at": 16.392,
+          "label": "Bandika jibu au chagua kutoka kadi za AI. Kagua na uhariri kabla ya kuhamisha. · Kagua na uhariri matokeo, chagua umbizo, kisha hamisha."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HA-manual",
+      "steps": [
+        {
+          "at": 0.378,
+          "label": "Rubuta · Zaɓi Takarda ko Lamba sannan haɗa fayil ko liƙa tushe."
+        },
+        {
+          "at": 7.927,
+          "label": "Bayyana aiki, zaɓi AI kuma shirya umarni."
+        },
+        {
+          "at": 21.181,
+          "label": "Kwafi umarni, buɗe AI ka liƙa shi. Koma Aiki da AI ka liƙa amsar. · Misali — babu buƙatar AI"
+        },
+        {
+          "at": 24.813,
+          "label": "Kwatanta (na zaɓi) · Liƙa amsa ko zaɓi daga katunan AI. Duba kuma gyara kafin fitarwa."
+        },
+        {
+          "at": 26.672,
+          "label": "Duba kuma gyara sakamako, zaɓi tsari, sannan fitar."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HA-live",
+      "steps": [
+        {
+          "at": 0.528,
+          "label": "Gyara · Zaɓi Takarda ko Lamba sannan haɗa fayil ko liƙa tushe."
+        },
+        {
+          "at": 4.758,
+          "label": "Kwatantawa kai tsaye · Misali — babu buƙatar AI"
+        },
+        {
+          "at": 15.345,
+          "label": "Kwatanta (na zaɓi) · Misali — babu buƙatar AI"
+        },
+        {
+          "at": 18.656,
+          "label": "Liƙa amsa ko zaɓi daga katunan AI. Duba kuma gyara kafin fitarwa. · Duba kuma gyara sakamako, zaɓi tsari, sannan fitar."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AM-manual",
+      "steps": [
+        {
+          "at": 0.311,
+          "label": "መጻፍ · ሰነድ ወይም ኮድ ይምረጡ እና ፋይል ያያይዙ ወይም ምንጩን ይለጥፉ።"
+        },
+        {
+          "at": 5.272,
+          "label": "ተግባሩን ይግለጹ፣ AI ይምረጡና ጥያቄውን ያዘጋጁ።"
+        },
+        {
+          "at": 19.803,
+          "label": "ጥያቄውን ይቅዱ፣ AI ይክፈቱ እና ይለጥፉ። ወደ ሥራ ከ AI ጋር ተመልሰው መልሱን ይለጥፉ። · ምሳሌ — የAI ጥያቄ የለም"
+        },
+        {
+          "at": 23.937,
+          "label": "ያወዳድሩ (አማራጭ) · ምላሽ ይለጥፉ ወይም ከ AI ካርዶች ይምረጡ። ከመላክዎ በፊት ይገምግሙና ያርትዑ።"
+        },
+        {
+          "at": 26.008,
+          "label": "ውጤቱን ይገምግሙና ያርትዑ፣ ቅርጸቱን ይምረጡና ይላኩ።"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AM-live",
+      "steps": [
+        {
+          "at": 0.367,
+          "label": "ማሻሻል · ሰነድ ወይም ኮድ ይምረጡ እና ፋይል ያያይዙ ወይም ምንጩን ይለጥፉ።"
+        },
+        {
+          "at": 6.68,
+          "label": "የቀጥታ ንጽጽር · ምሳሌ — የAI ጥያቄ የለም"
+        },
+        {
+          "at": 17.088,
+          "label": "ያወዳድሩ (አማራጭ) · ምሳሌ — የAI ጥያቄ የለም"
+        },
+        {
+          "at": 19.64,
+          "label": "ምላሽ ይለጥፉ ወይም ከ AI ካርዶች ይምረጡ። ከመላክዎ በፊት ይገምግሙና ያርትዑ። · ውጤቱን ይገምግሙና ያርትዑ፣ ቅርጸቱን ይምረጡና ይላኩ።"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    }
+  ]
+}
