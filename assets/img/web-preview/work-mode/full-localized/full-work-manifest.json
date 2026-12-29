@@ -1,0 +1,1568 @@
+{
+  "sourceCommit": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53",
+  "sampleOnly": true,
+  "externalAIRequests": 0,
+  "mockModelCalls": 76,
+  "localeSourceAndTaskVerified": true,
+  "localeReplyAndExactExportVerified": true,
+  "locales": {
+    "EL": {
+      "files": {
+        "EL-manual.mp4": {
+          "bytes": 1281120,
+          "sha256": "e2da338e741825816811d58c3c573d4dc99449d27233599b0a12bc4b9509b622",
+          "width": 1920,
+          "height": 1080,
+          "duration": 22.366667,
+          "codec": "h264",
+          "silent": true
+        },
+        "EL-manual.jpg": {
+          "bytes": 494640,
+          "sha256": "948ec55bfd186a7fd3baefcd1a68e96a56919adfd6c0fd0ebe427c79bd36ca0e"
+        },
+        "EL-manual.vtt": {
+          "bytes": 1072,
+          "sha256": "50ba9f98f8c30e0e93dd2c5d35d8cf3f0b6d72c8b856c954e979248a1ba76c8f"
+        },
+        "EL-live.mp4": {
+          "bytes": 1760644,
+          "sha256": "25d497499c65abfa9f0b6b4a9c64a6b8cc4698b3d6917e8ca84856b26317099f",
+          "width": 1920,
+          "height": 1080,
+          "duration": 19.2,
+          "codec": "h264",
+          "silent": true
+        },
+        "EL-live.jpg": {
+          "bytes": 414376,
+          "sha256": "e4bbb955780eaa653ca866c6429d47c3ed1754d545f8675975a244ab883f495c"
+        },
+        "EL-live.vtt": {
+          "bytes": 796,
+          "sha256": "c08ed4404df4516114e66406b454af54d2a28eff3ddcedf745e15138a7341929"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "AR": {
+      "files": {
+        "AR-manual.mp4": {
+          "bytes": 988268,
+          "sha256": "3688e28bf727d7a03033916a1b654a7006048e0594c3d47b121b86c7e2fb6c11",
+          "width": 1920,
+          "height": 1080,
+          "duration": 23.266667,
+          "codec": "h264",
+          "silent": true
+        },
+        "AR-manual.jpg": {
+          "bytes": 376898,
+          "sha256": "598e761e519581c41dd4de97a9f5c5a05de4f1752dfcc1d588baffc9102c3b2e"
+        },
+        "AR-manual.vtt": {
+          "bytes": 842,
+          "sha256": "6e96b78f4ef96765545ecbdaab1405917652e85b0b9d558f316ce9196a24a2ae"
+        },
+        "AR-live.mp4": {
+          "bytes": 921028,
+          "sha256": "ebc09e867cf8ba13ea5cfffb874246add91052d2f0757da9704ec52e78d81de7",
+          "width": 1920,
+          "height": 1080,
+          "duration": 18.933333,
+          "codec": "h264",
+          "silent": true
+        },
+        "AR-live.jpg": {
+          "bytes": 327295,
+          "sha256": "b394809b8bb0cd54cc5d32d9b20c7baf4a7ce0443c5922b7bb5e9b51b78a4b03"
+        },
+        "AR-live.vtt": {
+          "bytes": 645,
+          "sha256": "e126b111a31164304a7a3cef6be7ac8db21ea1dbb56b8a17afaa2c0af8eba8b6"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "ZH": {
+      "files": {
+        "ZH-manual.mp4": {
+          "bytes": 974440,
+          "sha256": "165cf2143ff456252fbb582381a6e545c80fce61b971d56efc4e7e1edbcade35",
+          "width": 1920,
+          "height": 1080,
+          "duration": 22.233008,
+          "codec": "h264",
+          "silent": true
+        },
+        "ZH-manual.jpg": {
+          "bytes": 377018,
+          "sha256": "922bae09d7dc59b3a6d7658de7020d81d2ed54568e18ae808d20822f62f3050d"
+        },
+        "ZH-manual.vtt": {
+          "bytes": 532,
+          "sha256": "54f560a941903386afbac9d7b001584be1876268b682de79bffa2ee3f69a5573"
+        },
+        "ZH-live.mp4": {
+          "bytes": 1048666,
+          "sha256": "81226b8cb4fdf20d7024c1c9dc2e6f7c5698360fa7a0a9b072fa88aab08853dc",
+          "width": 1920,
+          "height": 1080,
+          "duration": 18.5,
+          "codec": "h264",
+          "silent": true
+        },
+        "ZH-live.jpg": {
+          "bytes": 336024,
+          "sha256": "cd90721ecce5e801b77205e31debc4aa105aefcd1447e8cb4760050e3f1df74f"
+        },
+        "ZH-live.vtt": {
+          "bytes": 431,
+          "sha256": "bb18ff4c38fac92a8ffad7ffe736f62208201a90b413db4da57a8e11827372ca"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "EN": {
+      "files": {
+        "EN-manual.mp4": {
+          "bytes": 951694,
+          "sha256": "555e1f9dadf1fc0e960d9818eff0a8bb6c2949933cd5f966dadcf2b57d83164a",
+          "width": 1920,
+          "height": 1080,
+          "duration": 23.066667,
+          "codec": "h264",
+          "silent": true
+        },
+        "EN-manual.jpg": {
+          "bytes": 424658,
+          "sha256": "014ccb80012f5ff362795b8ae12c7495b4c8bef3cdfaee1a15d8fd1daeb45258"
+        },
+        "EN-manual.vtt": {
+          "bytes": 566,
+          "sha256": "5c014337c14b8fbe2a3ef9ec430038feb8d6bd6ef18d83e3abe5613c4bf831c6"
+        },
+        "EN-live.mp4": {
+          "bytes": 1192458,
+          "sha256": "be70289d544ca3eb74302378294bccee4da9e97ff4449c036b5b1d94c765d67e",
+          "width": 1920,
+          "height": 1080,
+          "duration": 19.933008,
+          "codec": "h264",
+          "silent": true
+        },
+        "EN-live.jpg": {
+          "bytes": 355945,
+          "sha256": "926faa4d1b738eca28f9428bc585cc650f946477ff1553ab0c85df5f37808cd9"
+        },
+        "EN-live.vtt": {
+          "bytes": 434,
+          "sha256": "19fcc73320ed34e54c7b8a477127673e81ea725a66095247a4cb639c7af870a0"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "ES": {
+      "files": {
+        "ES-manual.mp4": {
+          "bytes": 1289988,
+          "sha256": "70bfe43e54e7d09881b07d32d7712571cb827a71fe77216fb81a410bc065bbea",
+          "width": 1920,
+          "height": 1080,
+          "duration": 23.066016,
+          "codec": "h264",
+          "silent": true
+        },
+        "ES-manual.jpg": {
+          "bytes": 470199,
+          "sha256": "a450d767cf93297615d88fb0d37b6ece8d1b533a7c019ed3958be4483cedacd0"
+        },
+        "ES-manual.vtt": {
+          "bytes": 592,
+          "sha256": "5193c605657fc913ac7eb76ae5f0f2d475ab3633d95cd428cf70516a3c3d7171"
+        },
+        "ES-live.mp4": {
+          "bytes": 1398759,
+          "sha256": "58eae4687e42a228d48d71288f410ff2cad57cef53229d7c8ee625947c64d859",
+          "width": 1920,
+          "height": 1080,
+          "duration": 19.1,
+          "codec": "h264",
+          "silent": true
+        },
+        "ES-live.jpg": {
+          "bytes": 390712,
+          "sha256": "fc5ad0dce4d042da9ea9119acb06627baf6fa1d892a1263b7a4fc49d53f4d897"
+        },
+        "ES-live.vtt": {
+          "bytes": 478,
+          "sha256": "86a6b194037b21adce21c0fd797a7ff90731386e431ee21c3470d1a5a14c979a"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "FR": {
+      "files": {
+        "FR-manual.mp4": {
+          "bytes": 1266431,
+          "sha256": "8c4c872348ec1e23fe63d01ba1f095c4d420d37d52ac7c1adbfa8853262ac53f",
+          "width": 1920,
+          "height": 1080,
+          "duration": 24.866667,
+          "codec": "h264",
+          "silent": true
+        },
+        "FR-manual.jpg": {
+          "bytes": 487638,
+          "sha256": "bb0702b1bc28cfa505eb00861c067979d0b10ecd1b61057b601f1b11791f156e"
+        },
+        "FR-manual.vtt": {
+          "bytes": 641,
+          "sha256": "7b81b11e22b630807122ee2401a8c7d142fd2b2cb884c235d3263b08cde5c1e0"
+        },
+        "FR-live.mp4": {
+          "bytes": 1319355,
+          "sha256": "188220fd33509a00e055ba34175fed91456daf42634998b33e74e4030116f0c1",
+          "width": 1920,
+          "height": 1080,
+          "duration": 20.166667,
+          "codec": "h264",
+          "silent": true
+        },
+        "FR-live.jpg": {
+          "bytes": 399654,
+          "sha256": "69af94634a1ae8d1b08d2553adb3019be7d5a00cc2ebbd93905631ca6deb0aed"
+        },
+        "FR-live.vtt": {
+          "bytes": 503,
+          "sha256": "8f2f26ab45c1695cdbef5e1dcb4e19c10804945834760b8e2e0becd909b2ef4a"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "DE": {
+      "files": {
+        "DE-manual.mp4": {
+          "bytes": 1415574,
+          "sha256": "2c61af7735e9d12c944420c6f636c67245ff642c0828b4a79f8db52b380690d8",
+          "width": 1920,
+          "height": 1080,
+          "duration": 32.0,
+          "codec": "h264",
+          "silent": true
+        },
+        "DE-manual.jpg": {
+          "bytes": 481666,
+          "sha256": "6574c2cb58be394993d6b9318977a57ee8832df4a37e44619e56836599fb8e55"
+        },
+        "DE-manual.vtt": {
+          "bytes": 738,
+          "sha256": "84ccc89bc8412ecf1bd4d308773eefeaa5e4849b8504e8b65297d687782a7ba3"
+        },
+        "DE-live.mp4": {
+          "bytes": 1237469,
+          "sha256": "14ce3f6e5f3b4a2fdd4302c894ce937f0558bf52d19bb0df51aeef37b107ef02",
+          "width": 1920,
+          "height": 1080,
+          "duration": 24.633333,
+          "codec": "h264",
+          "silent": true
+        },
+        "DE-live.jpg": {
+          "bytes": 394629,
+          "sha256": "3ca70e37737c4fbb70c453d5eba5f5b44e698e8fd6b97ef7d85ed38acd9a9b7f"
+        },
+        "DE-live.vtt": {
+          "bytes": 540,
+          "sha256": "ff76cb5103da0082240f350e646092bd95b0d00da2baa29308f17b8734a78368"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "IT": {
+      "files": {
+        "IT-manual.mp4": {
+          "bytes": 1411653,
+          "sha256": "45a9bf433af74607d7b8ebc34f9c9abab9cbbc3c3da3b95d1c877bc913994cca",
+          "width": 1920,
+          "height": 1080,
+          "duration": 30.1,
+          "codec": "h264",
+          "silent": true
+        },
+        "IT-manual.jpg": {
+          "bytes": 474231,
+          "sha256": "9597dbe6bd38024ed96d7fa9be980e5f8feb5bdccf40086e6ec8788649aee0fe"
+        },
+        "IT-manual.vtt": {
+          "bytes": 605,
+          "sha256": "7106612a5f4346e7a0d3cb34b6a0325a9a1d98377826ee2278b888b5e2895d5c"
+        },
+        "IT-live.mp4": {
+          "bytes": 1332495,
+          "sha256": "49a672127bf951870dd5cac7b5bb5c32f619a132dd27b5a4911264883df742e3",
+          "width": 1920,
+          "height": 1080,
+          "duration": 25.466667,
+          "codec": "h264",
+          "silent": true
+        },
+        "IT-live.jpg": {
+          "bytes": 380323,
+          "sha256": "e6a03577997ad1daf56487512d6bd9a6c3aadb66879e46899f256b23c6ce3e96"
+        },
+        "IT-live.vtt": {
+          "bytes": 491,
+          "sha256": "befd0a88416ca046a506a2b778b4c9bb668f7a76934e64d04ec5e73088c58d16"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "PT": {
+      "files": {
+        "PT-manual.mp4": {
+          "bytes": 1302237,
+          "sha256": "770209d79d47e4444a85d9336c0392058a82d40fc336aeaf536d9fa353292c95",
+          "width": 1920,
+          "height": 1080,
+          "duration": 29.366667,
+          "codec": "h264",
+          "silent": true
+        },
+        "PT-manual.jpg": {
+          "bytes": 467743,
+          "sha256": "c9f50fbb1d9724471e51898703ca5140c1e122efaab16915b0bd6e417cc7028c"
+        },
+        "PT-manual.vtt": {
+          "bytes": 585,
+          "sha256": "ecf1663b5ebc13a0cd18492c0dd837ec36a9c804ef4618c5873207f8514e788c"
+        },
+        "PT-live.mp4": {
+          "bytes": 1215142,
+          "sha256": "5692dde810a5af86d9a652b69a29c3140d3428a0b1f15304ac2f6ed14313e4e8",
+          "width": 1920,
+          "height": 1080,
+          "duration": 25.133333,
+          "codec": "h264",
+          "silent": true
+        },
+        "PT-live.jpg": {
+          "bytes": 385428,
+          "sha256": "d543af0151c6efb22149b422a03f94e4a9b4a448b2c5a93359fe455fb8165665"
+        },
+        "PT-live.vtt": {
+          "bytes": 469,
+          "sha256": "4df9bec4b757dfa37408643da0fc1a00d88473f4a14cc75f6cb9305fbcd9736d"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "NL": {
+      "files": {
+        "NL-manual.mp4": {
+          "bytes": 1142039,
+          "sha256": "b902004fb61877ae9db43daa22b0482ff714f07feda068d784b953d0f06ea219",
+          "width": 1920,
+          "height": 1080,
+          "duration": 27.066667,
+          "codec": "h264",
+          "silent": true
+        },
+        "NL-manual.jpg": {
+          "bytes": 458340,
+          "sha256": "ee7a0fde805cb61f58009d7956def121bb9b52107212b3de27638a6bb9594b0b"
+        },
+        "NL-manual.vtt": {
+          "bytes": 601,
+          "sha256": "f63808dfd98d5d820c43dd174736c464d4f7f4403fe9b9afbd56a8e48593a6ab"
+        },
+        "NL-live.mp4": {
+          "bytes": 1311280,
+          "sha256": "67d28fba1a6e70f128b0691956f0c44771648dda30d68d98ff5c2f4594ba0e5e",
+          "width": 1920,
+          "height": 1080,
+          "duration": 26.966667,
+          "codec": "h264",
+          "silent": true
+        },
+        "NL-live.jpg": {
+          "bytes": 379581,
+          "sha256": "4bdd870234e950c2e759c4e36ff1391276ae642f555a347bed31cf1217b97abc"
+        },
+        "NL-live.vtt": {
+          "bytes": 469,
+          "sha256": "b8a1fc218cea489aec51eb889405e46806d3033218de28249bf9dc8f3a1f2d9c"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "RU": {
+      "files": {
+        "RU-manual.mp4": {
+          "bytes": 1353598,
+          "sha256": "543a27926dc8cb6a5efafd713367ecbf7f0878e00fe0e1df3cfc22dd2bec2f07",
+          "width": 1920,
+          "height": 1080,
+          "duration": 29.733333,
+          "codec": "h264",
+          "silent": true
+        },
+        "RU-manual.jpg": {
+          "bytes": 476596,
+          "sha256": "3ccd8d520fdc87b4f280e3a9682a781040b3c791cfaee8dfeefd00d5c37daf5c"
+        },
+        "RU-manual.vtt": {
+          "bytes": 958,
+          "sha256": "bcd8c8102b0041d315d2abd7fbc2ddafbb8447503542ea2598dae0f85d628a83"
+        },
+        "RU-live.mp4": {
+          "bytes": 1366905,
+          "sha256": "f1fcd9995ab56093d15fbdb2978e411650c854f817d6f11f127c9bb03bcfccce",
+          "width": 1920,
+          "height": 1080,
+          "duration": 23.433333,
+          "codec": "h264",
+          "silent": true
+        },
+        "RU-live.jpg": {
+          "bytes": 391878,
+          "sha256": "cddbba8c906da83af35c9de0fe6e5b7a752e80f9ff34670105f82ce96849cb5f"
+        },
+        "RU-live.vtt": {
+          "bytes": 784,
+          "sha256": "ff26360de355790cb8180afb7c2bc64b323c7d3a16321b2357d35715cfcf69f5"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "ZH_TW": {
+      "files": {
+        "ZH_TW-manual.mp4": {
+          "bytes": 1128610,
+          "sha256": "143fe6f990928d956436dd42eec3a625b86ecce60677152a8608790000a1c5ff",
+          "width": 1920,
+          "height": 1080,
+          "duration": 29.133008,
+          "codec": "h264",
+          "silent": true
+        },
+        "ZH_TW-manual.jpg": {
+          "bytes": 380722,
+          "sha256": "2e8c27bbd1c0c52b9b120174514fe7ea4ab0464c6d81ad8eb78e86b9e63d1e55"
+        },
+        "ZH_TW-manual.vtt": {
+          "bytes": 532,
+          "sha256": "6860573d5a5619dec9e367c248a12d0177f2e2877d7624bd624a2d19c4f53327"
+        },
+        "ZH_TW-live.mp4": {
+          "bytes": 1075873,
+          "sha256": "0221fc78734a661383894fe1a950cf8a526d74af96c981c2030299688776433d",
+          "width": 1920,
+          "height": 1080,
+          "duration": 23.8,
+          "codec": "h264",
+          "silent": true
+        },
+        "ZH_TW-live.jpg": {
+          "bytes": 337055,
+          "sha256": "5de08340b6a94ff0105a8fef813a40465433c3f9a4ca626ef66a015788c2b9b6"
+        },
+        "ZH_TW-live.vtt": {
+          "bytes": 431,
+          "sha256": "5d2d1d2215e5360b360ed6a3ea66766330b7919d446d3b6bbc310c2710515f1a"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "JA": {
+      "files": {
+        "JA-manual.mp4": {
+          "bytes": 1281460,
+          "sha256": "a20c5b6fe825840f9e68a2efec92dcf4c58a9261aaa1e7821d0987922c26087e",
+          "width": 1920,
+          "height": 1080,
+          "duration": 30.866667,
+          "codec": "h264",
+          "silent": true
+        },
+        "JA-manual.jpg": {
+          "bytes": 418379,
+          "sha256": "b9d7b4ca6656041763a89f69e3695effef543639a2857167e42a2e5a0f0f117a"
+        },
+        "JA-manual.vtt": {
+          "bytes": 719,
+          "sha256": "6c43e0b00ea622b5317229d84b590a3385aef5873c3374d5c8f9b3e1b151347c"
+        },
+        "JA-live.mp4": {
+          "bytes": 1213385,
+          "sha256": "3aba21f644ee614670b6816f35d549288f88118f0957c086ad1a43aa3749418e",
+          "width": 1920,
+          "height": 1080,
+          "duration": 24.633333,
+          "codec": "h264",
+          "silent": true
+        },
+        "JA-live.jpg": {
+          "bytes": 366122,
+          "sha256": "d500ce1688f718f74af7c5c4f0ae8953b5a200bca25456ded2ef8e28814b99f6"
+        },
+        "JA-live.vtt": {
+          "bytes": 551,
+          "sha256": "aa0cd241eb5ef3f02897640b385a42d9c99e2a392f50afb30b566c771b20e1a6"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "KO": {
+      "files": {
+        "KO-manual.mp4": {
+          "bytes": 1149759,
+          "sha256": "c97e1eae68951fa1ae78b7da00fcccb98acc67ca0353e26aa0d9edab41b5c333",
+          "width": 1920,
+          "height": 1080,
+          "duration": 32.433333,
+          "codec": "h264",
+          "silent": true
+        },
+        "KO-manual.jpg": {
+          "bytes": 382905,
+          "sha256": "e41b121940784aa8ee95d33ec76ac59f821cea55ea2cced9be86ebce342efe2b"
+        },
+        "KO-manual.vtt": {
+          "bytes": 701,
+          "sha256": "2fc93f80dab9df7ce27adb2e0a49a921d85dc6f202ccc8b51b1764c5f6d9b0a4"
+        },
+        "KO-live.mp4": {
+          "bytes": 1036995,
+          "sha256": "5f0889b33459b7b564ad1056cec5716da88ae23546a2cfe6749bd01b3667828f",
+          "width": 1920,
+          "height": 1080,
+          "duration": 24.633333,
+          "codec": "h264",
+          "silent": true
+        },
+        "KO-live.jpg": {
+          "bytes": 341184,
+          "sha256": "a2a20063e7d7a65cfea28c36a94b9890aac55d605658cfaa8099d71a3cc5af25"
+        },
+        "KO-live.vtt": {
+          "bytes": 521,
+          "sha256": "7351b4850bdba689dcfeeed321739770087543056fef23270729c6828364f43b"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "HI": {
+      "files": {
+        "HI-manual.mp4": {
+          "bytes": 993404,
+          "sha256": "87142d8fe86f5a0a906c78713d911a7b9c8c5d7b8275bc0e0576bf1d088054d3",
+          "width": 1920,
+          "height": 1080,
+          "duration": 27.5,
+          "codec": "h264",
+          "silent": true
+        },
+        "HI-manual.jpg": {
+          "bytes": 396561,
+          "sha256": "9a58e1385a361a8d67dc51f4d71573b76bde55e07b979835a497e827426b9af9"
+        },
+        "HI-manual.vtt": {
+          "bytes": 1164,
+          "sha256": "c045cada51ebc4edd87cba4a45adc505aebca6904ad594e4a4e6c5a5a7e0d33c"
+        },
+        "HI-live.mp4": {
+          "bytes": 1193067,
+          "sha256": "09df880635cf6a47d74056ee0db3ace2ee4d0267f9a25ab6c00efcb4f9552bec",
+          "width": 1920,
+          "height": 1080,
+          "duration": 25.533333,
+          "codec": "h264",
+          "silent": true
+        },
+        "HI-live.jpg": {
+          "bytes": 347552,
+          "sha256": "2a20da4eac6027232f1374e5a860e7ebcb1ccf56b1238585b935f1adae6275f3"
+        },
+        "HI-live.vtt": {
+          "bytes": 917,
+          "sha256": "f8dca0971959c541c45b38bc4719790e99b7083c6b778b4709cf9360db787054"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "BN": {
+      "files": {
+        "BN-manual.mp4": {
+          "bytes": 1210750,
+          "sha256": "e099cbdc866fa51f5015f7ca4bd30b99127cec027c81db4bc52ca8ec8296b117",
+          "width": 1920,
+          "height": 1080,
+          "duration": 32.433333,
+          "codec": "h264",
+          "silent": true
+        },
+        "BN-manual.jpg": {
+          "bytes": 413145,
+          "sha256": "2ecf72a80228dfa948fe372c38410ad4fcffe3cc7b136717e320ed2d8911bb1d"
+        },
+        "BN-manual.vtt": {
+          "bytes": 1158,
+          "sha256": "350782c93c841bddee461fac71861c26f7f2cebc726108492e1d0a0597a62d33"
+        },
+        "BN-live.mp4": {
+          "bytes": 1045865,
+          "sha256": "5f3c85961e6b4566b47058f058819d42fc881aac632a922ca54bc4a23d9a5604",
+          "width": 1920,
+          "height": 1080,
+          "duration": 26.4,
+          "codec": "h264",
+          "silent": true
+        },
+        "BN-live.jpg": {
+          "bytes": 359079,
+          "sha256": "d11b986ba12fe16db691859f87766633f4f66ba2c29f9b91b523b2165ce59362"
+        },
+        "BN-live.vtt": {
+          "bytes": 936,
+          "sha256": "97fb89926af46acc4eed3abf9280ffcd35cb56d49f0a72b030cbb66ed523a9c4"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "TR": {
+      "files": {
+        "TR-manual.mp4": {
+          "bytes": 1360505,
+          "sha256": "aa67631465f2d54a3782a8e8cc56ac24995a147eec9f46c2487e8575fbebeb38",
+          "width": 1920,
+          "height": 1080,
+          "duration": 31.866667,
+          "codec": "h264",
+          "silent": true
+        },
+        "TR-manual.jpg": {
+          "bytes": 474642,
+          "sha256": "002c631fe2fb984fe201cf2605bf451931bdbf0b12e824895172daca6da41a1d"
+        },
+        "TR-manual.vtt": {
+          "bytes": 677,
+          "sha256": "a4b420f014ee86422363aaf403661179eaee401bb3754cd284c12a45cbee47ff"
+        },
+        "TR-live.mp4": {
+          "bytes": 1183475,
+          "sha256": "fda8ad137053220ed506e94cf9cecd0e7c59bc9b34dce61d97cba5065fa78784",
+          "width": 1920,
+          "height": 1080,
+          "duration": 26.9,
+          "codec": "h264",
+          "silent": true
+        },
+        "TR-live.jpg": {
+          "bytes": 385593,
+          "sha256": "fa4db0570548782cd1b3116d0c95e1b3c50ac6c4f4093ab47e4399e505bab851"
+        },
+        "TR-live.vtt": {
+          "bytes": 515,
+          "sha256": "3904a5fe97c9ca8917985e9e79ed1b004295149d850564a67c2b6e89c9744d6e"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "PL": {
+      "files": {
+        "PL-manual.mp4": {
+          "bytes": 1535201,
+          "sha256": "b439b3b0966a9b34ea7ba12de3df7c75b40b409fd274809b147a70281cdd2f46",
+          "width": 1920,
+          "height": 1080,
+          "duration": 34.366667,
+          "codec": "h264",
+          "silent": true
+        },
+        "PL-manual.jpg": {
+          "bytes": 453867,
+          "sha256": "0991febd8593e7e8c5ff7388fc5ad793177053f1682eeaf2d0e586f91ad7fa8b"
+        },
+        "PL-manual.vtt": {
+          "bytes": 567,
+          "sha256": "cde2ffb415baff7153f8c8a80ae4abc3c48b708541dbb32e1a87fa818378e683"
+        },
+        "PL-live.mp4": {
+          "bytes": 1271715,
+          "sha256": "2be1999c64d9a2f9b3dc140cc61494b260bce5802ab628fe51d304e9e91fc536",
+          "width": 1920,
+          "height": 1080,
+          "duration": 27.133333,
+          "codec": "h264",
+          "silent": true
+        },
+        "PL-live.jpg": {
+          "bytes": 380536,
+          "sha256": "ca0872591cc682223853e87d85b7e0c60881a1a633e77f1ce8bbf9cb24427f63"
+        },
+        "PL-live.vtt": {
+          "bytes": 458,
+          "sha256": "16ccb68c8fbf0e3ed54074e3ac79ec704e598ff0f07e35f0878d167f03b1e67b"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "SV": {
+      "files": {
+        "SV-manual.mp4": {
+          "bytes": 1227737,
+          "sha256": "80e4ed108c39da64bcc8e284424558586798c035d7ffaa5b5dba3889c69e66a6",
+          "width": 1920,
+          "height": 1080,
+          "duration": 29.433333,
+          "codec": "h264",
+          "silent": true
+        },
+        "SV-manual.jpg": {
+          "bytes": 430536,
+          "sha256": "3f9009673b8f23b6baf9f438556ea50e527f9f17c0d17d1b2663e533d70485f9"
+        },
+        "SV-manual.vtt": {
+          "bytes": 604,
+          "sha256": "09793e22f3e67321014cabcd119001dbdc35fc94824a121f04401415654d74cf"
+        },
+        "SV-live.mp4": {
+          "bytes": 1207303,
+          "sha256": "4e5a3005f1f07f66c479f5b480da67d60b74614601ae1df977762e1c67423be0",
+          "width": 1920,
+          "height": 1080,
+          "duration": 26.366667,
+          "codec": "h264",
+          "silent": true
+        },
+        "SV-live.jpg": {
+          "bytes": 368941,
+          "sha256": "7f4351d385376e837c27c9e8b7b715867d6505cabce8dd66e79f5fe1519ebdc3"
+        },
+        "SV-live.vtt": {
+          "bytes": 479,
+          "sha256": "42257a33452d292edcb2daab8fd6b027fcc1dedeea1348b562cf773342a9f8cd"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "NO": {
+      "files": {
+        "NO-manual.mp4": {
+          "bytes": 1255248,
+          "sha256": "a84d649434bf60a837214ceb521a33edbdf01b2e2c12b7c9123cef48be33c3c2",
+          "width": 1920,
+          "height": 1080,
+          "duration": 33.3,
+          "codec": "h264",
+          "silent": true
+        },
+        "NO-manual.jpg": {
+          "bytes": 434313,
+          "sha256": "997e513cf396ad3c458671c1d63d9a35df4a13139c1cf0d8b6028ef0e963c848"
+        },
+        "NO-manual.vtt": {
+          "bytes": 588,
+          "sha256": "84e8231146712ab9f53ad87788b95c1da6743e542c920bc0568f4277296498de"
+        },
+        "NO-live.mp4": {
+          "bytes": 1137678,
+          "sha256": "312e5cafdc74649333261de56b0669d9cbe622f0893f16c704f08bbf5b5af743",
+          "width": 1920,
+          "height": 1080,
+          "duration": 26.4,
+          "codec": "h264",
+          "silent": true
+        },
+        "NO-live.jpg": {
+          "bytes": 366359,
+          "sha256": "170ab9ceef3ede48a635e1aa3dc76ec693253a8cad6c1f4e5def3772d6767108"
+        },
+        "NO-live.vtt": {
+          "bytes": 473,
+          "sha256": "7b270fe43f76f94ad36f33d426afcce3b0516eab6429c31c10e73bc33912b3ec"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "DA": {
+      "files": {
+        "DA-manual.mp4": {
+          "bytes": 1265249,
+          "sha256": "1758235e22ff597509a3c5b50332fdb8b7a9634752a638fed2421bfe3c199f68",
+          "width": 1920,
+          "height": 1080,
+          "duration": 31.933333,
+          "codec": "h264",
+          "silent": true
+        },
+        "DA-manual.jpg": {
+          "bytes": 433370,
+          "sha256": "4731df5aea7d18ec339f83f309c282dd058e64c2bb5c544e3a3d994f28aaea26"
+        },
+        "DA-manual.vtt": {
+          "bytes": 584,
+          "sha256": "7b00e8fad0f2c9be85ed2fabfed98243150960e4f57c8e56ff596fd5d293da00"
+        },
+        "DA-live.mp4": {
+          "bytes": 1386015,
+          "sha256": "c0c857d8bf02174ee5e79e7e4066d63ed51596c77330762d39b8fe1c780bea16",
+          "width": 1920,
+          "height": 1080,
+          "duration": 29.166667,
+          "codec": "h264",
+          "silent": true
+        },
+        "DA-live.jpg": {
+          "bytes": 362838,
+          "sha256": "7e1e006586ad4beaa49c2612dfd9def9fa8ede6e0cafcf9f32f91f911d3a2b99"
+        },
+        "DA-live.vtt": {
+          "bytes": 471,
+          "sha256": "5f29ff857c323cdd0d4afae9c544e9b91c05ec320eb51d3b6207769188782254"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "FI": {
+      "files": {
+        "FI-manual.mp4": {
+          "bytes": 1425288,
+          "sha256": "7090d586b9dd8e36a2989c13871f539eab827e4c52b7cfd001d38f9b1d17e753",
+          "width": 1920,
+          "height": 1080,
+          "duration": 30.566667,
+          "codec": "h264",
+          "silent": true
+        },
+        "FI-manual.jpg": {
+          "bytes": 446303,
+          "sha256": "0a87a2e459aa4530b4df097e81c2f58e9144a83462eceacc4a989c4d1580ce64"
+        },
+        "FI-manual.vtt": {
+          "bytes": 584,
+          "sha256": "c84837113f1920ed82e6496ed50579e4ae7c0359a2c982ed3c4c7661393525c9"
+        },
+        "FI-live.mp4": {
+          "bytes": 1215213,
+          "sha256": "278e1340cdac3d4c9db7f5426df7481502b6bc55866d1d145999291b8437c693",
+          "width": 1920,
+          "height": 1080,
+          "duration": 24.6,
+          "codec": "h264",
+          "silent": true
+        },
+        "FI-live.jpg": {
+          "bytes": 376798,
+          "sha256": "4e4cf1ed2cc8bd89d17e0a0674db197577576f0c5d314b0562537760db76599f"
+        },
+        "FI-live.vtt": {
+          "bytes": 465,
+          "sha256": "5a64b797ace031994ba4a9955077685665de4656c3cbf1780b9401421b67805a"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "HE": {
+      "files": {
+        "HE-manual.mp4": {
+          "bytes": 1032215,
+          "sha256": "22c59288f76cdd0db413a02c7a3ec2de7250a388e19aac510f84feaa1d70d844",
+          "width": 1920,
+          "height": 1080,
+          "duration": 25.3,
+          "codec": "h264",
+          "silent": true
+        },
+        "HE-manual.jpg": {
+          "bytes": 373367,
+          "sha256": "baec5ae111b6d2c83d09e6f67c7e61d69f524c35bc39cf4f60defda42bf8a272"
+        },
+        "HE-manual.vtt": {
+          "bytes": 724,
+          "sha256": "9d8dab5d92b161c42540b3818eec7f280c037f6ba28b1b66198198b0596dbd3f"
+        },
+        "HE-live.mp4": {
+          "bytes": 971096,
+          "sha256": "656385efd9c09f6de5549f868cb8e7d87e856ae89cd4dc9317a13c0781d82fb0",
+          "width": 1920,
+          "height": 1080,
+          "duration": 19.866667,
+          "codec": "h264",
+          "silent": true
+        },
+        "HE-live.jpg": {
+          "bytes": 336432,
+          "sha256": "117ad7fb50119861eaca8dbc65c5213e478c414bc50c99e54756292c5242928a"
+        },
+        "HE-live.vtt": {
+          "bytes": 554,
+          "sha256": "741f434b190c0caa8177d77d91608a808d883534546db55745065d6783310be1"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "ID": {
+      "files": {
+        "ID-manual.mp4": {
+          "bytes": 1164742,
+          "sha256": "15c91d69e2f8a686fe15e654f7caa420e48ebb9dd1e61d5f0fa1b81f16f3f1a6",
+          "width": 1920,
+          "height": 1080,
+          "duration": 26.466667,
+          "codec": "h264",
+          "silent": true
+        },
+        "ID-manual.jpg": {
+          "bytes": 458700,
+          "sha256": "2a19ba3c52f9976baec304733d4d1cf2643e60928dafbf0be576991625b8a7c2"
+        },
+        "ID-manual.vtt": {
+          "bytes": 560,
+          "sha256": "aecde2f64c380ed94ff66ef491ade99809b8ca39519cd6064653100559e0cbe6"
+        },
+        "ID-live.mp4": {
+          "bytes": 1092295,
+          "sha256": "c9de9fb976381eb085b30eff0d892bcc790dd5b3dee1ad0e0ad9ec5655a0e716",
+          "width": 1920,
+          "height": 1080,
+          "duration": 21.4,
+          "codec": "h264",
+          "silent": true
+        },
+        "ID-live.jpg": {
+          "bytes": 370374,
+          "sha256": "6d10b0963b484f22fe228b49f6599aaa639e0716bdce875690f3dada64c0ae7d"
+        },
+        "ID-live.vtt": {
+          "bytes": 451,
+          "sha256": "33d41614b04ff455d21e91cb1fcd4d359c6bd2f03f186a738c86ecca215a712e"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "MS": {
+      "files": {
+        "MS-manual.mp4": {
+          "bytes": 1285099,
+          "sha256": "ccffc1cdd7ebdba14244d2ea6321e9f5f90d22fdc2d1e812d95fbb81d1f60918",
+          "width": 1920,
+          "height": 1080,
+          "duration": 27.266667,
+          "codec": "h264",
+          "silent": true
+        },
+        "MS-manual.jpg": {
+          "bytes": 474474,
+          "sha256": "d0fd39043597f7a8d67fc7b00d3c98a9c34f2e358634cc20e948b836754e5d40"
+        },
+        "MS-manual.vtt": {
+          "bytes": 549,
+          "sha256": "bdb24afdedced00ca21f04dc76c4c1b4885a318388a56880b9e88ad5c26dcc67"
+        },
+        "MS-live.mp4": {
+          "bytes": 1403779,
+          "sha256": "d87013e26eed5d83a72464e8d115ad175bb06cc717ed3110e31531518acaf72d",
+          "width": 1920,
+          "height": 1080,
+          "duration": 18.233333,
+          "codec": "h264",
+          "silent": true
+        },
+        "MS-live.jpg": {
+          "bytes": 380228,
+          "sha256": "52be66d5312d895b070c5ac484136ca5a7d184cc87903c0bad6266ae070c8408"
+        },
+        "MS-live.vtt": {
+          "bytes": 449,
+          "sha256": "b442312439a7f779d29e8aa093a02fd35d8a88ff470c515cff7d4f5e7fab121f"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "TH": {
+      "files": {
+        "TH-manual.mp4": {
+          "bytes": 998450,
+          "sha256": "db6a341a4f2c29aa8f561dc3859ed0e34111917ef53e0b7506603b521a2cdf11",
+          "width": 1920,
+          "height": 1080,
+          "duration": 21.933333,
+          "codec": "h264",
+          "silent": true
+        },
+        "TH-manual.jpg": {
+          "bytes": 412157,
+          "sha256": "81b96b00196c3f9e94918692a47ba0c13b3154d21c2f9ddd62173131e1116eb8"
+        },
+        "TH-manual.vtt": {
+          "bytes": 1000,
+          "sha256": "5b26073d0afcebc8dbb798dd95767a79a7b7da244c74742f9ce009b337727685"
+        },
+        "TH-live.mp4": {
+          "bytes": 1294901,
+          "sha256": "099c7362e353e9a9c7fa0d49dd67e4d03c5f3e96d3516acaa8bb27a579940314",
+          "width": 1920,
+          "height": 1080,
+          "duration": 19.2,
+          "codec": "h264",
+          "silent": true
+        },
+        "TH-live.jpg": {
+          "bytes": 359630,
+          "sha256": "4055394282a08f3f414244e846843d76912d7964d030b27c9a6377e6fe21e871"
+        },
+        "TH-live.vtt": {
+          "bytes": 854,
+          "sha256": "fb46764be786ca5b2b6bb58866dbc8403b0085b013c401778cf72675f0091fd4"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "VI": {
+      "files": {
+        "VI-manual.mp4": {
+          "bytes": 1365918,
+          "sha256": "e4241b044f5b4150f5c09ed1081d68ea97d43efe3f01738341aacbb362677248",
+          "width": 1920,
+          "height": 1080,
+          "duration": 24.333333,
+          "codec": "h264",
+          "silent": true
+        },
+        "VI-manual.jpg": {
+          "bytes": 464185,
+          "sha256": "56981d69b93891ca24d9b1037ba49c7eac174df2896e2f0dea836121cb41984c"
+        },
+        "VI-manual.vtt": {
+          "bytes": 669,
+          "sha256": "764f38060e65499fe36021448fa9d76c3af4b949fa55a8e27ea8ffd10e2ff195"
+        },
+        "VI-live.mp4": {
+          "bytes": 1363125,
+          "sha256": "ebef64a8a8b259d62967c0abe655bf0f457c61fca9462cc48ef8fc6065446ab2",
+          "width": 1920,
+          "height": 1080,
+          "duration": 19.3,
+          "codec": "h264",
+          "silent": true
+        },
+        "VI-live.jpg": {
+          "bytes": 387891,
+          "sha256": "962380de8075e7729205e659183f6ff827cf783c12b2d17d23ae1177e697d1cc"
+        },
+        "VI-live.vtt": {
+          "bytes": 535,
+          "sha256": "d11b0a355b1480a6f0fa3a94aacf97722f839e99027fdc96e9fd1ea55afd8497"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "UK": {
+      "files": {
+        "UK-manual.mp4": {
+          "bytes": 1192084,
+          "sha256": "b68533ebbbf532b12399abc330670f70232fa661692f42d6e4a54e8573fc253f",
+          "width": 1920,
+          "height": 1080,
+          "duration": 20.0,
+          "codec": "h264",
+          "silent": true
+        },
+        "UK-manual.jpg": {
+          "bytes": 456228,
+          "sha256": "ced78e6122635a173d7ae6d80896ada0b303fca243d2415e32b8654c09336dea"
+        },
+        "UK-manual.vtt": {
+          "bytes": 959,
+          "sha256": "eeb5e5aad777d396be6363067f1fad17a5cc125bbae3605d9d236d87651e75ae"
+        },
+        "UK-live.mp4": {
+          "bytes": 1619689,
+          "sha256": "10c4510cb41c741d8b3d8aff8f7e90e1338e79d1860b7d9ee9f00b8376f0c91f",
+          "width": 1920,
+          "height": 1080,
+          "duration": 18.666667,
+          "codec": "h264",
+          "silent": true
+        },
+        "UK-live.jpg": {
+          "bytes": 396862,
+          "sha256": "0decf6bd1bc6d855321a4a67f0e6543603035eccfc00b0e2122f82ac6c3dfc24"
+        },
+        "UK-live.vtt": {
+          "bytes": 773,
+          "sha256": "5841c0e2ad7372f8126e2dceab239554a53a121b1355ac26af90c39157dece50"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "CS": {
+      "files": {
+        "CS-manual.mp4": {
+          "bytes": 1139715,
+          "sha256": "50c73abc7119b968d5c532d7fcb0cd4fdbbe5a7ffc2e050bde9a45c6db5bc6fe",
+          "width": 1920,
+          "height": 1080,
+          "duration": 22.7,
+          "codec": "h264",
+          "silent": true
+        },
+        "CS-manual.jpg": {
+          "bytes": 439128,
+          "sha256": "513280281dc0ccda0ddaf945e1cc528d970391c09673510d0313120265988ea2"
+        },
+        "CS-manual.vtt": {
+          "bytes": 596,
+          "sha256": "b1e714a4f386c59fa12c39a709ba11ba2f351ed5c63cd7d939365692f08ea5a7"
+        },
+        "CS-live.mp4": {
+          "bytes": 1322504,
+          "sha256": "7eb49a8c49a18cfeda4a864e31445b92e798aaa71b017eb8ec62b1da2c7d141a",
+          "width": 1920,
+          "height": 1080,
+          "duration": 17.1,
+          "codec": "h264",
+          "silent": true
+        },
+        "CS-live.jpg": {
+          "bytes": 373985,
+          "sha256": "c6f8ee57d76e668a15ff17770bd44aa7ee23cfa21daf26152b6b59db829b71e6"
+        },
+        "CS-live.vtt": {
+          "bytes": 493,
+          "sha256": "48a5391264c75fb39d2d77cc0bcb298c08907b41caddb14e3b4d4ab950b13125"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "RO": {
+      "files": {
+        "RO-manual.mp4": {
+          "bytes": 1323913,
+          "sha256": "1535f765cc0f6030a71bbce881eb091615c828cf89a597d9d201861cd5f42c51",
+          "width": 1920,
+          "height": 1080,
+          "duration": 22.2,
+          "codec": "h264",
+          "silent": true
+        },
+        "RO-manual.jpg": {
+          "bytes": 459203,
+          "sha256": "2dfe91bd130f4a3d538724192141c67304195d45ff7a57e899474af776cfe842"
+        },
+        "RO-manual.vtt": {
+          "bytes": 613,
+          "sha256": "9683e3502760b510253d7f9e5b48456863535848dc45e486756a4b1f5b5b0628"
+        },
+        "RO-live.mp4": {
+          "bytes": 1355462,
+          "sha256": "593cacf27a9b1f93acf99c3e3a42db776c17d2cedc495e367412d414521126bd",
+          "width": 1920,
+          "height": 1080,
+          "duration": 17.433333,
+          "codec": "h264",
+          "silent": true
+        },
+        "RO-live.jpg": {
+          "bytes": 379426,
+          "sha256": "a6ce0daec121d063cf681b7d68365c61e0eb61f7a93a5297f9064874191c2cca"
+        },
+        "RO-live.vtt": {
+          "bytes": 490,
+          "sha256": "3ef3df2ec7c46b3ba387a6631d602cc40743d5acac18ddc9078b90f18044ae5d"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "HU": {
+      "files": {
+        "HU-manual.mp4": {
+          "bytes": 1440696,
+          "sha256": "55d0e0d6b4ed954fe412b0fd3762b2ca68e05503562c72a685d0877511d3f8e8",
+          "width": 1920,
+          "height": 1080,
+          "duration": 23.033333,
+          "codec": "h264",
+          "silent": true
+        },
+        "HU-manual.jpg": {
+          "bytes": 475355,
+          "sha256": "ada5b5107ef51bf098024369ecdba80528fc11a7c436b7505df9214b27b124ef"
+        },
+        "HU-manual.vtt": {
+          "bytes": 696,
+          "sha256": "fc8616fa14de304a2cffeecc0430dd22b73cc7cb29f1ef635b206fbeba312572"
+        },
+        "HU-live.mp4": {
+          "bytes": 1587399,
+          "sha256": "969ad05d0486353238d1ed2e18d336fbf092713b6f636ec95809102d4a985dd6",
+          "width": 1920,
+          "height": 1080,
+          "duration": 29.033008,
+          "codec": "h264",
+          "silent": true
+        },
+        "HU-live.jpg": {
+          "bytes": 394783,
+          "sha256": "75f4f2684625a0ebd9412193c30f961159d10805d8955f7d593b10a374fe38ae"
+        },
+        "HU-live.vtt": {
+          "bytes": 549,
+          "sha256": "05ce4004c4665456e7d4a6c585084bf0eb949ccc8fb6c7782eaebfae5a08bef7"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "SK": {
+      "files": {
+        "SK-manual.mp4": {
+          "bytes": 1225518,
+          "sha256": "12cf96524fdfee020a8d7f05ab06609cbc837e0b309c6625026a17076a898f40",
+          "width": 1920,
+          "height": 1080,
+          "duration": 29.0,
+          "codec": "h264",
+          "silent": true
+        },
+        "SK-manual.jpg": {
+          "bytes": 447123,
+          "sha256": "e3251fa0273647a8e6e30716986b2a1508c8ca72401424a40887787838ef9e91"
+        },
+        "SK-manual.vtt": {
+          "bytes": 597,
+          "sha256": "182b15e2343a4045fe824d3cd1ea0905839ef620dd2ce3e4ce6669aca3e357a6"
+        },
+        "SK-live.mp4": {
+          "bytes": 1496909,
+          "sha256": "2ba8cc11b0fce83e7e864f28081c21b327313e6abde26608dbbf3aa8a5b216fa",
+          "width": 1920,
+          "height": 1080,
+          "duration": 24.7,
+          "codec": "h264",
+          "silent": true
+        },
+        "SK-live.jpg": {
+          "bytes": 378168,
+          "sha256": "966252bc3fa1f0d623f3ee2a026bbf585563c0afe4fb7485c4cb51908ffee895"
+        },
+        "SK-live.vtt": {
+          "bytes": 495,
+          "sha256": "1ab1195691d077f37ab26a062dcd72606c1581a4a2e8814b712db62fa03770de"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "HR": {
+      "files": {
+        "HR-manual.mp4": {
+          "bytes": 1343185,
+          "sha256": "40ef3f26c38c52945a8d69c6c26ca3cf7a8954c6a03fd14431e899f2a10182ab",
+          "width": 1920,
+          "height": 1080,
+          "duration": 27.9,
+          "codec": "h264",
+          "silent": true
+        },
+        "HR-manual.jpg": {
+          "bytes": 442905,
+          "sha256": "366c7ea22c1dc58604f43aa2bb883e362274d5f0b2bbbd0f3d62472bdaef1189"
+        },
+        "HR-manual.vtt": {
+          "bytes": 590,
+          "sha256": "ec5e944e3c331280f540ed13faa50d80a322aef703d3f29479e1f303c44abb88"
+        },
+        "HR-live.mp4": {
+          "bytes": 1135623,
+          "sha256": "57240a4b048f35758f302551fd8966bd7debd9557d7970e9e25dc15fca10fcc7",
+          "width": 1920,
+          "height": 1080,
+          "duration": 24.166667,
+          "codec": "h264",
+          "silent": true
+        },
+        "HR-live.jpg": {
+          "bytes": 369750,
+          "sha256": "7130ad1710d192386e80b4d97ce81c46e09d71bdd01cb921b4c72b4bf454129b"
+        },
+        "HR-live.vtt": {
+          "bytes": 465,
+          "sha256": "3af0f40ae49435df39efb5e14ee6ad79abc551f83f55bf119fea9be1d1a25024"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "CA": {
+      "files": {
+        "CA-manual.mp4": {
+          "bytes": 1646860,
+          "sha256": "029cfc92b7c050ad8066eba8e79bdc2bad0fedb5b0647b083af1af3372e3a6a8",
+          "width": 1920,
+          "height": 1080,
+          "duration": 30.8,
+          "codec": "h264",
+          "silent": true
+        },
+        "CA-manual.jpg": {
+          "bytes": 462776,
+          "sha256": "1da7b78c0086362042d46de5151c6faee7aa2d3fa9a9d9f146cccc3f3b2dc884"
+        },
+        "CA-manual.vtt": {
+          "bytes": 578,
+          "sha256": "21016c4a8cb98656843274a6602f69e1e1afa8b239ff813a6769630abeb5fb7d"
+        },
+        "CA-live.mp4": {
+          "bytes": 1332322,
+          "sha256": "543d05c023966064ad5b5182ff8e4f41e7c5d6c0679e72b9e47b8a7c86fb621f",
+          "width": 1920,
+          "height": 1080,
+          "duration": 24.666667,
+          "codec": "h264",
+          "silent": true
+        },
+        "CA-live.jpg": {
+          "bytes": 387718,
+          "sha256": "919246d56764ea7c5a4b23d0da1ab6b8893264593a4d09fa01794712b13ce906"
+        },
+        "CA-live.vtt": {
+          "bytes": 472,
+          "sha256": "8af7e44ce625d406ed527af89fcfea78d84af486e314bc9a04ae1fb3ff8ef6e6"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "AF": {
+      "files": {
+        "AF-manual.mp4": {
+          "bytes": 1641683,
+          "sha256": "b92cac2560bb688468ba104f903d2d308ce3e4a6d7c5442893d8e8e11644a654",
+          "width": 1920,
+          "height": 1080,
+          "duration": 33.7,
+          "codec": "h264",
+          "silent": true
+        },
+        "AF-manual.jpg": {
+          "bytes": 436235,
+          "sha256": "fc411dbd01702055b01275de518dfc8606f69033b50348efe2e7192d9476cb34"
+        },
+        "AF-manual.vtt": {
+          "bytes": 576,
+          "sha256": "7d60b177f8763f871be207605c78fb659351310516fb2a08f310e5e944f94a46"
+        },
+        "AF-live.mp4": {
+          "bytes": 1331716,
+          "sha256": "c2f2c383af497ca66380d2be3ca8f5975b2a468a25a68be2692fd5936f3b28ee",
+          "width": 1920,
+          "height": 1080,
+          "duration": 26.366667,
+          "codec": "h264",
+          "silent": true
+        },
+        "AF-live.jpg": {
+          "bytes": 367364,
+          "sha256": "4ef9df923eb54fba893937c5f57bfedda38f259ffd6c6efb0ff3eab20886f94a"
+        },
+        "AF-live.vtt": {
+          "bytes": 456,
+          "sha256": "236373e7fa7371c4149a80ef2bf9520c1c7aae928ff1ffb6bd9279a0e2606388"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "SW": {
+      "files": {
+        "SW-manual.mp4": {
+          "bytes": 1513960,
+          "sha256": "7af66bf7dd0ee25f66decdfe2a0121d809ec137f856a181dae6f7dc2cf47e34e",
+          "width": 1920,
+          "height": 1080,
+          "duration": 27.333008,
+          "codec": "h264",
+          "silent": true
+        },
+        "SW-manual.jpg": {
+          "bytes": 465358,
+          "sha256": "44a0c6244382e21ab921fee117cc7a4fa3181a49134eedf2f314876c6406972d"
+        },
+        "SW-manual.vtt": {
+          "bytes": 536,
+          "sha256": "2833a881ce2edb89f3a0df7bb335f85a962d996089e754b1ae2c7e7c241e9ffe"
+        },
+        "SW-live.mp4": {
+          "bytes": 1549778,
+          "sha256": "3c06006b70b18e6adc3aa05165773b3ec6a849706c0edf6d39985ca7aeddab5b",
+          "width": 1920,
+          "height": 1080,
+          "duration": 22.266016,
+          "codec": "h264",
+          "silent": true
+        },
+        "SW-live.jpg": {
+          "bytes": 385104,
+          "sha256": "89785bad39cac1ae8adf11215fe8fc60501243f1d9a0643aff047ed7fdfc3430"
+        },
+        "SW-live.vtt": {
+          "bytes": 452,
+          "sha256": "bc032733b38e245fee87ec16868adc3d1db721c41283ee3c8dadf3960f34f09a"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "HA": {
+      "files": {
+        "HA-manual.mp4": {
+          "bytes": 1418804,
+          "sha256": "1ae9029a0981fb00736754e43433afafc750e90004f6c4161384d9cef2186677",
+          "width": 1920,
+          "height": 1080,
+          "duration": 31.1,
+          "codec": "h264",
+          "silent": true
+        },
+        "HA-manual.jpg": {
+          "bytes": 437219,
+          "sha256": "907891658edb2a6e0b79a6b7b108b5f780ae646eab513d1cc3a06de8fe85d063"
+        },
+        "HA-manual.vtt": {
+          "bytes": 517,
+          "sha256": "198b8eb384ed283f8fb84f6a43189ee7fe2c37318faa5f6a393d38ef815cb462"
+        },
+        "HA-live.mp4": {
+          "bytes": 1379915,
+          "sha256": "3dbdad194fe06ce1c120f250f855814efe94cfe6003b6c4e516b19443846bb52",
+          "width": 1920,
+          "height": 1080,
+          "duration": 25.866667,
+          "codec": "h264",
+          "silent": true
+        },
+        "HA-live.jpg": {
+          "bytes": 363503,
+          "sha256": "f784377d0b94e5d3858476ea49e5ed86ce88943285d7c7352cf9a53893d6f573"
+        },
+        "HA-live.vtt": {
+          "bytes": 425,
+          "sha256": "9211dafc8b30121f31514477f76ffd30fecc74c2a1f338c09a1fd59ad25365e6"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    },
+    "AM": {
+      "files": {
+        "AM-manual.mp4": {
+          "bytes": 1532036,
+          "sha256": "f462999a7938f31444930380100a69d573cfb2da32c383977176ba20f70e4c60",
+          "width": 1920,
+          "height": 1080,
+          "duration": 31.4,
+          "codec": "h264",
+          "silent": true
+        },
+        "AM-manual.jpg": {
+          "bytes": 414877,
+          "sha256": "073ecf081d86d3939caca81e72765349aff76c6b73da126ec6278b0153f4de09"
+        },
+        "AM-manual.vtt": {
+          "bytes": 808,
+          "sha256": "40ca3ca6ee1d3d8c77f19ee79578d61680689c3ea5f5e66a36a9ad5392bda6ad"
+        },
+        "AM-live.mp4": {
+          "bytes": 1271159,
+          "sha256": "cdf26a299ea433cba7c042203ed7e518f5673cfeaf38fdecdd907ee9d0ff6598",
+          "width": 1920,
+          "height": 1080,
+          "duration": 25.633333,
+          "codec": "h264",
+          "silent": true
+        },
+        "AM-live.jpg": {
+          "bytes": 359510,
+          "sha256": "7468862b1f899150fcf95790a82e04862ccedea17e701f104bbaca00bd3da6bc"
+        },
+        "AM-live.vtt": {
+          "bytes": 625,
+          "sha256": "dc55f9e56ab44f2c36bc5c7d1f7ef6932534e691ecd6fd75d5906b1f851f0acb"
+        }
+      },
+      "initialEmpty": true,
+      "localeSourceAndTaskExact": true,
+      "localeReplyAndExportExact": true
+    }
+  }
+}

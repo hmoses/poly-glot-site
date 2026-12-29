@@ -11,9 +11,9 @@ for(const engine of [chromium,webkit]){const b=await engine.launch();try{
   await p.goto(base+route(l),{waitUntil:'domcontentloaded'});
   const s=p.locator('#work-how-it-works');
   assert.equal(await s.locator('#work-how-it-works-title').innerText(),row.heading);assert.deepEqual(await s.locator('ol li').allTextContents(),row.steps);assert.equal(row.steps.length,6);assert((await s.innerText()).includes(row.session));assert((await s.innerText()).includes(row.local));
-  assert.equal(await p.locator('#work-preview-media-status span[lang=en]').innerText(),'English');
+  assert.equal(await p.locator('#work-preview-media-status span').getAttribute('lang'),({ZH:'zh-Hans',ZH_TW:'zh-Hant'}[l]||l.toLowerCase()));for(const flow of ['manual','live'])assert((await p.locator('#work-full-'+flow+' video source').getAttribute('src')).endsWith('/'+l+'-'+flow+'.mp4'));
   assert.equal(await p.locator('#web-work-mode video').count(),3);assert((await p.locator('#work-localized-demo video source').getAttribute('src')).endsWith('/'+l+'-walkthrough.mp4'));assert.equal(await p.locator('#work-localized-shots img').count(),7);
-  assert.equal(await p.locator('#web-work-mode img').count(),15);
+  assert.equal(await p.locator('#web-work-mode img').count(),7);
   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+2));
   console.log('PASS',engine.name(),l);
  }
