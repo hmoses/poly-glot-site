@@ -1,5 +1,5 @@
 /* Accessible, localized Copy controls for complete configuration snippets.
- * Tool names in the 15-tool reference are identifiers, not code examples:
+ * Tool names in the 17-tool reference are identifiers, not code examples:
  * never clutter them with unnecessary Copy buttons.
  * Preserve exact URLs / JSON and all i18n source strings. */
 (()=>{

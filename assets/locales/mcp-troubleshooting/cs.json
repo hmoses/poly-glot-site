@@ -8,7 +8,7 @@
       "Odstraňování problémů s připojeními, autentizací a nástroji Poly-Glot MCP"
     ],
     "intro": [
-      "Opravy krok za krokem pro vzdálená streamovatelná HTTP připojení v ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf a dalších kompatibilních klientech MCP. Všichni klienti používají stejný server Poly-Glot s 15 nástroji napříč šablonami, porovnáním, vlastními modely a jazyky."
+      "Opravy krok za krokem pro vzdálená streamovatelná HTTP připojení v ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf a dalších kompatibilních klientech MCP. Všichni klienti používají stejný server Poly-Glot s 17 nástroji napříč šablonami, porovnáním, vlastními modely a jazyky."
     ],
     "endpointLabel": [
       "Produkční MCP URL — použijte přesně tuto HTTPS adresu"
@@ -93,7 +93,7 @@
       "Nebyly nalezeny žádné nástroje, starý seznam nástrojů nebo nástroj nebyl rozpoznán"
     ],
     "error4Body": [
-      "Povolte konektor a obnovte nebo znovu prohledejte nástroje. Současný server dokumentuje 15 nástrojů. Zastaralé souhrny adresářů nemění aktivní registr nástrojů. Pokus",
+      "Povolte konektor a obnovte nebo znovu prohledejte nástroje. Současný server dokumentuje 17 nástrojů. Zastaralé souhrny adresářů nemění aktivní registr nástrojů. Pokus",
       "; zkontrolujte, zda váš klient MCP dokáže objevit vzdálené nástroje."
     ],
     "error5Title": [
@@ -131,7 +131,7 @@
       "Který nástroj MCP bych měl otestovat?"
     ],
     "toolsIntro": [
-      "Před akcí Odeslat otestujte nejmenší operaci pouze pro čtení. Tyto skupiny pokrývají všech 15 nástrojů Poly-Glot MCP."
+      "Před akcí Odeslat otestujte nejmenší operaci pouze pro čtení. Tyto skupiny pokrývají všech 17 nástrojů Poly-Glot MCP."
     ],
     "groupCore": [
       "Zjišťování, stav a pracovní prostor"

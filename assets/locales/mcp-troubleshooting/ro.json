@@ -8,7 +8,7 @@
       "Depanarea conexiunilor, autentificarea și instrumentele Poly-Glot MCP"
     ],
     "intro": [
-      "Remedieri pas cu pas pentru conexiunile HTTP transmisibile la distanță în ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf și alți clienți MCP compatibili. Toți clienții folosesc același server Poly-Glot, cu 15 instrumente pentru șabloane, comparații, modele personalizate și limbi."
+      "Remedieri pas cu pas pentru conexiunile HTTP transmisibile la distanță în ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf și alți clienți MCP compatibili. Toți clienții folosesc același server Poly-Glot, cu 17 instrumente pentru șabloane, comparații, modele personalizate și limbi."
     ],
     "endpointLabel": [
       "Adresa URL MCP de producție — utilizați această adresă HTTPS exactă"
@@ -94,7 +94,7 @@
       "Nu au fost găsite instrumente, vechea listă de instrumente sau instrumente nu au fost recunoscute"
     ],
     "error4Body": [
-      "Activați conectorul și reîmprospătați sau rescanați instrumentele. Serverul actual documentează 15 instrumente. Rezumatele de director învechite nu modifică registrul instrumentului live. Încerca",
+      "Activați conectorul și reîmprospătați sau rescanați instrumentele. Serverul actual documentează 17 instrumente. Rezumatele de director învechite nu modifică registrul instrumentului live. Încerca",
       "; verificați dacă clientul dvs. MCP poate descoperi instrumente de la distanță."
     ],
     "error5Title": [
@@ -132,7 +132,7 @@
       "Ce instrument MCP ar trebui să testez?"
     ],
     "toolsIntro": [
-      "Testați cea mai mică operație numai în citire înainte de o acțiune Trimitere. Aceste grupuri acoperă toate cele 15 instrumente MCP Poly-Glot."
+      "Testați cea mai mică operație numai în citire înainte de o acțiune Trimitere. Aceste grupuri acoperă toate cele 17 instrumente MCP Poly-Glot."
     ],
     "groupCore": [
       "Descoperire, stare și spațiu de lucru"

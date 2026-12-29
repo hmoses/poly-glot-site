@@ -71,9 +71,9 @@ jobs:
                   page.goto('http://127.0.0.1:8765/index.html?lang=EN',wait_until='domcontentloaded')
                   page.wait_for_function("window._pgCodeCopy && document.querySelectorAll('[data-pg-code-block][data-pg-code-ready]').length===document.querySelectorAll('[data-pg-code-block]').length && document.querySelectorAll('[data-pg-code-block]').length>=5",timeout=18000)
                   assert page.locator('[data-pg-code-block]').count()>=5
-                  assert page.locator('#connect .pg-mcp-tools-grid .pg-tool-code-row > code').count()==15
+                  assert page.locator('#connect .pg-mcp-tools-grid .pg-tool-code-row > code').count()==17
                   assert check_blocks(page,'home'+str(width))>=2
-                  assert page.locator('#connect .pg-mcp-tools-grid .pg-code-copy').count()==15, 'Every MCP tool has a compact copy control'
+                  assert page.locator('#connect .pg-mcp-tools-grid .pg-code-copy').count()==17, 'Every MCP tool has a compact copy control'
                   page.locator('[data-pg-code-block] [data-pg-copy-button]').first.click()
                   page.wait_for_timeout(450)
                   print('DEBUG',width,page.evaluate("""() => ({
@@ -86,7 +86,7 @@ jobs:
                   })"""),flush=True)
                   page.wait_for_function("window.__copied?.length>=1",timeout=5000)
                   assert page.evaluate('window.__copied[0]')==ENDPOINT
-                  assert page.locator('#connect .pg-mcp-tools-grid .pg-code-copy').count()==15
+                  assert page.locator('#connect .pg-mcp-tools-grid .pg-code-copy').count()==17
                   assert page.locator('#connect .pg-mcp-tools-grid .pg-tool-code-row > code').first.text_content().strip()=='search_templates'
                   # Tool reference lives in a closed accessible disclosure.
                   # Open it before checking a real user's visible Copy interaction.
@@ -95,9 +95,9 @@ jobs:
                   page.locator('#connect .pg-mcp-tools-grid .pg-tool-code-row > [data-pg-copy-button]').first.click()
                   page.wait_for_function("window.__copied?.length>=2")
                   assert page.evaluate("window.__copied[1]")=="search_templates"
-                  assert page.locator('#connect .pg-mcp-tools-grid .pg-tool-code-row .pg-code-copy').count()==15
+                  assert page.locator('#connect .pg-mcp-tools-grid .pg-tool-code-row .pg-code-copy').count()==17
                   assert not errors,('home',width,errors[:6])
-                  print('PASS homepage',width,'URL copied, code unobstructed, 15 tool names remain clean',flush=True)
+                  print('PASS homepage',width,'URL copied, code unobstructed, 17 tool names remain clean',flush=True)
                   context.close()
 
               context=browser.new_context(viewport={'width':390,'height':844},reduced_motion='reduce')
@@ -120,7 +120,7 @@ jobs:
               page.wait_for_function("window.__copied?.length>=2")
               cfg=json.loads(page.evaluate('window.__copied[1]'))
               assert cfg['mcpServers']['poly-glot']['url']==ENDPOINT
-              assert page.locator('.tools-table tbody tr').count()==15
+              assert page.locator('.tools-table tbody tr').count()==17
               assert page.locator('.tools-table [data-pg-copy-button]').count()==0
               # Reinitialization doesn't duplicate buttons.
               page.evaluate("window._pgCodeCopy.enhance()")
@@ -129,7 +129,7 @@ jobs:
               print('PASS setup: all nine snippets, parsed JSON, 15 uncluttered tool rows, Dutch feedback',flush=True)
 
               page.goto('http://127.0.0.1:8765/mcp-integrations.html?lang=EN',wait_until='domcontentloaded')
-              page.wait_for_function("document.querySelectorAll('.mcp-tool-list li > code').length===15",timeout=18000)
+              page.wait_for_function("document.querySelectorAll('.mcp-tool-list li > code').length===17",timeout=18000)
               assert page.locator('.mcp-tool-list [data-pg-copy-button]').count()==0
               assert page.locator('.mcp-tool-list li > code').first.inner_text()=='get_language_options'
               assert page.locator('#pgMcpTroubleCopy').count()==1

@@ -53,7 +53,7 @@ jobs:
                   assert guide.locator('.mcp-client-grid article').count()==6
                   assert guide.locator('.mcp-error-guide details').count()==8
                   assert guide.locator('a[href*="support.claude.com"]').count()==1
-                  assert guide.locator('code').count()>=15
+                  assert guide.locator('code').count()>=17
                   assert guide.locator('strong').count()>=4
                   assert guide.locator('#pgMcpTroubleEndpoint').text_content().strip().endswith('/mcp')
                   assert guide.get_attribute('dir')==('rtl' if lang in ('AR','HE') else 'ltr')

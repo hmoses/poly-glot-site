@@ -8,7 +8,7 @@
       "Memecahkan masalah koneksi, otentikasi, dan alat Poly-Glot MCP"
     ],
     "intro": [
-      "Perbaikan langkah demi langkah untuk koneksi HTTP Streamable jarak jauh di ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf, dan klien MCP lain yang kompatibel. Semua klien menggunakan server Poly-Glot yang sama, dengan 15 alat di seluruh templat, perbandingan, model khusus, dan bahasa."
+      "Perbaikan langkah demi langkah untuk koneksi HTTP Streamable jarak jauh di ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf, dan klien MCP lain yang kompatibel. Semua klien menggunakan server Poly-Glot yang sama, dengan 17 alat di seluruh templat, perbandingan, model khusus, dan bahasa."
     ],
     "endpointLabel": [
       "URL MCP Produksi — gunakan alamat HTTPS persis seperti ini"
@@ -94,7 +94,7 @@
       "Tidak ada alat yang ditemukan, daftar alat lama atau alat tidak dikenali"
     ],
     "error4Body": [
-      "Aktifkan konektor dan segarkan atau pindai ulang alat. Server saat ini mendokumentasikan 15 alat. Ringkasan direktori yang kedaluwarsa tidak mengubah registri alat langsung. Mencoba",
+      "Aktifkan konektor dan segarkan atau pindai ulang alat. Server saat ini mendokumentasikan 17 alat. Ringkasan direktori yang kedaluwarsa tidak mengubah registri alat langsung. Mencoba",
       "; periksa apakah klien MCP Anda dapat menemukan alat jarak jauh."
     ],
     "error5Title": [
@@ -132,7 +132,7 @@
       "Alat MCP mana yang harus saya uji?"
     ],
     "toolsIntro": [
-      "Uji operasi baca-saja terkecil sebelum tindakan Kirim. Grup ini mencakup 15 alat MCP Poly-Glot."
+      "Uji operasi baca-saja terkecil sebelum tindakan Kirim. Grup ini mencakup 17 alat MCP Poly-Glot."
     ],
     "groupCore": [
       "Penemuan, status dan ruang kerja"

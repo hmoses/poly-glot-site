@@ -8,7 +8,7 @@
       "Risoluzione dei problemi relativi a connessioni, autenticazione e strumenti MCP Poly-Glot"
     ],
     "intro": [
-      "Correzioni dettagliate per le connessioni HTTP streaming remote in ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf e altri client MCP compatibili. Tutti i clienti utilizzano lo stesso server Poly-Glot, con 15 strumenti tra modelli, confronti, modelli personalizzati e lingue."
+      "Correzioni dettagliate per le connessioni HTTP streaming remote in ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf e altri client MCP compatibili. Tutti i clienti utilizzano lo stesso server Poly-Glot, con 17 strumenti tra modelli, confronti, modelli personalizzati e lingue."
     ],
     "endpointLabel": [
       "URL MCP di produzione: utilizza questo esatto indirizzo HTTPS"
@@ -94,7 +94,7 @@
       "Nessun utensile trovato, vecchio elenco utensili o utensile non riconosciuto"
     ],
     "error4Body": [
-      "Abilita il connettore e aggiorna o esegui nuovamente la scansione degli strumenti. Il server attuale documenta 15 strumenti. I riepiloghi delle directory obsoleti non modificano il registro degli strumenti live. Tentativo",
+      "Abilita il connettore e aggiorna o esegui nuovamente la scansione degli strumenti. Il server attuale documenta 17 strumenti. I riepiloghi delle directory obsoleti non modificano il registro degli strumenti live. Tentativo",
       "; verifica che il tuo client MCP possa rilevare strumenti remoti."
     ],
     "error5Title": [
@@ -132,7 +132,7 @@
       "Quale strumento MCP dovrei testare?"
     ],
     "toolsIntro": [
-      "Testare l'operazione di sola lettura più piccola prima di un'azione di invio. Questi gruppi coprono tutti i 15 strumenti MCP Poly-Glot."
+      "Testare l'operazione di sola lettura più piccola prima di un'azione di invio. Questi gruppi coprono tutti i 17 strumenti MCP Poly-Glot."
     ],
     "groupCore": [
       "Scoperta, stato e spazio di lavoro"

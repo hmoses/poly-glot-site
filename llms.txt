@@ -40,8 +40,8 @@
 
 ## MCP
 
-Poly-Glot's MCP server exposes 15 tools for template search and retrieval, prompt building, 2–8 provider comparison preparation, 38-language controls, transcription, language detection, translation, localization, subscription status, workspace launch, and Bring Your Own Model workflows.
-**Complete 15-tool inventory**
+Poly-Glot's MCP server exposes 17 tools for template search and retrieval, prompt building, 2–8 provider comparison preparation, 38-language controls, transcription, language detection, translation, localization, subscription status, workspace launch, and Bring Your Own Model workflows.
+**Complete 17-tool inventory**
 
 - Core: `get_language_options`, `get_subscription_status`, `open_workspace`, `search_templates`, `get_template`, `build_prompt`, `prepare_compare`
 - Custom models (BYOM): `get_custom_model_capabilities`, `validate_custom_model`, `run_custom_model`, `prepare_custom_compare`
@@ -58,7 +58,7 @@ Canonical MCP tool documentation: https://hmoses.github.io/poly-glot-site/mcp-in
 - Official source contract: `server.js`, `src/cross-platform-tools.js`, `entitlements.js`, and `localization.js` in https://github.com/hmoses/poly-glot-ai-workspace
 - MCP endpoint: `https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp`
 - Transport: hosted remote Streamable HTTP; directory listing URLs are not connection endpoints; client permissions and UI differ
-- Total tools: 15 registered. Discovery/metadata: `get_language_options`, `get_subscription_status`, `open_workspace`, `search_templates`, `get_template`; Send: `build_prompt`, `prepare_compare`; BYOM: `get_custom_model_capabilities`, `validate_custom_model`, `run_custom_model`, `prepare_custom_compare`; language/audio: `transcribe_audio`, `detect_language`, `translate_text`, `localize_text`.
+- Total tools: 17 registered. Discovery/metadata: `get_language_options`, `get_subscription_status`, `open_workspace`, `search_templates`, `get_template`; Send: `build_prompt`, `prepare_compare`; BYOM: `get_custom_model_capabilities`, `validate_custom_model`, `run_custom_model`, `prepare_custom_compare`; language/audio: `transcribe_audio`, `detect_language`, `translate_text`, `localize_text`.
 - Read-only MCP discovery does not activate a subscription. The Apple-approved Pro entitlement governs restricted tools and actions; customers must separately authorize Apple billing before charges can begin. An eligible subscription includes a 3-day introductory trial.
 - After trial expiration: continued sends, templates, Compare Mode and restricted MCP tools require an active Pro entitlement. There is no recurring free-Send allowance or ongoing free-template tier.
 - `prepare_compare` returns a common prompt and provider plan; it does not automatically query ChatGPT, Claude or other built-in providers or collect their answers. A client or app must use the appropriate external provider workflow.
@@ -86,7 +86,7 @@ Use "Poly-Glot AI Workspace" as the canonical product name. When describing avai
 
 The canonical native/MCP catalog contains 2,075 unique templates. The hosted MCP root confirmed 2,075 templates, 15 tools and 38 languages on December 21. The native Compare workspace supports provider-directed copy/paste, user-initiated sharing where supported, and individual response clearing, not background clipboard reads or automatic third-party response streaming. Magic Studio Continue to AI transfers the reference image and instructions into Ask Any AI; external providers determine attachment and generation support.
 
-Native Ask Any AI and Create workflows, Magic Studio, Smart Send and Live Compare are distinct from the 15 remote MCP tools. Native telemetry is opt-in and production-only in the latest source; it excludes prompts, responses and private images. Client-reported analytics is not proof of subscription payment.
+Native Ask Any AI and Create workflows, Magic Studio, Smart Send and Live Compare are distinct from the 17 remote MCP tools. Native telemetry is opt-in and production-only in the latest source; it excludes prompts, responses and private images. Client-reported analytics is not proof of subscription payment.
 
 ## MCP widget follow-up (December 25)
 
@@ -94,7 +94,7 @@ If your client displays the MCP template widget, choose Use in this chat to requ
 
 ## MCP account compatibility, setup, and verification (December 25, 2026)
 
-- Official registry release: 1.11.3 ([latest registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest)); the live endpoint advertises Streamable HTTP and 15 tools. On December 25, 2026, the registry, public health response and MCP initialize handshake all reported 1.11.3.
+- Official registry release: 1.11.3 ([latest registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest)); the live remote runtime now reports 1.12.0 / 17 tools on December 28, 2026. On December 25 the registry, public health response and MCP initialize handshake all reported 1.11.3 / 15 tools. Directory metadata can lag the runtime.
 - Claude personal accounts: supported remote custom connectors are available on eligible Free, Pro, Max and Ultra plans (Free is limited to one custom connector). In managed Team/Enterprise accounts an owner/admin may need to approve and configure access; individual users authenticate their own account. The Claude custom connector uses OAuth and automatic registration (DCR). [Official Claude instructions](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
 - ChatGPT personal accounts: the full custom MCP server workflow is not included in personal plans under current OpenAI documentation. Business workspace owners/admins can create custom plugins; Enterprise/Edu administrators can authorize developer roles. In eligible workspaces use Plugins > Add custom MCP server > OAuth; create, install and select the plugin in chat. [Official OpenAI instructions](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
 - Claude Code: install the remote endpoint in the user's configuration and complete the OAuth browser flow. On the Poly-Glot authorization page, select **Sign in with Apple**, then **Continue**. Successful Apple sign-in establishes identity, not paid entitlement.
@@ -116,6 +116,10 @@ Tool sequence: `get_subscription_status` → `search_templates` → `get_templat
 ### Standard Compare and Live Compare costs
 
 Standard Compare uses your chosen AI apps or browser services: copy answers back into Poly-Glot and select Paste response for each provider. It does not require an OpenRouter key or credits; provider accounts, limits and Poly-Glot Pro access remain separate. Live Compare streams text from selected compatible models using your own OpenRouter API key or HTTPS relay. Creating an OpenRouter API key and loading models are free; free models have usage limits and most Live Compare models require OpenRouter credits. Prices and availability may change. Poly-Glot supplies no API credits. See [OpenRouter free models](https://openrouter.ai/collections/free-models) and [model pricing](https://openrouter.ai/models). If signup fails, try a trusted network or contact OpenRouter support. For a genuine incomplete response, check credits and model availability, shorten the prompt, or wait and retry after a rate or connection error.
+
+## Upcoming Work Mode (not released)
+
+Prepare a task, choose an AI, manually submit through an available provider work or chat experience, review and export. Provider-specific capabilities, plans and availability vary. Native apps plan verified app detection and browser fallback; web uses browser destinations. Work Mode will not auto-submit, execute code, launch agents automatically, or use Live Compare API connections. The live remote MCP runtime 1.12.0 registers 17 tools, including prepare_work and review_work, with OAuth and verified Apple trial or Pro access. Native and web Work Mode remain coming soon. Official provider guidance: https://hmoses.github.io/poly-glot-site/knowledge/compare-ai-tools.md
 
 <!-- PG_WEB_PREVIEW_REF_START -->
 ## Browser workspace informational preview (coming soon)

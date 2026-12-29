@@ -12,7 +12,7 @@ assert '2,075 unique templates' in (root/'llms.txt').read_text()
 assert '2,075 unique templates' in (root/'knowledge/mcp-integrations.md').read_text()
 print('PASS: canonical MCP catalog and localized copy')
 
-exact = "Use the same production Poly-Glot MCP server across compatible clients, with 2,075 prompt templates, 15 tools, 38 languages, and Compare Mode."
+exact = "Use the same production Poly-Glot MCP server across compatible clients, with 2,075 prompt templates, 17 tools, 38 languages, and Compare Mode."
 note = "If your client displays the MCP template widget, choose Use in this chat to request a follow-up message in the current client, or copy the prompt. Comparison preparation does not send prompts to other AI services or collect replies."
 assert exact in (root/'connect.html').read_text()
 assert note in (root/'connect.html').read_text()
@@ -26,6 +26,6 @@ paths=sorted(p for p in (root/'assets/locales/subpages').glob('*.json') if p.ste
 assert len(paths)==37
 for p in paths:
     d=json.loads(p.read_text())
-    assert re.search(r'2[,.]075',d[exact]) and '15' in d[exact] and '38' in d[exact],p
+    assert re.search(r'2[,.]075',d[exact]) and '17' in d[exact] and '38' in d[exact],p
     assert 'Use in this chat' in d[note] and d[note]!=note,p
 print('PASS: 38 exact MCP catalog counts, client follow-up guidance, setup anchor and machine-readable docs')

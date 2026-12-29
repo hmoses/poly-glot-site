@@ -8,7 +8,7 @@
       "Poly-Glot MCP kapcsolatok, hitelesítés és eszközök hibaelhárítása"
     ],
     "intro": [
-      "Lépésről lépésre javítások távoli Streamable HTTP-kapcsolatokhoz ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf és más kompatibilis MCP-kliensekben. Minden ügyfél ugyanazt a Poly-Glot szervert használja, 15 eszközzel a sablonok, összehasonlítások, egyedi modellek és nyelvek között."
+      "Lépésről lépésre javítások távoli Streamable HTTP-kapcsolatokhoz ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf és más kompatibilis MCP-kliensekben. Minden ügyfél ugyanazt a Poly-Glot szervert használja, 17 eszközzel a sablonok, összehasonlítások, egyedi modellek és nyelvek között."
     ],
     "endpointLabel": [
       "Gyári MCP URL – pontosan ezt a HTTPS-címet használja"
@@ -94,7 +94,7 @@
       "Nem található szerszám, régi szerszámlista vagy eszköz nem ismerhető fel"
     ],
     "error4Body": [
-      "Engedélyezze a csatlakozót, és frissítse vagy újraolvassa az eszközöket. A jelenlegi szerver 15 eszközt dokumentál. Az elavult címtár-összefoglalók nem változtatják meg az élő eszköz-nyilvántartást. Megpróbál",
+      "Engedélyezze a csatlakozót, és frissítse vagy újraolvassa az eszközöket. A jelenlegi szerver 17 eszközt dokumentál. Az elavult címtár-összefoglalók nem változtatják meg az élő eszköz-nyilvántartást. Megpróbál",
       "; ellenőrizze, hogy az MCP-kliens képes-e felfedezni a távoli eszközöket."
     ],
     "error5Title": [
@@ -132,7 +132,7 @@
       "Melyik MCP eszközt teszteljem?"
     ],
     "toolsIntro": [
-      "Tesztelje a legkisebb csak olvasható műveletet a Küldés művelet előtt. Ezek a csoportok mind a 15 Poly-Glot MCP-eszközt lefedik."
+      "Tesztelje a legkisebb csak olvasható műveletet a Küldés művelet előtt. Ezek a csoportok mind a 17 Poly-Glot MCP-eszközt lefedik."
     ],
     "groupCore": [
       "Felfedezés, állapot és munkaterület"

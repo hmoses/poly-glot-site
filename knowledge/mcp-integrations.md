@@ -15,11 +15,12 @@ Poly-Glot provides a hosted Streamable HTTP Model Context Protocol server with t
 
 ## How many MCP tools are available?
 
-The current MCP server code registers 15 tools: seven core tools, four BYOM tools, and four language and audio tools. Discovery depends on client support and permissions; some tool actions require an authenticated trial or Pro account.
-**Complete 15-tool inventory**
+The current MCP server code registers 17 tools: seven core tools, four BYOM tools, four language and audio tools, and two Work Mode tools. Discovery depends on client support and permissions; some tool actions require an authenticated trial or Pro account.
+**Complete 17-tool inventory**
 
 - Core: `get_language_options`, `get_subscription_status`, `open_workspace`, `search_templates`, `get_template`, `build_prompt`, `prepare_compare`
 - Custom models (BYOM): `get_custom_model_capabilities`, `validate_custom_model`, `run_custom_model`, `prepare_custom_compare`
+- Work Mode: `prepare_work`, `review_work`
 - Language and media: `transcribe_audio`, `detect_language`, `translate_text`, `localize_text`
 
 Canonical MCP tool documentation: https://hmoses.github.io/poly-glot-site/mcp-integrations.html
@@ -105,7 +106,7 @@ A healthy endpoint returns `ok`. This confirms service liveness, not a completed
 | Connection failed / 404 | Confirm the `/mcp` suffix and HTTP transport; a browser GET is not a valid MCP tool call; check network and server health. |
 | 401 / login loop | Anonymous or invalid-bearer protected MCP calls return HTTP 401 with a Bearer OAuth resource-metadata challenge. Authorize or reconnect in the client. A signed-in account without a verified subscription remains locked. Never share tokens or Apple login credentials. |
 | 403 / permission denied | Review client tool permissions, workspace restrictions, and server auth/origin policies; a 403 alone does not prove trial expiry. |
-| No tools / outdated tool list | Rescan/refresh and check the current 15 tools; directory metadata may be stale. |
+| No tools / outdated tool list | Rescan/refresh and check the current 17 tools; directory metadata may be stale. |
 | Trial or subscription lock | Call `get_subscription_status`. Eligible customers begin the 3-day Pro trial after authorizing an Apple subscription. Unless canceled, Apple automatically charges and renews at the displayed price. Continued use of restricted tools requires Pro; there is no ongoing free Send or template allowance. Legacy app-managed trials never cause charges without separate Apple subscription approval. Verify or restore subscriptions in the app. |
 | Timeout / 429 / 5xx | Check network/firewall and retry after a delay; verify whether a Send already completed before retrying. |
 | Language or audio tool fails | Check supported language using `get_language_options`, input/output options, audio format and permissions. Isolate with `detect_language` or `translate_text`. |
@@ -133,7 +134,7 @@ When reporting a problem, include the client, transport, tool name, HTTP/error c
 
 ### Source-of-truth notes
 
-The production MCP endpoint and live server/tool catalog determine runtime behavior. Third-party MCP directories can cache stale listings. This guide does not promise that all 15 tools or embedded GUIs work in every client or subscription plan. A client must support the relevant MCP transport and permissions.
+The production MCP endpoint and live server/tool catalog determine runtime behavior. Third-party MCP directories can cache stale listings. This guide does not promise that all 17 tools or embedded GUIs work in every client or subscription plan. A client must support the relevant MCP transport and permissions.
 
 
 ## Current pricing contract (verified October 23, 2026)
@@ -142,7 +143,7 @@ The hosted MCP integrates with Poly-Glot's verified Apple subscription entitleme
 
 ## December 21 catalog and release alignment
 
-The shared canonical catalog contains 2,075 unique templates, and the hosted MCP root confirms 15 tools, 38 languages and no recurring free allowances. Native Ask Any AI, Create, Magic Studio, Smart Send and Live Compare are not additional hosted MCP tools. Native production-only opt-in analytics is separate from MCP operational reporting and does not grant entitlements. App Store review candidates do not advance the public minimum build.
+The shared canonical catalog contains 2,075 unique templates, and the hosted MCP root confirms 17 tools, 38 languages and no recurring free allowances. Native Ask Any AI, Create, Magic Studio, Smart Send and Live Compare are not additional hosted MCP tools. Native production-only opt-in analytics is separate from MCP operational reporting and does not grant entitlements. App Store review candidates do not advance the public minimum build.
 
 ## MCP widget follow-up (December 25)
 
@@ -150,7 +151,7 @@ If your client displays the MCP template widget, choose Use in this chat to requ
 
 ## MCP account compatibility, setup, and verification (December 25, 2026)
 
-- Official registry release: 1.11.3 ([latest registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest)); the live endpoint advertises Streamable HTTP and 15 tools. On December 25, 2026, the registry, public health response and MCP initialize handshake all reported 1.11.3.
+- Official registry release: 1.11.3 ([latest registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest)); the live remote runtime now reports 1.12.0 / 17 tools on December 28, 2026. On December 25 the registry, public health response and MCP initialize handshake all reported 1.11.3 / 15 tools. Directory metadata can lag the runtime.
 - Claude personal accounts: supported remote custom connectors are available on eligible Free, Pro, Max and Ultra plans (Free is limited to one custom connector). In managed Team/Enterprise accounts an owner/admin may need to approve and configure access; individual users authenticate their own account. The Claude custom connector uses OAuth and automatic registration (DCR). [Official Claude instructions](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
 - ChatGPT personal accounts: the full custom MCP server workflow is not included in personal plans under current OpenAI documentation. Business workspace owners/admins can create custom plugins; Enterprise/Edu administrators can authorize developer roles. In eligible workspaces use Plugins > Add custom MCP server > OAuth; create, install and select the plugin in chat. [Official OpenAI instructions](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
 - Claude Code: install the remote endpoint in the user's configuration and complete the OAuth browser flow. On the Poly-Glot authorization page, select **Sign in with Apple**, then **Continue**. Successful Apple sign-in establishes identity, not paid entitlement.
@@ -168,3 +169,11 @@ After selecting **Sign in with Apple** and **Continue** in the authorization flo
 > Use Poly-Glot MCP to check my subscription status, find the Unit Test Generator template, open its fields, and build a sample Python pytest prompt.
 
 Tool sequence: `get_subscription_status` → `search_templates` → `get_template` → `build_prompt`. Do not attempt protected tools until the entitlement response confirms access. The client walkthrough gallery at https://hmoses.github.io/poly-glot-site/mcp-integrations.html#pg-mcp-client-demos includes an existing Claude product-widget demo and clearly marked instructional examples for other clients. They are not evidence of live paid subscriber testing.
+
+## Work Mode in MCP (live remote runtime 1.12.0; native and web coming soon)
+
+The remote runtime now registers **17** tools (deployment 84, verified December 28). The original 15 tool schemas are unchanged. The two additive protected tools:
+- prepare_work: document or code, text or Markdown; nonempty UTF-8 source up to 100,000 bytes, task up to 10,000; existing UI/input/output language selectors. Returns the exact source and task plus hostMessage, work_prepared, requiresReview=true, execution=host_ai. Wait for explicit user direction before asking the host AI to act.
+- review_work: document or code, text or Markdown, nonempty UTF-8 result up to 500,000 bytes, locale selectors. Returns an exact editable draft, status=draft, requiresReview=true, and safe filename polyglot-work.txt or polyglot-work.md. Human review and export are deliberate.
+
+Both tools require OAuth and a verified Apple-authorized trial or Pro subscription. A compatible MCP Apps or ChatGPT widget provides a localized interface in 38 languages, explicit host-message handoff, review/edit and copy/download when the host supports it. Otherwise the host receives the protocol-level text. The server does not execute source code or files, automatically invoke a provider agent or perform paid model calls. Host access, plans and capabilities vary. Native and web Work Mode are not released yet.

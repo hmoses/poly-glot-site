@@ -8,7 +8,7 @@
       "Kutatua miunganisho ya Poly-Glot MCP, uthibitishaji na zana"
     ],
     "intro": [
-      "Marekebisho ya hatua kwa hatua ya miunganisho ya HTTP inayoweza kutiririka ya mbali katika ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf na wateja wengine wanaooana wa MCP. Wateja wote hutumia seva sawa ya Poly-Glot, yenye zana 15 kwenye violezo, ulinganisho, miundo maalum na lugha."
+      "Marekebisho ya hatua kwa hatua ya miunganisho ya HTTP inayoweza kutiririka ya mbali katika ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf na wateja wengine wanaooana wa MCP. Wateja wote hutumia seva sawa ya Poly-Glot, yenye zana 17 kwenye violezo, ulinganisho, miundo maalum na lugha."
     ],
     "endpointLabel": [
       "URL ya MCP ya uzalishaji - tumia anwani hii kamili ya HTTPS"
@@ -93,7 +93,7 @@
       "Hakuna zana zilizopatikana, orodha ya zana ya zamani au zana haijatambuliwa"
     ],
     "error4Body": [
-      "Washa kiunganishi na uonyeshe upya au uchague zana tena. Seva ya sasa inahifadhi zana 15. Muhtasari wa saraka uliopitwa na wakati haubadilishi sajili ya zana ya moja kwa moja. Jaribu",
+      "Washa kiunganishi na uonyeshe upya au uchague zana tena. Seva ya sasa inahifadhi zana 17. Muhtasari wa saraka uliopitwa na wakati haubadilishi sajili ya zana ya moja kwa moja. Jaribu",
       "; hakikisha kuwa mteja wako wa MCP anaweza kugundua zana za mbali."
     ],
     "error5Title": [
@@ -131,7 +131,7 @@
       "Je, ni chombo gani cha MCP napaswa kupima?"
     ],
     "toolsIntro": [
-      "Jaribu oparesheni ndogo zaidi ya kusoma pekee kabla ya kitendo cha Kutuma. Vikundi hivi vinashughulikia zana zote 15 za MCP za Poly-Glot."
+      "Jaribu oparesheni ndogo zaidi ya kusoma pekee kabla ya kitendo cha Kutuma. Vikundi hivi vinashughulikia zana zote 17 za MCP za Poly-Glot."
     ],
     "groupCore": [
       "Ugunduzi, hali na nafasi ya kazi"

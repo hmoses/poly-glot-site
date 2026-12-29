@@ -44,3 +44,21 @@ For Magic Studio, an optional reference image and instructions transfer into Ask
 ## Does Live Compare cost extra?
 
 Standard Compare uses your chosen AI apps or browser services: copy answers back into Poly-Glot and select Paste response for each provider. It does not require an OpenRouter key or credits; provider accounts, limits and Poly-Glot Pro access remain separate. Live Compare streams text from selected compatible models using your own OpenRouter API key or HTTPS relay. Creating an OpenRouter API key and loading models are free; free models have usage limits and most Live Compare models require OpenRouter credits. Prices and availability may change. Poly-Glot supplies no API credits. See [OpenRouter free models](https://openrouter.ai/collections/free-models) and [model pricing](https://openrouter.ai/models). If signup fails, try a trusted network or contact OpenRouter support. For a genuine incomplete response, check credits and model availability, shorten the prompt, or wait and retry after a rate or connection error.
+
+## Work Mode — coming soon
+
+Prepare a task in Poly-Glot, choose a provider, and open its available work experience or chat. Submit the task yourself, review the result and explicitly export it. Work Mode is separate from Manual Compare (copy, send and paste responses; no API key) and Live Compare (supported OpenRouter streaming models with your API key and possible usage charges).
+
+Planned routing: iPhone/iPad use verified supported app schemes or universal links where installed, falling back to browser; macOS uses supported LaunchServices app detection and browser fallback. Web uses provider browser destinations. Provider accounts, subscription plans, region and free limits are separate; Poly-Glot cannot infer your provider subscription. No automatic submission, execution, unsupported deep links, or automatic agent launches.
+
+Official provider guidance (availability varies):
+- [ChatGPT Work if available](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)
+- [Claude Cowork or unified chat](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)
+- [Gemini Canvas](https://support.google.com/gemini/answer/16047321)
+- [Perplexity Computer](https://www.perplexity.ai/help-center/en/articles/13837784-what-is-computer)
+- [Mistral Vibe Work or Think; Code is a separate mode](https://docs.mistral.ai/vibe/choose-chat-work-code)
+- Grok general chat; [xAI Build](https://x.ai/build) is a separate offering
+- [Duck.ai general chat; free limits apply](https://duckduckgo.com/duckduckgo-help-pages/duckai)
+- HuggingChat general chat; [ML Intern](https://huggingface.co/docs/chat-ui/ml-intern/getting-started) is specialized and uses paid compute.
+
+These provider features are not included in Poly-Glot subscriptions and may require separate provider access or fees.

@@ -58,7 +58,7 @@ jobs:
               assert root.locator('[data-mcp-tr="error8Body"]').text_content().startswith('Roep eerst')
               assert root.locator('[data-mcp-tr="groupLanguage"]').text_content().strip()=='Taal en audio'
               assert root.locator('#pgMcpTroubleEndpoint').text_content().strip().endswith('/mcp')
-              assert root.locator('code').count()>=15
+              assert root.locator('code').count()>=17
               assert root.locator('.mcp-client-grid article').count()==6
               assert root.locator('.mcp-client-grid article.pg-motion-card').count()==6
               assert root.locator('.mcp-error-guide details.pg-motion-card').count()==8

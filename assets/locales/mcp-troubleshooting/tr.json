@@ -8,7 +8,7 @@
       "Poly-Glot MCP bağlantılarında, kimlik doğrulamasında ve araçlarında sorun giderme"
     ],
     "intro": [
-      "ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf ve diğer uyumlu MCP istemcilerindeki uzaktan Akışlı HTTP bağlantıları için adım adım düzeltmeler. Tüm istemciler, şablonlar, karşılaştırmalar, özel modeller ve dillerde 15 araç içeren aynı Poly-Glot sunucusunu kullanır."
+      "ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf ve diğer uyumlu MCP istemcilerindeki uzaktan Akışlı HTTP bağlantıları için adım adım düzeltmeler. Tüm istemciler, şablonlar, karşılaştırmalar, özel modeller ve dillerde 17 araç içeren aynı Poly-Glot sunucusunu kullanır."
     ],
     "endpointLabel": [
       "Üretim MCP URL'si — tam olarak bu HTTPS adresini kullanın"
@@ -94,7 +94,7 @@
       "Hiçbir araç bulunamadı, eski araç listesi veya araç tanınmıyor"
     ],
     "error4Body": [
-      "Bağlayıcıyı etkinleştirin ve araçları yenileyin veya yeniden tarayın. Mevcut sunucu 15 aracı belgeliyor. Güncel olmayan dizin özetleri canlı araç kaydını değiştirmez. Denemek",
+      "Bağlayıcıyı etkinleştirin ve araçları yenileyin veya yeniden tarayın. Mevcut sunucu 17 aracı belgeliyor. Güncel olmayan dizin özetleri canlı araç kaydını değiştirmez. Denemek",
       "; MCP istemcinizin uzak araçları keşfedebildiğini kontrol edin."
     ],
     "error5Title": [
@@ -132,7 +132,7 @@
       "Hangi MCP aracını test etmeliyim?"
     ],
     "toolsIntro": [
-      "Gönder eyleminden önce en küçük salt okunur işlemi test edin. Bu gruplar 15 Poly-Glot MCP aracının tamamını kapsar."
+      "Gönder eyleminden önce en küçük salt okunur işlemi test edin. Bu gruplar 17 Poly-Glot MCP aracının tamamını kapsar."
     ],
     "groupCore": [
       "Keşif, durum ve çalışma alanı"

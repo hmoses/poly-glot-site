@@ -37,6 +37,6 @@
     "templatesPro": "No paid subscription is required to browse or use the limited free tier. A verified account is needed to start a trial or use restricted Send actions. Pro unlocks restricted templates, Compare Mode and unlimited sends, plus eligible BYOM and MCP language-processing features.",
     "languagesCount": "Poly-Glot supports 38 named interface languages, including right-to-left Arabic and Hebrew, and independent output-language controls. MCP language detection, translation, localization and transcription are separate restricted processing tools that require an active trial or Pro subscription.",
     "mcpIntro": "Poly-Glot provides a hosted Streamable HTTP Model Context Protocol server with tools for template discovery, prompt building, comparison preparation, BYOM, language and audio processing, and subscription status. Read-only discovery does not start a trial; Send and restricted tools use verified server-side entitlements.",
-    "mcpCount": "The current MCP server code registers 15 tools: seven core tools, four BYOM tools, and four language and audio tools. Discovery depends on client support and permissions; some tool actions require an authenticated trial or Pro account."
+    "mcpCount": "The live MCP server 1.12.0 registers 17 tools: seven core tools, four BYOM tools, four language and audio tools, and two Work Mode tools. Discovery depends on client support and permissions; protected Work Mode tools require a verified Apple-authorized trial or Pro."
   }
 }
