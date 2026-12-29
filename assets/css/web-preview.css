@@ -118,3 +118,7 @@ html.pg-web-lightbox-open{overflow:hidden}
  .pg-expanded-work-guide .pg-work-mobile-heading{display:block;font-size:.9rem;margin:0 0 8px}
  .pg-expanded-work-guide picture{box-sizing:border-box;max-width:400px;border:5px solid #2e3444;border-radius:22px;background:#101421}
 }
+
+/* Actual continuation captures for longer localized control ranges. */
+.pg-expanded-work-guide [data-guide-continuation][hidden]{display:none!important}
+.pg-expanded-work-guide [data-guide-continuation]:not([hidden]){margin-top:12px}
