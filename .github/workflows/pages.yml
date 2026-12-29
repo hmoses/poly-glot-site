@@ -27,6 +27,7 @@ jobs:
           node scripts/test-four-card-work-media.cjs
           node scripts/test-acquisition.cjs
           python3 scripts/global-search-distribution.py
+          python3 scripts/test-global-search-distribution.py
           node scripts/test-web-public-preview.cjs
           REQUIRE_COMPLETE_LOCALIZATION=1 node scripts/test-localized-preview-media.cjs
           node --check assets/js/web-preview-copy.js
