@@ -7,7 +7,7 @@ function stop(){if(timer){clearInterval(timer);timer=null;}label()}
 function show(i){let r=rows[current];index=Math.max(0,Math.min(i,r.frames.length-1));const f=r.frames[index];frame.src=base+f.src;frame.alt=f.caption;stage.textContent=f.caption;counter.textContent=(index+1)+' / '+r.frames.length;progress.max=r.frames.length;progress.value=index+1;prev.disabled=index===0;next.disabled=index===r.frames.length-1;phone.dataset.step=String(index+1)}
 function render(){const l=key(),r=rows[l];if(current===l)return;stop();current=l;root.dataset.workComingLocale=l;root.dir=['AR','HE'].includes(l)?'rtl':'ltr';
  root.querySelectorAll('[data-work-coming-copy]').forEach(e=>e.textContent=r[e.dataset.workComingCopy]);root.querySelectorAll('[data-work-coming-cue]').forEach(e=>e.textContent=r.cues[Number(e.dataset.workComingCue)]);root.querySelectorAll('[data-work-coming-detail]').forEach(e=>e.textContent=r.details[Number(e.dataset.workComingDetail)]);document.querySelectorAll('[data-work-coming-nav]').forEach(e=>e.textContent=r.menu);
- if(!base.startsWith('../../'))root.querySelector('[data-work-coming-link]').href=r.route+'#work-interactive-guide';
+ if(!base.startsWith('../../'))root.querySelector('[data-work-coming-link]').href=r.route+'#expanded-work-preview';
  v.pause();v.poster=base+r.poster;v.querySelector('source').src=base+r.video;v.setAttribute('aria-label',r.title+' · '+r.help);v.load();prev.textContent=r.previous;next.textContent=r.next;progress.setAttribute('aria-label',r.help);show(0);label()
 }
 prev.addEventListener('click',()=>{stop();show(index-1)});next.addEventListener('click',()=>{stop();show(index+1)});
