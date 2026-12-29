@@ -33,7 +33,7 @@ function generate(){const rows=data(),p=path.join(ROOT,'index.html');let h=fs.re
   h=h.replace(/\s*<!-- PG_WORK_COMING_SOON_START -->[\s\S]*?<!-- PG_WORK_COMING_SOON_END -->/,'');
   h=h.replace(/web-preview\.css\?v=[a-z0-9-]+/gi,'web-preview.css?v=20261229-four-card-video');
   const start=h.indexOf('<section id="pg-web-preview-callout"');assert(start>=0,l);const end=h.indexOf('</section>',start)+10;assert(end>start,l);h=h.slice(0,end)+'\n<!-- PG_WORK_COMING_SOON_START -->\n'+section(l,'../../',rows)+'\n<!-- PG_WORK_COMING_SOON_END -->'+h.slice(end);h=h.replace(/<nav class="pg-work-locale-nav"[^>]*>[\s\S]*?<\/nav>/,'').replace(/<script defer src="\.\.\/\.\.\/assets\/js\/work-coming-soon\.js[^"]*"><\/script>/,'');
-  h=h.replace(/(<a class="pg-locale-brand"[^>]*>[\s\S]*?<\/a>)/,'$1<nav class="pg-work-locale-nav" aria-label="'+e(rows[l].menu)+'"><a href="#pg-ai-work-coming-soon" data-work-coming-nav>'+e(rows[l].menu)+'</a></nav>');
+  h=h.replace(/(<a class="pg-locale-brand"[^>]*>[\s\S]*?<\/a>)/,'$1<nav class="pg-work-locale-nav" aria-label="'+e(rows[l].menu)+'"><a href="#pg-ai-work-coming-soon" data-work-coming-nav>'+e(rows[l].menu)+'</a> <a href="#pg-web-preview-callout">'+e(preview[l].cta)+'</a></nav>');
   h=h.replace('</body>','<script defer src="../../assets/js/work-coming-soon.js?v=20261229-four-card-video"></script></body>');fs.writeFileSync(p,h);
  }
  const runtime='(function(){\'use strict\';const rows='+JSON.stringify(rows)+';'+fs.readFileSync(path.join(ROOT,'scripts/work-coming-soon-runtime.js'),'utf8')+'})();\n';

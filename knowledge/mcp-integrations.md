@@ -151,7 +151,7 @@ If your client displays the MCP template widget, choose Use in this chat to requ
 
 ## MCP account compatibility, setup, and verification (December 25, 2026)
 
-- Official registry release: 1.11.3 ([latest registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest)); the live remote runtime now reports 1.12.0 / 17 tools on December 28, 2026. On December 25 the registry, public health response and MCP initialize handshake all reported 1.11.3 / 15 tools. Directory metadata can lag the runtime.
+- Official registry release: 1.11.3 ([latest registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest)); the live remote runtime now reports 1.12.1 / 17 tools on December 28, 2026. On December 25 the registry, public health response and MCP initialize handshake all reported 1.11.3 / 15 tools. Directory metadata can lag the runtime.
 - Claude personal accounts: supported remote custom connectors are available on eligible Free, Pro, Max and Ultra plans (Free is limited to one custom connector). In managed Team/Enterprise accounts an owner/admin may need to approve and configure access; individual users authenticate their own account. The Claude custom connector uses OAuth and automatic registration (DCR). [Official Claude instructions](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
 - ChatGPT personal accounts: the full custom MCP server workflow is not included in personal plans under current OpenAI documentation. Business workspace owners/admins can create custom plugins; Enterprise/Edu administrators can authorize developer roles. In eligible workspaces use Plugins > Add custom MCP server > OAuth; create, install and select the plugin in chat. [Official OpenAI instructions](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
 - Claude Code: install the remote endpoint in the user's configuration and complete the OAuth browser flow. On the Poly-Glot authorization page, select **Sign in with Apple**, then **Continue**. Successful Apple sign-in establishes identity, not paid entitlement.
@@ -170,7 +170,7 @@ After selecting **Sign in with Apple** and **Continue** in the authorization flo
 
 Tool sequence: `get_subscription_status` → `search_templates` → `get_template` → `build_prompt`. Do not attempt protected tools until the entitlement response confirms access. The client walkthrough gallery at https://hmoses.github.io/poly-glot-site/mcp-integrations.html#pg-mcp-client-demos includes an existing Claude product-widget demo and clearly marked instructional examples for other clients. They are not evidence of live paid subscriber testing.
 
-## AI Work in MCP (live remote runtime 1.12.0; native and web coming soon)
+## AI Work in MCP (live remote runtime 1.12.1; native and web coming soon)
 
 **Start with the deliverable, not a chat.** Decide what you want to produce (write, revise, analyze, debug, or create), then include that outcome in the existing task field. Import or paste approved source, ask the connected host AI to draft, select its useful result, review and edit it, then copy or export it. There is no separate outcome enumeration in the MCP API. Native and web AI Work will offer additional guided steps and optional Live Compare when released; MCP Work does not run that comparison or start a provider agent.
 
