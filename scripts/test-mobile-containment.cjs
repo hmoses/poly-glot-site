@@ -7,7 +7,11 @@ const widths=[320,375,390,430],slug=l=>({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toL
  const ctx=await b.newContext({viewport:{width:390,height:844},reducedMotion:'no-preference',serviceWorkers:'block'});
  await ctx.route('**/*',r=>r.request().url().startsWith(base)&&r.request().method()==='GET'?r.continue():r.abort());
  const p=await ctx.newPage();
- await p.goto(base+'?lang=EN',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.PGProductFacts&&window._pgI18n&&window.pgChat,undefined,{timeout:90000});
+ await p.goto(base+'?lang=EN',{waitUntil:'domcontentloaded'});
+ // A real early wheel interaction cancels the existing fresh-visit top reset.
+ await p.mouse.wheel(0,700);await p.waitForFunction(()=>scrollY>0);await p.waitForLoadState('load');
+ await p.waitForFunction(()=>!document.documentElement.classList.contains('pg-fresh-visit-start')&&window.PGProductFacts&&window._pgI18n&&window.pgChat&&window.PGStorySite?.ready,undefined,{timeout:90000});
+ assert(await p.evaluate(()=>scrollY>0),engine.name()+' real early user scroll survives page load');
  for(const l of langs){
   await p.evaluate(l=>_pgI18n.setLang(l,''),l);await p.waitForFunction(l=>PGProductFacts.lang()===l,l);
   for(const width of widths){
