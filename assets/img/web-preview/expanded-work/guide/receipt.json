@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "342ef7c8f22e23e04f5788f6dff2830943f3e976",
+  "sourceCommit": "10afa313efafce82dcdfaea6e0dc07c934d12b9d",
   "sampleOnly": true,
   "externalAIRequests": 0,
   "mobileImages": "Actual browser viewport close-ups cropped below navigation; no compositing or UI fabrication.",
@@ -16,56 +16,56 @@
       ]
     },
     "desktop-02.png": {
-      "sha256": "68f7d941efaafa188f7f13f7f249b4130474ed1ae610b23eb872e265cdb00628",
-      "bytes": 155032,
+      "sha256": "909153a29f27c70f87a770cc48eaabe07e87370d2bd0a6054d8bc8453e0d612d",
+      "bytes": 164660,
       "dimensions": [
         1280,
         720
       ]
     },
     "desktop-03.png": {
-      "sha256": "5dc4d55c411fc05ce99f2b28be34bb66cf7807ee50b50edc0a92cefdf7d436c3",
-      "bytes": 159606,
+      "sha256": "6275291a1459d750cf2145607e9fde58a99bef5ac38b42c071146d6f9126fbe2",
+      "bytes": 154134,
       "dimensions": [
         1280,
         720
       ]
     },
     "desktop-04.png": {
-      "sha256": "cb8e3cdad55f08f16c0d4c80c77d116299cf2bb07a7c484c63d727675751a21f",
-      "bytes": 126201,
+      "sha256": "086f50f1fbfefccd79171fddf2b5e51ea2c798fa613eb0ac3af6773c1110d3ec",
+      "bytes": 111684,
       "dimensions": [
         1280,
         720
       ]
     },
     "desktop-05.png": {
-      "sha256": "c1b7b1d02da1af2247b47c77ae9c167db3314b51e0493232f75aa08bd88d6f78",
-      "bytes": 112758,
+      "sha256": "f211c9fc7ee52931e59e12b920222ad8819b132513570f86c964395840a5f5d5",
+      "bytes": 108372,
       "dimensions": [
         1280,
         720
       ]
     },
     "desktop-06.png": {
-      "sha256": "e7c71758e5f6f4a82fbdeeda7059efb45fa04fe8bfe78bc7564f09089f0ade43",
-      "bytes": 159728,
+      "sha256": "22de3402bfff78bab01fc48745963c70d10ed93645a362ba364797ef7e3f9179",
+      "bytes": 163950,
       "dimensions": [
         1280,
         720
       ]
     },
     "desktop-07.png": {
-      "sha256": "7d60162f879936f098c13661e305b9645a8acc738f384d005c8ccfdb4b20d57f",
-      "bytes": 118803,
+      "sha256": "ba9daa1f6f4204c4b96e47d94f5d1a7292e36c96e3ee5325e24ece33dead5e25",
+      "bytes": 122004,
       "dimensions": [
         1280,
         720
       ]
     },
     "desktop-08.png": {
-      "sha256": "9e18eed8781bcca5110f24a9a59c96b3897187a5882f3a1bc22b473353a238dd",
-      "bytes": 94667,
+      "sha256": "c674ad731ed10f1ca9f3f79883e94863319f39ed0b1578f8be81adbef4829a3e",
+      "bytes": 156018,
       "dimensions": [
         1280,
         720
@@ -88,48 +88,48 @@
       ]
     },
     "mobile-03.png": {
-      "sha256": "b60a5f3c8a132b900092366a83628228b0a58a9bcc6f43d3319b81529d8e82da",
-      "bytes": 104196,
+      "sha256": "d1a5226e8a16d5a88d16adb372741ecc7f4ecd7c4d24edef5087a13e003252f2",
+      "bytes": 122891,
       "dimensions": [
         780,
         1048
       ]
     },
     "mobile-04.png": {
-      "sha256": "f6573a0613b730df4799ac6a38839222ea653aafe7ed5000fbba1c239ec247e1",
-      "bytes": 90557,
+      "sha256": "aeb43b1c00fdae23d1436971d55c7c2495c34332e56ffdf0ce3a84e81d8ab768",
+      "bytes": 90783,
       "dimensions": [
         780,
         1048
       ]
     },
     "mobile-05.png": {
-      "sha256": "65ba7690dfe240ae828f652ca250752e55eea8fc92b4ffe1f2a620fc2931c240",
-      "bytes": 104818,
+      "sha256": "bb00ec067859f5abd4d89b0b092beea47cf0ba0b3ccedf3609808785e6253e91",
+      "bytes": 105277,
       "dimensions": [
         780,
         1048
       ]
     },
     "mobile-06.png": {
-      "sha256": "aa5e37cc307c6b70ba6d86a84b280d29e974d5b71c123d90c2387c0606557028",
-      "bytes": 90349,
+      "sha256": "8f6af9d092152105e2324470fcfb5833e468d942fe91c35e220c2a43f9948f95",
+      "bytes": 90211,
       "dimensions": [
         780,
         1048
       ]
     },
     "mobile-07.png": {
-      "sha256": "f3e982f986b1a983c742842df6768093fbbe5b7de7d2f69427f58077535dd0e9",
-      "bytes": 89042,
+      "sha256": "f30fbd77f12419b8901d42efe7ba0a0b6deebbd2b963065a4c3eb82c7df795a5",
+      "bytes": 89053,
       "dimensions": [
         780,
         1048
       ]
     },
     "mobile-08.png": {
-      "sha256": "c87a925883e3941f11f8340432f071a04408c423e68d4e8a4fcef36406f7930f",
-      "bytes": 87381,
+      "sha256": "4cd2f6193730f7c5831d11e150fb810379e0266e8fe4e253e32b095dee539eec",
+      "bytes": 90522,
       "dimensions": [
         780,
         1048
@@ -137,13 +137,13 @@
     }
   },
   "video": {
-    "sha256": "1b9c16a023a7f2acb6fe04a3df6ef8dfb1131dc7740df21423f73c424c312860",
-    "bytes": 2392303,
+    "sha256": "59944c5b435f58bf859079ca8b849805ef17c077f67d9ec215d6d5820483f607",
+    "bytes": 2456915,
     "dimensions": [
       1920,
       1080
     ],
-    "durationSeconds": 17.166667,
+    "durationSeconds": 19.033333,
     "fps": 30,
     "silent": true
   }
