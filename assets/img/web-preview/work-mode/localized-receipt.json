@@ -1,0 +1,1496 @@
+{
+  "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53",
+  "sourceMode": "actual private web UI, local HTTPS fixture, clean context per flow/device",
+  "locales": [
+    "EN",
+    "EL",
+    "HU",
+    "ES",
+    "FR",
+    "DE",
+    "IT",
+    "PT",
+    "NL",
+    "RU",
+    "ZH",
+    "ZH_TW",
+    "JA",
+    "KO",
+    "AR",
+    "HI",
+    "BN",
+    "TR",
+    "PL",
+    "SV",
+    "NO",
+    "DA",
+    "FI",
+    "HE",
+    "ID",
+    "MS",
+    "TH",
+    "VI",
+    "UK",
+    "CS",
+    "RO",
+    "SK",
+    "HR",
+    "CA",
+    "AF",
+    "SW",
+    "HA",
+    "AM"
+  ],
+  "verifiedInitialEmpty": true,
+  "verifiedLocaleSample": true,
+  "verifiedExactExport": true,
+  "mockCalls": 0,
+  "external": [],
+  "errors": [],
+  "receipt": [
+    {
+      "name": "EN",
+      "steps": [
+        {
+          "at": 2.154,
+          "label": "How it works · AI Work"
+        },
+        {
+          "at": 4.98,
+          "label": "Write · Choose Document or Code and attach a file or paste your source."
+        },
+        {
+          "at": 6.818,
+          "label": "Review and edit the result, select a format, then export."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EN-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EN-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EN-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EN-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EL",
+      "steps": [
+        {
+          "at": 2.451,
+          "label": "Πώς λειτουργεί · Εργασία με AI"
+        },
+        {
+          "at": 5.488,
+          "label": "Γράψτε · Επιλέξτε Έγγραφο ή Κώδικα και επισυνάψτε αρχείο ή επικολλήστε την πηγή."
+        },
+        {
+          "at": 7.158,
+          "label": "Ελέγξτε και επεξεργαστείτε το αποτέλεσμα, επιλέξτε μορφή και εξαγάγετε."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EL-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EL-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EL-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "EL-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HU",
+      "steps": [
+        {
+          "at": 2.248,
+          "label": "Hogyan működik · Munka AI-val"
+        },
+        {
+          "at": 5.099,
+          "label": "Írás · Válaszd a Dokumentum vagy Kód típust, csatolj fájlt vagy illeszd be a forrást."
+        },
+        {
+          "at": 7.565,
+          "label": "Ellenőrizd és szerkeszd az eredményt, válassz formátumot, majd exportáld."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HU-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HU-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HU-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HU-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ES",
+      "steps": [
+        {
+          "at": 1.06,
+          "label": "Cómo funciona · Trabajo con IA"
+        },
+        {
+          "at": 3.417,
+          "label": "Redactar · Elige Documento o Código y adjunta un archivo o pega la fuente."
+        },
+        {
+          "at": 4.972,
+          "label": "Revisa y edita el resultado, selecciona un formato y exporta."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ES-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ES-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ES-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ES-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FR",
+      "steps": [
+        {
+          "at": 1.063,
+          "label": "Comment ça marche · Travail avec l’IA"
+        },
+        {
+          "at": 3.326,
+          "label": "Rédiger · Choisissez Document ou Code et joignez un fichier ou collez la source."
+        },
+        {
+          "at": 4.721,
+          "label": "Révisez et modifiez le résultat, choisissez un format, puis exportez."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FR-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FR-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FR-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FR-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DE",
+      "steps": [
+        {
+          "at": 0.946,
+          "label": "So funktioniert es · KI-Arbeit"
+        },
+        {
+          "at": 3.006,
+          "label": "Schreiben · Wählen Sie Dokument oder Code und hängen Sie eine Datei an oder fügen Sie die Quelle ein."
+        },
+        {
+          "at": 4.399,
+          "label": "Prüfen und bearbeiten Sie das Ergebnis, wählen Sie ein Format und exportieren Sie."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DE-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DE-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DE-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DE-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "IT",
+      "steps": [
+        {
+          "at": 1.36,
+          "label": "Come funziona · Lavoro con IA"
+        },
+        {
+          "at": 3.602,
+          "label": "Scrivere · Scegli Documento o Codice e allega un file o incolla la fonte."
+        },
+        {
+          "at": 5.167,
+          "label": "Rivedi e modifica il risultato, seleziona un formato ed esporta."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "IT-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "IT-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "IT-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "IT-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PT",
+      "steps": [
+        {
+          "at": 0.736,
+          "label": "Como funciona · Trabalho com IA"
+        },
+        {
+          "at": 3.326,
+          "label": "Escrever · Escolha Documento ou Código e anexe um ficheiro ou cole a fonte."
+        },
+        {
+          "at": 4.862,
+          "label": "Reveja e edite o resultado, selecione um formato e exporte."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PT-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PT-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PT-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PT-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NL",
+      "steps": [
+        {
+          "at": 0.87,
+          "label": "Hoe het werkt · AI-werk"
+        },
+        {
+          "at": 3.04,
+          "label": "Schrijven · Kies Document of Code en voeg een bestand toe of plak de bron."
+        },
+        {
+          "at": 4.521,
+          "label": "Controleer en bewerk het resultaat, kies een formaat en exporteer."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NL-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NL-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NL-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NL-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RU",
+      "steps": [
+        {
+          "at": 0.75,
+          "label": "Как это работает · Работа с ИИ"
+        },
+        {
+          "at": 2.666,
+          "label": "Написать · Выберите Документ или Код и прикрепите файл либо вставьте источник."
+        },
+        {
+          "at": 4.255,
+          "label": "Проверьте и отредактируйте результат, выберите формат и экспортируйте."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RU-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RU-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RU-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RU-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH",
+      "steps": [
+        {
+          "at": 0.777,
+          "label": "使用方法 · AI 工作"
+        },
+        {
+          "at": 2.853,
+          "label": "撰写 · 选择文档或代码，附加文件或粘贴源内容。"
+        },
+        {
+          "at": 4.357,
+          "label": "检查并编辑结果，选择格式，然后导出。"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH_TW",
+      "steps": [
+        {
+          "at": 0.832,
+          "label": "使用方法 · AI 工作"
+        },
+        {
+          "at": 2.899,
+          "label": "撰寫 · 選擇文件或程式碼，附加檔案或貼上來源。"
+        },
+        {
+          "at": 4.382,
+          "label": "檢閱並編輯結果、選擇格式，然後匯出。"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH_TW-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH_TW-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH_TW-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ZH_TW-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "JA",
+      "steps": [
+        {
+          "at": 0.755,
+          "label": "使い方 · AI 作業"
+        },
+        {
+          "at": 3.102,
+          "label": "執筆 · 文書またはコードを選び、ファイルを添付するかソースを貼り付けます。"
+        },
+        {
+          "at": 4.646,
+          "label": "結果を確認・編集し、形式を選んで書き出します。"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "JA-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "JA-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "JA-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "JA-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "KO",
+      "steps": [
+        {
+          "at": 0.884,
+          "label": "사용 방법 · AI 작업"
+        },
+        {
+          "at": 2.954,
+          "label": "작성 · 문서 또는 코드를 선택하고 파일을 첨부하거나 원본을 붙여넣으세요."
+        },
+        {
+          "at": 4.506,
+          "label": "결과를 검토하고 편집한 뒤 형식을 선택해 내보내세요."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "KO-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "KO-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "KO-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "KO-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AR",
+      "steps": [
+        {
+          "at": 1.013,
+          "label": "كيف يعمل · العمل بالذكاء الاصطناعي"
+        },
+        {
+          "at": 3.401,
+          "label": "كتابة · اختر مستندًا أو كودًا وأرفق ملفًا أو الصق المصدر."
+        },
+        {
+          "at": 4.939,
+          "label": "راجع النتيجة وحررها، واختر الصيغة، ثم صدّرها."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AR-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AR-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AR-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AR-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HI",
+      "steps": [
+        {
+          "at": 1.386,
+          "label": "यह कैसे काम करता है · AI कार्य"
+        },
+        {
+          "at": 3.403,
+          "label": "लिखें · दस्तावेज़ या कोड चुनें और फ़ाइल जोड़ें या स्रोत चिपकाएँ।"
+        },
+        {
+          "at": 4.901,
+          "label": "परिणाम की समीक्षा और संपादन करें, प्रारूप चुनें और निर्यात करें।"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HI-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HI-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HI-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HI-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "BN",
+      "steps": [
+        {
+          "at": 1.271,
+          "label": "এটি কীভাবে কাজ করে · AI কাজ"
+        },
+        {
+          "at": 3.376,
+          "label": "লিখুন · নথি বা কোড বেছে নিয়ে ফাইল সংযুক্ত করুন বা উৎস পেস্ট করুন।"
+        },
+        {
+          "at": 4.941,
+          "label": "ফলাফল পর্যালোচনা ও সম্পাদনা করুন, ফরম্যাট বেছে নিয়ে রপ্তানি করুন।"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "BN-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "BN-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "BN-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "BN-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TR",
+      "steps": [
+        {
+          "at": 0.929,
+          "label": "Nasıl çalışır · Yapay zekâ ile çalışma"
+        },
+        {
+          "at": 3.532,
+          "label": "Yaz · Belge veya Kod'u seçin, dosya ekleyin veya kaynağı yapıştırın."
+        },
+        {
+          "at": 5.129,
+          "label": "Sonucu inceleyip düzenleyin, biçim seçin ve dışa aktarın."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TR-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TR-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TR-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TR-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PL",
+      "steps": [
+        {
+          "at": 0.942,
+          "label": "Jak to działa · Praca z AI"
+        },
+        {
+          "at": 3.703,
+          "label": "Napisz · Wybierz Dokument lub Kod, dołącz plik lub wklej źródło."
+        },
+        {
+          "at": 5.243,
+          "label": "Sprawdź i edytuj wynik, wybierz format i wyeksportuj."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PL-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PL-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PL-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "PL-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SV",
+      "steps": [
+        {
+          "at": 1.206,
+          "label": "Så fungerar det · AI-arbete"
+        },
+        {
+          "at": 4.26,
+          "label": "Skriv · Välj Dokument eller Kod och bifoga en fil eller klistra in källan."
+        },
+        {
+          "at": 5.845,
+          "label": "Granska och redigera resultatet, välj format och exportera."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SV-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SV-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SV-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SV-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NO",
+      "steps": [
+        {
+          "at": 0.81,
+          "label": "Slik fungerer det · KI-arbeid"
+        },
+        {
+          "at": 3.053,
+          "label": "Skriv · Velg Dokument eller Kode og legg ved en fil eller lim inn kilden."
+        },
+        {
+          "at": 4.583,
+          "label": "Gjennomgå og rediger resultatet, velg format og eksporter."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NO-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NO-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NO-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "NO-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DA",
+      "steps": [
+        {
+          "at": 0.906,
+          "label": "Sådan fungerer det · AI-arbejde"
+        },
+        {
+          "at": 3.813,
+          "label": "Skriv · Vælg Dokument eller Kode, og vedhæft en fil eller indsæt kilden."
+        },
+        {
+          "at": 5.361,
+          "label": "Gennemgå og rediger resultatet, vælg format, og eksportér."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DA-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DA-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DA-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "DA-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FI",
+      "steps": [
+        {
+          "at": 1.264,
+          "label": "Näin se toimii · Tekoälytyö"
+        },
+        {
+          "at": 4.328,
+          "label": "Kirjoita · Valitse Asiakirja tai Koodi ja liitä tiedosto tai lähdeteksti."
+        },
+        {
+          "at": 5.986,
+          "label": "Tarkista ja muokkaa tulos, valitse muoto ja vie."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FI-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FI-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FI-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "FI-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HE",
+      "steps": [
+        {
+          "at": 1.296,
+          "label": "איך זה עובד · עבודה עם AI"
+        },
+        {
+          "at": 3.764,
+          "label": "כתיבה · בחרו מסמך או קוד וצרפו קובץ או הדביקו את המקור."
+        },
+        {
+          "at": 5.481,
+          "label": "בדקו וערכו את התוצאה, בחרו פורמט וייצאו."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HE-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HE-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HE-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HE-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ID",
+      "steps": [
+        {
+          "at": 0.845,
+          "label": "Cara kerjanya · Kerja dengan AI"
+        },
+        {
+          "at": 3.887,
+          "label": "Tulis · Pilih Dokumen atau Kode, lalu lampirkan file atau tempel sumber."
+        },
+        {
+          "at": 5.395,
+          "label": "Tinjau dan edit hasilnya, pilih format, lalu ekspor."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ID-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ID-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ID-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "ID-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "MS",
+      "steps": [
+        {
+          "at": 0.985,
+          "label": "Cara ia berfungsi · Kerja dengan AI"
+        },
+        {
+          "at": 3.863,
+          "label": "Tulis · Pilih Dokumen atau Kod, lampirkan fail atau tampal sumber."
+        },
+        {
+          "at": 5.289,
+          "label": "Semak dan edit hasil, pilih format, kemudian eksport."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "MS-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "MS-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "MS-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "MS-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TH",
+      "steps": [
+        {
+          "at": 2.671,
+          "label": "วิธีการทำงาน · งานด้วย AI"
+        },
+        {
+          "at": 5.806,
+          "label": "เขียน · เลือกเอกสารหรือโค้ดแล้วแนบไฟล์หรือวางแหล่งข้อมูล"
+        },
+        {
+          "at": 7.644,
+          "label": "ตรวจสอบและแก้ไขผลลัพธ์ เลือกรูปแบบ แล้วส่งออก"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TH-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TH-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TH-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "TH-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "VI",
+      "steps": [
+        {
+          "at": 1.475,
+          "label": "Cách hoạt động · Công việc với AI"
+        },
+        {
+          "at": 4.211,
+          "label": "Viết · Chọn Tài liệu hoặc Mã, đính kèm tệp hoặc dán nguồn."
+        },
+        {
+          "at": 6.045,
+          "label": "Xem lại và chỉnh sửa kết quả, chọn định dạng rồi xuất."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "VI-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "VI-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "VI-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "VI-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "UK",
+      "steps": [
+        {
+          "at": 2.418,
+          "label": "Як це працює · Робота зі ШІ"
+        },
+        {
+          "at": 5.193,
+          "label": "Написати · Виберіть Документ або Код і прикріпіть файл чи вставте джерело."
+        },
+        {
+          "at": 6.855,
+          "label": "Перевірте та відредагуйте результат, виберіть формат і експортуйте."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "UK-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "UK-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "UK-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "UK-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CS",
+      "steps": [
+        {
+          "at": 0.929,
+          "label": "Jak to funguje · Práce s AI"
+        },
+        {
+          "at": 3.863,
+          "label": "Psát · Vyberte Dokument nebo Kód a přiložte soubor či vložte zdroj."
+        },
+        {
+          "at": 5.466,
+          "label": "Zkontrolujte a upravte výsledek, vyberte formát a exportujte."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CS-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CS-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CS-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CS-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RO",
+      "steps": [
+        {
+          "at": 1.372,
+          "label": "Cum funcționează · Lucru cu IA"
+        },
+        {
+          "at": 4.159,
+          "label": "Scriere · Alege Document sau Cod și atașează un fișier ori lipește sursa."
+        },
+        {
+          "at": 5.678,
+          "label": "Verifică și editează rezultatul, alege formatul și exportă."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RO-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RO-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RO-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "RO-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SK",
+      "steps": [
+        {
+          "at": 1.216,
+          "label": "Ako to funguje · Práca s AI"
+        },
+        {
+          "at": 3.828,
+          "label": "Písať · Vyberte Dokument alebo Kód a priložte súbor alebo vložte zdroj."
+        },
+        {
+          "at": 5.453,
+          "label": "Skontrolujte a upravte výsledok, vyberte formát a exportujte."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SK-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SK-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SK-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SK-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HR",
+      "steps": [
+        {
+          "at": 0.841,
+          "label": "Kako funkcionira · Rad s AI-jem"
+        },
+        {
+          "at": 3.667,
+          "label": "Napisati · Odaberite Dokument ili Kod i priložite datoteku ili zalijepite izvor."
+        },
+        {
+          "at": 5.194,
+          "label": "Pregledajte i uredite rezultat, odaberite format i izvezite."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HR-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HR-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HR-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HR-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CA",
+      "steps": [
+        {
+          "at": 0.928,
+          "label": "Com funciona · Treball amb IA"
+        },
+        {
+          "at": 3.039,
+          "label": "Escriure · Tria Document o Codi i adjunta un fitxer o enganxa la font."
+        },
+        {
+          "at": 4.546,
+          "label": "Revisa i edita el resultat, tria un format i exporta."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CA-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CA-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CA-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "CA-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AF",
+      "steps": [
+        {
+          "at": 0.55,
+          "label": "Hoe dit werk · KI-werk"
+        },
+        {
+          "at": 2.824,
+          "label": "Skryf · Kies Dokument of Kode en heg 'n lêer aan of plak die bron."
+        },
+        {
+          "at": 4.304,
+          "label": "Hersien en wysig die resultaat, kies 'n formaat en voer uit."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AF-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AF-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AF-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AF-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SW",
+      "steps": [
+        {
+          "at": 0.926,
+          "label": "Jinsi inavyofanya kazi · Kazi na AI"
+        },
+        {
+          "at": 3.252,
+          "label": "Andika · Chagua Hati au Msimbo na ambatisha faili au bandika chanzo."
+        },
+        {
+          "at": 4.721,
+          "label": "Kagua na uhariri matokeo, chagua umbizo, kisha hamisha."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SW-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SW-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SW-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "SW-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HA",
+      "steps": [
+        {
+          "at": 0.856,
+          "label": "Yadda yake aiki · Aiki da AI"
+        },
+        {
+          "at": 3.309,
+          "label": "Rubuta · Zaɓi Takarda ko Lamba sannan haɗa fayil ko liƙa tushe."
+        },
+        {
+          "at": 4.723,
+          "label": "Duba kuma gyara sakamako, zaɓi tsari, sannan fitar."
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HA-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HA-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HA-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "HA-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AM",
+      "steps": [
+        {
+          "at": 0.684,
+          "label": "እንዴት ይሰራል · ሥራ ከ AI ጋር"
+        },
+        {
+          "at": 3.297,
+          "label": "መጻፍ · ሰነድ ወይም ኮድ ይምረጡ እና ፋይል ያያይዙ ወይም ምንጩን ይለጥፉ።"
+        },
+        {
+          "at": 4.82,
+          "label": "ውጤቱን ይገምግሙና ያርትዑ፣ ቅርጸቱን ይምረጡና ይላኩ።"
+        }
+      ],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AM-iphone",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AM-android",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AM-tablet",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    },
+    {
+      "name": "AM-duo",
+      "steps": [],
+      "sourceSHA": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53"
+    }
+  ]
+}

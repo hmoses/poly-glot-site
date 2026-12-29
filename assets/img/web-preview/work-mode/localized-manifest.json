@@ -1,0 +1,3200 @@
+{
+  "sourceCommit": "f5f9220616dffbf3e401e6d0bcca9515f1f4ec53",
+  "sourceMode": "actual private web UI, local HTTPS fixture, clean context per flow/device",
+  "sampleOnly": true,
+  "externalAIRequests": 0,
+  "locales": {
+    "EN": {
+      "files": {
+        "EN-walkthrough.mp4": {
+          "bytes": 581042,
+          "sha256": "4372b8a0f88625cf3138595c69982fa28314a7b28f5eb9a1579ae877aa2fc054",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.233333,
+          "codec": "h264",
+          "silent": true
+        },
+        "EN-walkthrough.vtt": {
+          "bytes": 255,
+          "sha256": "a8f5b0ba6ee1761f5a72d66eac73afe1c61ef360dcb1e9edce872d2c9d16b856"
+        },
+        "EN-walkthrough.jpg": {
+          "bytes": 278154,
+          "sha256": "41e47597dcce15cb833042222bd75bf049817b1ed7b59614ac6dc965579b601e",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "EN-walkthrough.png": {
+          "bytes": 472105,
+          "sha256": "dbafe751e2b82da084dcbd1ce7c1e7832ee4794447076b4c7167f984b199e7ea",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "EN-example.png": {
+          "bytes": 198962,
+          "sha256": "b7b544cdac75c54db7ce05a7e69c956adbe2dcaf6532b2a926f2da9ffe76dc82",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "EN-result.png": {
+          "bytes": 204390,
+          "sha256": "bbfb08366fd6a55178ff535566126fa4a843b7ee65bc1121cf4691e30d114ac3",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "EN-iphone.png": {
+          "bytes": 74276,
+          "sha256": "b0a3cb93365dc9b7d0526a990f3d590be3a840a16ca79e703b7a47239a550ce1",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "EN-android.png": {
+          "bytes": 78215,
+          "sha256": "52b1866d8a7a310b988f6e1497450590027c1b4325270c92d1e9c42230e350ac",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "EN-tablet.png": {
+          "bytes": 112328,
+          "sha256": "5f0e22b4792c2128e0087b86e93c325b28b76adfb34419f4fac405c887a3b34f",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "EN-duo.png": {
+          "bytes": 152778,
+          "sha256": "a8ce47b714f50f0fd6df0982345d083eb09496beb39ec72bfb81b9879601f37d",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "EL": {
+      "files": {
+        "EL-walkthrough.mp4": {
+          "bytes": 787721,
+          "sha256": "5955dca38e5290a1afc74fe6141a3c761dc491077c129e32c1c58dcfe38e24c0",
+          "width": 1920,
+          "height": 1080,
+          "duration": 10.1,
+          "codec": "h264",
+          "silent": true
+        },
+        "EL-walkthrough.vtt": {
+          "bytes": 435,
+          "sha256": "81377958338972ae2c618743f1ce813c592172ed29fe0a059a30267bdb2c7b8c"
+        },
+        "EL-walkthrough.jpg": {
+          "bytes": 329781,
+          "sha256": "0efa196431a3b7f98c8466d2f0759b16bcc2733f578922ce729cb4ac6fd8c6ef",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "EL-walkthrough.png": {
+          "bytes": 536960,
+          "sha256": "6545d74f76d19cb09ae5daa9a2a568c57dae4d455720f54c283f6758ea93c3e7",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "EL-example.png": {
+          "bytes": 256760,
+          "sha256": "82f0681a61f5284f74fa8a41f79973873fb3ee3a5e328bf7cd3dfefecff40c27",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "EL-result.png": {
+          "bytes": 261270,
+          "sha256": "e233781bfac54fedc565cb26b740f702ccb329d5b6d78abf93006f5f6f9244df",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "EL-iphone.png": {
+          "bytes": 84570,
+          "sha256": "c80fbe888b82914543eadf52713e798738d64669fcb4a849df3fc8a687ed616e",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "EL-android.png": {
+          "bytes": 85885,
+          "sha256": "54cf70eaaf97ba37273dbf832442598b93689ef8da4a91023b450559559cae70",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "EL-tablet.png": {
+          "bytes": 138766,
+          "sha256": "3d063b7bb627f36141f1a814c80f9814a27dc96318fb900c2aeb6ee92b331cab",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "EL-duo.png": {
+          "bytes": 199908,
+          "sha256": "aa8d60389991ad71542982acda6a66be8c1fafe2fd84a83cd0b5453ea0866e3f",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "HU": {
+      "files": {
+        "HU-walkthrough.mp4": {
+          "bytes": 846487,
+          "sha256": "950b9d20b1532903fdb62b09778caf3ae186d08fc21788c52b67dc4c69791087",
+          "width": 1920,
+          "height": 1080,
+          "duration": 15.666667,
+          "codec": "h264",
+          "silent": true
+        },
+        "HU-walkthrough.vtt": {
+          "bytes": 307,
+          "sha256": "cbc78984fa65c126f2add6b5de7b7f9980ba0cb81b6db7bc8e2057fb93b0c398"
+        },
+        "HU-walkthrough.jpg": {
+          "bytes": 325579,
+          "sha256": "35ebee371ef8bec4a1d827c2bf7dabf2b9ef04bc8840a488fd5388a237ea3ae5",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HU-walkthrough.png": {
+          "bytes": 521125,
+          "sha256": "7216cda6708fc0fde46392830eb4887ad4c9e03b69c50925139e282622d3b05b",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HU-example.png": {
+          "bytes": 225815,
+          "sha256": "f51439d6e29ebe65fa86cab3d0e3b8978b63d17e5fef516bbe27be116b56c2d0",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HU-result.png": {
+          "bytes": 230942,
+          "sha256": "e36853e87966bcc0d296d04e42e7806f51e090bdba283942ce7320dd2aba0626",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HU-iphone.png": {
+          "bytes": 79510,
+          "sha256": "357c500017cbc1d992fb811efed883199759ef2d0f423eec0433e3b123c884d4",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "HU-android.png": {
+          "bytes": 85043,
+          "sha256": "d71f900705388e22dfa0bd4f1eaa86bbc6d2a57cbce3614cb3de4ff2db86c0f8",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "HU-tablet.png": {
+          "bytes": 121466,
+          "sha256": "b7967710b02b748268fe3582dafc106839d4cbfd7dc56dfb1fdfbb05fe715542",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "HU-duo.png": {
+          "bytes": 176105,
+          "sha256": "ecb45cc4fe48300c10e18b0fe5baa76e86ff02fad3486e5ca770b749bb8e5450",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "ES": {
+      "files": {
+        "ES-walkthrough.mp4": {
+          "bytes": 514958,
+          "sha256": "a9c6df5171180ad62428324761c9881bb8d8d4ea0fc727bd6efd417840e79bf9",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.233333,
+          "codec": "h264",
+          "silent": true
+        },
+        "ES-walkthrough.vtt": {
+          "bytes": 272,
+          "sha256": "f7dcc4f7b5afa31530f772c3394aaea43dfbbb95e90057396c9bdb7b5823d0b9"
+        },
+        "ES-walkthrough.jpg": {
+          "bytes": 313826,
+          "sha256": "7983fd76ef22d0692d98e6dde765411598a0e7367295b974f6ca0d089479c5f1",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ES-walkthrough.png": {
+          "bytes": 506624,
+          "sha256": "616173b311453679aa543b4e49c5f9fd928849eae4691a2a3e9006e4d83f2aa6",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ES-example.png": {
+          "bytes": 222945,
+          "sha256": "bf3baa3e46ae4cbf503adcf5e2e9aaec60fd5fcaf62f3414f6a9e1801ec8dfab",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ES-result.png": {
+          "bytes": 227533,
+          "sha256": "8987c599ec86eefcce263f3a31ea9271b3639993b106487ae336305bf32af4b8",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ES-iphone.png": {
+          "bytes": 76104,
+          "sha256": "3cc299f2ecde7e0289d65f1f866b5807c4b16e8b5af67747c595900613165ea4",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "ES-android.png": {
+          "bytes": 79270,
+          "sha256": "ba88c80b9e2551d6b6cc9b6d85d830015158f56390ed666ef9a383f3eb2c1928",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "ES-tablet.png": {
+          "bytes": 119076,
+          "sha256": "23d326b8e06ab564dbcbdc1369243c76303317bbed9decd3f6c84782dadc535d",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "ES-duo.png": {
+          "bytes": 171088,
+          "sha256": "588b95cb14ce4a1382a176516985067fb26d46bec095acbb2ef2252c4f948a30",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "FR": {
+      "files": {
+        "FR-walkthrough.mp4": {
+          "bytes": 507291,
+          "sha256": "6e208da5a6c6fa33d763923cb7a6d55fa2274eb2ec6b861d1a7fbe8fd179f590",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.1,
+          "codec": "h264",
+          "silent": true
+        },
+        "FR-walkthrough.vtt": {
+          "bytes": 297,
+          "sha256": "06d43654d4bc0461e3f2d476cdc839543e0cf198fd56b67938560b93d4090484"
+        },
+        "FR-walkthrough.jpg": {
+          "bytes": 321891,
+          "sha256": "10fafab1e657a7fa1e4b5e6463bf507b047793efb888d544cd087544253d75b4",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "FR-walkthrough.png": {
+          "bytes": 512145,
+          "sha256": "2c2c8765d13eab1b34b5555ce7777eb54d33882eb35434271f874100876cf1ba",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "FR-example.png": {
+          "bytes": 229582,
+          "sha256": "58226f404992a6b223e94fcae52ed8dbb7a589257b37c14dec5da0748c8b5e14",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "FR-result.png": {
+          "bytes": 236462,
+          "sha256": "c694863dc4c8d1fbba65947117f85a745aa74cf89f4bbf6462d1da2960c2f2eb",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "FR-iphone.png": {
+          "bytes": 81201,
+          "sha256": "ca353441a96b9058e87f9b825e8624310da39fbcb437858e4faa4cbab44ad8b9",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "FR-android.png": {
+          "bytes": 82549,
+          "sha256": "8ecc4c549e6eb396ed2b10cba105abcdb3e034561c5982901b193f108cd88718",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "FR-tablet.png": {
+          "bytes": 122345,
+          "sha256": "b3dc2d635e671d9d2fff74288eb40aa5bcb9ee8c521f8a796227e228cfb5ebc6",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "FR-duo.png": {
+          "bytes": 175830,
+          "sha256": "fdd645dee2fe537f241e8ff8443562ad3e629f25cb9f1a5cbf7e9be792f92dc5",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "DE": {
+      "files": {
+        "DE-walkthrough.mp4": {
+          "bytes": 615410,
+          "sha256": "9c08afba32e916b5a52fb7b8e8807dec1b0c1ce49acd394a7c9bf6a0fdd26f40",
+          "width": 1920,
+          "height": 1080,
+          "duration": 7.866667,
+          "codec": "h264",
+          "silent": true
+        },
+        "DE-walkthrough.vtt": {
+          "bytes": 323,
+          "sha256": "33d6170b7edaaf58d1b8139ace0733368070f67d39d53aaa73eec656ecefa097"
+        },
+        "DE-walkthrough.jpg": {
+          "bytes": 321917,
+          "sha256": "28a7621615ea6cf92ed7d0b3624a1a542cf2eb198dfc426e1490f8bad95dab69",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "DE-walkthrough.png": {
+          "bytes": 510569,
+          "sha256": "546e752f359ad3f55b7548d80e869f2b5e8f852aa0fa2b79c0e0ed2421905354",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "DE-example.png": {
+          "bytes": 220904,
+          "sha256": "36737ce7c1b43b6d55ccd8ba43477a78d4ba0e8bc1c0e724101d05a0aead5b96",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "DE-result.png": {
+          "bytes": 226904,
+          "sha256": "837ff3f64dc66422bf1be0f3065cf6a4f498f9130a65b96d1aeb09ac2dc9b9cb",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "DE-iphone.png": {
+          "bytes": 78006,
+          "sha256": "6f85e36663457582487eee08d20b2ad4ae7743ba5eb234ce1a82b484371fdb92",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "DE-android.png": {
+          "bytes": 85608,
+          "sha256": "f227f5e809ef021553bdbd765d428c578b6835c00595b120d08d94d82de02c75",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "DE-tablet.png": {
+          "bytes": 122139,
+          "sha256": "fc7daafcf86c5d8ff68cd95152d06546b25716c9a7c0494f08dae6e727f8d15f",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "DE-duo.png": {
+          "bytes": 176219,
+          "sha256": "77d6144725b5c9baa37fd3d7b6feaf4d09df50d34133ddcb3f765f352e7cce05",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "IT": {
+      "files": {
+        "IT-walkthrough.mp4": {
+          "bytes": 620110,
+          "sha256": "31978a590a89004c7406a09c1749f69f04b9075bde66dd3afffde1bceb399067",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.566667,
+          "codec": "h264",
+          "silent": true
+        },
+        "IT-walkthrough.vtt": {
+          "bytes": 271,
+          "sha256": "d4a1276ff54d71dcf8bc32a1539702e4af67a334e5b85de14af6ca711ce83857"
+        },
+        "IT-walkthrough.jpg": {
+          "bytes": 298613,
+          "sha256": "fc9f241076671c03fd39dbb18f38a3c00930c6c8b44f805e158e1c28cc8a513c",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "IT-walkthrough.png": {
+          "bytes": 486006,
+          "sha256": "77ef5c17b69487a85d83e6fec5cacaae08df149a0b01e5394320062f2b0b46e2",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "IT-example.png": {
+          "bytes": 217499,
+          "sha256": "0a44c8367b6b77778baeb6def6f8d7511f608db73c79a78b6d100aca0cc6309c",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "IT-result.png": {
+          "bytes": 223013,
+          "sha256": "41aaf747d5480d3e8e0c8af9a73e4b8f37529c1917edd95e9cc3c1aba9fc5ffe",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "IT-iphone.png": {
+          "bytes": 78789,
+          "sha256": "b7412298b2f995696b111d8ec63fe6d5be83e0adb51b1de96ccac50e4b5e02da",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "IT-android.png": {
+          "bytes": 84170,
+          "sha256": "e6caf19d992a4240a932c656e9adac4bbcbb555b1c98227db94130316a1531e2",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "IT-tablet.png": {
+          "bytes": 123253,
+          "sha256": "af3b8d2aade1ebedce0c2610f0512b69f9b66b772f9bd2d626b38df23e04dc4d",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "IT-duo.png": {
+          "bytes": 168909,
+          "sha256": "18f918ad55e5706a737803efd8f3da7647392ae58861b18faf3bdacbfbc8c030",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "PT": {
+      "files": {
+        "PT-walkthrough.mp4": {
+          "bytes": 904097,
+          "sha256": "5249e82008d220e82233c851658b5b3c1790bbc91f8d102b4a41ef711268bc0c",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.666667,
+          "codec": "h264",
+          "silent": true
+        },
+        "PT-walkthrough.vtt": {
+          "bytes": 271,
+          "sha256": "a149019cfb8bf3f7b88d3ab3aeee503193d90669868cbd415f76b09488360ab5"
+        },
+        "PT-walkthrough.jpg": {
+          "bytes": 309681,
+          "sha256": "ccb704d1f8b750b3069c0f0c45d5c51506bdc5857aa186eadd01524de6b527c7",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "PT-walkthrough.png": {
+          "bytes": 501204,
+          "sha256": "faf0766684ec87b03e695c756fee053fce3d12d62d2f15dab925cf6e38a0314c",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "PT-example.png": {
+          "bytes": 221661,
+          "sha256": "43d4ae888cb2b7a31f2c3671461097f498b8b1d6343d04f7b48065072f46b83d",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "PT-result.png": {
+          "bytes": 227209,
+          "sha256": "f5cb0bb01497374e454d9c198170916fe33b276d196a3f6c4806efb15bd9142f",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "PT-iphone.png": {
+          "bytes": 76883,
+          "sha256": "4320b82f5540236c6b5337a096c6185fc842f437e4417866adb637cdae506bf9",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "PT-android.png": {
+          "bytes": 80048,
+          "sha256": "ee620189e9b5da5df8b93c990148f6bf860f16bbeeb8eafca2339e04caa906d5",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "PT-tablet.png": {
+          "bytes": 118786,
+          "sha256": "306f9723e82515e7526eeb92095b68d44b052db96dc5ab7857506ff507d8883a",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "PT-duo.png": {
+          "bytes": 168786,
+          "sha256": "14bfb8d319740d9038815d46f8e08f53dcfb3e6eb9329ee9ddae664f59e50965",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "NL": {
+      "files": {
+        "NL-walkthrough.mp4": {
+          "bytes": 545924,
+          "sha256": "32bf2dadb0a1a83dd587b4ab27ea9069d78729a4f37ceb1c2ce14e1282434ab3",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.0,
+          "codec": "h264",
+          "silent": true
+        },
+        "NL-walkthrough.vtt": {
+          "bytes": 268,
+          "sha256": "ea7a543fb5f471da84c2881cdcffcf87594efb1005fdd40112ca9064614f5814"
+        },
+        "NL-walkthrough.jpg": {
+          "bytes": 305885,
+          "sha256": "38a4ddedd8f61c4bb3bde6350b13a288effe58596d94d08b8a908647a3104c65",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "NL-walkthrough.png": {
+          "bytes": 493508,
+          "sha256": "3ac214b7cad20077675c996e1cf540b97ebff080bc9e6b720d93d092e208a9a0",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "NL-example.png": {
+          "bytes": 212063,
+          "sha256": "f4a2a0486cecc6c8bc420ca372330a16a6f4b51e5cca70a6f0b15b465d74caf8",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "NL-result.png": {
+          "bytes": 217531,
+          "sha256": "291211b56a8f29efcc75cd9280c713f5bef05fcf820b6d055ed648d0e1d8aca4",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "NL-iphone.png": {
+          "bytes": 76481,
+          "sha256": "518badbfcae3d47f41a27123dff7ff5a808547842003b4a56a04acbeac727831",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "NL-android.png": {
+          "bytes": 81316,
+          "sha256": "c6d9ac562f6b93e903048bff2feaf0c087811ce8453bdd9c14d50015aa31e8d7",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "NL-tablet.png": {
+          "bytes": 117777,
+          "sha256": "04c77475ccf79baa5ca774c121647d164a80c7e03282c62e6b0b61cc2b2ede01",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "NL-duo.png": {
+          "bytes": 163863,
+          "sha256": "11e4b042824d22c3c2bef79a5b06485689e18ff35441024498962e82942bd5af",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "RU": {
+      "files": {
+        "RU-walkthrough.mp4": {
+          "bytes": 620895,
+          "sha256": "6158a2c2efc95f7eed965a70e4e3e6e22c27025fe68ed52f47b9a34fce0b8b1f",
+          "width": 1920,
+          "height": 1080,
+          "duration": 7.8,
+          "codec": "h264",
+          "silent": true
+        },
+        "RU-walkthrough.vtt": {
+          "bytes": 432,
+          "sha256": "cfcde5322df4be41f607994b8eecc07f9c763d0567fee4de9c270e4c71e14f17"
+        },
+        "RU-walkthrough.jpg": {
+          "bytes": 310763,
+          "sha256": "d37c9b5228d6a7e6a88964f13a947481fabe41347616ac248d927bee62c39510",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "RU-walkthrough.png": {
+          "bytes": 491387,
+          "sha256": "1a7802d942bd3345e4394430dccbea9d6aad2000b8f566daae9ff32f3ac00c8b",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "RU-example.png": {
+          "bytes": 222780,
+          "sha256": "ba862d9d56fe3e5c7862a7587c6f4b6665e7d8c555fa6abe976c66688f6341d6",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "RU-result.png": {
+          "bytes": 226401,
+          "sha256": "a831568eda3e47f241a609a06d22a690fe554d6f3e151cf21d4ef502af878bed",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "RU-iphone.png": {
+          "bytes": 75791,
+          "sha256": "2024773889b388c57c85bf6fdd2bbe6cfec3c8f965c199ea6a6b32a69f0f898a",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "RU-android.png": {
+          "bytes": 83082,
+          "sha256": "568ea75262e70c6410a531c12d23e7bb2faf44e2439545c97b3aff5cf9472f8c",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "RU-tablet.png": {
+          "bytes": 116793,
+          "sha256": "14c81fad360078bbe8a05b366c1e8e46f6468ea50743807a5a0d3f0ff575b40b",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "RU-duo.png": {
+          "bytes": 175409,
+          "sha256": "6e955c275d361a843a2717365cfb4e0d45ad065f86fc06b1c14bca4270713dee",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "ZH": {
+      "files": {
+        "ZH-walkthrough.mp4": {
+          "bytes": 419950,
+          "sha256": "686df4af37e9a30378844470d47897e538e8dc610ecac3a077b48547aa9c5da2",
+          "width": 1920,
+          "height": 1080,
+          "duration": 7.9,
+          "codec": "h264",
+          "silent": true
+        },
+        "ZH-walkthrough.vtt": {
+          "bytes": 249,
+          "sha256": "900d35b7df66a8489ca75ebe41b5125d3e5d86dffb1c58b76c5915341f43b982"
+        },
+        "ZH-walkthrough.jpg": {
+          "bytes": 248959,
+          "sha256": "71f199c13e55b4dbba15b86871fe883dbc45f1561ad2d2690876dfef4bc861e3",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ZH-walkthrough.png": {
+          "bytes": 450257,
+          "sha256": "5058a6110897ea5346da2e0372ebe8ef394c3e2338e0cc35499977276b36974e",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ZH-example.png": {
+          "bytes": 207187,
+          "sha256": "f32bb4a7977fdced2176c32ddea6633f98e8477ed493b13036f3c6168e9953df",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ZH-result.png": {
+          "bytes": 211167,
+          "sha256": "5e83219ae431b529e853c82564efe9099c8eb7292eb92f8b77eba8a20eec1d9e",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ZH-iphone.png": {
+          "bytes": 68715,
+          "sha256": "4dec15ad76381a2e4e21c9224de692175bd1fbfb9d9761eb625a610bc327e08d",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "ZH-android.png": {
+          "bytes": 83919,
+          "sha256": "801e855438de2402da2982735e09e82f4f45b62991566f583e0c5e95c714ab00",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "ZH-tablet.png": {
+          "bytes": 116014,
+          "sha256": "eea4c4a6328ff2ae7a19c894448d48aa94b5181d6f2533f89e453d706fff633e",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "ZH-duo.png": {
+          "bytes": 164901,
+          "sha256": "dce18151b98f6806d4dd73e686752ed2a76fe070e6043d51412f88840ad85861",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "ZH_TW": {
+      "files": {
+        "ZH_TW-walkthrough.mp4": {
+          "bytes": 387503,
+          "sha256": "fbf97801a94a27abfe0be806aa1236bbeac816295998f97e77c0dec14a968673",
+          "width": 1920,
+          "height": 1080,
+          "duration": 7.966667,
+          "codec": "h264",
+          "silent": true
+        },
+        "ZH_TW-walkthrough.vtt": {
+          "bytes": 249,
+          "sha256": "f8f1acfbc7c933ed9d25c0dd19cea4247fa36a340f18c3090be3f29a4164b1a4"
+        },
+        "ZH_TW-walkthrough.jpg": {
+          "bytes": 248159,
+          "sha256": "4d576046197fe0b08d555c8b0a05bb4e1e76af6d2f61f57cdfdeefba8df2ee81",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ZH_TW-walkthrough.png": {
+          "bytes": 453698,
+          "sha256": "00c742eddfc7a1b0e68bc4ef5583bb655f6d851a906aae2cf9472821d51f7737",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ZH_TW-example.png": {
+          "bytes": 215997,
+          "sha256": "4397b7b830e46c3f7c19c58b8769ac3682b7e0e220d4fff4f1efd4f63f315426",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ZH_TW-result.png": {
+          "bytes": 219892,
+          "sha256": "b84a330745538779c582da7a472786fa8963379b307790318a8579baa1283263",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ZH_TW-iphone.png": {
+          "bytes": 69539,
+          "sha256": "2d101fa17d4d23210f63249e34f6881bfa621cc7cdbda8fd80673d9e97436b0e",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "ZH_TW-android.png": {
+          "bytes": 86276,
+          "sha256": "6e944e94b74e3149b2e6f565dd1ca311e41e2777c202a986ad7eba3a8897251b",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "ZH_TW-tablet.png": {
+          "bytes": 121018,
+          "sha256": "83f54cbb6aa69508f05a0e9de8cfd275875d0da1d815199c314f1c5feacc0889",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "ZH_TW-duo.png": {
+          "bytes": 171357,
+          "sha256": "09401f9f4ae0ec7e056341f8c46e876b5374f2e7bc35159d15e717c99507dc91",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "JA": {
+      "files": {
+        "JA-walkthrough.mp4": {
+          "bytes": 549003,
+          "sha256": "b804653d2a9873635e9bf8042dd270097edb388cf944e8a154cb7accb554cb31",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.233333,
+          "codec": "h264",
+          "silent": true
+        },
+        "JA-walkthrough.vtt": {
+          "bytes": 303,
+          "sha256": "6827f18983f84c207730d54fe65b697f8b6b96f2eaf650eca4226707ea6b323c"
+        },
+        "JA-walkthrough.jpg": {
+          "bytes": 286736,
+          "sha256": "960551821d573641e834f3566481cf8728e72c50264bdd02cbc55ada8bfdfdfd",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "JA-walkthrough.png": {
+          "bytes": 502178,
+          "sha256": "48732ed55cabbb36cbccb5b44c1ee277a8467fa115913d3304d81e8583214187",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "JA-example.png": {
+          "bytes": 235274,
+          "sha256": "fb88a8ef506dec4873f0bec162a7b7ef778a61e11418307eef7bded91f29f899",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "JA-result.png": {
+          "bytes": 242078,
+          "sha256": "7a3d786af173b6342dd51ce83aa18190a39ef69c08a87cde8c6ef692a62820bf",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "JA-iphone.png": {
+          "bytes": 75930,
+          "sha256": "ed72e881e243a80ded2cf98a8fa5fd3c00f3a974905bf7482eb718beec068691",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "JA-android.png": {
+          "bytes": 91659,
+          "sha256": "84f38093bf603a181b35225025f2f5210e45c7b97e90b9ad68befc95a7ae8c8b",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "JA-tablet.png": {
+          "bytes": 127493,
+          "sha256": "102336482c56ce9b48cc0d9d20d699c97db73f4a6acbab13fb55496350938c84",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "JA-duo.png": {
+          "bytes": 188973,
+          "sha256": "b99401d602b7c548dba165798a69c2b3697e323fa083d01858cdc82a268a39da",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "KO": {
+      "files": {
+        "KO-walkthrough.mp4": {
+          "bytes": 445467,
+          "sha256": "51e0f8e41d4ca93992f9c113c73f616f5de59c722984fceb2217a04b6b5e5313",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.0,
+          "codec": "h264",
+          "silent": true
+        },
+        "KO-walkthrough.vtt": {
+          "bytes": 304,
+          "sha256": "e1bc406c1f9d7ce598f091974ebf6dec81aef7dc03dd3b870daecb0c01444a3a"
+        },
+        "KO-walkthrough.jpg": {
+          "bytes": 266174,
+          "sha256": "47515176668f00e35d58d50980a76f5cb3ca3815e0f1aad14bad098d67d72ec5",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "KO-walkthrough.png": {
+          "bytes": 443073,
+          "sha256": "74ffafcbb948d0b4bdbcb2c1c3c5ed509f6b1a81956027b1f65a2eb3a6f0dc11",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "KO-example.png": {
+          "bytes": 181108,
+          "sha256": "733b4721b0ff80256e112cf988adec1709a7eb9a70b905e352838702c1d9570e",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "KO-result.png": {
+          "bytes": 186774,
+          "sha256": "38be919531b5947182194ee5f90be5bd06f0bba37db90174b832e7def08cb5cc",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "KO-iphone.png": {
+          "bytes": 65252,
+          "sha256": "063c41ebf210b67c8fb4443071f05d16acb91c86cdb087034a90ff6d9eaf0887",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "KO-android.png": {
+          "bytes": 76665,
+          "sha256": "ab7310f82d92992190ce0688c2a0e7b373f23ec2092ff5d39df2811aa0a32c82",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "KO-tablet.png": {
+          "bytes": 104211,
+          "sha256": "b00c89885c38e927d7bf09663a6e9b0005cd3d2b51152ebadd5e1085d02861b7",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "KO-duo.png": {
+          "bytes": 150491,
+          "sha256": "c77f0858fb3c0517b1048142d2eeb82cb1d33707e19cecf12f3c630291323db6",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "AR": {
+      "files": {
+        "AR-walkthrough.mp4": {
+          "bytes": 376707,
+          "sha256": "16048ffe79fe0e6a2931d5d1392992c6ba13e92d9273681846571a2417e03eb5",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.1,
+          "codec": "h264",
+          "silent": true
+        },
+        "AR-walkthrough.vtt": {
+          "bytes": 352,
+          "sha256": "7f075b967f8a926d5a7952ff4b75a41f4409a5a6ae19bcef73f3aba0e71ecded"
+        },
+        "AR-walkthrough.jpg": {
+          "bytes": 238246,
+          "sha256": "b0365e8e82ddec4b87c9670da0a8bec555ef7e6b9a221245d51d7656a0d1635c",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AR-walkthrough.png": {
+          "bytes": 420306,
+          "sha256": "f9cd69b9d551ec359472e7a4570851e476fd64b9a276d728a4b2f89557f8dd3f",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AR-example.png": {
+          "bytes": 180549,
+          "sha256": "cf1bc169b89646194d504067073a2fdbd7a95d5e3d2b9791ce5757d532b5e352",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AR-result.png": {
+          "bytes": 184312,
+          "sha256": "d05c3ed2ca90bcb8592f2e79b93a124c741b64c57fe7b42d0cfe29430199cf36",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AR-iphone.png": {
+          "bytes": 66134,
+          "sha256": "f9c90fec4dba84570b9309276beab10298aa602608fcb10a3275c7f2bfa66f06",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "AR-android.png": {
+          "bytes": 71825,
+          "sha256": "0ce378da11f2554c4cf2e34bc6eae8dfab1f6583895c70f88d68ba17873ee196",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "AR-tablet.png": {
+          "bytes": 102887,
+          "sha256": "25864d449d633b0b5eea342546634154c2e2f326d2bc2de05bca7a49ca6c1d41",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "AR-duo.png": {
+          "bytes": 135464,
+          "sha256": "138c494d6246cbb5ec9764fdae26f1d0d77bab06743e74aef2d2caf034db2fc1",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "HI": {
+      "files": {
+        "HI-walkthrough.mp4": {
+          "bytes": 334756,
+          "sha256": "80b0ec13318bcb8931aa1a770895f1cb380e38c5e4f7a8357c5278ed1c33f76e",
+          "width": 1920,
+          "height": 1080,
+          "duration": 7.7,
+          "codec": "h264",
+          "silent": true
+        },
+        "HI-walkthrough.vtt": {
+          "bytes": 513,
+          "sha256": "beae345224ba94267cef96ef3cf5495c9e51ae9f5be76007e242931f2fdb4544"
+        },
+        "HI-walkthrough.jpg": {
+          "bytes": 264578,
+          "sha256": "c99b4211c93d0b853c7627bd131c941900448ab7228c1e3f4fe12b7e14efecdf",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HI-walkthrough.png": {
+          "bytes": 446056,
+          "sha256": "13a3daa99c96a070e5fe299221c3c0fe3a8cf8b4ddf2fdaf468233f8908f7aba",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HI-example.png": {
+          "bytes": 188827,
+          "sha256": "e89c3d039c09f9f1ddb32f9e5d470d4087e6edf022406522341c48cbfba9b431",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HI-result.png": {
+          "bytes": 194094,
+          "sha256": "6e235290b446455ac202e76b22e756a7072bbf614ff68d164707078b39962468",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HI-iphone.png": {
+          "bytes": 70986,
+          "sha256": "3c42d1c97478d6527d234d59d7ea1a9b4f7e07832d21c3b17172e27f80ab3601",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "HI-android.png": {
+          "bytes": 75473,
+          "sha256": "a03ae27c2267b6a87c51345807ca4a6c56d28e17a166b488270cf50c8f8e227e",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "HI-tablet.png": {
+          "bytes": 106062,
+          "sha256": "dc45f82762db7eb4f1eb157566d76f5e98f0b73915cabceaacab9b617c2d8a14",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "HI-duo.png": {
+          "bytes": 150217,
+          "sha256": "aed84eec78cfe79496e9ef01093ddbd12fae5f84bcd3622ff9c8abd12922b7a6",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "BN": {
+      "files": {
+        "BN-walkthrough.mp4": {
+          "bytes": 402558,
+          "sha256": "6d736a083744e992130d388566589877a007ce30c344fff56d8d503c2cb06335",
+          "width": 1920,
+          "height": 1080,
+          "duration": 7.9,
+          "codec": "h264",
+          "silent": true
+        },
+        "BN-walkthrough.vtt": {
+          "bytes": 516,
+          "sha256": "4f3c7572b09abb340039054ee9a1d7bcf4d75f9167b501b74c909689b0a4fd73"
+        },
+        "BN-walkthrough.jpg": {
+          "bytes": 276360,
+          "sha256": "3353b21a7ec304f374c84a1e1391bbb34a9b83925d61616991e98408b7e61fe3",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "BN-walkthrough.png": {
+          "bytes": 485507,
+          "sha256": "b9c55a5de975123afaf6dba1862cc567ab738c67c49e7fd28d35810f6e81a696",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "BN-example.png": {
+          "bytes": 220593,
+          "sha256": "c388cbd5be10cd062f8cd982bf9ff6a0958a25f22cda2d8c8c9242eb4ee68c9c",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "BN-result.png": {
+          "bytes": 226144,
+          "sha256": "9858389c337ed1955777093f70c30030f7859a6a4cb0ca524b273b0a85cdf6e3",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "BN-iphone.png": {
+          "bytes": 79023,
+          "sha256": "98abdc3adb7be497e53b9bf67c62f1b06a1998d2ce67ea824b78b6b7705f7cab",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "BN-android.png": {
+          "bytes": 82213,
+          "sha256": "d9e40c7f181f645a03f84f2c1203bf7bac51c8a3e25ecd1cc3514983b595aadd",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "BN-tablet.png": {
+          "bytes": 118709,
+          "sha256": "caa4546821701576435b3fb5d73d7ae571e12bfedb9ceb8ed141451e1d7fcbbf",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "BN-duo.png": {
+          "bytes": 174597,
+          "sha256": "a676fd56cf515a3e63972d2aa18bb46639555316584b48eb159055d1294f33cd",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "TR": {
+      "files": {
+        "TR-walkthrough.mp4": {
+          "bytes": 782652,
+          "sha256": "7e0253f01d367e189a9b8243b43f6c58717dbf5ed5e9bd13eaae2491a05c8eb3",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.866667,
+          "codec": "h264",
+          "silent": true
+        },
+        "TR-walkthrough.vtt": {
+          "bytes": 290,
+          "sha256": "e00660ee44206c4baeaeaef96048c010c51885db5d1d39e09a8450dee3e57404"
+        },
+        "TR-walkthrough.jpg": {
+          "bytes": 306372,
+          "sha256": "837eb2734ca4ebab0174e30c5371c54983d32470945c3f2acaab848e460ad83c",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "TR-walkthrough.png": {
+          "bytes": 499861,
+          "sha256": "2d83aee2ec66e2751f5493b837b4e3bb3888e8c524ca0e9cf7d8bca93b1928c6",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "TR-example.png": {
+          "bytes": 224417,
+          "sha256": "7b122363983479d741985900a9f57964cf927ef1529c7b117669136334296e32",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "TR-result.png": {
+          "bytes": 229451,
+          "sha256": "a165c0e1364ed3f676c401ab9987b50627c37d2c78090c6b90f1cc65b65af86e",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "TR-iphone.png": {
+          "bytes": 76800,
+          "sha256": "d7cfbadb8632f75b6489ba3a081a0da600b6f7cff020637a7137f4be261b5f5e",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "TR-android.png": {
+          "bytes": 79623,
+          "sha256": "b4b8f01f61421b8e66bd67c8015f6aef65f53849f0e19a549c6c7f84100d5565",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "TR-tablet.png": {
+          "bytes": 119431,
+          "sha256": "a54f26c09886a25389ff7479710667ca152ca6344ec0abaac652180f3c396bbf",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "TR-duo.png": {
+          "bytes": 172241,
+          "sha256": "d4d1818b603c147385415201826cb66d2761a722fb2970e5a4cb1eeaec6da741",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "PL": {
+      "files": {
+        "PL-walkthrough.mp4": {
+          "bytes": 790464,
+          "sha256": "ebe11b15256ba9c7682c2cfd8f80338b8ccd22b3049ee5d89298bea0a9458091",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.1,
+          "codec": "h264",
+          "silent": true
+        },
+        "PL-walkthrough.vtt": {
+          "bytes": 255,
+          "sha256": "708038c1b7f59557fcd961ae2daa9aecb2e8a5c482e16f1beef2d6ef04632bb2"
+        },
+        "PL-walkthrough.jpg": {
+          "bytes": 298451,
+          "sha256": "879d43edc1b21d295546c156a30c263d392d3c3d830e68ba5cf65fee6cb8a636",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "PL-walkthrough.png": {
+          "bytes": 499339,
+          "sha256": "a671fb76cb8ff4085ac4289f1a6f836f8673d75b7f8a79df767f17cf909aded8",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "PL-example.png": {
+          "bytes": 221865,
+          "sha256": "5e9f71bbe71533eb6db631b29841f1608b95eab71d42366e04669592b704f646",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "PL-result.png": {
+          "bytes": 227680,
+          "sha256": "377686e77e2d92924b805350b90b776304505fad47926afcb960fe6db13fa57c",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "PL-iphone.png": {
+          "bytes": 77643,
+          "sha256": "04a3b84efc359905a37f6d4594b6048afa703dd3914cdc1771507094a7d074c5",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "PL-android.png": {
+          "bytes": 79916,
+          "sha256": "0acb8481f73df3718f440a832e361f0ab06e120be141711ed5a13326389657d1",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "PL-tablet.png": {
+          "bytes": 121510,
+          "sha256": "f678aeff53babf39b2590aa4e7b66b686e456530b97ebdfbeec175af548a5d12",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "PL-duo.png": {
+          "bytes": 170410,
+          "sha256": "4446f7fb34086fb52d4ce348daf0f890ab254fb741cce6fe18dabbc395b5ad98",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "SV": {
+      "files": {
+        "SV-walkthrough.mp4": {
+          "bytes": 687321,
+          "sha256": "b09afea6d182b61c46838725090f359c64a49e7f93eb7f03ad55669b394fb0a9",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.6,
+          "codec": "h264",
+          "silent": true
+        },
+        "SV-walkthrough.vtt": {
+          "bytes": 269,
+          "sha256": "50a4cea2846c4a819cf84495f6e8c172cfdb74cc1cd13a35fe1dcdb1ba5f40b1"
+        },
+        "SV-walkthrough.jpg": {
+          "bytes": 296598,
+          "sha256": "ef65b9ef2e81e39207b8768448fc038a7c9760a52130f18a61de4a3d3048066a",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SV-walkthrough.png": {
+          "bytes": 486554,
+          "sha256": "9b5fe72942606aa6d2154b746357d1b861da0ac213dbc4ffc61765f72308c6f9",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SV-example.png": {
+          "bytes": 202276,
+          "sha256": "36f9c9af7a4dcd6a795717746f9526347af9b43b89438cf95503c7bd787a3e6f",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SV-result.png": {
+          "bytes": 208046,
+          "sha256": "0dfe164895f92272c44d007f3e6fbd46e2268e95e7866a2399cfb95f911950d9",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SV-iphone.png": {
+          "bytes": 73787,
+          "sha256": "c43b6274610e2de41d8463bc018029a5a6d461da1da12bb464f0ddbceaf36103",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "SV-android.png": {
+          "bytes": 74858,
+          "sha256": "4b8095304a8625e6050074d5bad8960aae18b8c8933c36b4fce4e1fa081bb489",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "SV-tablet.png": {
+          "bytes": 112769,
+          "sha256": "a701f25108f01163919a11b548ac4a59d3e2d08397e15a436d0ce746fb3d8ee5",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "SV-duo.png": {
+          "bytes": 155890,
+          "sha256": "d06bb02617cd4989c876e7893767f65ec714cfd9560286a877b5a405c90fba0f",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "NO": {
+      "files": {
+        "NO-walkthrough.mp4": {
+          "bytes": 668556,
+          "sha256": "c3653927a0d5408cdd2149179680a3fecb00d28f06b2496cd5536282dc1093e9",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.566667,
+          "codec": "h264",
+          "silent": true
+        },
+        "NO-walkthrough.vtt": {
+          "bytes": 266,
+          "sha256": "32f097bdc20889bebcbb39423d0d5733131cbf0a39dc7661fcc2fef24dde4b7c"
+        },
+        "NO-walkthrough.jpg": {
+          "bytes": 292942,
+          "sha256": "2ca3f91310fdc299d1ac286e623694ac1eb831982937db69688dcc502edf717e",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "NO-walkthrough.png": {
+          "bytes": 483660,
+          "sha256": "3dc5e3ea0b0665f4ddebf7f391781e7d1abe63fefbca3e12715c14b187828227",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "NO-example.png": {
+          "bytes": 202003,
+          "sha256": "b1c6861f0679821c0c6778fc025fb883c2188dee376598a5db835673feba964f",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "NO-result.png": {
+          "bytes": 205578,
+          "sha256": "39cef0e6c68284d13e1e0affbef400271580a9942a20e0f38beb77c207c14f98",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "NO-iphone.png": {
+          "bytes": 73141,
+          "sha256": "be7788e3ce3b37ad6c91bd1a4e5ee9c008028369d3d0f0629bbc9b44b3837c30",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "NO-android.png": {
+          "bytes": 74043,
+          "sha256": "7ab0607a9209521fbb82c031609cd1ca101f1c81bbf4e320df905c49a5507be6",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "NO-tablet.png": {
+          "bytes": 113776,
+          "sha256": "fe39d3c48d4a8cb1246385e68b1b1f8c239c109e4e69edffc146894d422c7949",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "NO-duo.png": {
+          "bytes": 155556,
+          "sha256": "1d231b10d066b3a3a795ee50bea0d893ebbf32c5affc16e2aa97128e261ffc81",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "DA": {
+      "files": {
+        "DA-walkthrough.mp4": {
+          "bytes": 759678,
+          "sha256": "3fdcd8d71c536f0c2e410c6b8a82a879a55d63f8037a82ccfa60edd1b73a626f",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.933333,
+          "codec": "h264",
+          "silent": true
+        },
+        "DA-walkthrough.vtt": {
+          "bytes": 273,
+          "sha256": "4dbc76c2de10556076df7d7f3a17450a0081ee2e3a73770fb2358b0ef833a953"
+        },
+        "DA-walkthrough.jpg": {
+          "bytes": 297527,
+          "sha256": "a5a6aa7bf2b5fed18dd08b09275b4bfdebf0ba30111f58f5bece1725e61cec34",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "DA-walkthrough.png": {
+          "bytes": 492499,
+          "sha256": "03a33e978bfb5d0c859c8684aaf8b4b3e55196586e7245928577695af0ab928f",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "DA-example.png": {
+          "bytes": 204126,
+          "sha256": "8b3df2e3b1fe8105f6b2f809d00c2824da5a7286f7d3fcafd785a971bd6852fc",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "DA-result.png": {
+          "bytes": 208352,
+          "sha256": "811e2896db2bebc33fcb82403557997d5af181145c383f1aafe1e612becab37c",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "DA-iphone.png": {
+          "bytes": 72900,
+          "sha256": "648632fe7c62327a47b0912d0416af41120ab48712e2da6863f70345f7e3f2f9",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "DA-android.png": {
+          "bytes": 76480,
+          "sha256": "cb832b35c1cd60a964f004f517a01d80c9d4b81a14112ef9bab33c148ddb017c",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "DA-tablet.png": {
+          "bytes": 113280,
+          "sha256": "5bc7e35b238dfadc9cedd7a454cfb4609d872714197ce3355b7f7c3c45eea72a",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "DA-duo.png": {
+          "bytes": 159144,
+          "sha256": "b0f1a2bfbd6e0b668e7193597404f01764d5ab096a522dbd65442e7aa9b5599f",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "FI": {
+      "files": {
+        "FI-walkthrough.mp4": {
+          "bytes": 714667,
+          "sha256": "76d12da46d7a658a9f7e5083d4006c5fd7c1bf8d3c5c4b7f80a86cd7c437d481",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.466667,
+          "codec": "h264",
+          "silent": true
+        },
+        "FI-walkthrough.vtt": {
+          "bytes": 258,
+          "sha256": "4cedf5c861efe49fcf55f9705a78b882280b9578b0dfcaee05f8a8117f419b17"
+        },
+        "FI-walkthrough.jpg": {
+          "bytes": 303738,
+          "sha256": "0dd2b4fd9e994d9b385d4e6088681f77f4cf708d2460e5bdcce58f6836fb99b8",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "FI-walkthrough.png": {
+          "bytes": 494127,
+          "sha256": "d4e45785392dd53fa9fe0a7ae951da543c8b3c87d5d4ca81269bc87743f4e086",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "FI-example.png": {
+          "bytes": 206896,
+          "sha256": "07c01e5d5a7395006534284010cf227e4702f36ae5bb45f0f394bf3e9f1feb2b",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "FI-result.png": {
+          "bytes": 210596,
+          "sha256": "971ce26f1563c5bf9d855b59fd4b1aab560124c3332776268d1ac5e1d5966ded",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "FI-iphone.png": {
+          "bytes": 73772,
+          "sha256": "42a9739458d55de99437dbca78735a1264bd577dde6f950b5ecdc37fea4a608a",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "FI-android.png": {
+          "bytes": 77043,
+          "sha256": "6340a4ef014d356058fed1f5362762de51dfb2fa9d36b4979cf320c20ea1e17f",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "FI-tablet.png": {
+          "bytes": 115131,
+          "sha256": "400c00570411441ab308430aacb9c8847b12710345a3b60d1f5b3291f562a95a",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "FI-duo.png": {
+          "bytes": 156279,
+          "sha256": "3510cd30a8cd4eec8bcb39acb38cbd6e92f99e912ea0f00a3ffde54dea58b204",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "HE": {
+      "files": {
+        "HE-walkthrough.mp4": {
+          "bytes": 460391,
+          "sha256": "32bff4dec2fc369d13dde5e6cf91151700c35c3b28ce3fe649102eae4c428a2d",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.033333,
+          "codec": "h264",
+          "silent": true
+        },
+        "HE-walkthrough.vtt": {
+          "bytes": 315,
+          "sha256": "cde10ce1fb8c57f10c7657a8e70004a6075101baf4c3f96f0a602aa9d62991e0"
+        },
+        "HE-walkthrough.jpg": {
+          "bytes": 257935,
+          "sha256": "9357c3bcfbd9ec1ff33d11d2e70153e88c1aeec9908bdb61b7dd866d940f375d",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HE-walkthrough.png": {
+          "bytes": 419884,
+          "sha256": "476e24e98252acb28a5215785a119fb33c5726e41e1ccff84c94866802f79550",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HE-example.png": {
+          "bytes": 155219,
+          "sha256": "d25a2a135a4c76cd876e5f58bf3f6eec6f5284fb771012e06903da412a59316a",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HE-result.png": {
+          "bytes": 159681,
+          "sha256": "b4fea3bb83c41e6da1cd8cbdc6d4f8a9ef75fb4c8aeffe9d8cea511e5239849d",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HE-iphone.png": {
+          "bytes": 59000,
+          "sha256": "aff381fec5d4440e82d40619463f360c516f65cf708ff5c1b7b135054e7496e1",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "HE-android.png": {
+          "bytes": 64092,
+          "sha256": "00b9db3aaedafa99fe21ed4f1e6748b2f73d53ca5ad905459e58d2ab29f8db20",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "HE-tablet.png": {
+          "bytes": 89277,
+          "sha256": "a6ba64f4c65f82dc5df5f93c70e3ac892a25904b60d281d11f824c9db442c2ae",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "HE-duo.png": {
+          "bytes": 121479,
+          "sha256": "1f599a45551aabfee33295af40f3fbfe2cdc53cc7441939d51ee76e7cd81cbf0",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "ID": {
+      "files": {
+        "ID-walkthrough.mp4": {
+          "bytes": 815967,
+          "sha256": "8dd4120f178ceb15a071af07f7fc0819df5951c86c154b8977144f003e4ed065",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.366667,
+          "codec": "h264",
+          "silent": true
+        },
+        "ID-walkthrough.vtt": {
+          "bytes": 260,
+          "sha256": "04660f11c54ecca043ab7b9376df9f71a4ef56b8aa3021fe2f6cf4d5e2cb58af"
+        },
+        "ID-walkthrough.jpg": {
+          "bytes": 294937,
+          "sha256": "6f592c3a7d21639f7bf63820acf6e1f572d7438c8417a4f575d6bd9621da7969",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ID-walkthrough.png": {
+          "bytes": 482540,
+          "sha256": "8c6345c8a985f3c01d755953a7bcaec2a33cfd3b50271adb1c97e94f76351259",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ID-example.png": {
+          "bytes": 211418,
+          "sha256": "5e9be3160a4b84a56006fc1856816661368cea5e5ad690888f114dd28380c316",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ID-result.png": {
+          "bytes": 215408,
+          "sha256": "09434b82a440f580b3f040c5cbfdf5271dc5a0ecc8192df8452e01abd233962a",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "ID-iphone.png": {
+          "bytes": 75883,
+          "sha256": "b5a08f14b85b3148f664773d0dd3cf53bef3a5e18c8177635342d9517f39de87",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "ID-android.png": {
+          "bytes": 77941,
+          "sha256": "41e6308ddbb9cf38fc5386352c34cc1ed40155b668cc4a51cb2a338bfd9930b2",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "ID-tablet.png": {
+          "bytes": 118141,
+          "sha256": "92c6ac677639d58d82058487abf86efcdaf81bda9098fb513ded71614fce5af3",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "ID-duo.png": {
+          "bytes": 162045,
+          "sha256": "e73b88978f2a0df4801436407ef12d201ef2048991064b3303a5f1eae1c2ccef",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "MS": {
+      "files": {
+        "MS-walkthrough.mp4": {
+          "bytes": 768364,
+          "sha256": "6601e4616fc7ef963de881f5548768b1477c6af348157347b12b5e6dacde279d",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.3,
+          "codec": "h264",
+          "silent": true
+        },
+        "MS-walkthrough.vtt": {
+          "bytes": 259,
+          "sha256": "abeb1de6a13e14b09ec33d3eac858292c4112bac23357220cf32e3743549e7db"
+        },
+        "MS-walkthrough.jpg": {
+          "bytes": 308438,
+          "sha256": "cf64a27eb00666b761cc69f6a67a27aa5dff23bb43de3f0c49c175ef5108b986",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "MS-walkthrough.png": {
+          "bytes": 491319,
+          "sha256": "871c5ce6a2b6dcbe83f16824d52d1811e8512b2d9a9f07612a7a0cd6ff282c77",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "MS-example.png": {
+          "bytes": 215483,
+          "sha256": "7f21a975f1bb17bb2946769500f3bf392c279320c0ebfe9cb78ac321664840e4",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "MS-result.png": {
+          "bytes": 219346,
+          "sha256": "0f5cb5fdc83eff336bbc4ba05c9e39944eba1fa850948a1f1713afe9b3711ffc",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "MS-iphone.png": {
+          "bytes": 75177,
+          "sha256": "0596f6c70b9bfb7ea0f9153ef0de46e832ebf95df03c9b3704c379f05e8a5b13",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "MS-android.png": {
+          "bytes": 77803,
+          "sha256": "6882e462db7b2c4a2a9894c110261830d6188ac6dfbc370106238a5ce645722c",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "MS-tablet.png": {
+          "bytes": 113763,
+          "sha256": "b2f1aa2c3784e706051c0c805e190e650b87a93ddd53e8d1989a5f0f0883395b",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "MS-duo.png": {
+          "bytes": 163610,
+          "sha256": "6b1b103003b50c6bba16585c7afe649d22e61122473098e35061d915b23ad0c2",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "TH": {
+      "files": {
+        "TH-walkthrough.mp4": {
+          "bytes": 530211,
+          "sha256": "48e9f76c81e43f341d7a0c3acba7080b4f3dd86588466babeab5a0846005e26e",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.8,
+          "codec": "h264",
+          "silent": true
+        },
+        "TH-walkthrough.vtt": {
+          "bytes": 461,
+          "sha256": "4ccdbc63f9ed943ce021b3ca121dca215eed4dac5459f9dfccd4ce1d2f196602"
+        },
+        "TH-walkthrough.jpg": {
+          "bytes": 279404,
+          "sha256": "d6c6848f3f937c0cf216b0c6597b7133f385cf54834524b9105ceafa8d096e51",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "TH-walkthrough.png": {
+          "bytes": 485019,
+          "sha256": "f34b25a6b7624e253589ca3098fd7478404e8f1d04f57a77e614b489dea5e657",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "TH-example.png": {
+          "bytes": 202452,
+          "sha256": "819a7640cd76a3856a91a953f32d6ffb1c03409c048a78f6315d7887eaffc818",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "TH-result.png": {
+          "bytes": 207930,
+          "sha256": "5eefa6aba59a47026ad639b8705d2c02892dd7bd975bffb656bbb4c5e2355906",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "TH-iphone.png": {
+          "bytes": 76301,
+          "sha256": "92c6488a4d9717977117bcff47265e67e09dc58b5443cbac9accea422d0903d4",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "TH-android.png": {
+          "bytes": 85070,
+          "sha256": "ea8d5628806cba01279fd34a1433c3fd554fa4148dd88d05f4378512f34cd773",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "TH-tablet.png": {
+          "bytes": 114230,
+          "sha256": "a395f40bf9f7613185d003009752fedd19ffc9a5f3951082de9b8046d91d1e06",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "TH-duo.png": {
+          "bytes": 156045,
+          "sha256": "568249df10537e5421b08a71f1f1743ed8aa82ec760cd48db0f0137bc0484b10",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "VI": {
+      "files": {
+        "VI-walkthrough.mp4": {
+          "bytes": 709851,
+          "sha256": "3e3ed78b56ab08de899b09c229d2802ec69be97f92847b46cc866f98e91fcd20",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.333333,
+          "codec": "h264",
+          "silent": true
+        },
+        "VI-walkthrough.vtt": {
+          "bytes": 303,
+          "sha256": "1c29ea4714ccce98a34b3ecd2e9bede04282df32e3b9f53b75f840fea500918f"
+        },
+        "VI-walkthrough.jpg": {
+          "bytes": 312790,
+          "sha256": "6e882664446615cb2e071e489202f043e9bb34cdb2dd3a3882b186e2b041e037",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "VI-walkthrough.png": {
+          "bytes": 502842,
+          "sha256": "391d50000999a96df7133f1228f1b3fa781a6e57436c5a6173fbff1b71900493",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "VI-example.png": {
+          "bytes": 225172,
+          "sha256": "c32e7714e7bd63ab9bdc5dc8e852653357725d97ee2b64282a2820c2df6db969",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "VI-result.png": {
+          "bytes": 231366,
+          "sha256": "52adeffa1606cd48fe7f7498739340a6f961c03bd224281883a0ac7f6a4d2a12",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "VI-iphone.png": {
+          "bytes": 77965,
+          "sha256": "068ebe50d60ee2199dbf0468629ad03181a53e93f75f18635343e5923f51f80d",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "VI-android.png": {
+          "bytes": 86703,
+          "sha256": "7b4341abdef5de15058cdf5777a43165b18a6260843cacb6952c571e3635367c",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "VI-tablet.png": {
+          "bytes": 119575,
+          "sha256": "9e4fa2c27d474e3b1b3ec83e97998332717268bd73a4e68b5f47795cbab46de0",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "VI-duo.png": {
+          "bytes": 172983,
+          "sha256": "ce9814c49bb53f9c24a6ff4aa4687e4e2cf6e776fb271a116c1357dff433c0b9",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "UK": {
+      "files": {
+        "UK-walkthrough.mp4": {
+          "bytes": 694666,
+          "sha256": "c36e64e07ba79d8b720e451ed92259bf03d0ca306d8d301d874e771920f9e5e5",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.733333,
+          "codec": "h264",
+          "silent": true
+        },
+        "UK-walkthrough.vtt": {
+          "bytes": 412,
+          "sha256": "499decf5abc9ecdb4c663cdd61ab4aafcbad7d46f51281be0ea52a8b745ec265"
+        },
+        "UK-walkthrough.jpg": {
+          "bytes": 323168,
+          "sha256": "15e22e5902b0a7a67bb9e15e7b60f5978595dfb32180dd5dc0b788ab61813bdb",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "UK-walkthrough.png": {
+          "bytes": 503978,
+          "sha256": "2e8867fa133374e27708ef3d03401469e7b3c00947e0e87e7c89fae95b4c299c",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "UK-example.png": {
+          "bytes": 218266,
+          "sha256": "3d2cd0ff120a9fce50fb8e30ac49c8f5370a0dcf3b20e3e0962ccff1ec37b485",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "UK-result.png": {
+          "bytes": 223082,
+          "sha256": "6af07302b9f97b988fa5be382133c0f1994b71dbf7ed49772c65e82f179f5c7d",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "UK-iphone.png": {
+          "bytes": 74638,
+          "sha256": "dae0f75c0434a143cbb4c20ac8a20f03f43116c0f3317a84e16d6b85aeae54cf",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "UK-android.png": {
+          "bytes": 74666,
+          "sha256": "c47d46a98e7497c0155e3e075eee0369e9f04d9bb6a1e4450aed8ff9cfd00e36",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "UK-tablet.png": {
+          "bytes": 114019,
+          "sha256": "235c0c4b8a5e5a17d2599e75984d2d5249f46e441a840b9dd8bd51e3af00be18",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "UK-duo.png": {
+          "bytes": 171034,
+          "sha256": "d416825ff5d83ea80fb6ce7d44b6ccdc71d8ea298377b471b9ac721fa9943f51",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "CS": {
+      "files": {
+        "CS-walkthrough.mp4": {
+          "bytes": 786270,
+          "sha256": "8e727de9d93b68b49dc0beddc8a926b1ef2b9725480455cb258de54d0f60d671",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.733333,
+          "codec": "h264",
+          "silent": true
+        },
+        "CS-walkthrough.vtt": {
+          "bytes": 269,
+          "sha256": "2318346fb0086d430755d84c3e742b1a8d18dc6d15c48f646f6920fe40d2f0e9"
+        },
+        "CS-walkthrough.jpg": {
+          "bytes": 305935,
+          "sha256": "d745b32493048c6200569c08dc912e00074350e2d01caeebd799c6f732b3b984",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "CS-walkthrough.png": {
+          "bytes": 505613,
+          "sha256": "2484b9433a48f388a39f1fb23bf239da240e6edb73441f2999528f124bcb9560",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "CS-example.png": {
+          "bytes": 213111,
+          "sha256": "112aa3c13afb27bb68778447906409a77ed41cdd59c25c34eb930f78c6941322",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "CS-result.png": {
+          "bytes": 220276,
+          "sha256": "3532029312711cb2d11070c63cf5bdf5a0e9e3b48be2623846b94bf786f24097",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "CS-iphone.png": {
+          "bytes": 76138,
+          "sha256": "1384913fb5f37613160231a64efd7152a0f980fed0f06a6b191c2e2fc9c1d4c4",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "CS-android.png": {
+          "bytes": 77791,
+          "sha256": "5b0267ac7e66def5351348105c53349a289c794e96cb9d49299cf7a5f6c033f4",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "CS-tablet.png": {
+          "bytes": 115798,
+          "sha256": "5762fe9c14e7e28bbf82e7260083201b7ae4b3b94f25f25f0046f54054406435",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "CS-duo.png": {
+          "bytes": 164833,
+          "sha256": "c9641963483f7bc00d97da5dc687dd68aa31d8cbb68a14ce121983d8c95925d7",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "RO": {
+      "files": {
+        "RO-walkthrough.mp4": {
+          "bytes": 700625,
+          "sha256": "93ff786e8a889e7e1bcde4b38fe3270f3cc765c10c204f0e89052763991d2de2",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.3,
+          "codec": "h264",
+          "silent": true
+        },
+        "RO-walkthrough.vtt": {
+          "bytes": 279,
+          "sha256": "7c8d5342ab9494a17893be4305d5f54854ac2bd7a791a512633fd259cfc2700e"
+        },
+        "RO-walkthrough.jpg": {
+          "bytes": 306324,
+          "sha256": "7cbb083b96e627c3a6ccf2e1e28f06fee3f1b33aa7cb07b7af73d290393448e2",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "RO-walkthrough.png": {
+          "bytes": 495983,
+          "sha256": "f726399f1468c7ccca8e6aa8e5707446d7b0f7b9347e0f12ae913e7703638b4f",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "RO-example.png": {
+          "bytes": 216014,
+          "sha256": "bfb3457e5d492d47dcdcd26eaa2f962e30ad6aaeb17e9c5d16a6eb2baea90283",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "RO-result.png": {
+          "bytes": 221268,
+          "sha256": "121e2a5904ce53950aa487c7cc81d89db76694c8af0d36b63d4acb4d67e0a513",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "RO-iphone.png": {
+          "bytes": 76533,
+          "sha256": "c334d3cddeb13459bb9924a24254f1cde3ec84b03aa2039cf228b486ec39f3de",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "RO-android.png": {
+          "bytes": 88074,
+          "sha256": "83d6b679cf4207054459c0d935f0502471a0d5170218ee50080f883ea856b26c",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "RO-tablet.png": {
+          "bytes": 118259,
+          "sha256": "8a05f561361fa9850e7eeb637fe25cb3bb21e14f3f88915f933ddf9263d1ec5c",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "RO-duo.png": {
+          "bytes": 169496,
+          "sha256": "f77532a8c8f47430d2557b280a25cd6ec5f49888c6da0facea6f8ca2894118bc",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "SK": {
+      "files": {
+        "SK-walkthrough.mp4": {
+          "bytes": 693194,
+          "sha256": "c0fd0f89831c64480f42a0635d408976b23d994edacb457f0970ab2686be91a9",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.766667,
+          "codec": "h264",
+          "silent": true
+        },
+        "SK-walkthrough.vtt": {
+          "bytes": 273,
+          "sha256": "97e346eec2096d01334984f0b594a3d016916cffe8b289bad46a48b5735f6241"
+        },
+        "SK-walkthrough.jpg": {
+          "bytes": 304674,
+          "sha256": "15654a97be90962a8c2ccc945ca1499fd44d438b8ab2e659669b779b37f1aba9",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SK-walkthrough.png": {
+          "bytes": 504072,
+          "sha256": "17517e797f8f4f18dfcc05b189603579f690eb73a927a0d7e476e41e10d5437a",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SK-example.png": {
+          "bytes": 215970,
+          "sha256": "9c41c711dcd04aed7143969ac5dd83e6b7188f332fb2cad83414e3234458a312",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SK-result.png": {
+          "bytes": 222400,
+          "sha256": "8bbff586619b4b0814cc87b0816dfaf902c6800f76ae7a303d6c5e99124117fb",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SK-iphone.png": {
+          "bytes": 77089,
+          "sha256": "00155f1883cfb0f5defe0479501b728ebd2cfccded9eabb4d79e23c43c75134d",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "SK-android.png": {
+          "bytes": 77729,
+          "sha256": "df0b62db1a344a4f8c41449bd5e53d30dd76696df365eee787bfe404fce94193",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "SK-tablet.png": {
+          "bytes": 116454,
+          "sha256": "f09441d3d3e812bac49402af430118220d6fb385be04f0328d4c29b979551b53",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "SK-duo.png": {
+          "bytes": 169310,
+          "sha256": "3885cda055ce93cf8cae23667240916da8dd8994a125ec00941fdac0ff77e6b7",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "HR": {
+      "files": {
+        "HR-walkthrough.mp4": {
+          "bytes": 674016,
+          "sha256": "7875ee968415ee46038ea23b16d966e31807b03e8e32fe0dbb18cb97736ddb16",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.166667,
+          "codec": "h264",
+          "silent": true
+        },
+        "HR-walkthrough.vtt": {
+          "bytes": 277,
+          "sha256": "421ecbc295e4ad8018d8d94941f6e18f9cbdab0b22aa6d100bf6c50adb32433d"
+        },
+        "HR-walkthrough.jpg": {
+          "bytes": 299960,
+          "sha256": "2d7d883058f3e91bc4b6ba04c2a51edfa29356eba9bbda8117a1642319c00ae6",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HR-walkthrough.png": {
+          "bytes": 494143,
+          "sha256": "69a03e9ee5d276a0c129c89bd372a8271a60be8536d8964e691cd600792743e7",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HR-example.png": {
+          "bytes": 207267,
+          "sha256": "578aae4e36161a423bdddc4602161de4b251a96cbfd8ea8e88dd6d30d9da2e95",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HR-result.png": {
+          "bytes": 212575,
+          "sha256": "f7286ba80a9d9b7abc298b3bce96303b90d28901a589c27f0a43ae9c74b4a785",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HR-iphone.png": {
+          "bytes": 76636,
+          "sha256": "1bec59f039390d1047750e95072eb031ffbd40d509dfd32252efd78528c7cda3",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "HR-android.png": {
+          "bytes": 86749,
+          "sha256": "7ed421aef8bedca6c0b1b33a7dda03c5bae3fe48d5fa014f0137c48897642eaf",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "HR-tablet.png": {
+          "bytes": 114804,
+          "sha256": "f6f282fa9b4c4c304f119cca2fe07448dab18938b60164f1a01bd5c44dd320f6",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "HR-duo.png": {
+          "bytes": 160712,
+          "sha256": "0a9c52195558e62ba03adb9faf573227dd803ea73e2c6a7d7a98a76f1895a72d",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "CA": {
+      "files": {
+        "CA-walkthrough.mp4": {
+          "bytes": 526565,
+          "sha256": "ea3b75a6003a162458c8ca5810c9ae182fd0f9206759149a52e7f30084e55aa4",
+          "width": 1920,
+          "height": 1080,
+          "duration": 7.733333,
+          "codec": "h264",
+          "silent": true
+        },
+        "CA-walkthrough.vtt": {
+          "bytes": 257,
+          "sha256": "70d7b9ed0cf6315e74bf42c166a6c44983acc14928b077a488fe8c8c938a3684"
+        },
+        "CA-walkthrough.jpg": {
+          "bytes": 304770,
+          "sha256": "24a4b268542884990645b879118aaafb4bdd4b0582a2f7470cfd45f5c3d40456",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "CA-walkthrough.png": {
+          "bytes": 496535,
+          "sha256": "8a10df34a1cd27a5008f6e59a513056bbea2583b67c621e6cfbc468d971a698e",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "CA-example.png": {
+          "bytes": 215860,
+          "sha256": "bab9d4067bf10cf8aa1a843643ebab58a11af595981f9892aa6b37091526fc25",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "CA-result.png": {
+          "bytes": 222593,
+          "sha256": "3867446b8a8795b64d9fe0b6973923bc1a2ae50b4351e3755a1d74ead195686e",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "CA-iphone.png": {
+          "bytes": 78555,
+          "sha256": "7a2afe6a970e9d7f83e7492cf73e7bea0baa9a9a923bac5d5fea7349350f2170",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "CA-android.png": {
+          "bytes": 80104,
+          "sha256": "d599986d73627509c8c3e056d6ab848749acb2b18f063ba94a19f630fb14f627",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "CA-tablet.png": {
+          "bytes": 117491,
+          "sha256": "d884f8aa5ada3a83220f351026a20458c750957c0c56ccf05b0d3ab41137faeb",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "CA-duo.png": {
+          "bytes": 166618,
+          "sha256": "843373951a8241c5993932c45182a61b3f761ef0a611ef405b32a349de6e0980",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "AF": {
+      "files": {
+        "AF-walkthrough.mp4": {
+          "bytes": 618766,
+          "sha256": "8a1e88f2c362af61d01faa97da8a3c4d8ce687d717716aa645ec856da87dfeff",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.166667,
+          "codec": "h264",
+          "silent": true
+        },
+        "AF-walkthrough.vtt": {
+          "bytes": 254,
+          "sha256": "a27a9f1d43878892fbcbed8a74c4d1d8305f32287d0905eea24f89b418e99070"
+        },
+        "AF-walkthrough.jpg": {
+          "bytes": 294599,
+          "sha256": "77ddad3f5e405a9780aba2fab95bdf37dcd87516264013aca87916eefc4f6312",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AF-walkthrough.png": {
+          "bytes": 484394,
+          "sha256": "3bed2f01792830b6dad7441ae32a3b02d7cf142a735b6fbc117435b5164d889f",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AF-example.png": {
+          "bytes": 203876,
+          "sha256": "873ec2562d42e17123e3ed6f9bf2eccd23eb3ecd741c8a3e55ade473ee1cd305",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AF-result.png": {
+          "bytes": 208265,
+          "sha256": "839f33bee29a92a06994489bff7d529c6a2688c797289d42edc108d971043f1a",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AF-iphone.png": {
+          "bytes": 72787,
+          "sha256": "35dbb07ca7090e7e467e9b089cab0d6c5f789061905b24c6345dc1c4b8288d81",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "AF-android.png": {
+          "bytes": 76677,
+          "sha256": "82a5be2f76d8044664b2dc712014b5f2a9366df88d8bc04e515a1dc416d27a70",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "AF-tablet.png": {
+          "bytes": 113451,
+          "sha256": "9c6064c3f1bce6c6c3b68a3cd4341f3db89382c975d9c06e980e5e484e1c4450",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "AF-duo.png": {
+          "bytes": 157313,
+          "sha256": "36d29313f5aeb7ac6c9aecbd3fdfd5a5dff35c0f7b9b37a6f3ae89893f2b9ca3",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "SW": {
+      "files": {
+        "SW-walkthrough.mp4": {
+          "bytes": 606799,
+          "sha256": "4e644ecf528d038a6b946fd932056c540c33c4dbd8aea067c4f320aa485afc09",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.0,
+          "codec": "h264",
+          "silent": true
+        },
+        "SW-walkthrough.vtt": {
+          "bytes": 263,
+          "sha256": "fa98d406631926101a42cfbf0d01a8e3fbe2a394503786c457cb6abd6fb1078f"
+        },
+        "SW-walkthrough.jpg": {
+          "bytes": 310010,
+          "sha256": "1bf0b203eb3fd8f309f2056b6c8795f0d42e2eaff882bfd390a1a567326d697f",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SW-walkthrough.png": {
+          "bytes": 488150,
+          "sha256": "158e2dfabb33d19a90f06f2aa03b48f3872ca4f2dbeceba4e3780e80d8d43ca2",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SW-example.png": {
+          "bytes": 208756,
+          "sha256": "e30756418afbcdb061b2713420e006ff204ffe3c07c650ba2c13dea66a807df5",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SW-result.png": {
+          "bytes": 214333,
+          "sha256": "21ec3e34988f013496740500444f7ffe29422ccadcc19829bd4d81b41b5c1bd7",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "SW-iphone.png": {
+          "bytes": 72526,
+          "sha256": "4e476a437344c841b0d98844ba8afd4db94954ac58874b9a4abebf2b6f1d6657",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "SW-android.png": {
+          "bytes": 79417,
+          "sha256": "0f4492692a09882ce017a2baf341bc173551cbee5a041d02ee74bc4b9348c7fd",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "SW-tablet.png": {
+          "bytes": 114496,
+          "sha256": "b3ddf9549ed1078200174132d892a195a0844e689d33c93e3152084f5c7af2b2",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "SW-duo.png": {
+          "bytes": 160670,
+          "sha256": "172e58d91eafd08bd0e61b863e77c08244c0ea10ad928aba8ca64374eededacb",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "HA": {
+      "files": {
+        "HA-walkthrough.mp4": {
+          "bytes": 734431,
+          "sha256": "7a12edbf0b6db173c1c48a34b4fe262f408f7a1d20744d7e48c85f2056b38ee7",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.466667,
+          "codec": "h264",
+          "silent": true
+        },
+        "HA-walkthrough.vtt": {
+          "bytes": 251,
+          "sha256": "143ba41ecc16e0c47a92a8bf8277a705454bbade79d900827f363f53d9f29e5f"
+        },
+        "HA-walkthrough.jpg": {
+          "bytes": 295181,
+          "sha256": "d856b1cd664087c7c7ebc41bbbddc8d38dbbfddcb1b81afd8a5d917d610a846e",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HA-walkthrough.png": {
+          "bytes": 474912,
+          "sha256": "85c0f7a43d7fcaa1f6493dcf724a3f0f0bbc0844d85454b2ce62cb97f5217292",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HA-example.png": {
+          "bytes": 194016,
+          "sha256": "e0f97a70ff1f3873ed27f531afa23a0f21f01355b69f4f21dbb9da355bd10580",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HA-result.png": {
+          "bytes": 198617,
+          "sha256": "68b1ca84d322bdba5cffc6f0128658b1cc0510780925123a0a4feb5c4827fc3f",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "HA-iphone.png": {
+          "bytes": 70522,
+          "sha256": "86a2d1d0d907933898bd6e283efb5477ff6b2d73c240ce0b478f80165f6aa3df",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "HA-android.png": {
+          "bytes": 72235,
+          "sha256": "1900f7865de257441d0ceff4d8a707b402d566115ed6f1d47ebd737ed4867e05",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "HA-tablet.png": {
+          "bytes": 109650,
+          "sha256": "92b1796d091f0b7ade4f739951c48d3209dfc375a0ff0285be08dc73a45c26ba",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "HA-duo.png": {
+          "bytes": 149285,
+          "sha256": "0fa0f16017bad094fbc11f71577a7a6aca693318533f5a51b9272dc29137fafc",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    },
+    "AM": {
+      "files": {
+        "AM-walkthrough.mp4": {
+          "bytes": 714577,
+          "sha256": "4f5137d0b535306f420636a12b129252b7a63e417f45f4a9de6a4d9d17002f05",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.666667,
+          "codec": "h264",
+          "silent": true
+        },
+        "AM-walkthrough.vtt": {
+          "bytes": 365,
+          "sha256": "2fab468107c966e94dd5b134f2a6998f6facf69d3f0587ec9e31b2df08aee4dd"
+        },
+        "AM-walkthrough.jpg": {
+          "bytes": 285958,
+          "sha256": "011a85816c380b45544a6459a68e8761c22d4dd39a1f1a1a5249e1ed6abb7575",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AM-walkthrough.png": {
+          "bytes": 509131,
+          "sha256": "fe7e95f247542ee867887f557898adb9e9bcb6e033bca92d689493997b7b5e2d",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AM-example.png": {
+          "bytes": 233927,
+          "sha256": "33d333afd2fb483591f4402278585eec3a5ba390786caad8677add6333469910",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AM-result.png": {
+          "bytes": 239458,
+          "sha256": "cf5c2b4d7f45d775107cc0b2e25f6d58f4462b9c7f2025125b3ff39fc8bab421",
+          "dimensions": [
+            1600,
+            900
+          ]
+        },
+        "AM-iphone.png": {
+          "bytes": 81360,
+          "sha256": "5ed9f095b19881418952de819bbc26f5b9a4e7562f7193baaed4e685a3fbe91d",
+          "dimensions": [
+            390,
+            844
+          ]
+        },
+        "AM-android.png": {
+          "bytes": 82983,
+          "sha256": "52202251d3fba31b5e7f8d8112d8fbc6f90c34aa642fe314d4e54e08293bd0aa",
+          "dimensions": [
+            412,
+            915
+          ]
+        },
+        "AM-tablet.png": {
+          "bytes": 129565,
+          "sha256": "d07d176d80548553d708a578b0bac9de49cf5ef2d99df45eb0bb81a8ab7000cc",
+          "dimensions": [
+            820,
+            1180
+          ]
+        },
+        "AM-duo.png": {
+          "bytes": 183675,
+          "sha256": "d5dee9d4d538bf6b1588453f00aa718a2ec7fdb52a2773587184295147ac546c",
+          "dimensions": [
+            1116,
+            864
+          ]
+        }
+      },
+      "initialEmpty": true,
+      "localeSampleExact": true,
+      "exportExact": true
+    }
+  }
+}

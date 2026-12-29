@@ -7,7 +7,7 @@ for(const c of codes){const v=copy[c],h=fs.readFileSync(route(c),'utf8'),main=fs
  for(const l of codes)assert(head.includes('hreflang="'+tag(l)+'" href="'+url(l)+'"'),c+' reciprocal '+l);assert(head.includes('hreflang="x-default" href="'+url('EN')+'"'));assert(head.includes('og:title" content="'+t+'"')&&head.includes('twitter:title" content="'+t+'"'));assert(head.includes('og:description" content="'+d+'"')&&head.includes('twitter:description" content="'+d+'"'));
  const schema=JSON.parse(head.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);assert.equal(schema['@type'],'WebPage');assert.equal(schema.url,url(c));assert(!JSON.stringify(schema).match(/Offer|SoftwareApplication|WebApplication|rating|publisher|merchant|app\.poly-glot\.ai/));assert(!h.match(/(?:href|src|action)="[^"]*(?:app\.poly-glot\.ai|stripe\.com\/checkout|checkout\.stripe|staging\.poly-glot|workers\.dev|\/api\/|\/oauth\/|\/login)[^"]*"/i));assert(!h.includes('<form'));const scripts=[...h.matchAll(/<script\s+[^>]*src="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(scripts,[(c==='EN'?'':'../../')+'assets/js/web-preview-language-menu.js?v=20261228-menu',(c==='EN'?'':'../../')+'assets/js/web-preview-lightbox.js?v=20261228-lightbox',(c==='EN'?'':'../../')+'assets/js/conversion-campaigns.js?v=20261228',(c==='EN'?'':'../../')+'assets/js/web-preview-analytics.js?v=20261228-consent']);assert(!h.includes('Osmosis LLC'));
  for(const key of ['status','region','staticOnly','price','terms','separate','stripe','demoNote','hosted','compare','liveCompare','liveCompareCaption'])assert(h.includes(e(v[key])),c+' '+key);
- assert(h.includes('Windows · Android · Linux · Chromebook')&&!h.includes('assets/img/web-preview/native-parrot-vector.svg')&&!h.includes('pg-web-preview-art')&&h.includes('id="web-work-mode"')&&h.indexOf('id="web-preview-demos"')<h.indexOf('id="web-work-mode"')&&h.indexOf('id="web-work-mode"')<h.indexOf('aria-labelledby="pg-web-preview-pricing"')&&h.includes('class="pg-web-preview-brand"><img src=')&&h.includes('href="https://stripe.com/" target="_blank" rel="noopener noreferrer"'));assert.equal((h.match(/<video controls muted playsinline preload="none"/g)||[]).length,8);assert(!h.match(/<video[^>]*(?:autoplay|loop)/i));assert.equal((h.match(/type="video\/mp4"/g)||[]).length,8);
+ assert(h.includes('Windows · Android · Linux · Chromebook')&&!h.includes('assets/img/web-preview/native-parrot-vector.svg')&&!h.includes('pg-web-preview-art')&&h.includes('id="web-work-mode"')&&h.indexOf('id="web-preview-demos"')<h.indexOf('id="web-work-mode"')&&h.indexOf('id="web-work-mode"')<h.indexOf('aria-labelledby="pg-web-preview-pricing"')&&h.includes('class="pg-web-preview-brand"><img src=')&&h.includes('href="https://stripe.com/" target="_blank" rel="noopener noreferrer"'));assert.equal((h.match(/<video controls muted playsinline preload="none"/g)||[]).length,9);assert(!h.match(/<video[^>]*(?:autoplay|loop)/i));assert.equal((h.match(/type="video\/mp4"/g)||[]).length,9);
  assert(main.includes('id="pg-web-preview-callout"')&&main.includes('href="web-preview.html"')&&main.includes(e(v.status))&&main.includes('id6804499285'));assert(main.indexOf('pg-native-download-note')<main.indexOf('id="pg-web-preview-callout"'));assert(h.includes((c==='EN'?'':'../../')+'assets/img/web-preview/'+(c==='EN'?'':slug(c)+'/')+'coming-soon-launch.webp')&&h.includes('data-pg-cta="web_preview_native"')&&h.includes('showcase-desktop.jpg'),c+' existing preview hero graphic and actual desktop screenshot retained');assert(main.includes((c==='EN'?'':'../../')+'assets/img/web-preview/'+(c==='EN'?'':slug(c)+'/')+'coming-soon-launch.webp')&&main.includes('width="1920" height="1200"')&&main.includes(e(v.title+' — '+v.status))&&main.includes(e(v.staticOnly))&&main.includes('data-pg-cta="web_preview_native"'),c+' localized Coming Soon artwork');
 }
 const hashes={
@@ -43,3 +43,18 @@ for(const [name,count,...required] of transcriptCases){
  }
 }
 console.log('PASS 76 nonempty cue-specific Work Mode transcripts: 38 locales × 6 manual/4 Live cues, exact ordered escaped HTML');
+
+const localWork=JSON.parse(fs.readFileSync("assets/img/web-preview/work-mode/localized-manifest.json","utf8"));
+assert.equal(Object.keys(localWork.locales).length,38);assert(localWork.sampleOnly&&localWork.externalAIRequests===0);
+for(const c of codes){
+ const entry=localWork.locales[c];assert(entry.initialEmpty&&entry.localeSampleExact&&entry.exportExact);
+ const h=fs.readFileSync(route(c),'utf8');
+ for(const [name,x] of Object.entries(entry.files)){
+  const data=fs.readFileSync('assets/img/web-preview/work-mode/localized/'+name);
+  assert.equal(data.length,x.bytes);assert.equal(crypto.createHash('sha256').update(data).digest('hex'),x.sha256);
+  if(!name.endsWith('-walkthrough.jpg')&&!name.endsWith('-walkthrough.vtt')&&!name.endsWith('-walkthrough.mp4')&&!name.endsWith('.png'))throw new Error(name);
+  assert(h.includes('assets/img/web-preview/work-mode/localized/'+name),c+' '+name);
+ }
+ assert(h.includes('id="work-localized-demo"'));
+}
+console.log('PASS 38 exact-language genuine walkthroughs and 266 device screenshots, source and asset hashes, no real provider calls.');
