@@ -5156,6 +5156,7 @@ function _demoStart() {
       msgs.scrollTop = msgs.scrollHeight;
 
       // Get answer and respond
+      var workTopic = window.PGWorkModeDocs?.lookup(q, _chatLang());
       var answer = findAnswer(q);
       var delay = 500 + Math.floor(Math.random() * 600);
       setTimeout(function() {
@@ -5163,12 +5164,21 @@ function _demoStart() {
         if (typing) typing.remove();
         var botDiv = document.createElement('div');
         botDiv.className = 'pgChat-msg bot';
+        if (workTopic) { botDiv.dataset.pgWorkReply='true'; answer=answerWithGuides('work mode'); }
         botDiv.innerHTML = '<div class="pgChat-avatar"><img src="assets/img/icon-128.png" alt="" loading="lazy" decoding="async"></div><div class="pgChat-text">' + renderMd(answer) + '</div>';
         msgs.appendChild(botDiv);
         msgs.scrollTop = msgs.scrollHeight;
       }, delay);
     }
   };
+
+  // Work is a localized knowledge topic; keep an existing answer in sync
+  // without altering the user's message, issuing a request, or resetting history.
+  window.addEventListener('pg:languagechange', function(){
+    document.querySelectorAll('[data-pg-work-reply] .pgChat-text').forEach(function(row){
+      row.innerHTML=renderMd(answerWithGuides('work mode'));
+    });
+  });
 
   // SECURITY: Input event handler (prevent paste bombs)
   var chatInput = document.getElementById('pgChat-input');
@@ -13206,7 +13216,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <script defer src="assets/js/workspace-recovery-copy.js?v=20261213"></script>
 <script defer src="assets/js/provider-access-copy.js?v=20261222-compact"></script>
 <script defer src="assets/js/ai-security-chat-locales.js?v=20261228-security"></script>
-<script defer src="assets/js/work-mode-docs.js?v=20261228-1"></script>
+<script defer src="assets/js/work-mode-docs.js?v=20261228-outcome-1"></script>
 <script defer src="assets/js/chatbot-provider-updates.js?v=20261228-work-mode1"></script>
 <link rel="stylesheet" href="assets/css/current-ui-preview.css?v=20261225-mac-aperture">
 <script defer src="assets/js/current-ui-preview.js?v=20261222-build1224-1225"></script>
