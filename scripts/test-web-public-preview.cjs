@@ -24,3 +24,22 @@ console.log('PASS 15 exact Simplified Chinese media assets; new versioned social
 for(const c of ["ZH","FI"]){const prefix=slug(c),root=path.join("assets/img/web-preview",prefix),receipt=JSON.parse(fs.readFileSync(path.join(root,"media-receipt.json")));assert.equal(receipt.locale,c);assert.equal(Object.keys(receipt.sha256).length,15);const html=fs.readFileSync(route(c),"utf8");for(const [f,h] of Object.entries(receipt.sha256)){assert.equal(crypto.createHash("sha256").update(fs.readFileSync(path.join(root,f))).digest("hex"),h);assert(html.includes("assets/img/web-preview/"+prefix+"/"+f),c+" "+f);}}console.log("PASS Finnish and Chinese actual media references and 30 hashes");
 
 const workManifest=JSON.parse(fs.readFileSync("assets/img/web-preview/work-mode/manifest.json","utf8"));assert(workManifest.sampleOnly&&workManifest.externalAIRequests===0);for(const [name,receipt] of Object.entries(workManifest.files)){const data=fs.readFileSync("assets/img/web-preview/work-mode/"+name);assert.equal(data.length,receipt.bytes);assert.equal(crypto.createHash("sha256").update(data).digest("hex"),receipt.sha256);}for(const c of codes){const h=fs.readFileSync(route(c),"utf8");for(const name of Object.keys(workManifest.files))assert(h.includes("assets/img/web-preview/work-mode/"+name),c+" "+name);assert(h.includes("srclang=\"en\"")&&h.includes("kind=\"captions\""));}console.log("PASS 38 routes reference exact 13 new Work Mode media assets, captions, and all verified hashes");
+
+const transcriptCases=[
+ ['work-document-manual',6,'Return and paste sample replies; no provider requests','Export the reviewed Markdown deliverable'],
+ ['work-code-live-preview',4,'Optional Live Compare preview—local fixture only','Stream two clearly simulated responses']
+];
+for(const [name,count,...required] of transcriptCases){
+ const vtt=fs.readFileSync('assets/img/web-preview/work-mode/'+name+'.vtt','utf8');
+ const cues=Array.from(vtt.matchAll(/^\d\d:\d\d:\d\d\.\d{3} --> [^\r\n]+\r?\n([^\r\n]+(?:\r?\n(?!\r?\n)[^\r\n]+)*)/gm),m=>m[1].trim().replace(/\r?\n/g,' '));
+ assert.equal(cues.length,count,name+' cue count');for(const cue of required)assert(cues.includes(cue),name+' distinct sample workflow cue');
+ for(const c of codes){
+  const h=fs.readFileSync(route(c),'utf8'),videoStart=h.indexOf('work-mode/'+name+'.mp4');
+  assert(videoStart>=0,c+' '+name);
+  const article=h.slice(videoStart,h.indexOf('</article>',videoStart));
+  const transcript=article.match(/<details lang="en"><summary>English transcript<\/summary><p>([^<]+)<\/p><\/details>/);
+  assert(transcript,c+' '+name+' nonempty escaped transcript');
+  assert.equal(transcript[1],e(cues.join(' · ')),c+' '+name+' exact ordered VTT cue text');
+ }
+}
+console.log('PASS 76 nonempty cue-specific Work Mode transcripts: 38 locales × 6 manual/4 Live cues, exact ordered escaped HTML');
