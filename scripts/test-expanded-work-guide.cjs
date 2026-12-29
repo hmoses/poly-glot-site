@@ -2,6 +2,10 @@
 const assert=require('node:assert/strict'),{chromium,webkit}=require('playwright'),guide=require('../assets/js/expanded-work-guide.json'),walk=require('../assets/js/work-walkthrough-preview.json'),copy=require('../assets/js/web-preview-copy.js');
 const base=(process.env.PG_TEST_URL||'http://127.0.0.1:18983/').replace(/\/$/,'')+'/',file=l=>l==='EN'?'web-preview.html':'lang/'+({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase())+'/web-preview.html';
 assert.equal(Object.keys(guide).length,38);
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),media=path.resolve(__dirname,'../assets/img/web-preview/expanded-work'),receipt=require('../assets/img/web-preview/expanded-work/guide/receipt.json');
+assert.equal(receipt.sampleOnly,true);assert.equal(receipt.externalAIRequests,0);assert.equal(receipt.captionLocales,38);assert.equal(receipt.localeOfRecording,'EN');assert.equal(Object.keys(receipt.frames).length,16);
+const hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');for(const [name,r] of Object.entries(receipt.frames)){assert.match(name,/^(mobile|desktop)-0[1-8]\.png$/);const p=path.join(media,'guide',name);assert.equal(fs.statSync(p).size,r.bytes);assert.equal(hash(p),r.sha256);}
+assert.equal(hash(path.join(media,'expanded-work-preview.mp4')),receipt.video.sha256);
 (async()=>{for(const [engine,width] of [[chromium,390],[webkit,1280]]){let b=await engine.launch();try{let external=[],count=0;
 for(const [l,row] of Object.entries(guide)){if(count++>0&&count%6===1){await b.close();b=await engine.launch();}const c=await b.newContext({viewport:{width,height:844},reducedMotion:'reduce',serviceWorkers:'block'});await c.route('**/*',r=>{if(r.request().url().startsWith(base))return r.continue();external.push(r.request().url());return r.abort()});const p=await c.newPage();
  await p.goto(base+file(l),{waitUntil:'domcontentloaded'});const g=p.locator('#work-interactive-guide'),prev=g.locator('[data-guide-prev]'),next=g.locator('[data-guide-next]'),img=g.locator('picture img');
