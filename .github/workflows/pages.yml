@@ -24,6 +24,7 @@ jobs:
       - name: Build and verify localized acquisition landing pages
         run: |
           node scripts/build-localized-landings.cjs
+          node scripts/test-four-card-work-media.cjs
           node scripts/test-acquisition.cjs
           python3 scripts/global-search-distribution.py
           node scripts/test-web-public-preview.cjs

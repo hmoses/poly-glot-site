@@ -1,0 +1,20 @@
+'use strict';
+// Import only a complete, verified source capture. Never copy a partial locale set.
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const ROOT=path.resolve(__dirname,'..'),SOURCE='1d52907516c8ac95d0b1e3a614a7ccf9fcd5bdce',codes=Object.keys(require('../assets/js/ai-work-names.json'));
+const dest=path.join(ROOT,'assets/img/web-preview/expanded-work/localized');
+const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+function readRegular(p){assert(fs.lstatSync(p).isFile()&&!fs.lstatSync(p).isSymbolicLink(),'not a regular file: '+p);return fs.readFileSync(p)}
+function verify(dir){
+ const m=JSON.parse(readRegular(path.join(dir,'manifest.json')));assert.equal(m.source,SOURCE,'wrong capture source');assert.equal(m.complete,true,'incomplete locale manifest');assert.equal(m.sampleOnly,true);assert.equal(m.externalAIRequests,0);assert.deepEqual(Object.keys(m.locales).sort(),codes.slice().sort());
+ for(const l of codes){const v=m.locales[l],folder=path.join(dir,l);assert(fs.lstatSync(folder).isDirectory()&&!fs.lstatSync(folder).isSymbolicLink());assert.equal(v.locale,l);assert(v.note?.trim()&&v.caption?.trim());assert.equal(v.video,'desktop.mp4');assert.equal(v.poster,'desktop-01.png');assert.equal(v.frames.length,8);
+ const expected=new Set([v.video]);for(let n=1;n<=8;n++){const f=v.frames[n-1],id=String(n).padStart(2,'0');assert.equal(f.step,n);for(const device of ['desktop','mobile']){assert.equal(f[device],device+'-'+id+'.png');expected.add(f[device]);const c=f[device+'Continuation'];if(c){assert([3,6].includes(n));assert.equal(c,device+'-'+id+'b.png');expected.add(c)}}}
+ assert.deepEqual(Object.keys(v.files).sort(),[...expected].sort(),'unreferenced/missing files '+l);
+ for(const name of expected){const b=readRegular(path.join(folder,name)),r=v.files[name];assert.equal(b.length,r.bytes,l+'/'+name);assert.equal(sha(b),r.sha256,l+'/'+name);if(name.endsWith('.png')){assert(b.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex')));const dims=name.startsWith('mobile')?[780,1688]:[1280,720];assert.deepEqual([r.width,r.height],dims);assert.deepEqual([b.readUInt32BE(16),b.readUInt32BE(20)],dims);}else{assert.deepEqual([r.width,r.height],[1920,1080]);assert(r.duration>=20&&r.duration<=40,'unexpected recorded duration '+l);assert.equal(b.subarray(4,8).toString(),'ftyp');}}
+ const receipt=JSON.parse(readRegular(path.join(folder,'receipt.json')));assert.equal(receipt.source,SOURCE);assert.equal(receipt.locale,l);assert.equal(receipt.syntheticOnly,true);assert.equal(receipt.externalAIRequests,0);assert.deepEqual(receipt.frames.map(f=>f.file).sort(),[...expected].sort());for(const f of receipt.frames)assert.equal(f.sha256,v.files[f.file].sha256);assert(receipt.rangeChecks?.length>=4,'missing capture range proofs '+l);
+ }
+ return m;
+}
+function install(dir,m){assert.equal(fs.realpathSync(dir)===fs.realpathSync(dest),false,'capture source must be separate');const temp=fs.mkdtempSync(path.join(path.dirname(dest),'.four-card-media-'));try{for(const l of codes){fs.mkdirSync(path.join(temp,l));for(const name of Object.keys(m.locales[l].files))fs.copyFileSync(path.join(dir,l,name),path.join(temp,l,name));}fs.copyFileSync(path.join(dir,'manifest.json'),path.join(temp,'manifest.json'));const backup=path.join(path.dirname(ROOT),path.basename(ROOT)+'-previous-work-media');assert(!fs.existsSync(backup),'existing backup; resolve explicitly');fs.renameSync(dest,backup);try{fs.renameSync(temp,dest);}catch(e){fs.renameSync(backup,dest);throw e;}console.log('Installed exact complete capture; previous media retained at',backup,'(outside site checkout)');}catch(e){fs.rmSync(temp,{recursive:true,force:true});throw e;}}
+if(require.main===module){const dir=path.resolve(process.argv[2]||'');assert(process.argv[2],'usage: node scripts/import-four-card-work-media.cjs <capture-directory> [--install]');const m=verify(dir);console.log('Verified complete 38-locale source',SOURCE);if(process.argv.includes('--install'))install(dir,m);}
+module.exports={verify,SOURCE};
