@@ -29,13 +29,13 @@ function generate(){const rows=data(),p=path.join(ROOT,'index.html');let h=fs.re
  // Existing navigation menu, shared by mobile and desktop.
  if(!h.includes('data-work-coming-nav'))h=h.replace('<li><a href="#pg-compare-guide"','<li><a href="#pg-ai-work-coming-soon" data-work-coming-nav data-no-translate>'+e(rows.EN.menu)+'</a></li><li><a href="#pg-compare-guide"',1);
  h=h.replace(marker,marker+'\n<!-- PG_WORK_COMING_SOON_START -->\n'+section('EN','',rows)+'\n<!-- PG_WORK_COMING_SOON_END -->');
- h=h.replace('</body>','<script defer src="assets/js/work-coming-soon.js?v=20261230-save-later"></script></body>');fs.writeFileSync(p,h);
+ h=h.replace('</body>','<script defer src="assets/js/work-coming-soon.js?v=20261230-live-available"></script></body>');fs.writeFileSync(p,h);
  for(const l of Object.keys(rows).filter(c=>c!=='EN')){const p=path.join(ROOT,'lang',slug(l),'index.html');let h=fs.readFileSync(p,'utf8');
   h=h.replace(/\s*<!-- PG_WORK_COMING_SOON_START -->[\s\S]*?<!-- PG_WORK_COMING_SOON_END -->/,'');
   h=h.replace(/web-preview\.css\?v=[a-z0-9-]+/gi,'web-preview.css?v=20261230-save-later');
   const start=h.indexOf('<section id="pg-web-preview-callout"');assert(start>=0,l);const end=h.indexOf('</section>',start)+10;assert(end>start,l);h=h.slice(0,end)+'\n<!-- PG_WORK_COMING_SOON_START -->\n'+section(l,'../../',rows)+'\n<!-- PG_WORK_COMING_SOON_END -->'+h.slice(end);h=h.replace(/<nav class="pg-work-locale-nav"[^>]*>[\s\S]*?<\/nav>/,'').replace(/<script defer src="\.\.\/\.\.\/assets\/js\/work-coming-soon\.js[^"]*"><\/script>/,'');
   h=h.replace(/(<a class="pg-locale-brand"[^>]*>[\s\S]*?<\/a>)/,'$1<nav class="pg-work-locale-nav" aria-label="'+e(rows[l].menu)+'"><a href="#pg-ai-work-coming-soon" data-work-coming-nav>'+e(rows[l].menu)+'</a> <a href="#pg-web-preview-callout">'+e(preview[l].cta)+'</a></nav>');
-  h=h.replace('</body>','<script defer src="../../assets/js/work-coming-soon.js?v=20261230-save-later"></script></body>');fs.writeFileSync(p,h);
+  h=h.replace('</body>','<script defer src="../../assets/js/work-coming-soon.js?v=20261230-live-available"></script></body>');fs.writeFileSync(p,h);
  }
  const runtime='(function(){\'use strict\';const rows='+JSON.stringify(rows)+';'+fs.readFileSync(path.join(ROOT,'scripts/work-coming-soon-runtime.js'),'utf8')+'})();\n';
  fs.writeFileSync(path.join(ROOT,'assets/js/work-coming-soon.js'),runtime);
