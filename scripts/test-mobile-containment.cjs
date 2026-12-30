@@ -37,20 +37,20 @@ const widths=[320,375,390,430],slug=l=>({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toL
    for(const x of results.children)assert(inside(x.box,results.card.x,results.card.right)&&x.scroll<=x.client+2,JSON.stringify({l,width,x}));
    for(const x of results.textBounds)assert(inside(x,results.card.x,results.card.right),JSON.stringify({l,width,x}));
    assert(results.heading.trim());assert(results.dir===(['AR','HE'].includes(l)?'rtl':'ltr'));
-   assert(inside(results.sticky)&&inside(results.chat));assert(results.sticky.h>=44&&results.chat.w>=44&&results.chat.h>=44);
-   assert(results.sticky.right+12<=results.chat.x+1&&Math.abs(results.sticky.bottom-results.chat.bottom)<=1,JSON.stringify({l,width,results}));
+   assert.equal(results.sticky.h,0);assert(inside(results.chat)&&results.chat.w>=44&&results.chat.h>=44);
+   assert.equal(results.sticky.w,0);
    assert(results.sticky.bottom<=results.vh-10&&results.chat.bottom<=results.vh-10);
-   assert(results.stickyHit&&results.chatHit,JSON.stringify({l,width,results}));
+   assert(results.chatHit,JSON.stringify({l,width,results}));
    assert(results.padding>=results.sticky.h+12&&results.padding>=results.chat.h+12);
    assert(results.href.includes('id6804499285')&&results.footerHref.includes('id6804499285'));
    assert(results.gap>=0&&results.gap<=20&&results.opacity==='1'&&results.transform==='none',JSON.stringify({l,width,results}));
   }
-  console.log('PASS',engine.name(),l,'320/375/390/430 actual card/text + sticky/chat + feature containment');
+  console.log('PASS',engine.name(),l,'320/375/390/430 actual card/text + hidden sticky download/chat + feature containment');
  }
  // Actual chat control opens/closes; no provider request, no download link click.
  await p.locator('#pgChat-bubble').click();await p.waitForFunction(()=>document.querySelector('#pgChat-window').classList.contains('open'));
  assert(await p.locator('.pg-sticky-download').isHidden());const rect=await p.locator('#pgChat-window').boundingBox();assert(rect.x>=0&&rect.x+rect.width<=430&&rect.y>=0&&rect.y+rect.height<=844);
- await p.evaluate(()=>pgChat.toggle());await p.waitForFunction(()=>!document.querySelector('#pgChat-window').classList.contains('open'));assert(await p.locator('.pg-sticky-download').isVisible());
+ await p.evaluate(()=>pgChat.toggle());await p.waitForFunction(()=>!document.querySelector('#pgChat-window').classList.contains('open'));assert(await p.locator('.pg-sticky-download').isHidden());
  // Cold native homepage representative locales, and all server-rendered landing routes.
  for(const l of ['EN','DE','JA','AR','HE']){await p.setViewportSize({width:375,height:667});await p.goto(base+'?lang='+l,{waitUntil:'domcontentloaded'});await p.waitForFunction(l=>window.PGProductFacts?.lang()===l,l);assert(await p.evaluate(()=>{let r=document.querySelector('#pg-final-cta').getBoundingClientRect();return r.left>=12&&r.right<=document.documentElement.clientWidth-12}));}
  for(const [i,l] of langs.entries()){if(l==='EN')continue;await p.setViewportSize({width:i%2?320:430,height:844});let resp=await p.goto(base+'lang/'+slug(l)+'/',{waitUntil:'domcontentloaded'});assert(resp.ok());assert(await p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+2));assert(await p.locator('.pg-locale-download').count()>0);for(const a of await p.locator('.pg-locale-download').all()){let box=await a.boundingBox();if(box)assert(box.x>=-1&&box.x+box.width<=await p.evaluate(()=>document.documentElement.clientWidth)+1&&box.height>=44);}}

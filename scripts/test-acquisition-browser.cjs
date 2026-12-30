@@ -16,7 +16,7 @@ const base=process.env.PG_TEST_URL||'http://127.0.0.1:8897';
    if(code==='EN')await page.waitForFunction(()=>window.PGAcquisitionCopy&&window._pgI18n);
    const state=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth-innerWidth,cta:document.querySelector('.hero-primary-download,.pg-locale-download').getBoundingClientRect().height,sticky:document.querySelector('.pg-sticky-download')?getComputedStyle(document.querySelector('.pg-sticky-download')).display:null,heading:document.querySelector('h1').innerText}));
    assert(state.overflow<=3&&state.cta>=44&&state.heading,JSON.stringify({width,code,state}));
-   if(code==='EN')assert.equal(state.sticky==='none',width>768);
+   if(code==='EN')assert.equal(state.sticky,'none');
   }
  }
  // Test actual outbound links with no Apple or GA requests. Approved CPP remains separate.
