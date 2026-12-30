@@ -9481,7 +9481,7 @@ html:root #gallery-mac #macScreen-askanyai .mac-ask-body > div:nth-child(7){
     <h2 class="section-title" data-i18n="fqH">Common Questions</h2>
 
     <div class="faq-list">
-<div class="pg-premium-faq" data-no-translate><details data-pg-work data-no-translate id="pg-work-mode-docs" class="pg-compact-details"><summary data-pg-work-copy="0">AI Work — coming soon</summary><div style="padding:12px;overflow-wrap:anywhere"><p data-pg-work-copy="1"></p><p data-pg-work-copy="2"></p><p data-pg-work-copy="4"></p><p data-pg-work-fees></p><ul data-pg-work-providers style="padding-inline-start:1.3rem"></ul><div data-pg-expanded data-no-translate style="overflow-wrap:anywhere"></div></div></details>
+<div class="pg-premium-faq" data-no-translate><details data-pg-work data-no-translate id="pg-work-mode-docs" class="pg-compact-details"><summary data-pg-work-copy="0">AI Work — available on the web</summary><div style="padding:12px;overflow-wrap:anywhere"><p data-pg-work-copy="1"></p><p data-pg-work-copy="2">Work, templates and Manual Compare are available in the web trial. Native AI Work is coming after Apple approval. Web Live Compare is not enabled; demos are simulated.</p><p data-pg-work-copy="4"></p><p data-pg-work-fees></p><ul data-pg-work-providers style="padding-inline-start:1.3rem"></ul><div data-pg-expanded data-no-translate style="overflow-wrap:anywhere"></div></div></details>
 <details><summary><span data-no-translate data-pg-story="6" >What if an AI provider changes its pricing or access?</span></summary><div><p data-no-translate data-pg-story="3" >Models, prices and access rules change. Keep your prompts and templates in one workspace, and choose among supported providers and connection methods. Provider availability and usage limits may change.</p></div></details>
 <details><summary data-pg-premium="3">Can I use my existing AI accounts?</summary><div><p data-pg-compact="2">On iPhone and iPad, open supported AI apps and use your existing AI accounts and subscriptions.</p><p data-pg-compact="3">Smart Send · Browser handoff (including Mac) uses provider web access; free access may not include your paid app benefits.</p><p data-pg-compact="1">AI accounts, subscriptions and usage limits are separate.</p></div></details>
 <details><summary><span data-no-translate data-pg-story="7" >Do I need an API key?</span></summary><div><p data-pg-fact="standard">Standard Compare uses app or browser handoff: send one prompt to selected AI services, then collect and compare their responses. Handoff requires no API key; provider accounts and limits may apply. Copy the AI’s answer, return to Poly-Glot and select Paste response for that AI.</p><p data-pg-compact="4">Live Compare streams answers through OpenRouter or your own relay. Separate API charges may apply.</p></div></details>
@@ -11924,7 +11924,7 @@ function _demoStart() {
       <option value="How much does it cost?">Pricing</option>
       <option value="Which AI providers?">Which AIs?</option>
       <option value="AI provider access">Use your favorite AIs — free or paid</option>
-      <option value="Work Mode">AI Work — coming soon</option>
+      <option value="Work Mode">AI Work — available on the web</option>
       <option value="Latest workflow updates">Latest workflow updates</option>
       <option value="How does it work?">How it works</option>
       <option value="Free plan">Subscription after trial</option>
@@ -12343,7 +12343,7 @@ function _demoStart() {
     var lang=_chatLang(),labels=window._pgChatI18n?window._pgChatI18n.getTopics(lang):{};
     var live=window.PGProductFacts?window.PGProductFacts.current().live[0]:"Live Compare";
     var magic=window._pgMagicStudioChatTopic?window._pgMagicStudioChatTopic():"Magic Studio";
-    var topics=[["work mode",window.PGWorkModeDocs?.copy?.[window.PGWorkModeDocs.key(lang)]?.[0]||"AI Work — coming soon"],["provider access",labels._providerAccess||"AI provider access"],["latest workflow updates",labels._latestWorkflow||"Latest workflow updates"],["compare",labels._compare||"Compare Mode"],["live compare",live],["magic studio",magic],["template",labels._templates||"Templates"],["language",labels._languages||"Languages"],["how much",labels._pricing||"Pricing"],["mcp",labels._mcp||"MCP"],["AI security",labels._aiSecurity||"AI security"],["support",labels._support||"Support"]];
+    var topics=[["work mode",window.PGWorkModeDocs?.copy?.[window.PGWorkModeDocs.key(lang)]?.[0]||"AI Work — available on the web"],["provider access",labels._providerAccess||"AI provider access"],["latest workflow updates",labels._latestWorkflow||"Latest workflow updates"],["compare",labels._compare||"Compare Mode"],["live compare",live],["magic studio",magic],["template",labels._templates||"Templates"],["language",labels._languages||"Languages"],["how much",labels._pricing||"Pricing"],["mcp",labels._mcp||"MCP"],["AI security",labels._aiSecurity||"AI security"],["support",labels._support||"Support"]];
     var div=document.createElement("div");div.className="pgChat-suggestions";
     topics.forEach(function(row){var b=document.createElement("button");b.type="button";b.dataset.topic=row[0];b.textContent=row[1];b.setAttribute("onclick","pgChat.ask(this.textContent)");div.appendChild(b);});
     return div.outerHTML;

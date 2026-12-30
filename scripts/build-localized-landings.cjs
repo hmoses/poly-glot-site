@@ -5,6 +5,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),asse
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8'),write=(p,s)=>{const dst=path.join(root,p);fs.mkdirSync(path.dirname(dst),{recursive:true});fs.writeFileSync(dst,s);};
 const labels=require('../assets/js/acquisition-copy.js');
 const preview=require('./build-web-preview.cjs');
+const workActive=require('../assets/js/work-active-status.json');
 const premium=require('../assets/js/premium-copy.json');
 const story=require('../assets/js/story-copy.json');
 const chatWindow={};vm.runInNewContext(read('assets/js/chat-i18n.js'),{window:chatWindow});
@@ -28,7 +29,7 @@ for(const {code} of LANGS){assert(labels[code]?.length===5&&compact[code]?.lengt
 const dir=(code,relative)=>'<div class="pg-locale-list">'+LANGS.map(l=>'<a lang="'+tag(l.code)+'" hreflang="'+tag(l.code)+'" href="'+(l.code==='EN'?relative:relative+'lang/'+slug(l.code)+'/')+'">'+e(tag(l.code).toUpperCase())+'</a>').join('')+'</div>';
 const homeLinks='<details class="pg-locale-directory"><summary data-pg-acquisition="4" data-no-translate>Languages</summary>'+dir('EN','./')+'</details>';
 function insert(s,start,end,content){const rx=new RegExp('<!-- '+start+' -->[\\s\\S]*?<!-- '+end+' -->');assert(rx.test(s),start);return s.replace(rx,'<!-- '+start+' -->\n'+content+'\n<!-- '+end+' -->');}
-let home=read('index.html');home=insert(home,'PG_HREFLANG_START','PG_HREFLANG_END',alternates);home=insert(home,'PG_LOCALE_DIRECTORY_START','PG_LOCALE_DIRECTORY_END',homeLinks);home=insert(home,'PG_WEB_PREVIEW_START','PG_WEB_PREVIEW_END',preview.callout('EN'));write('index.html',home);
+let home=read('index.html');home=home.replace(/AI Work — coming soon/g,workActive.EN.title);home=insert(home,'PG_HREFLANG_START','PG_HREFLANG_END',alternates);home=insert(home,'PG_LOCALE_DIRECTORY_START','PG_LOCALE_DIRECTORY_END',homeLinks);home=insert(home,'PG_WEB_PREVIEW_START','PG_WEB_PREVIEW_END',preview.callout('EN'));write('index.html',home);
 for(const {code} of LANGS){if(code==='EN')continue;
  const v=story[code],l=labels[code],c=compact[code],p=policy[code],rtl=['AR','HE'].includes(code),lang=tag(code),url=href(code);
  const desc=v[1]+' '+c[1],back='../../?lang='+code,store='https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&ct=pg-product-site&mt=8';
