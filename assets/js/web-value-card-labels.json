@@ -1,0 +1,230 @@
+{
+  "EN": {
+    "availableBadge": "Available now",
+    "planHeading": "Your AI plans",
+    "compareHeading": "Compare perspectives",
+    "liveHeading": "Live Compare preview"
+  },
+  "ES": {
+    "availableBadge": "Disponible ahora",
+    "planHeading": "Tus planes de IA",
+    "compareHeading": "Compara perspectivas",
+    "liveHeading": "Vista previa de comparación en directo"
+  },
+  "FR": {
+    "availableBadge": "Disponible maintenant",
+    "planHeading": "Vos offres IA",
+    "compareHeading": "Comparez les perspectives",
+    "liveHeading": "Aperçu de la comparaison en direct"
+  },
+  "DE": {
+    "availableBadge": "Jetzt verfügbar",
+    "planHeading": "Deine KI-Abos",
+    "compareHeading": "Perspektiven vergleichen",
+    "liveHeading": "Live-Vergleich Vorschau"
+  },
+  "IT": {
+    "availableBadge": "Disponibile ora",
+    "planHeading": "I tuoi piani IA",
+    "compareHeading": "Confronta prospettive",
+    "liveHeading": "Anteprima confronto in tempo reale"
+  },
+  "PT": {
+    "availableBadge": "Disponível agora",
+    "planHeading": "Seus planos de IA",
+    "compareHeading": "Compare perspectivas",
+    "liveHeading": "Prévia da comparação ao vivo"
+  },
+  "NL": {
+    "availableBadge": "Nu beschikbaar",
+    "planHeading": "Je AI-abonnementen",
+    "compareHeading": "Vergelijk perspectieven",
+    "liveHeading": "Voorbeeld live vergelijken"
+  },
+  "RU": {
+    "availableBadge": "Уже доступно",
+    "planHeading": "Ваши ИИ-подписки",
+    "compareHeading": "Сравните точки зрения",
+    "liveHeading": "Демо сравнения в реальном времени"
+  },
+  "ZH": {
+    "availableBadge": "现已可用",
+    "planHeading": "您的 AI 套餐",
+    "compareHeading": "比较不同观点",
+    "liveHeading": "实时比较预览"
+  },
+  "ZH_TW": {
+    "availableBadge": "現已可用",
+    "planHeading": "您的 AI 方案",
+    "compareHeading": "比較不同觀點",
+    "liveHeading": "即時比較預覽"
+  },
+  "JA": {
+    "availableBadge": "利用可能",
+    "planHeading": "ご利用中のAIプラン",
+    "compareHeading": "視点を比較",
+    "liveHeading": "ライブ比較プレビュー"
+  },
+  "KO": {
+    "availableBadge": "지금 이용 가능",
+    "planHeading": "내 AI 요금제",
+    "compareHeading": "관점 비교",
+    "liveHeading": "실시간 비교 미리보기"
+  },
+  "AR": {
+    "availableBadge": "متاح الآن",
+    "planHeading": "خطط الذكاء الاصطناعي الخاصة بك",
+    "compareHeading": "قارن وجهات النظر",
+    "liveHeading": "معاينة المقارنة المباشرة"
+  },
+  "HI": {
+    "availableBadge": "अब उपलब्ध",
+    "planHeading": "आपकी एआई योजनाएँ",
+    "compareHeading": "दृष्टिकोणों की तुलना",
+    "liveHeading": "लाइव तुलना का पूर्वावलोकन"
+  },
+  "BN": {
+    "availableBadge": "এখন উপলব্ধ",
+    "planHeading": "আপনার এআই প্ল্যান",
+    "compareHeading": "দৃষ্টিভঙ্গি তুলনা",
+    "liveHeading": "লাইভ তুলনার প্রিভিউ"
+  },
+  "TR": {
+    "availableBadge": "Şimdi kullanılabilir",
+    "planHeading": "Yapay zekâ planlarınız",
+    "compareHeading": "Bakış açılarını karşılaştırın",
+    "liveHeading": "Canlı karşılaştırma önizlemesi"
+  },
+  "PL": {
+    "availableBadge": "Już dostępne",
+    "planHeading": "Twoje plany AI",
+    "compareHeading": "Porównaj perspektywy",
+    "liveHeading": "Podgląd porównania na żywo"
+  },
+  "SV": {
+    "availableBadge": "Tillgängligt nu",
+    "planHeading": "Dina AI-abonnemang",
+    "compareHeading": "Jämför perspektiv",
+    "liveHeading": "Förhandsvisning av livejämförelse"
+  },
+  "NO": {
+    "availableBadge": "Tilgjengelig nå",
+    "planHeading": "Dine KI-abonnementer",
+    "compareHeading": "Sammenlign perspektiver",
+    "liveHeading": "Forhåndsvisning av direktesammenligning"
+  },
+  "DA": {
+    "availableBadge": "Tilgængelig nu",
+    "planHeading": "Dine AI-abonnementer",
+    "compareHeading": "Sammenlign perspektiver",
+    "liveHeading": "Forhåndsvisning af live-sammenligning"
+  },
+  "FI": {
+    "availableBadge": "Saatavilla nyt",
+    "planHeading": "Tekoälytilauksesi",
+    "compareHeading": "Vertaa näkökulmia",
+    "liveHeading": "Reaaliaikaisen vertailun esikatselu"
+  },
+  "EL": {
+    "availableBadge": "Διαθέσιμο τώρα",
+    "planHeading": "Οι συνδρομές ΤΝ σας",
+    "compareHeading": "Συγκρίνετε οπτικές",
+    "liveHeading": "Προεπισκόπηση ζωντανής σύγκρισης"
+  },
+  "HE": {
+    "availableBadge": "זמין עכשיו",
+    "planHeading": "מינויי ה-AI שלך",
+    "compareHeading": "השווה נקודות מבט",
+    "liveHeading": "תצוגה מקדימה של השוואה חיה"
+  },
+  "ID": {
+    "availableBadge": "Tersedia sekarang",
+    "planHeading": "Paket AI Anda",
+    "compareHeading": "Bandingkan perspektif",
+    "liveHeading": "Pratinjau perbandingan langsung"
+  },
+  "MS": {
+    "availableBadge": "Tersedia sekarang",
+    "planHeading": "Pelan AI anda",
+    "compareHeading": "Bandingkan perspektif",
+    "liveHeading": "Pratonton perbandingan langsung"
+  },
+  "TH": {
+    "availableBadge": "พร้อมใช้งานแล้ว",
+    "planHeading": "แผน AI ของคุณ",
+    "compareHeading": "เปรียบเทียบมุมมอง",
+    "liveHeading": "ตัวอย่างการเปรียบเทียบสด"
+  },
+  "VI": {
+    "availableBadge": "Đã có sẵn",
+    "planHeading": "Các gói AI của bạn",
+    "compareHeading": "So sánh góc nhìn",
+    "liveHeading": "Xem trước so sánh trực tiếp"
+  },
+  "UK": {
+    "availableBadge": "Уже доступно",
+    "planHeading": "Ваші підписки ШІ",
+    "compareHeading": "Порівняйте погляди",
+    "liveHeading": "Попередній перегляд порівняння наживо"
+  },
+  "CS": {
+    "availableBadge": "Nyní dostupné",
+    "planHeading": "Vaše předplatná AI",
+    "compareHeading": "Porovnejte pohledy",
+    "liveHeading": "Náhled živého porovnání"
+  },
+  "RO": {
+    "availableBadge": "Disponibil acum",
+    "planHeading": "Abonamentele tale AI",
+    "compareHeading": "Compară perspective",
+    "liveHeading": "Previzualizare comparare în timp real"
+  },
+  "HU": {
+    "availableBadge": "Már elérhető",
+    "planHeading": "AI-előfizetéseid",
+    "compareHeading": "Hasonlíts össze nézőpontokat",
+    "liveHeading": "Élő összehasonlítás előnézete"
+  },
+  "SK": {
+    "availableBadge": "Teraz dostupné",
+    "planHeading": "Vaše predplatné AI",
+    "compareHeading": "Porovnajte pohľady",
+    "liveHeading": "Náhľad živého porovnania"
+  },
+  "HR": {
+    "availableBadge": "Dostupno sada",
+    "planHeading": "Vaše AI pretplate",
+    "compareHeading": "Usporedite perspektive",
+    "liveHeading": "Pregled usporedbe uživo"
+  },
+  "CA": {
+    "availableBadge": "Disponible ara",
+    "planHeading": "Els teus plans d’IA",
+    "compareHeading": "Compara perspectives",
+    "liveHeading": "Vista prèvia de comparació en directe"
+  },
+  "AF": {
+    "availableBadge": "Nou beskikbaar",
+    "planHeading": "Jou KI-intekeninge",
+    "compareHeading": "Vergelyk perspektiewe",
+    "liveHeading": "Voorskou van regstreekse vergelyking"
+  },
+  "SW": {
+    "availableBadge": "Inapatikana sasa",
+    "planHeading": "Mipango yako ya AI",
+    "compareHeading": "Linganisha mitazamo",
+    "liveHeading": "Onyesho la ulinganisho mubashara"
+  },
+  "HA": {
+    "availableBadge": "Yana samuwa yanzu",
+    "planHeading": "Shirye-shiryen AI naka",
+    "compareHeading": "Kwatanta mahangai",
+    "liveHeading": "Samfotin kwatantawa kai tsaye"
+  },
+  "AM": {
+    "availableBadge": "አሁን ይገኛል",
+    "planHeading": "የእርስዎ AI ዕቅዶች",
+    "compareHeading": "አመለካከቶችን ያነፃፅሩ",
+    "liveHeading": "የቀጥታ ንፅፅር ቅድመ እይታ"
+  }
+}

@@ -8,7 +8,7 @@ for(const f of fields.slice(4))assert(Object.values(copy).every(x=>typeof x['val
 for(const [code,v] of Object.entries(copy)){
  const prefix=code==='EN'?'':'lang/'+({ZH:'zh-hans',ZH_TW:'zh-hant'}[code]||code.toLowerCase())+'/';
  for(const page of ['index.html','web-preview.html']){
-  const h=fs.readFileSync(prefix+page,'utf8'),block=h.match(/<div class="pg-web-preview-value" data-no-translate>(.*?)<\/div>/s);
+  const h=fs.readFileSync(prefix+page,'utf8'),block=h.match(/<div class="pg-web-preview-value" data-no-translate>(.*?)<\/details><\/div>/s);
   assert(block,code+' '+page);
   for(const f of fields)assert(block[1].includes('data-pg-preview-copy="value'+f+'">'+esc(v['value'+f])),code+' '+f);
   assert(block[1].includes(esc(v.liveCompareCaption)),code+' clear simulation disclosure');

@@ -45,7 +45,11 @@
     "valueCompare": "Compare different AI answers to see more perspectives and cross-check possible errors. Accuracy is not guaranteed.",
     "valueLive": "Live Compare: use your own OpenRouter key for additional supported models. Separate model fees may apply.",
     "valueFreeModels": "View OpenRouter free models",
-    "valueModelFees": "Most Live Compare models currently require OpenRouter credits. Loading models is free; free models have usage limits. Standard Compare needs no OpenRouter credits. Prices and availability can change."
+    "valueModelFees": "Most Live Compare models currently require OpenRouter credits. Loading models is free; free models have usage limits. Standard Compare needs no OpenRouter credits. Prices and availability can change.",
+    "availableBadge": "Available now",
+    "planHeading": "Your AI plans",
+    "compareHeading": "Compare perspectives",
+    "liveHeading": "Live Compare preview"
   },
   "ES": {
     "title": "Poly-Glot en tu navegador",
@@ -93,7 +97,11 @@
     "valueCompare": "Compara respuestas de distintas IA para conocer otras perspectivas y contrastar posibles errores. No se garantiza la exactitud.",
     "valueLive": "Comparación en directo: usa tu propia clave de OpenRouter para otros modelos compatibles. Pueden aplicarse cargos por modelo.",
     "valueFreeModels": "Ver modelos gratuitos de OpenRouter",
-    "valueModelFees": "Actualmente, la mayoría de los modelos de comparación en vivo requieren créditos de OpenRouter. Cargar modelos es gratis; los gratuitos tienen límites. La comparación estándar no requiere créditos de OpenRouter. Los precios y la disponibilidad pueden cambiar."
+    "valueModelFees": "Actualmente, la mayoría de los modelos de comparación en vivo requieren créditos de OpenRouter. Cargar modelos es gratis; los gratuitos tienen límites. La comparación estándar no requiere créditos de OpenRouter. Los precios y la disponibilidad pueden cambiar.",
+    "availableBadge": "Disponible ahora",
+    "planHeading": "Tus planes de IA",
+    "compareHeading": "Compara perspectivas",
+    "liveHeading": "Vista previa de comparación en directo"
   },
   "FR": {
     "title": "Poly-Glot dans votre navigateur",
@@ -141,7 +149,11 @@
     "valueCompare": "Comparez les réponses de différentes IA pour découvrir d’autres perspectives et vérifier les erreurs possibles. L’exactitude n’est pas garantie.",
     "valueLive": "Comparaison en direct : utilisez votre propre clé OpenRouter pour d’autres modèles compatibles. Des frais de modèle peuvent s’appliquer.",
     "valueFreeModels": "Voir les modèles gratuits d’OpenRouter",
-    "valueModelFees": "La plupart des modèles de comparaison en direct nécessitent actuellement des crédits OpenRouter. Le chargement des modèles est gratuit ; les modèles gratuits ont des limites. La comparaison standard ne nécessite aucun crédit OpenRouter. Les prix et la disponibilité peuvent changer."
+    "valueModelFees": "La plupart des modèles de comparaison en direct nécessitent actuellement des crédits OpenRouter. Le chargement des modèles est gratuit ; les modèles gratuits ont des limites. La comparaison standard ne nécessite aucun crédit OpenRouter. Les prix et la disponibilité peuvent changer.",
+    "availableBadge": "Disponible maintenant",
+    "planHeading": "Vos offres IA",
+    "compareHeading": "Comparez les perspectives",
+    "liveHeading": "Aperçu de la comparaison en direct"
   },
   "DE": {
     "title": "Poly-Glot im Browser",
@@ -189,7 +201,11 @@
     "valueCompare": "Vergleiche Antworten verschiedener KIs für weitere Perspektiven und überprüfe mögliche Fehler. Genauigkeit ist nicht garantiert.",
     "valueLive": "Live-Vergleich: Nutze deinen eigenen OpenRouter-Schlüssel für weitere unterstützte Modelle. Separate Modellgebühren können anfallen.",
     "valueFreeModels": "Kostenlose OpenRouter-Modelle ansehen",
-    "valueModelFees": "Die meisten Live-Vergleichsmodelle benötigen derzeit OpenRouter-Guthaben. Das Laden der Modelle ist kostenlos; kostenlose Modelle haben Limits. Der Standardvergleich benötigt kein OpenRouter-Guthaben. Preise und Verfügbarkeit können sich ändern."
+    "valueModelFees": "Die meisten Live-Vergleichsmodelle benötigen derzeit OpenRouter-Guthaben. Das Laden der Modelle ist kostenlos; kostenlose Modelle haben Limits. Der Standardvergleich benötigt kein OpenRouter-Guthaben. Preise und Verfügbarkeit können sich ändern.",
+    "availableBadge": "Jetzt verfügbar",
+    "planHeading": "Deine KI-Abos",
+    "compareHeading": "Perspektiven vergleichen",
+    "liveHeading": "Live-Vergleich Vorschau"
   },
   "IT": {
     "title": "Poly-Glot nel browser",
@@ -237,7 +253,11 @@
     "valueCompare": "Confronta le risposte di diverse IA per scoprire altre prospettive e verificare possibili errori. L’accuratezza non è garantita.",
     "valueLive": "Confronto in tempo reale: usa la tua chiave OpenRouter per altri modelli compatibili. Possono applicarsi costi separati per i modelli.",
     "valueFreeModels": "Vedi i modelli gratuiti di OpenRouter",
-    "valueModelFees": "La maggior parte dei modelli del confronto in tempo reale richiede attualmente crediti OpenRouter. Caricare i modelli è gratuito; i modelli gratuiti hanno limiti. Il confronto standard non richiede crediti OpenRouter. Prezzi e disponibilità possono cambiare."
+    "valueModelFees": "La maggior parte dei modelli del confronto in tempo reale richiede attualmente crediti OpenRouter. Caricare i modelli è gratuito; i modelli gratuiti hanno limiti. Il confronto standard non richiede crediti OpenRouter. Prezzi e disponibilità possono cambiare.",
+    "availableBadge": "Disponibile ora",
+    "planHeading": "I tuoi piani IA",
+    "compareHeading": "Confronta prospettive",
+    "liveHeading": "Anteprima confronto in tempo reale"
   },
   "PT": {
     "title": "Poly-Glot no navegador",
@@ -285,7 +305,11 @@
     "valueCompare": "Compare respostas de diferentes IAs para conhecer outras perspectivas e verificar possíveis erros. A precisão não é garantida.",
     "valueLive": "Comparação ao vivo: use sua própria chave OpenRouter para outros modelos compatíveis. Podem ser cobradas taxas separadas dos modelos.",
     "valueFreeModels": "Ver modelos gratuitos do OpenRouter",
-    "valueModelFees": "Atualmente, a maioria dos modelos da Comparação ao vivo exige créditos do OpenRouter. Carregar modelos é grátis; modelos gratuitos têm limites. A comparação padrão não exige créditos do OpenRouter. Preços e disponibilidade podem mudar."
+    "valueModelFees": "Atualmente, a maioria dos modelos da Comparação ao vivo exige créditos do OpenRouter. Carregar modelos é grátis; modelos gratuitos têm limites. A comparação padrão não exige créditos do OpenRouter. Preços e disponibilidade podem mudar.",
+    "availableBadge": "Disponível agora",
+    "planHeading": "Seus planos de IA",
+    "compareHeading": "Compare perspectivas",
+    "liveHeading": "Prévia da comparação ao vivo"
   },
   "NL": {
     "title": "Poly-Glot in je browser",
@@ -333,7 +357,11 @@
     "valueCompare": "Vergelijk antwoorden van verschillende AI’s voor andere perspectieven en controleer mogelijke fouten. Nauwkeurigheid is niet gegarandeerd.",
     "valueLive": "Live vergelijken: gebruik je eigen OpenRouter-sleutel voor extra ondersteunde modellen. Er kunnen aparte modelkosten gelden.",
     "valueFreeModels": "Gratis OpenRouter-modellen bekijken",
-    "valueModelFees": "De meeste modellen voor live vergelijken vereisen momenteel OpenRouter-tegoed. Modellen laden is gratis; gratis modellen hebben limieten. Standaard vergelijken vereist geen OpenRouter-tegoed. Prijzen en beschikbaarheid kunnen veranderen."
+    "valueModelFees": "De meeste modellen voor live vergelijken vereisen momenteel OpenRouter-tegoed. Modellen laden is gratis; gratis modellen hebben limieten. Standaard vergelijken vereist geen OpenRouter-tegoed. Prijzen en beschikbaarheid kunnen veranderen.",
+    "availableBadge": "Nu beschikbaar",
+    "planHeading": "Je AI-abonnementen",
+    "compareHeading": "Vergelijk perspectieven",
+    "liveHeading": "Voorbeeld live vergelijken"
   },
   "RU": {
     "title": "Poly-Glot в браузере",
@@ -381,7 +409,11 @@
     "valueCompare": "Сравнивайте ответы разных ИИ, чтобы увидеть другие точки зрения и проверить возможные ошибки. Точность не гарантируется.",
     "valueLive": "Сравнение в реальном времени: используйте свой ключ OpenRouter для дополнительных поддерживаемых моделей. Возможна отдельная плата за модели.",
     "valueFreeModels": "Посмотреть бесплатные модели OpenRouter",
-    "valueModelFees": "Большинство моделей для сравнения в реальном времени сейчас требуют кредитов OpenRouter. Загрузка моделей бесплатна; у бесплатных моделей есть ограничения. Для обычного сравнения кредиты OpenRouter не нужны. Цены и доступность могут измениться."
+    "valueModelFees": "Большинство моделей для сравнения в реальном времени сейчас требуют кредитов OpenRouter. Загрузка моделей бесплатна; у бесплатных моделей есть ограничения. Для обычного сравнения кредиты OpenRouter не нужны. Цены и доступность могут измениться.",
+    "availableBadge": "Уже доступно",
+    "planHeading": "Ваши ИИ-подписки",
+    "compareHeading": "Сравните точки зрения",
+    "liveHeading": "Демо сравнения в реальном времени"
   },
   "ZH": {
     "title": "在浏览器中使用 Poly-Glot",
@@ -429,7 +461,11 @@
     "valueCompare": "比较不同 AI 的回答，了解更多观点并交叉核查可能的错误。不保证准确性。",
     "valueLive": "实时比较：使用自己的 OpenRouter 密钥访问更多受支持的模型。可能另收模型费用。",
     "valueFreeModels": "查看 OpenRouter 免费模型",
-    "valueModelFees": "目前大多数实时比较模型需要 OpenRouter 余额。加载模型列表免费；免费模型有使用限制。标准比较不需要 OpenRouter 余额。价格和可用性可能变化。"
+    "valueModelFees": "目前大多数实时比较模型需要 OpenRouter 余额。加载模型列表免费；免费模型有使用限制。标准比较不需要 OpenRouter 余额。价格和可用性可能变化。",
+    "availableBadge": "现已可用",
+    "planHeading": "您的 AI 套餐",
+    "compareHeading": "比较不同观点",
+    "liveHeading": "实时比较预览"
   },
   "ZH_TW": {
     "title": "在瀏覽器中使用 Poly-Glot",
@@ -477,7 +513,11 @@
     "valueCompare": "比較不同 AI 的回答，了解更多觀點並交叉查核可能的錯誤。不保證準確性。",
     "valueLive": "即時比較：使用自己的 OpenRouter 金鑰存取更多受支援的模型。可能另收模型費用。",
     "valueFreeModels": "查看 OpenRouter 免費模型",
-    "valueModelFees": "目前大多數即時比較模型需要 OpenRouter 餘額。載入模型清單免費；免費模型有使用限制。標準比較不需要 OpenRouter 餘額。價格和可用性可能變動。"
+    "valueModelFees": "目前大多數即時比較模型需要 OpenRouter 餘額。載入模型清單免費；免費模型有使用限制。標準比較不需要 OpenRouter 餘額。價格和可用性可能變動。",
+    "availableBadge": "現已可用",
+    "planHeading": "您的 AI 方案",
+    "compareHeading": "比較不同觀點",
+    "liveHeading": "即時比較預覽"
   },
   "JA": {
     "title": "ブラウザで Poly-Glot",
@@ -525,7 +565,11 @@
     "valueCompare": "異なるAIの回答を比較して、多様な視点を得たり、誤りの可能性を照合したりできます。正確性は保証されません。",
     "valueLive": "ライブ比較：ご自身のOpenRouterキーで追加の対応モデルを利用できます。モデル利用料が別途かかる場合があります。",
     "valueFreeModels": "OpenRouter の無料モデルを見る",
-    "valueModelFees": "現在、ライブ比較のほとんどのモデルには OpenRouter クレジットが必要です。モデルの読み込みは無料ですが、無料モデルには利用制限があります。標準比較には OpenRouter クレジットは不要です。価格と提供状況は変わることがあります。"
+    "valueModelFees": "現在、ライブ比較のほとんどのモデルには OpenRouter クレジットが必要です。モデルの読み込みは無料ですが、無料モデルには利用制限があります。標準比較には OpenRouter クレジットは不要です。価格と提供状況は変わることがあります。",
+    "availableBadge": "利用可能",
+    "planHeading": "ご利用中のAIプラン",
+    "compareHeading": "視点を比較",
+    "liveHeading": "ライブ比較プレビュー"
   },
   "KO": {
     "title": "브라우저에서 Poly-Glot",
@@ -573,7 +617,11 @@
     "valueCompare": "여러 AI의 답변을 비교해 다양한 관점을 얻고 오류 가능성을 교차 확인하세요. 정확성은 보장되지 않습니다.",
     "valueLive": "실시간 비교: 본인의 OpenRouter 키로 추가 지원 모델을 이용하세요. 별도의 모델 요금이 발생할 수 있습니다.",
     "valueFreeModels": "OpenRouter 무료 모델 보기",
-    "valueModelFees": "현재 실시간 비교의 대부분 모델에는 OpenRouter 크레딧이 필요합니다. 모델 불러오기는 무료이며 무료 모델에는 사용량 제한이 있습니다. 일반 비교에는 OpenRouter 크레딧이 필요하지 않습니다. 가격과 제공 여부는 바뀔 수 있습니다."
+    "valueModelFees": "현재 실시간 비교의 대부분 모델에는 OpenRouter 크레딧이 필요합니다. 모델 불러오기는 무료이며 무료 모델에는 사용량 제한이 있습니다. 일반 비교에는 OpenRouter 크레딧이 필요하지 않습니다. 가격과 제공 여부는 바뀔 수 있습니다.",
+    "availableBadge": "지금 이용 가능",
+    "planHeading": "내 AI 요금제",
+    "compareHeading": "관점 비교",
+    "liveHeading": "실시간 비교 미리보기"
   },
   "AR": {
     "title": "Poly-Glot في متصفحك",
@@ -621,7 +669,11 @@
     "valueCompare": "قارن إجابات أنظمة مختلفة للاطلاع على وجهات نظر أخرى والتحقق من الأخطاء المحتملة. الدقة غير مضمونة.",
     "valueLive": "المقارنة المباشرة: استخدم مفتاح OpenRouter الخاص بك لنماذج إضافية مدعومة. قد تُفرض رسوم منفصلة للنماذج.",
     "valueFreeModels": "عرض نماذج OpenRouter المجانية",
-    "valueModelFees": "تتطلب معظم نماذج المقارنة المباشرة حاليًا رصيد OpenRouter. تحميل قائمة النماذج مجاني، وللنماذج المجانية حدود استخدام. لا تتطلب المقارنة العادية رصيد OpenRouter. قد تتغير الأسعار والتوفر."
+    "valueModelFees": "تتطلب معظم نماذج المقارنة المباشرة حاليًا رصيد OpenRouter. تحميل قائمة النماذج مجاني، وللنماذج المجانية حدود استخدام. لا تتطلب المقارنة العادية رصيد OpenRouter. قد تتغير الأسعار والتوفر.",
+    "availableBadge": "متاح الآن",
+    "planHeading": "خطط الذكاء الاصطناعي الخاصة بك",
+    "compareHeading": "قارن وجهات النظر",
+    "liveHeading": "معاينة المقارنة المباشرة"
   },
   "HI": {
     "title": "अपने ब्राउज़र में Poly-Glot",
@@ -669,7 +721,11 @@
     "valueCompare": "अलग-अलग एआई उत्तरों की तुलना करके अन्य दृष्टिकोण देखें और संभावित त्रुटियों की जाँच करें। सटीकता की गारंटी नहीं है।",
     "valueLive": "लाइव तुलना: अतिरिक्त समर्थित मॉडलों के लिए अपनी OpenRouter कुंजी इस्तेमाल करें। अलग मॉडल शुल्क लग सकते हैं।",
     "valueFreeModels": "OpenRouter के मुफ़्त मॉडल देखें",
-    "valueModelFees": "फ़िलहाल लाइव तुलना के अधिकांश मॉडलों को OpenRouter क्रेडिट चाहिए। मॉडल सूची लोड करना मुफ़्त है; मुफ़्त मॉडलों की उपयोग सीमाएँ हैं। सामान्य तुलना के लिए OpenRouter क्रेडिट नहीं चाहिए। कीमतें और उपलब्धता बदल सकती हैं।"
+    "valueModelFees": "फ़िलहाल लाइव तुलना के अधिकांश मॉडलों को OpenRouter क्रेडिट चाहिए। मॉडल सूची लोड करना मुफ़्त है; मुफ़्त मॉडलों की उपयोग सीमाएँ हैं। सामान्य तुलना के लिए OpenRouter क्रेडिट नहीं चाहिए। कीमतें और उपलब्धता बदल सकती हैं।",
+    "availableBadge": "अब उपलब्ध",
+    "planHeading": "आपकी एआई योजनाएँ",
+    "compareHeading": "दृष्टिकोणों की तुलना",
+    "liveHeading": "लाइव तुलना का पूर्वावलोकन"
   },
   "BN": {
     "title": "আপনার ব্রাউজারে Poly-Glot",
@@ -717,7 +773,11 @@
     "valueCompare": "ভিন্ন এআইয়ের উত্তর তুলনা করে অন্য দৃষ্টিভঙ্গি দেখুন এবং সম্ভাব্য ভুল যাচাই করুন। নির্ভুলতার নিশ্চয়তা নেই।",
     "valueLive": "লাইভ তুলনা: অতিরিক্ত সমর্থিত মডেলের জন্য নিজের OpenRouter কী ব্যবহার করুন। আলাদা মডেল ফি লাগতে পারে।",
     "valueFreeModels": "OpenRouter-এর বিনামূল্যের মডেল দেখুন",
-    "valueModelFees": "বর্তমানে লাইভ তুলনার অধিকাংশ মডেলে OpenRouter ক্রেডিট লাগে। মডেলের তালিকা লোড করা বিনামূল্যে; বিনামূল্যের মডেলে ব্যবহারসীমা আছে। সাধারণ তুলনায় OpenRouter ক্রেডিট লাগে না। মূল্য ও প্রাপ্যতা পরিবর্তিত হতে পারে।"
+    "valueModelFees": "বর্তমানে লাইভ তুলনার অধিকাংশ মডেলে OpenRouter ক্রেডিট লাগে। মডেলের তালিকা লোড করা বিনামূল্যে; বিনামূল্যের মডেলে ব্যবহারসীমা আছে। সাধারণ তুলনায় OpenRouter ক্রেডিট লাগে না। মূল্য ও প্রাপ্যতা পরিবর্তিত হতে পারে।",
+    "availableBadge": "এখন উপলব্ধ",
+    "planHeading": "আপনার এআই প্ল্যান",
+    "compareHeading": "দৃষ্টিভঙ্গি তুলনা",
+    "liveHeading": "লাইভ তুলনার প্রিভিউ"
   },
   "TR": {
     "title": "Tarayıcınızda Poly-Glot",
@@ -765,7 +825,11 @@
     "valueCompare": "Farklı yapay zekâ yanıtlarını karşılaştırarak başka bakış açıları edinin ve olası hataları çapraz kontrol edin. Doğruluk garanti edilmez.",
     "valueLive": "Canlı Karşılaştırma: Ek desteklenen modeller için kendi OpenRouter anahtarınızı kullanın. Ayrı model ücretleri uygulanabilir.",
     "valueFreeModels": "OpenRouter ücretsiz modellerini görüntüle",
-    "valueModelFees": "Canlı karşılaştırma modellerinin çoğu şu anda OpenRouter kredisi gerektirir. Model listesini yüklemek ücretsizdir; ücretsiz modellerin kullanım sınırları vardır. Standart karşılaştırma OpenRouter kredisi gerektirmez. Fiyatlar ve kullanılabilirlik değişebilir."
+    "valueModelFees": "Canlı karşılaştırma modellerinin çoğu şu anda OpenRouter kredisi gerektirir. Model listesini yüklemek ücretsizdir; ücretsiz modellerin kullanım sınırları vardır. Standart karşılaştırma OpenRouter kredisi gerektirmez. Fiyatlar ve kullanılabilirlik değişebilir.",
+    "availableBadge": "Şimdi kullanılabilir",
+    "planHeading": "Yapay zekâ planlarınız",
+    "compareHeading": "Bakış açılarını karşılaştırın",
+    "liveHeading": "Canlı karşılaştırma önizlemesi"
   },
   "PL": {
     "title": "Poly-Glot w przeglądarce",
@@ -813,7 +877,11 @@
     "valueCompare": "Porównuj odpowiedzi różnych AI, aby poznać inne perspektywy i sprawdzić możliwe błędy. Dokładność nie jest gwarantowana.",
     "valueLive": "Porównanie na żywo: użyj własnego klucza OpenRouter do dodatkowych obsługiwanych modeli. Mogą obowiązywać osobne opłaty za modele.",
     "valueFreeModels": "Zobacz darmowe modele OpenRouter",
-    "valueModelFees": "Większość modeli porównania na żywo wymaga obecnie środków OpenRouter. Ładowanie listy modeli jest bezpłatne; darmowe modele mają limity. Standardowe porównanie nie wymaga środków OpenRouter. Ceny i dostępność mogą się zmieniać."
+    "valueModelFees": "Większość modeli porównania na żywo wymaga obecnie środków OpenRouter. Ładowanie listy modeli jest bezpłatne; darmowe modele mają limity. Standardowe porównanie nie wymaga środków OpenRouter. Ceny i dostępność mogą się zmieniać.",
+    "availableBadge": "Już dostępne",
+    "planHeading": "Twoje plany AI",
+    "compareHeading": "Porównaj perspektywy",
+    "liveHeading": "Podgląd porównania na żywo"
   },
   "SV": {
     "title": "Poly-Glot i webbläsaren",
@@ -861,7 +929,11 @@
     "valueCompare": "Jämför svar från olika AI-tjänster för att få fler perspektiv och kontrollera möjliga fel. Korrekthet garanteras inte.",
     "valueLive": "Livejämförelse: använd din egen OpenRouter-nyckel för ytterligare modeller som stöds. Separata modellavgifter kan tillkomma.",
     "valueFreeModels": "Visa gratis OpenRouter-modeller",
-    "valueModelFees": "De flesta modeller för livejämförelse kräver för närvarande OpenRouter-krediter. Modellistan läses in gratis; gratis modeller har gränser. Standardjämförelse kräver inga OpenRouter-krediter. Priser och tillgänglighet kan ändras."
+    "valueModelFees": "De flesta modeller för livejämförelse kräver för närvarande OpenRouter-krediter. Modellistan läses in gratis; gratis modeller har gränser. Standardjämförelse kräver inga OpenRouter-krediter. Priser och tillgänglighet kan ändras.",
+    "availableBadge": "Tillgängligt nu",
+    "planHeading": "Dina AI-abonnemang",
+    "compareHeading": "Jämför perspektiv",
+    "liveHeading": "Förhandsvisning av livejämförelse"
   },
   "NO": {
     "title": "Poly-Glot i nettleseren",
@@ -909,7 +981,11 @@
     "valueCompare": "Sammenlign svar fra ulike KI-er for flere perspektiver og kontroller mulige feil. Nøyaktighet garanteres ikke.",
     "valueLive": "Direktesammenligning: bruk din egen OpenRouter-nøkkel for flere støttede modeller. Separate modellkostnader kan gjelde.",
     "valueFreeModels": "Se gratis OpenRouter-modeller",
-    "valueModelFees": "De fleste modellene for direktesammenligning krever nå OpenRouter-kreditter. Modellisten lastes gratis; gratis modeller har bruksgrenser. Standard sammenligning krever ingen OpenRouter-kreditter. Priser og tilgjengelighet kan endres."
+    "valueModelFees": "De fleste modellene for direktesammenligning krever nå OpenRouter-kreditter. Modellisten lastes gratis; gratis modeller har bruksgrenser. Standard sammenligning krever ingen OpenRouter-kreditter. Priser og tilgjengelighet kan endres.",
+    "availableBadge": "Tilgjengelig nå",
+    "planHeading": "Dine KI-abonnementer",
+    "compareHeading": "Sammenlign perspektiver",
+    "liveHeading": "Forhåndsvisning av direktesammenligning"
   },
   "DA": {
     "title": "Poly-Glot i browseren",
@@ -957,7 +1033,11 @@
     "valueCompare": "Sammenlign svar fra forskellige AI-tjenester for flere perspektiver og kontrollér mulige fejl. Nøjagtighed garanteres ikke.",
     "valueLive": "Live-sammenligning: brug din egen OpenRouter-nøgle til flere understøttede modeller. Separate modelgebyrer kan forekomme.",
     "valueFreeModels": "Se gratis OpenRouter-modeller",
-    "valueModelFees": "De fleste modeller til live-sammenligning kræver i øjeblikket OpenRouter-kreditter. Modellisten indlæses gratis; gratis modeller har brugsgrænser. Standard-sammenligning kræver ingen OpenRouter-kreditter. Priser og tilgængelighed kan ændre sig."
+    "valueModelFees": "De fleste modeller til live-sammenligning kræver i øjeblikket OpenRouter-kreditter. Modellisten indlæses gratis; gratis modeller har brugsgrænser. Standard-sammenligning kræver ingen OpenRouter-kreditter. Priser og tilgængelighed kan ændre sig.",
+    "availableBadge": "Tilgængelig nu",
+    "planHeading": "Dine AI-abonnementer",
+    "compareHeading": "Sammenlign perspektiver",
+    "liveHeading": "Forhåndsvisning af live-sammenligning"
   },
   "FI": {
     "title": "Poly-Glot selaimessasi",
@@ -1005,7 +1085,11 @@
     "valueCompare": "Vertaa eri tekoälyjen vastauksia saadaksesi muita näkökulmia ja tarkistaaksesi mahdollisia virheitä. Tarkkuutta ei taata.",
     "valueLive": "Reaaliaikainen vertailu: käytä omaa OpenRouter-avaintasi muihin tuettuihin malleihin. Erillisiä mallimaksuja voi syntyä.",
     "valueFreeModels": "Näytä ilmaiset OpenRouter-mallit",
-    "valueModelFees": "Useimmat reaaliaikaisen vertailun mallit vaativat tällä hetkellä OpenRouter-krediittejä. Mallilistan lataaminen on ilmaista; ilmaismalleilla on rajoituksia. Tavallinen vertailu ei vaadi OpenRouter-krediittejä. Hinnat ja saatavuus voivat muuttua."
+    "valueModelFees": "Useimmat reaaliaikaisen vertailun mallit vaativat tällä hetkellä OpenRouter-krediittejä. Mallilistan lataaminen on ilmaista; ilmaismalleilla on rajoituksia. Tavallinen vertailu ei vaadi OpenRouter-krediittejä. Hinnat ja saatavuus voivat muuttua.",
+    "availableBadge": "Saatavilla nyt",
+    "planHeading": "Tekoälytilauksesi",
+    "compareHeading": "Vertaa näkökulmia",
+    "liveHeading": "Reaaliaikaisen vertailun esikatselu"
   },
   "EL": {
     "title": "Poly-Glot στο πρόγραμμα περιήγησης",
@@ -1053,7 +1137,11 @@
     "valueCompare": "Συγκρίνετε απαντήσεις διαφορετικών ΤΝ για περισσότερες οπτικές και διασταύρωση πιθανών σφαλμάτων. Η ακρίβεια δεν είναι εγγυημένη.",
     "valueLive": "Ζωντανή σύγκριση: χρησιμοποιήστε το δικό σας κλειδί OpenRouter για επιπλέον υποστηριζόμενα μοντέλα. Ενδέχεται να ισχύουν ξεχωριστές χρεώσεις.",
     "valueFreeModels": "Προβολή δωρεάν μοντέλων OpenRouter",
-    "valueModelFees": "Τα περισσότερα μοντέλα ζωντανής σύγκρισης απαιτούν προς το παρόν πιστώσεις OpenRouter. Η φόρτωση της λίστας μοντέλων είναι δωρεάν· τα δωρεάν μοντέλα έχουν όρια χρήσης. Η τυπική σύγκριση δεν απαιτεί πιστώσεις OpenRouter. Οι τιμές και η διαθεσιμότητα μπορεί να αλλάξουν."
+    "valueModelFees": "Τα περισσότερα μοντέλα ζωντανής σύγκρισης απαιτούν προς το παρόν πιστώσεις OpenRouter. Η φόρτωση της λίστας μοντέλων είναι δωρεάν· τα δωρεάν μοντέλα έχουν όρια χρήσης. Η τυπική σύγκριση δεν απαιτεί πιστώσεις OpenRouter. Οι τιμές και η διαθεσιμότητα μπορεί να αλλάξουν.",
+    "availableBadge": "Διαθέσιμο τώρα",
+    "planHeading": "Οι συνδρομές ΤΝ σας",
+    "compareHeading": "Συγκρίνετε οπτικές",
+    "liveHeading": "Προεπισκόπηση ζωντανής σύγκρισης"
   },
   "HE": {
     "title": "Poly-Glot בדפדפן שלך",
@@ -1101,7 +1189,11 @@
     "valueCompare": "השוו תשובות של מערכות שונות כדי לראות נקודות מבט נוספות ולבדוק שגיאות אפשריות. הדיוק אינו מובטח.",
     "valueLive": "השוואה בזמן אמת: השתמשו במפתח OpenRouter משלכם למודלים נתמכים נוספים. ייתכנו חיובים נפרדים בגין מודלים.",
     "valueFreeModels": "הצגת מודלים חינמיים של OpenRouter",
-    "valueModelFees": "רוב המודלים להשוואה בזמן אמת דורשים כעת יתרת זכות ב־OpenRouter. טעינת רשימת המודלים חינמית; למודלים חינמיים יש מגבלות שימוש. השוואה רגילה אינה דורשת יתרת זכות ב־OpenRouter. המחירים והזמינות עשויים להשתנות."
+    "valueModelFees": "רוב המודלים להשוואה בזמן אמת דורשים כעת יתרת זכות ב־OpenRouter. טעינת רשימת המודלים חינמית; למודלים חינמיים יש מגבלות שימוש. השוואה רגילה אינה דורשת יתרת זכות ב־OpenRouter. המחירים והזמינות עשויים להשתנות.",
+    "availableBadge": "זמין עכשיו",
+    "planHeading": "מינויי ה-AI שלך",
+    "compareHeading": "השווה נקודות מבט",
+    "liveHeading": "תצוגה מקדימה של השוואה חיה"
   },
   "ID": {
     "title": "Poly-Glot di browser Anda",
@@ -1149,7 +1241,11 @@
     "valueCompare": "Bandingkan jawaban AI yang berbeda untuk menemukan sudut pandang lain dan memeriksa potensi kesalahan. Akurasi tidak dijamin.",
     "valueLive": "Perbandingan langsung: gunakan kunci OpenRouter Anda sendiri untuk model tambahan yang didukung. Biaya model terpisah mungkin berlaku.",
     "valueFreeModels": "Lihat model gratis OpenRouter",
-    "valueModelFees": "Saat ini kebanyakan model perbandingan langsung memerlukan kredit OpenRouter. Memuat daftar model gratis; model gratis memiliki batas penggunaan. Perbandingan standar tidak memerlukan kredit OpenRouter. Harga dan ketersediaan dapat berubah."
+    "valueModelFees": "Saat ini kebanyakan model perbandingan langsung memerlukan kredit OpenRouter. Memuat daftar model gratis; model gratis memiliki batas penggunaan. Perbandingan standar tidak memerlukan kredit OpenRouter. Harga dan ketersediaan dapat berubah.",
+    "availableBadge": "Tersedia sekarang",
+    "planHeading": "Paket AI Anda",
+    "compareHeading": "Bandingkan perspektif",
+    "liveHeading": "Pratinjau perbandingan langsung"
   },
   "MS": {
     "title": "Poly-Glot dalam pelayar anda",
@@ -1197,7 +1293,11 @@
     "valueCompare": "Bandingkan jawapan daripada AI berbeza untuk melihat perspektif lain dan menyemak kemungkinan kesilapan. Ketepatan tidak dijamin.",
     "valueLive": "Perbandingan langsung: gunakan kunci OpenRouter anda sendiri untuk model tambahan yang disokong. Yuran model berasingan mungkin dikenakan.",
     "valueFreeModels": "Lihat model percuma OpenRouter",
-    "valueModelFees": "Kebanyakan model perbandingan langsung kini memerlukan kredit OpenRouter. Memuatkan senarai model adalah percuma; model percuma mempunyai had penggunaan. Perbandingan standard tidak memerlukan kredit OpenRouter. Harga dan ketersediaan boleh berubah."
+    "valueModelFees": "Kebanyakan model perbandingan langsung kini memerlukan kredit OpenRouter. Memuatkan senarai model adalah percuma; model percuma mempunyai had penggunaan. Perbandingan standard tidak memerlukan kredit OpenRouter. Harga dan ketersediaan boleh berubah.",
+    "availableBadge": "Tersedia sekarang",
+    "planHeading": "Pelan AI anda",
+    "compareHeading": "Bandingkan perspektif",
+    "liveHeading": "Pratonton perbandingan langsung"
   },
   "TH": {
     "title": "Poly-Glot ในเบราว์เซอร์ของคุณ",
@@ -1245,7 +1345,11 @@
     "valueCompare": "เปรียบเทียบคำตอบจาก AI ต่าง ๆ เพื่อดูมุมมองอื่นและตรวจสอบข้อผิดพลาดที่อาจเกิดขึ้น ไม่รับประกันความถูกต้อง",
     "valueLive": "เปรียบเทียบสด: ใช้คีย์ OpenRouter ของคุณเองเพื่อเข้าถึงโมเดลเพิ่มเติมที่รองรับ อาจมีค่าบริการโมเดลแยกต่างหาก",
     "valueFreeModels": "ดูโมเดลฟรีของ OpenRouter",
-    "valueModelFees": "ขณะนี้โมเดลเปรียบเทียบแบบสดส่วนใหญ่ต้องใช้เครดิต OpenRouter การโหลดรายการโมเดลไม่มีค่าใช้จ่าย แต่โมเดลฟรีมีข้อจำกัดการใช้งาน การเปรียบเทียบมาตรฐานไม่ต้องใช้เครดิต OpenRouter ราคาและความพร้อมใช้งานอาจเปลี่ยนแปลงได้"
+    "valueModelFees": "ขณะนี้โมเดลเปรียบเทียบแบบสดส่วนใหญ่ต้องใช้เครดิต OpenRouter การโหลดรายการโมเดลไม่มีค่าใช้จ่าย แต่โมเดลฟรีมีข้อจำกัดการใช้งาน การเปรียบเทียบมาตรฐานไม่ต้องใช้เครดิต OpenRouter ราคาและความพร้อมใช้งานอาจเปลี่ยนแปลงได้",
+    "availableBadge": "พร้อมใช้งานแล้ว",
+    "planHeading": "แผน AI ของคุณ",
+    "compareHeading": "เปรียบเทียบมุมมอง",
+    "liveHeading": "ตัวอย่างการเปรียบเทียบสด"
   },
   "VI": {
     "title": "Poly-Glot trong trình duyệt",
@@ -1293,7 +1397,11 @@
     "valueCompare": "So sánh câu trả lời của các AI khác nhau để có thêm góc nhìn và đối chiếu lỗi có thể xảy ra. Không đảm bảo độ chính xác.",
     "valueLive": "So sánh trực tiếp: dùng khóa OpenRouter của riêng bạn cho các mô hình được hỗ trợ bổ sung. Có thể phát sinh phí mô hình riêng.",
     "valueFreeModels": "Xem mô hình miễn phí OpenRouter",
-    "valueModelFees": "Hiện hầu hết mô hình so sánh trực tiếp cần tín dụng OpenRouter. Việc tải danh sách mô hình là miễn phí; mô hình miễn phí có giới hạn sử dụng. So sánh tiêu chuẩn không cần tín dụng OpenRouter. Giá và tính khả dụng có thể thay đổi."
+    "valueModelFees": "Hiện hầu hết mô hình so sánh trực tiếp cần tín dụng OpenRouter. Việc tải danh sách mô hình là miễn phí; mô hình miễn phí có giới hạn sử dụng. So sánh tiêu chuẩn không cần tín dụng OpenRouter. Giá và tính khả dụng có thể thay đổi.",
+    "availableBadge": "Đã có sẵn",
+    "planHeading": "Các gói AI của bạn",
+    "compareHeading": "So sánh góc nhìn",
+    "liveHeading": "Xem trước so sánh trực tiếp"
   },
   "UK": {
     "title": "Poly-Glot у браузері",
@@ -1341,7 +1449,11 @@
     "valueCompare": "Порівнюйте відповіді різних ШІ, щоб побачити інші погляди й перевірити можливі помилки. Точність не гарантується.",
     "valueLive": "Порівняння наживо: використовуйте власний ключ OpenRouter для додаткових підтримуваних моделей. Можлива окрема плата за моделі.",
     "valueFreeModels": "Переглянути безкоштовні моделі OpenRouter",
-    "valueModelFees": "Більшість моделей для порівняння в реальному часі зараз потребують кредитів OpenRouter. Завантаження списку моделей безкоштовне; безкоштовні моделі мають обмеження. Звичайне порівняння не потребує кредитів OpenRouter. Ціни й доступність можуть змінюватися."
+    "valueModelFees": "Більшість моделей для порівняння в реальному часі зараз потребують кредитів OpenRouter. Завантаження списку моделей безкоштовне; безкоштовні моделі мають обмеження. Звичайне порівняння не потребує кредитів OpenRouter. Ціни й доступність можуть змінюватися.",
+    "availableBadge": "Уже доступно",
+    "planHeading": "Ваші підписки ШІ",
+    "compareHeading": "Порівняйте погляди",
+    "liveHeading": "Попередній перегляд порівняння наживо"
   },
   "CS": {
     "title": "Poly-Glot v prohlížeči",
@@ -1389,7 +1501,11 @@
     "valueCompare": "Porovnejte odpovědi různých AI a získejte jiné pohledy i možnost ověřit případné chyby. Přesnost není zaručena.",
     "valueLive": "Živé porovnání: použijte vlastní klíč OpenRouter pro další podporované modely. Mohou se účtovat samostatné poplatky za modely.",
     "valueFreeModels": "Zobrazit bezplatné modely OpenRouter",
-    "valueModelFees": "Většina modelů pro živé porovnávání aktuálně vyžaduje kredity OpenRouter. Načtení seznamu modelů je zdarma; bezplatné modely mají limity. Běžné porovnávání nevyžaduje kredity OpenRouter. Ceny a dostupnost se mohou měnit."
+    "valueModelFees": "Většina modelů pro živé porovnávání aktuálně vyžaduje kredity OpenRouter. Načtení seznamu modelů je zdarma; bezplatné modely mají limity. Běžné porovnávání nevyžaduje kredity OpenRouter. Ceny a dostupnost se mohou měnit.",
+    "availableBadge": "Nyní dostupné",
+    "planHeading": "Vaše předplatná AI",
+    "compareHeading": "Porovnejte pohledy",
+    "liveHeading": "Náhled živého porovnání"
   },
   "RO": {
     "title": "Poly-Glot în browser",
@@ -1437,7 +1553,11 @@
     "valueCompare": "Compară răspunsurile diferitelor AI pentru alte perspective și verificarea posibilelor erori. Precizia nu este garantată.",
     "valueLive": "Comparare în timp real: folosește propria cheie OpenRouter pentru alte modele compatibile. Se pot aplica taxe separate pentru modele.",
     "valueFreeModels": "Vezi modelele gratuite OpenRouter",
-    "valueModelFees": "Majoritatea modelelor de comparare în timp real necesită în prezent credite OpenRouter. Încărcarea listei de modele este gratuită; modelele gratuite au limite. Compararea standard nu necesită credite OpenRouter. Prețurile și disponibilitatea se pot schimba."
+    "valueModelFees": "Majoritatea modelelor de comparare în timp real necesită în prezent credite OpenRouter. Încărcarea listei de modele este gratuită; modelele gratuite au limite. Compararea standard nu necesită credite OpenRouter. Prețurile și disponibilitatea se pot schimba.",
+    "availableBadge": "Disponibil acum",
+    "planHeading": "Abonamentele tale AI",
+    "compareHeading": "Compară perspective",
+    "liveHeading": "Previzualizare comparare în timp real"
   },
   "HU": {
     "title": "Poly-Glot a böngészőben",
@@ -1485,7 +1605,11 @@
     "valueCompare": "Hasonlítsd össze különböző AI-k válaszait más nézőpontokért és a lehetséges hibák ellenőrzéséért. A pontosság nem garantált.",
     "valueLive": "Élő összehasonlítás: saját OpenRouter-kulcsoddal további támogatott modelleket használhatsz. Külön modelldíjak merülhetnek fel.",
     "valueFreeModels": "Ingyenes OpenRouter-modellek megtekintése",
-    "valueModelFees": "A legtöbb élő összehasonlítási modellhez jelenleg OpenRouter-kredit szükséges. A modelllista betöltése ingyenes; az ingyenes modellek használata korlátozott. A normál összehasonlításhoz nem kell OpenRouter-kredit. Az árak és az elérhetőség változhatnak."
+    "valueModelFees": "A legtöbb élő összehasonlítási modellhez jelenleg OpenRouter-kredit szükséges. A modelllista betöltése ingyenes; az ingyenes modellek használata korlátozott. A normál összehasonlításhoz nem kell OpenRouter-kredit. Az árak és az elérhetőség változhatnak.",
+    "availableBadge": "Már elérhető",
+    "planHeading": "AI-előfizetéseid",
+    "compareHeading": "Hasonlíts össze nézőpontokat",
+    "liveHeading": "Élő összehasonlítás előnézete"
   },
   "SK": {
     "title": "Poly-Glot v prehliadači",
@@ -1533,7 +1657,11 @@
     "valueCompare": "Porovnajte odpovede rôznych AI, získajte iné pohľady a overte možné chyby. Presnosť nie je zaručená.",
     "valueLive": "Živé porovnanie: použite vlastný kľúč OpenRouter pre ďalšie podporované modely. Môžu sa účtovať samostatné poplatky.",
     "valueFreeModels": "Zobraziť bezplatné modely OpenRouter",
-    "valueModelFees": "Väčšina modelov pre živé porovnávanie momentálne vyžaduje kredity OpenRouter. Načítanie zoznamu modelov je zdarma; bezplatné modely majú limity. Bežné porovnávanie nevyžaduje kredity OpenRouter. Ceny a dostupnosť sa môžu meniť."
+    "valueModelFees": "Väčšina modelov pre živé porovnávanie momentálne vyžaduje kredity OpenRouter. Načítanie zoznamu modelov je zdarma; bezplatné modely majú limity. Bežné porovnávanie nevyžaduje kredity OpenRouter. Ceny a dostupnosť sa môžu meniť.",
+    "availableBadge": "Teraz dostupné",
+    "planHeading": "Vaše predplatné AI",
+    "compareHeading": "Porovnajte pohľady",
+    "liveHeading": "Náhľad živého porovnania"
   },
   "HR": {
     "title": "Poly-Glot u pregledniku",
@@ -1581,7 +1709,11 @@
     "valueCompare": "Usporedite odgovore različitih AI-ja radi drugih perspektiva i provjere mogućih pogrešaka. Točnost nije zajamčena.",
     "valueLive": "Usporedba uživo: koristite vlastiti OpenRouter ključ za dodatne podržane modele. Moguće su posebne naknade za modele.",
     "valueFreeModels": "Prikaži besplatne OpenRouter modele",
-    "valueModelFees": "Većina modela za usporedbu uživo trenutačno zahtijeva OpenRouter kredite. Učitavanje popisa modela je besplatno; besplatni modeli imaju ograničenja. Standardna usporedba ne zahtijeva OpenRouter kredite. Cijene i dostupnost mogu se promijeniti."
+    "valueModelFees": "Većina modela za usporedbu uživo trenutačno zahtijeva OpenRouter kredite. Učitavanje popisa modela je besplatno; besplatni modeli imaju ograničenja. Standardna usporedba ne zahtijeva OpenRouter kredite. Cijene i dostupnost mogu se promijeniti.",
+    "availableBadge": "Dostupno sada",
+    "planHeading": "Vaše AI pretplate",
+    "compareHeading": "Usporedite perspektive",
+    "liveHeading": "Pregled usporedbe uživo"
   },
   "CA": {
     "title": "Poly-Glot al navegador",
@@ -1629,7 +1761,11 @@
     "valueCompare": "Compara respostes de diferents IA per descobrir altres perspectives i contrastar possibles errors. No se’n garanteix l’exactitud.",
     "valueLive": "Comparació en directe: utilitza la teva clau OpenRouter per a altres models compatibles. Es poden aplicar tarifes de model separades.",
     "valueFreeModels": "Mostra models gratuïts d’OpenRouter",
-    "valueModelFees": "Actualment, la majoria de models de comparació en directe requereixen crèdits d’OpenRouter. Carregar la llista de models és gratuït; els models gratuïts tenen límits. La comparació estàndard no requereix crèdits d’OpenRouter. Els preus i la disponibilitat poden canviar."
+    "valueModelFees": "Actualment, la majoria de models de comparació en directe requereixen crèdits d’OpenRouter. Carregar la llista de models és gratuït; els models gratuïts tenen límits. La comparació estàndard no requereix crèdits d’OpenRouter. Els preus i la disponibilitat poden canviar.",
+    "availableBadge": "Disponible ara",
+    "planHeading": "Els teus plans d’IA",
+    "compareHeading": "Compara perspectives",
+    "liveHeading": "Vista prèvia de comparació en directe"
   },
   "AF": {
     "title": "Poly-Glot in jou blaaier",
@@ -1677,7 +1813,11 @@
     "valueCompare": "Vergelyk antwoorde van verskillende KI’s vir ander perspektiewe en kontroleer moontlike foute. Akkuraatheid word nie gewaarborg nie.",
     "valueLive": "Regstreekse vergelyking: gebruik jou eie OpenRouter-sleutel vir bykomende ondersteunde modelle. Afsonderlike modeltariewe kan geld.",
     "valueFreeModels": "Sien gratis OpenRouter-modelle",
-    "valueModelFees": "Die meeste modelle vir regstreekse vergelyking benodig tans OpenRouter-krediete. Die laai van die modellys is gratis; gratis modelle het gebruiksperke. Standaardvergelyking vereis geen OpenRouter-krediete nie. Pryse en beskikbaarheid kan verander."
+    "valueModelFees": "Die meeste modelle vir regstreekse vergelyking benodig tans OpenRouter-krediete. Die laai van die modellys is gratis; gratis modelle het gebruiksperke. Standaardvergelyking vereis geen OpenRouter-krediete nie. Pryse en beskikbaarheid kan verander.",
+    "availableBadge": "Nou beskikbaar",
+    "planHeading": "Jou KI-intekeninge",
+    "compareHeading": "Vergelyk perspektiewe",
+    "liveHeading": "Voorskou van regstreekse vergelyking"
   },
   "SW": {
     "title": "Poly-Glot kwenye kivinjari chako",
@@ -1725,7 +1865,11 @@
     "valueCompare": "Linganisha majibu ya AI tofauti ili kupata mitazamo mingine na kukagua makosa yanayowezekana. Usahihi hauhakikishwi.",
     "valueLive": "Ulinganisho mubashara: tumia ufunguo wako wa OpenRouter kwa modeli nyingine zinazotumika. Ada tofauti za modeli zinaweza kutozwa.",
     "valueFreeModels": "Tazama modeli za bure za OpenRouter",
-    "valueModelFees": "Modeli nyingi za ulinganisho wa moja kwa moja kwa sasa zinahitaji salio la OpenRouter. Kupakia orodha ya modeli ni bure; modeli za bure zina mipaka ya matumizi. Ulinganisho wa kawaida hauhitaji salio la OpenRouter. Bei na upatikanaji vinaweza kubadilika."
+    "valueModelFees": "Modeli nyingi za ulinganisho wa moja kwa moja kwa sasa zinahitaji salio la OpenRouter. Kupakia orodha ya modeli ni bure; modeli za bure zina mipaka ya matumizi. Ulinganisho wa kawaida hauhitaji salio la OpenRouter. Bei na upatikanaji vinaweza kubadilika.",
+    "availableBadge": "Inapatikana sasa",
+    "planHeading": "Mipango yako ya AI",
+    "compareHeading": "Linganisha mitazamo",
+    "liveHeading": "Onyesho la ulinganisho mubashara"
   },
   "HA": {
     "title": "Poly-Glot a burauzarka",
@@ -1773,7 +1917,11 @@
     "valueCompare": "Kwatanta amsoshin AI daban-daban don ganin wasu mahangai da bincika yiwuwar kurakurai. Ba a tabbatar da daidaito ba.",
     "valueLive": "Kwatantawa kai tsaye: yi amfani da maɓallin OpenRouter naka don ƙarin samfuran da ake tallafawa. Ana iya cajin kuɗin samfur dabam.",
     "valueFreeModels": "Duba samfuran OpenRouter na kyauta",
-    "valueModelFees": "Yawancin samfuran kwatanta kai tsaye a yanzu suna buƙatar kuɗin OpenRouter. Loda jerin samfuran kyauta ne; samfuran kyauta suna da iyakokin amfani. Kwatantawa ta yau da kullum ba ta buƙatar kuɗin OpenRouter. Farashi da samuwa na iya canzawa."
+    "valueModelFees": "Yawancin samfuran kwatanta kai tsaye a yanzu suna buƙatar kuɗin OpenRouter. Loda jerin samfuran kyauta ne; samfuran kyauta suna da iyakokin amfani. Kwatantawa ta yau da kullum ba ta buƙatar kuɗin OpenRouter. Farashi da samuwa na iya canzawa.",
+    "availableBadge": "Yana samuwa yanzu",
+    "planHeading": "Shirye-shiryen AI naka",
+    "compareHeading": "Kwatanta mahangai",
+    "liveHeading": "Samfotin kwatantawa kai tsaye"
   },
   "AM": {
     "title": "Poly-Glot በአሳሽዎ",
@@ -1821,6 +1969,10 @@
     "valueCompare": "የተለያዩ AI መልሶችን በማነፃፀር ሌሎች አመለካከቶችን ያግኙ እና ሊሆኑ የሚችሉ ስህተቶችን ያጣሩ። ትክክለኛነት አይረጋገጥም።",
     "valueLive": "ቀጥታ ንጽጽር፦ ለተጨማሪ የሚደገፉ ሞዴሎች የራስዎን OpenRouter ቁልፍ ይጠቀሙ። የሞዴል ክፍያ በተናጠል ሊኖር ይችላል።",
     "valueFreeModels": "የ OpenRouter ነፃ ሞዴሎችን ይመልከቱ",
-    "valueModelFees": "አብዛኛዎቹ የቀጥታ ንጽጽር ሞዴሎች በአሁኑ ጊዜ የ OpenRouter ክሬዲት ይፈልጋሉ። የሞዴሎችን ዝርዝር መጫን ነፃ ነው፤ ነፃ ሞዴሎች የአጠቃቀም ገደቦች አሏቸው። መደበኛ ንጽጽር የ OpenRouter ክሬዲት አይፈልግም። ዋጋና መገኘት ሊለወጡ ይችላሉ።"
+    "valueModelFees": "አብዛኛዎቹ የቀጥታ ንጽጽር ሞዴሎች በአሁኑ ጊዜ የ OpenRouter ክሬዲት ይፈልጋሉ። የሞዴሎችን ዝርዝር መጫን ነፃ ነው፤ ነፃ ሞዴሎች የአጠቃቀም ገደቦች አሏቸው። መደበኛ ንጽጽር የ OpenRouter ክሬዲት አይፈልግም። ዋጋና መገኘት ሊለወጡ ይችላሉ።",
+    "availableBadge": "አሁን ይገኛል",
+    "planHeading": "የእርስዎ AI ዕቅዶች",
+    "compareHeading": "አመለካከቶችን ያነፃፅሩ",
+    "liveHeading": "የቀጥታ ንፅፅር ቅድመ እይታ"
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;root.PGWebPreviewCopy=copy;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status;const src=e.getAttribute('src');if(src?.includes('/web-preview/')||src?.startsWith('assets/img/web-preview/'))e.setAttribute('src',src.replace(/(web-preview\/)(?:[a-z]{2}(?:-[a-z]+)?\/)?coming-soon-launch\.webp$/, '$1'+(c==='EN'||!copy[c]?'':(({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase())+'/'))+'coming-soon-launch.webp'))});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
