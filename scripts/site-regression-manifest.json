@@ -1,0 +1,664 @@
+{
+  "scope": "site",
+  "tests": [
+    {
+      "id": "build-localized-landings",
+      "command": [
+        "node",
+        "scripts/build-localized-landings.cjs"
+      ],
+      "phase": 0,
+      "timeoutMs": 900000,
+      "exclusive": true,
+      "mutates": true
+    },
+    {
+      "id": "test-acquisition",
+      "command": [
+        "node",
+        "scripts/test-acquisition.cjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "global-search-distribution",
+      "command": [
+        "python3",
+        "scripts/global-search-distribution.py"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "test-web-public-preview",
+      "command": [
+        "node",
+        "scripts/test-web-public-preview.cjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "test-localized-preview-media",
+      "command": [
+        "node",
+        "scripts/test-localized-preview-media.cjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "env": {
+        "REQUIRE_COMPLETE_LOCALIZATION": "1"
+      }
+    },
+    {
+      "id": "syntax-web-preview-copy",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/web-preview-copy.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-web-preview-language-menu",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/web-preview-language-menu.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-acquisition-copy",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/acquisition-copy.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-release-display",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/release-display.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-discovery-analytics",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/discovery-analytics.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "verify-photo-to-ai-site",
+      "command": [
+        "node",
+        "scripts/verify-photo-to-ai-site.mjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "verify-mac-photo-preview",
+      "command": [
+        "node",
+        "scripts/verify-mac-photo-preview.mjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "verify-ios-photo-preview-v870",
+      "command": [
+        "node",
+        "scripts/verify-ios-photo-preview-v870.mjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "test-provider-access-copy",
+      "command": [
+        "node",
+        "scripts/test-provider-access-copy.cjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "test-chatbot-provider-updates",
+      "command": [
+        "node",
+        "scripts/test-chatbot-provider-updates.cjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "test-preview-release-assets",
+      "command": [
+        "node",
+        "scripts/test-preview-release-assets.cjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "syntax-actual-site-demo",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/actual-site-demo.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-manual-compare-demo",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/manual-compare-demo.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-compare-guide-locales",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/compare-guide-locales.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-current-ui-preview",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/current-ui-preview.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-photo-to-ai-site",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/photo-to-ai-site.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-photo-upload-locales",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/photo-upload-locales.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-apple-card-parallax",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/apple-card-parallax.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-mcp-tool-descriptions-runtime",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/mcp-tool-descriptions-runtime.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-mcp-tool-descriptions-1",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/mcp-tool-descriptions-1.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-mcp-tool-descriptions-2",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/mcp-tool-descriptions-2.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "syntax-zh-tw-page-polish",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/zh-tw-page-polish.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "test-current-ui-preview",
+      "command": [
+        "node",
+        "scripts/test-current-ui-preview.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": false
+    },
+    {
+      "id": "test-chatbot-live-preview",
+      "command": [
+        "node",
+        "scripts/test-chatbot-live-preview.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-chatbot-ai-security-browser",
+      "command": [
+        "node",
+        "scripts/test-chatbot-ai-security-browser.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-live-compare-pricing",
+      "command": [
+        "node",
+        "scripts/test-live-compare-pricing.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-compact-marketing",
+      "command": [
+        "node",
+        "scripts/test-compact-marketing.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-acquisition-browser",
+      "command": [
+        "node",
+        "scripts/test-acquisition-browser.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-web-public-preview-browser",
+      "command": [
+        "node",
+        "scripts/test-web-public-preview-browser.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-work-mode-transcripts",
+      "command": [
+        "node",
+        "scripts/test-work-mode-transcripts.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-web-preview-analytics",
+      "command": [
+        "node",
+        "scripts/test-web-preview-analytics.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-all-preview-playback",
+      "command": [
+        "node",
+        "scripts/test-all-preview-playback.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-web-preview-lightbox",
+      "command": [
+        "node",
+        "scripts/test-web-preview-lightbox.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-web-coming-soon-browser",
+      "command": [
+        "node",
+        "scripts/test-web-coming-soon-browser.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-work-coming-soon",
+      "command": [
+        "node",
+        "scripts/test-work-coming-soon.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-web-preview-language-menu",
+      "command": [
+        "node",
+        "scripts/test-web-preview-language-menu.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-premium-redesign",
+      "command": [
+        "node",
+        "scripts/test-premium-redesign.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-compare-response-transition",
+      "command": [
+        "node",
+        "scripts/test-compare-response-transition.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-story-animation",
+      "command": [
+        "node",
+        "scripts/test-story-animation.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-separate-localization-demo",
+      "command": [
+        "node",
+        "scripts/test-separate-localization-demo.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-global-language-flags",
+      "command": [
+        "node",
+        "scripts/test-global-language-flags.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-code-highlighting",
+      "command": [
+        "node",
+        "scripts/test-code-highlighting.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "syntax-code-highlighting",
+      "command": [
+        "node",
+        "--check",
+        "assets/js/code-highlighting.js"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000,
+      "cache": true
+    },
+    {
+      "id": "test-mcp-account-guide",
+      "command": [
+        "python3",
+        "scripts/test-mcp-account-guide.py"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": false
+    },
+    {
+      "id": "test-mcp-demo-lightbox",
+      "command": [
+        "python3",
+        "scripts/test-mcp-demo-lightbox.py"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": false
+    },
+    {
+      "id": "test-interactive-standard-compare",
+      "command": [
+        "python3",
+        "scripts/test-interactive-standard-compare.py",
+        "{fixture}"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-work-mode-docs",
+      "command": [
+        "node",
+        "scripts/test-work-mode-docs.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-expanded-work-site",
+      "command": [
+        "node",
+        "scripts/test-expanded-work-site.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-expanded-work-guide",
+      "command": [
+        "node",
+        "scripts/test-expanded-work-guide.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-mobile-containment",
+      "command": [
+        "node",
+        "scripts/test-mobile-containment.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-work-preview-walkthrough",
+      "command": [
+        "node",
+        "scripts/test-work-preview-walkthrough.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-ai-work-naming",
+      "command": [
+        "node",
+        "scripts/test-ai-work-naming.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "build_og",
+      "command": [
+        "python3",
+        "scripts/build_og.py"
+      ],
+      "phase": 3,
+      "timeoutMs": 900000,
+      "exclusive": true,
+      "mutates": true
+    },
+    {
+      "id": "test-social-previews",
+      "command": [
+        "python3",
+        "scripts/test-social-previews.py"
+      ],
+      "phase": 4,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "verify-social-preview-png",
+      "command": [
+        "python3",
+        "scripts/verify-social-preview-png.py"
+      ],
+      "phase": 4,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "runner-contract",
+      "command": [
+        "node",
+        "--test",
+        "scripts/regression-runner.test.cjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "test-four-card-work-media",
+      "command": [
+        "node",
+        "scripts/test-four-card-work-media.cjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "test-global-search-distribution",
+      "command": [
+        "python3",
+        "scripts/test-global-search-distribution.py"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "test-ai-work-chunked-menu",
+      "command": [
+        "node",
+        "scripts/test-ai-work-chunked-menu.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    },
+    {
+      "id": "test-standard-refresh",
+      "command": [
+        "node",
+        "scripts/test-standard-refresh.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
+    }
+  ]
+}
