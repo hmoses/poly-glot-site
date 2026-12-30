@@ -698,6 +698,16 @@
       "phase": 2,
       "timeoutMs": 900000,
       "fixture": true
+    },
+    {
+      "id": "test-web-live-compare-media",
+      "command": [
+        "node",
+        "scripts/test-web-live-compare-media.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
     }
   ]
 }

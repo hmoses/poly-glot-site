@@ -55,7 +55,8 @@
     "copyLink": "Copy app link",
     "copied": "Link copied",
     "copyFallback": "Select and copy this link.",
-    "valueLiveStatus": "Web Live Compare is available now with your own OpenRouter API key; demos use simulated responses."
+    "valueLiveStatus": "Web Live Compare is available now with your own OpenRouter API key; demos use simulated responses.",
+    "modelLimit": "Choose two or three supported models for each web Live Compare run. Regular AI handoff still supports eight destinations."
   },
   "ES": {
     "title": "Poly-Glot en tu navegador",
@@ -113,7 +114,8 @@
     "copyLink": "Copiar enlace de la app",
     "copied": "Enlace copiado",
     "copyFallback": "Selecciona y copia el enlace.",
-    "valueLiveStatus": "La comparación web en directo ya está disponible con tu propia clave API de OpenRouter; las demos usan respuestas simuladas."
+    "valueLiveStatus": "La comparación web en directo ya está disponible con tu propia clave API de OpenRouter; las demos usan respuestas simuladas.",
+    "modelLimit": "Elige dos o tres modelos compatibles para cada comparación web en directo. El envío normal a IA sigue admitiendo ocho destinos."
   },
   "FR": {
     "title": "Poly-Glot dans votre navigateur",
@@ -171,7 +173,8 @@
     "copyLink": "Copier le lien de l’app",
     "copied": "Lien copié",
     "copyFallback": "Sélectionnez et copiez le lien.",
-    "valueLiveStatus": "La comparaison web en direct est maintenant disponible avec votre propre clé API OpenRouter ; les démos utilisent des réponses simulées."
+    "valueLiveStatus": "La comparaison web en direct est maintenant disponible avec votre propre clé API OpenRouter ; les démos utilisent des réponses simulées.",
+    "modelLimit": "Choisissez deux ou trois modèles compatibles par comparaison web en direct. Le transfert IA standard prend toujours en charge huit destinations."
   },
   "DE": {
     "title": "Poly-Glot im Browser",
@@ -229,7 +232,8 @@
     "copyLink": "App-Link kopieren",
     "copied": "Link kopiert",
     "copyFallback": "Link auswählen und kopieren.",
-    "valueLiveStatus": "Der Web-Live-Vergleich ist jetzt mit deinem eigenen OpenRouter-API-Schlüssel verfügbar; Demos verwenden simulierte Antworten."
+    "valueLiveStatus": "Der Web-Live-Vergleich ist jetzt mit deinem eigenen OpenRouter-API-Schlüssel verfügbar; Demos verwenden simulierte Antworten.",
+    "modelLimit": "Wähle für jeden Web-Live-Vergleich zwei oder drei unterstützte Modelle. Die normale KI-Weitergabe unterstützt weiterhin acht Ziele."
   },
   "IT": {
     "title": "Poly-Glot nel browser",
@@ -287,7 +291,8 @@
     "copyLink": "Copia link dell’app",
     "copied": "Link copiato",
     "copyFallback": "Seleziona e copia il link.",
-    "valueLiveStatus": "Il confronto web in tempo reale è ora disponibile con la tua chiave API OpenRouter; le demo usano risposte simulate."
+    "valueLiveStatus": "Il confronto web in tempo reale è ora disponibile con la tua chiave API OpenRouter; le demo usano risposte simulate.",
+    "modelLimit": "Scegli due o tre modelli compatibili per ogni confronto web in tempo reale. L’invio normale a IA supporta ancora otto destinazioni."
   },
   "PT": {
     "title": "Poly-Glot no navegador",
@@ -345,7 +350,8 @@
     "copyLink": "Copiar link do app",
     "copied": "Link copiado",
     "copyFallback": "Selecione e copie o link.",
-    "valueLiveStatus": "A comparação web ao vivo já está disponível com sua própria chave API do OpenRouter; as demonstrações usam respostas simuladas."
+    "valueLiveStatus": "A comparação web ao vivo já está disponível com sua própria chave API do OpenRouter; as demonstrações usam respostas simuladas.",
+    "modelLimit": "Escolha dois ou três modelos compatíveis por comparação web ao vivo. O envio normal a IAs continua aceitando oito destinos."
   },
   "NL": {
     "title": "Poly-Glot in je browser",
@@ -403,7 +409,8 @@
     "copyLink": "App-link kopiëren",
     "copied": "Link gekopieerd",
     "copyFallback": "Selecteer en kopieer de link.",
-    "valueLiveStatus": "Live vergelijken op het web is nu beschikbaar met je eigen OpenRouter-API-sleutel; demo’s gebruiken gesimuleerde antwoorden."
+    "valueLiveStatus": "Live vergelijken op het web is nu beschikbaar met je eigen OpenRouter-API-sleutel; demo’s gebruiken gesimuleerde antwoorden.",
+    "modelLimit": "Kies twee of drie ondersteunde modellen per livevergelijking op het web. Normale AI-overdracht ondersteunt nog steeds acht bestemmingen."
   },
   "RU": {
     "title": "Poly-Glot в браузере",
@@ -461,7 +468,8 @@
     "copyLink": "Копировать ссылку приложения",
     "copied": "Ссылка скопирована",
     "copyFallback": "Выделите и скопируйте ссылку.",
-    "valueLiveStatus": "Веб-сравнение в реальном времени уже доступно с вашим ключом API OpenRouter; в демонстрациях используются имитированные ответы."
+    "valueLiveStatus": "Веб-сравнение в реальном времени уже доступно с вашим ключом API OpenRouter; в демонстрациях используются имитированные ответы.",
+    "modelLimit": "Выберите две или три поддерживаемые модели для каждого веб-сравнения в реальном времени. Обычная передача запроса ИИ по-прежнему поддерживает восемь сервисов."
   },
   "ZH": {
     "title": "在浏览器中使用 Poly-Glot",
@@ -519,7 +527,8 @@
     "copyLink": "复制应用链接",
     "copied": "链接已复制",
     "copyFallback": "请选择并复制链接。",
-    "valueLiveStatus": "网页实时比较现已支持使用您自己的 OpenRouter API 密钥；演示使用模拟回答。"
+    "valueLiveStatus": "网页实时比较现已支持使用您自己的 OpenRouter API 密钥；演示使用模拟回答。",
+    "modelLimit": "每次网页实时比较请选择两个或三个受支持的模型。常规 AI 手动转交仍支持八个服务入口。"
   },
   "ZH_TW": {
     "title": "在瀏覽器中使用 Poly-Glot",
@@ -577,7 +586,8 @@
     "copyLink": "複製應用程式連結",
     "copied": "連結已複製",
     "copyFallback": "請選取並複製連結。",
-    "valueLiveStatus": "網頁即時比較現已支援使用您自己的 OpenRouter API 金鑰；示範使用模擬回答。"
+    "valueLiveStatus": "網頁即時比較現已支援使用您自己的 OpenRouter API 金鑰；示範使用模擬回答。",
+    "modelLimit": "每次網頁即時比較請選擇兩個或三個受支援的模型。一般 AI 手動轉交仍支援八個服務入口。"
   },
   "JA": {
     "title": "ブラウザで Poly-Glot",
@@ -635,7 +645,8 @@
     "copyLink": "アプリのリンクをコピー",
     "copied": "リンクをコピーしました",
     "copyFallback": "リンクを選択してコピーしてください。",
-    "valueLiveStatus": "ウェブのライブ比較は、ご自身のOpenRouter APIキーで利用できます。デモにはシミュレーションの回答を使用しています。"
+    "valueLiveStatus": "ウェブのライブ比較は、ご自身のOpenRouter APIキーで利用できます。デモにはシミュレーションの回答を使用しています。",
+    "modelLimit": "ウェブのライブ比較1回につき、対応モデルを2つまたは3つ選択します。通常のAI引き渡しは引き続き8つの接続先に対応します。"
   },
   "KO": {
     "title": "브라우저에서 Poly-Glot",
@@ -693,7 +704,8 @@
     "copyLink": "앱 링크 복사",
     "copied": "링크가 복사되었습니다",
     "copyFallback": "링크를 선택하여 복사하세요.",
-    "valueLiveStatus": "웹 실시간 비교는 이제 본인의 OpenRouter API 키로 이용할 수 있으며 데모는 시뮬레이션 응답을 사용합니다."
+    "valueLiveStatus": "웹 실시간 비교는 이제 본인의 OpenRouter API 키로 이용할 수 있으며 데모는 시뮬레이션 응답을 사용합니다.",
+    "modelLimit": "웹 실시간 비교를 실행할 때마다 지원 모델을 2개 또는 3개 선택하세요. 일반 AI 전달은 여전히 8개 연결 대상을 지원합니다."
   },
   "AR": {
     "title": "Poly-Glot في متصفحك",
@@ -751,7 +763,8 @@
     "copyLink": "نسخ رابط التطبيق",
     "copied": "تم نسخ الرابط",
     "copyFallback": "حدد الرابط وانسخه.",
-    "valueLiveStatus": "المقارنة المباشرة على الويب متاحة الآن باستخدام مفتاح API الخاص بك من OpenRouter؛ تستخدم العروض إجابات محاكاة."
+    "valueLiveStatus": "المقارنة المباشرة على الويب متاحة الآن باستخدام مفتاح API الخاص بك من OpenRouter؛ تستخدم العروض إجابات محاكاة.",
+    "modelLimit": "اختر نموذجين أو ثلاثة نماذج مدعومة لكل مقارنة مباشرة على الويب. لا يزال التسليم العادي للذكاء الاصطناعي يدعم ثماني وجهات."
   },
   "HI": {
     "title": "अपने ब्राउज़र में Poly-Glot",
@@ -809,7 +822,8 @@
     "copyLink": "ऐप लिंक कॉपी करें",
     "copied": "लिंक कॉपी हुआ",
     "copyFallback": "लिंक चुनें और कॉपी करें।",
-    "valueLiveStatus": "वेब लाइव तुलना अब आपकी अपनी OpenRouter API कुंजी के साथ उपलब्ध है; डेमो में सिमुलेटेड उत्तर हैं।"
+    "valueLiveStatus": "वेब लाइव तुलना अब आपकी अपनी OpenRouter API कुंजी के साथ उपलब्ध है; डेमो में सिमुलेटेड उत्तर हैं।",
+    "modelLimit": "हर वेब लाइव तुलना के लिए दो या तीन समर्थित मॉडल चुनें। सामान्य एआई हस्तांतरण अब भी आठ गंतव्यों का समर्थन करता है।"
   },
   "BN": {
     "title": "আপনার ব্রাউজারে Poly-Glot",
@@ -867,7 +881,8 @@
     "copyLink": "অ্যাপ লিংক কপি করুন",
     "copied": "লিংক কপি হয়েছে",
     "copyFallback": "লিংক নির্বাচন করে কপি করুন।",
-    "valueLiveStatus": "ওয়েব লাইভ তুলনা এখন নিজের OpenRouter API কী দিয়ে উপলব্ধ; ডেমোগুলো সিমুলেটেড উত্তর ব্যবহার করে।"
+    "valueLiveStatus": "ওয়েব লাইভ তুলনা এখন নিজের OpenRouter API কী দিয়ে উপলব্ধ; ডেমোগুলো সিমুলেটেড উত্তর ব্যবহার করে।",
+    "modelLimit": "প্রতি ওয়েব লাইভ তুলনায় দুই বা তিনটি সমর্থিত মডেল বেছে নিন। সাধারণ এআই হ্যান্ডঅফ এখনও আটটি গন্তব্য সমর্থন করে।"
   },
   "TR": {
     "title": "Tarayıcınızda Poly-Glot",
@@ -925,7 +940,8 @@
     "copyLink": "Uygulama bağlantısını kopyala",
     "copied": "Bağlantı kopyalandı",
     "copyFallback": "Bağlantıyı seçip kopyalayın.",
-    "valueLiveStatus": "Web canlı karşılaştırması artık kendi OpenRouter API anahtarınızla kullanılabilir; demolar simüle edilmiş yanıtlar kullanır."
+    "valueLiveStatus": "Web canlı karşılaştırması artık kendi OpenRouter API anahtarınızla kullanılabilir; demolar simüle edilmiş yanıtlar kullanır.",
+    "modelLimit": "Her web canlı karşılaştırması için iki veya üç desteklenen model seçin. Normal yapay zekâ aktarımı sekiz hedefi desteklemeye devam eder."
   },
   "PL": {
     "title": "Poly-Glot w przeglądarce",
@@ -983,7 +999,8 @@
     "copyLink": "Kopiuj link aplikacji",
     "copied": "Link skopiowany",
     "copyFallback": "Zaznacz i skopiuj link.",
-    "valueLiveStatus": "Porównanie na żywo w sieci jest już dostępne z własnym kluczem API OpenRouter; demonstracje używają symulowanych odpowiedzi."
+    "valueLiveStatus": "Porównanie na żywo w sieci jest już dostępne z własnym kluczem API OpenRouter; demonstracje używają symulowanych odpowiedzi.",
+    "modelLimit": "Wybierz dwa lub trzy obsługiwane modele do każdego porównania na żywo w sieci. Standardowe przekazywanie do AI nadal obsługuje osiem usług."
   },
   "SV": {
     "title": "Poly-Glot i webbläsaren",
@@ -1041,7 +1058,8 @@
     "copyLink": "Kopiera applänk",
     "copied": "Länk kopierad",
     "copyFallback": "Markera och kopiera länken.",
-    "valueLiveStatus": "Livejämförelse på webben är nu tillgänglig med din egen OpenRouter API-nyckel; demonstrationer använder simulerade svar."
+    "valueLiveStatus": "Livejämförelse på webben är nu tillgänglig med din egen OpenRouter API-nyckel; demonstrationer använder simulerade svar.",
+    "modelLimit": "Välj två eller tre modeller som stöds för varje livejämförelse på webben. Vanlig AI-överlämning stöder fortfarande åtta tjänster."
   },
   "NO": {
     "title": "Poly-Glot i nettleseren",
@@ -1099,7 +1117,8 @@
     "copyLink": "Kopier applenke",
     "copied": "Lenke kopiert",
     "copyFallback": "Velg og kopier lenken.",
-    "valueLiveStatus": "Direktesammenligning på nett er nå tilgjengelig med din egen OpenRouter API-nøkkel; demoer bruker simulerte svar."
+    "valueLiveStatus": "Direktesammenligning på nett er nå tilgjengelig med din egen OpenRouter API-nøkkel; demoer bruker simulerte svar.",
+    "modelLimit": "Velg to eller tre støttede modeller for hver direktesammenligning på nett. Vanlig KI-overlevering støtter fortsatt åtte tjenester."
   },
   "DA": {
     "title": "Poly-Glot i browseren",
@@ -1157,7 +1176,8 @@
     "copyLink": "Kopiér applink",
     "copied": "Link kopieret",
     "copyFallback": "Markér og kopiér linket.",
-    "valueLiveStatus": "Live-sammenligning på web er nu tilgængelig med din egen OpenRouter API-nøgle; demoer bruger simulerede svar."
+    "valueLiveStatus": "Live-sammenligning på web er nu tilgængelig med din egen OpenRouter API-nøgle; demoer bruger simulerede svar.",
+    "modelLimit": "Vælg to eller tre understøttede modeller til hver live-sammenligning på web. Almindelig AI-overdragelse understøtter stadig otte tjenester."
   },
   "FI": {
     "title": "Poly-Glot selaimessasi",
@@ -1215,7 +1235,8 @@
     "copyLink": "Kopioi sovelluslinkki",
     "copied": "Linkki kopioitu",
     "copyFallback": "Valitse ja kopioi linkki.",
-    "valueLiveStatus": "Verkon reaaliaikainen vertailu on nyt käytettävissä omalla OpenRouter API -avaimellasi; demot käyttävät simuloituja vastauksia."
+    "valueLiveStatus": "Verkon reaaliaikainen vertailu on nyt käytettävissä omalla OpenRouter API -avaimellasi; demot käyttävät simuloituja vastauksia.",
+    "modelLimit": "Valitse kaksi tai kolme tuettua mallia kutakin verkon reaaliaikaista vertailua varten. Tavallinen tekoälysiirto tukee edelleen kahdeksaa palvelua."
   },
   "EL": {
     "title": "Poly-Glot στο πρόγραμμα περιήγησης",
@@ -1273,7 +1294,8 @@
     "copyLink": "Αντιγραφή συνδέσμου εφαρμογής",
     "copied": "Ο σύνδεσμος αντιγράφηκε",
     "copyFallback": "Επιλέξτε και αντιγράψτε τον σύνδεσμο.",
-    "valueLiveStatus": "Η ζωντανή σύγκριση web είναι πλέον διαθέσιμη με το δικό σας κλειδί API OpenRouter· οι επιδείξεις χρησιμοποιούν προσομοιωμένες απαντήσεις."
+    "valueLiveStatus": "Η ζωντανή σύγκριση web είναι πλέον διαθέσιμη με το δικό σας κλειδί API OpenRouter· οι επιδείξεις χρησιμοποιούν προσομοιωμένες απαντήσεις.",
+    "modelLimit": "Επιλέξτε δύο ή τρία υποστηριζόμενα μοντέλα για κάθε ζωντανή σύγκριση web. Η κανονική μεταβίβαση σε ΤΝ εξακολουθεί να υποστηρίζει οκτώ υπηρεσίες."
   },
   "HE": {
     "title": "Poly-Glot בדפדפן שלך",
@@ -1331,7 +1353,8 @@
     "copyLink": "העתק קישור לאפליקציה",
     "copied": "הקישור הועתק",
     "copyFallback": "בחר והעתק את הקישור.",
-    "valueLiveStatus": "השוואה חיה בדפדפן זמינה כעת עם מפתח ה-API האישי שלכם של OpenRouter; ההדגמות משתמשות בתשובות מדומות."
+    "valueLiveStatus": "השוואה חיה בדפדפן זמינה כעת עם מפתח ה-API האישי שלכם של OpenRouter; ההדגמות משתמשות בתשובות מדומות.",
+    "modelLimit": "בחרו שניים או שלושה מודלים נתמכים לכל השוואה חיה בדפדפן. העברת AI רגילה עדיין תומכת בשמונה יעדים."
   },
   "ID": {
     "title": "Poly-Glot di browser Anda",
@@ -1389,7 +1412,8 @@
     "copyLink": "Salin tautan aplikasi",
     "copied": "Tautan disalin",
     "copyFallback": "Pilih dan salin tautan.",
-    "valueLiveStatus": "Perbandingan langsung web kini tersedia dengan kunci API OpenRouter Anda sendiri; demo memakai respons simulasi."
+    "valueLiveStatus": "Perbandingan langsung web kini tersedia dengan kunci API OpenRouter Anda sendiri; demo memakai respons simulasi.",
+    "modelLimit": "Pilih dua atau tiga model yang didukung setiap kali melakukan perbandingan langsung web. Pengalihan AI biasa tetap mendukung delapan tujuan."
   },
   "MS": {
     "title": "Poly-Glot dalam pelayar anda",
@@ -1447,7 +1471,8 @@
     "copyLink": "Salin pautan aplikasi",
     "copied": "Pautan disalin",
     "copyFallback": "Pilih dan salin pautan.",
-    "valueLiveStatus": "Perbandingan langsung web kini tersedia dengan kunci API OpenRouter anda sendiri; demo menggunakan respons simulasi."
+    "valueLiveStatus": "Perbandingan langsung web kini tersedia dengan kunci API OpenRouter anda sendiri; demo menggunakan respons simulasi.",
+    "modelLimit": "Pilih dua atau tiga model yang disokong untuk setiap perbandingan langsung web. Penyerahan AI biasa masih menyokong lapan destinasi."
   },
   "TH": {
     "title": "Poly-Glot ในเบราว์เซอร์ของคุณ",
@@ -1505,7 +1530,8 @@
     "copyLink": "คัดลอกลิงก์แอป",
     "copied": "คัดลอกลิงก์แล้ว",
     "copyFallback": "เลือกและคัดลอกลิงก์",
-    "valueLiveStatus": "การเปรียบเทียบสดบนเว็บพร้อมใช้งานแล้วด้วยคีย์ OpenRouter API ของคุณเอง เดโมใช้คำตอบจำลอง"
+    "valueLiveStatus": "การเปรียบเทียบสดบนเว็บพร้อมใช้งานแล้วด้วยคีย์ OpenRouter API ของคุณเอง เดโมใช้คำตอบจำลอง",
+    "modelLimit": "เลือกโมเดลที่รองรับสองหรือสามโมเดลสำหรับการเปรียบเทียบสดบนเว็บแต่ละครั้ง การส่งต่อ AI แบบปกติยังรองรับแปดปลายทาง"
   },
   "VI": {
     "title": "Poly-Glot trong trình duyệt",
@@ -1563,7 +1589,8 @@
     "copyLink": "Sao chép liên kết ứng dụng",
     "copied": "Đã sao chép liên kết",
     "copyFallback": "Chọn và sao chép liên kết.",
-    "valueLiveStatus": "So sánh trực tiếp trên web hiện khả dụng với khóa API OpenRouter của riêng bạn; bản demo dùng phản hồi mô phỏng."
+    "valueLiveStatus": "So sánh trực tiếp trên web hiện khả dụng với khóa API OpenRouter của riêng bạn; bản demo dùng phản hồi mô phỏng.",
+    "modelLimit": "Chọn hai hoặc ba mô hình được hỗ trợ cho mỗi lần so sánh trực tiếp trên web. Chuyển giao AI thông thường vẫn hỗ trợ tám dịch vụ."
   },
   "UK": {
     "title": "Poly-Glot у браузері",
@@ -1621,7 +1648,8 @@
     "copyLink": "Копіювати посилання застосунку",
     "copied": "Посилання скопійовано",
     "copyFallback": "Виберіть і скопіюйте посилання.",
-    "valueLiveStatus": "Вебпорівняння наживо вже доступне з вашим ключем API OpenRouter; демонстрації використовують симульовані відповіді."
+    "valueLiveStatus": "Вебпорівняння наживо вже доступне з вашим ключем API OpenRouter; демонстрації використовують симульовані відповіді.",
+    "modelLimit": "Виберіть дві або три підтримувані моделі для кожного вебпорівняння наживо. Звичайна передача запиту до ШІ й надалі підтримує вісім сервісів."
   },
   "CS": {
     "title": "Poly-Glot v prohlížeči",
@@ -1679,7 +1707,8 @@
     "copyLink": "Kopírovat odkaz aplikace",
     "copied": "Odkaz zkopírován",
     "copyFallback": "Vyberte a zkopírujte odkaz.",
-    "valueLiveStatus": "Živé porovnání na webu je nyní dostupné s vlastním klíčem API OpenRouter; ukázky používají simulované odpovědi."
+    "valueLiveStatus": "Živé porovnání na webu je nyní dostupné s vlastním klíčem API OpenRouter; ukázky používají simulované odpovědi.",
+    "modelLimit": "Vyberte dva nebo tři podporované modely pro každé živé porovnání na webu. Běžné předání AI stále podporuje osm služeb."
   },
   "RO": {
     "title": "Poly-Glot în browser",
@@ -1737,7 +1766,8 @@
     "copyLink": "Copiază linkul aplicației",
     "copied": "Link copiat",
     "copyFallback": "Selectează și copiază linkul.",
-    "valueLiveStatus": "Compararea live pe web este acum disponibilă cu propria cheie API OpenRouter; demo-urile folosesc răspunsuri simulate."
+    "valueLiveStatus": "Compararea live pe web este acum disponibilă cu propria cheie API OpenRouter; demo-urile folosesc răspunsuri simulate.",
+    "modelLimit": "Alege două sau trei modele compatibile pentru fiecare comparare live pe web. Transferul AI obișnuit acceptă în continuare opt destinații."
   },
   "HU": {
     "title": "Poly-Glot a böngészőben",
@@ -1795,7 +1825,8 @@
     "copyLink": "Apphivatkozás másolása",
     "copied": "Hivatkozás másolva",
     "copyFallback": "Jelöld ki és másold a hivatkozást.",
-    "valueLiveStatus": "A webes élő összehasonlítás már elérhető saját OpenRouter API-kulccsal; a bemutatók szimulált válaszokat használnak."
+    "valueLiveStatus": "A webes élő összehasonlítás már elérhető saját OpenRouter API-kulccsal; a bemutatók szimulált válaszokat használnak.",
+    "modelLimit": "Válassz két vagy három támogatott modellt minden webes élő összehasonlításhoz. A hagyományos AI-átadás továbbra is nyolc célpontot támogat."
   },
   "SK": {
     "title": "Poly-Glot v prehliadači",
@@ -1853,7 +1884,8 @@
     "copyLink": "Kopírovať odkaz aplikácie",
     "copied": "Odkaz skopírovaný",
     "copyFallback": "Vyberte a skopírujte odkaz.",
-    "valueLiveStatus": "Živé porovnanie na webe je už dostupné s vlastným kľúčom API OpenRouter; ukážky používajú simulované odpovede."
+    "valueLiveStatus": "Živé porovnanie na webe je už dostupné s vlastným kľúčom API OpenRouter; ukážky používajú simulované odpovede.",
+    "modelLimit": "Vyberte dva alebo tri podporované modely pre každé živé porovnanie na webe. Bežné odovzdanie AI stále podporuje osem služieb."
   },
   "HR": {
     "title": "Poly-Glot u pregledniku",
@@ -1911,7 +1943,8 @@
     "copyLink": "Kopiraj poveznicu aplikacije",
     "copied": "Poveznica kopirana",
     "copyFallback": "Odaberite i kopirajte poveznicu.",
-    "valueLiveStatus": "Usporedba uživo na webu sada je dostupna s vlastitim OpenRouter API ključem; demonstracije koriste simulirane odgovore."
+    "valueLiveStatus": "Usporedba uživo na webu sada je dostupna s vlastitim OpenRouter API ključem; demonstracije koriste simulirane odgovore.",
+    "modelLimit": "Odaberite dva ili tri podržana modela za svaku usporedbu uživo na webu. Uobičajeni prijenos AI-ju i dalje podržava osam odredišta."
   },
   "CA": {
     "title": "Poly-Glot al navegador",
@@ -1969,7 +2002,8 @@
     "copyLink": "Copia l’enllaç de l’app",
     "copied": "Enllaç copiat",
     "copyFallback": "Selecciona i copia l’enllaç.",
-    "valueLiveStatus": "La comparació web en directe ja està disponible amb la teva clau API d’OpenRouter; les demostracions utilitzen respostes simulades."
+    "valueLiveStatus": "La comparació web en directe ja està disponible amb la teva clau API d’OpenRouter; les demostracions utilitzen respostes simulades.",
+    "modelLimit": "Tria dos o tres models compatibles per a cada comparació web en directe. L’enviament habitual a IA continua admetent vuit destinacions."
   },
   "AF": {
     "title": "Poly-Glot in jou blaaier",
@@ -2027,7 +2061,8 @@
     "copyLink": "Kopieer appskakel",
     "copied": "Skakel gekopieer",
     "copyFallback": "Kies en kopieer die skakel.",
-    "valueLiveStatus": "Regstreekse webvergelyking is nou beskikbaar met jou eie OpenRouter API-sleutel; demonstrasies gebruik gesimuleerde antwoorde."
+    "valueLiveStatus": "Regstreekse webvergelyking is nou beskikbaar met jou eie OpenRouter API-sleutel; demonstrasies gebruik gesimuleerde antwoorde.",
+    "modelLimit": "Kies twee of drie ondersteunde modelle vir elke regstreekse webvergelyking. Gewone KI-oordrag ondersteun steeds agt bestemmings."
   },
   "SW": {
     "title": "Poly-Glot kwenye kivinjari chako",
@@ -2085,7 +2120,8 @@
     "copyLink": "Nakili kiungo cha programu",
     "copied": "Kiungo kimenakiliwa",
     "copyFallback": "Chagua na unakili kiungo.",
-    "valueLiveStatus": "Ulinganisho wa moja kwa moja kwenye wavuti sasa unapatikana kwa ufunguo wako wa OpenRouter API; maonyesho hutumia majibu ya kuigwa."
+    "valueLiveStatus": "Ulinganisho wa moja kwa moja kwenye wavuti sasa unapatikana kwa ufunguo wako wa OpenRouter API; maonyesho hutumia majibu ya kuigwa.",
+    "modelLimit": "Chagua modeli mbili au tatu zinazotumika kwa kila ulinganisho wa moja kwa moja kwenye wavuti. Uhamishaji wa kawaida wa AI bado unaauni huduma nane."
   },
   "HA": {
     "title": "Poly-Glot a burauzarka",
@@ -2143,7 +2179,8 @@
     "copyLink": "Kwafi mahaɗin manhaja",
     "copied": "An kwafi mahaɗi",
     "copyFallback": "Zaɓi ka kwafi mahaɗin.",
-    "valueLiveStatus": "Kwatantawa kai tsaye a yanar gizo yanzu tana samuwa da maɓallin OpenRouter API naka; nunin yana amfani da amsoshin kwaikwayo."
+    "valueLiveStatus": "Kwatantawa kai tsaye a yanar gizo yanzu tana samuwa da maɓallin OpenRouter API naka; nunin yana amfani da amsoshin kwaikwayo.",
+    "modelLimit": "Zaɓi samfura biyu ko uku da ake tallafawa ga kowace kwatantawa kai tsaye a yanar gizo. Miƙa buƙatar AI na yau da kullum har yanzu yana tallafawa wurare takwas."
   },
   "AM": {
     "title": "Poly-Glot በአሳሽዎ",
@@ -2201,6 +2238,7 @@
     "copyLink": "የመተግበሪያ አገናኝ ቅዳ",
     "copied": "አገናኙ ተቀድቷል",
     "copyFallback": "አገናኙን መርጠው ይቅዱ።",
-    "valueLiveStatus": "የድር ቀጥታ ንፅፅር አሁን በራስዎ የOpenRouter API ቁልፍ ይገኛል፤ ማሳያዎች የማስመሰል መልሶችን ይጠቀማሉ።"
+    "valueLiveStatus": "የድር ቀጥታ ንፅፅር አሁን በራስዎ የOpenRouter API ቁልፍ ይገኛል፤ ማሳያዎች የማስመሰል መልሶችን ይጠቀማሉ።",
+    "modelLimit": "ለእያንዳንዱ የድር ቀጥታ ንፅፅር ሁለት ወይም ሦስት የሚደገፉ ሞዴሎችን ይምረጡ። መደበኛ የ AI ማስተላለፍ አሁንም ስምንት መዳረሻዎችን ይደግፋል።"
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;root.PGWebPreviewCopy=copy;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-save-later]').forEach(e=>{e.querySelector('[data-pg-copy-feedback]').textContent='';e.querySelector('[data-pg-copy-fallback] input').setAttribute('aria-label',v.copyLink);});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status;const src=e.getAttribute('src');if(src?.includes('/web-preview/')||src?.startsWith('assets/img/web-preview/'))e.setAttribute('src',src.replace(/(web-preview\/)(?:[a-z]{2}(?:-[a-z]+)?\/)?coming-soon-launch\.webp$/, '$1'+(c==='EN'||!copy[c]?'':(({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase())+'/'))+'coming-soon-launch.webp'))});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.document.addEventListener('click',async event=>{const button=event.target.closest('[data-pg-copy-app-link]');if(!button)return;const card=button.closest('[data-pg-save-later]'),out=card.querySelector('[data-pg-copy-feedback]'),fallback=card.querySelector('[data-pg-copy-fallback]'),field=fallback.querySelector('input');const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;try{if(!navigator.clipboard?.writeText)throw new Error('clipboard unavailable');await navigator.clipboard.writeText('https://app.poly-glot.ai/');fallback.hidden=true;out.textContent=v.copied;}catch{out.textContent='';fallback.hidden=false;field.setAttribute('aria-label',v.copyLink);field.focus();field.select();}});root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
