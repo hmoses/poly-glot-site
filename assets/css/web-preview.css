@@ -122,3 +122,20 @@ html.pg-web-lightbox-open{overflow:hidden}
 /* Actual continuation captures for longer localized control ranges. */
 .pg-expanded-work-guide [data-guide-continuation][hidden]{display:none!important}
 .pg-expanded-work-guide [data-guide-continuation]:not([hidden]){margin-top:12px}
+
+/* Compact value cards: distinct messages without an extra CTA stack. */
+.pg-available-badge{display:inline-flex;align-items:center;gap:.35rem;max-width:100%;padding:.4rem .75rem;border:1px solid #72dba6;border-radius:999px;background:linear-gradient(115deg,#0b573a,#154532);color:#e2fff0!important;font-size:.85rem;font-weight:800;line-height:1.35;overflow-wrap:anywhere;margin:.45rem 0}
+.pg-web-preview-value{margin-block:1.15rem .65rem}
+.pg-web-preview-value h3{color:#ffe08b!important;margin:.3rem 0 .65rem;font-size:1.16rem;line-height:1.35}
+.pg-value-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:.75rem 0}
+.pg-value-card{padding:1rem;min-width:0;border:1px solid #6979a8;border-radius:14px;background:linear-gradient(145deg,#202e49,#172339);color:#f4f7ff!important;overflow-wrap:anywhere}
+.pg-value-card.pg-value-plans{background:linear-gradient(145deg,#123c46,#152a3b);border-color:#488faa}
+.pg-value-card.pg-value-perspectives{background:linear-gradient(145deg,#3b275a,#25223f);border-color:#8e76c5}
+.pg-value-card.pg-value-models{background:linear-gradient(145deg,#463715,#252b3e);border-color:#a68a40}
+.pg-value-card h3{font-size:1rem!important;color:#f7de9d!important;margin:0 0 .45rem!important}
+.pg-value-card p{margin:0!important;font-size:.92rem;line-height:1.5;color:#eff5ff!important}
+.pg-value-disclosure{background:#172337!important;color:#edf6ff!important;border:1px solid #526581;border-radius:10px;padding:.65rem .85rem;margin:.6rem 0}
+.pg-value-disclosure summary{cursor:pointer;font-weight:750;color:#d8e9ff!important;min-height:32px}
+.pg-value-disclosure p{font-size:.9rem;line-height:1.5;margin:.65rem 0;color:#dce8f9!important}
+.pg-value-disclosure a{color:#a8dfff!important}
+@media(max-width:700px){.pg-value-cards{grid-template-columns:minmax(0,1fr);gap:.55rem}.pg-value-card{padding:.8rem .9rem}.pg-web-preview-value h3{font-size:1.05rem}.pg-value-card p{font-size:.88rem}}

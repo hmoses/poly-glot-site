@@ -678,6 +678,16 @@
       ],
       "phase": 1,
       "timeoutMs": 900000
+    },
+    {
+      "id": "test-site-value-cards",
+      "command": [
+        "node",
+        "scripts/test-site-value-cards.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
     }
   ]
 }
