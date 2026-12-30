@@ -54,7 +54,8 @@
     "saveBody": "Bookmark this page or use your browser’s Share menu to save the link in a notes app. Link previews may show a thumbnail.",
     "copyLink": "Copy app link",
     "copied": "Link copied",
-    "copyFallback": "Select and copy this link."
+    "copyFallback": "Select and copy this link.",
+    "valueLiveStatus": "Web Live Compare is available now with your own OpenRouter API key; demos use simulated responses."
   },
   "ES": {
     "title": "Poly-Glot en tu navegador",
@@ -111,7 +112,8 @@
     "saveBody": "Guarda esta página en marcadores o usa el menú Compartir del navegador para guardar el enlace en una app de notas. La vista previa puede mostrar una miniatura.",
     "copyLink": "Copiar enlace de la app",
     "copied": "Enlace copiado",
-    "copyFallback": "Selecciona y copia el enlace."
+    "copyFallback": "Selecciona y copia el enlace.",
+    "valueLiveStatus": "La comparación web en directo ya está disponible con tu propia clave API de OpenRouter; las demos usan respuestas simuladas."
   },
   "FR": {
     "title": "Poly-Glot dans votre navigateur",
@@ -168,7 +170,8 @@
     "saveBody": "Ajoutez cette page aux favoris ou utilisez le menu Partager du navigateur pour enregistrer le lien dans une application de notes. L’aperçu peut afficher une miniature.",
     "copyLink": "Copier le lien de l’app",
     "copied": "Lien copié",
-    "copyFallback": "Sélectionnez et copiez le lien."
+    "copyFallback": "Sélectionnez et copiez le lien.",
+    "valueLiveStatus": "La comparaison web en direct est maintenant disponible avec votre propre clé API OpenRouter ; les démos utilisent des réponses simulées."
   },
   "DE": {
     "title": "Poly-Glot im Browser",
@@ -225,7 +228,8 @@
     "saveBody": "Speichere diese Seite als Lesezeichen oder nutze das Teilen-Menü des Browsers, um den Link in einer Notiz-App zu speichern. Linkvorschauen können ein Miniaturbild zeigen.",
     "copyLink": "App-Link kopieren",
     "copied": "Link kopiert",
-    "copyFallback": "Link auswählen und kopieren."
+    "copyFallback": "Link auswählen und kopieren.",
+    "valueLiveStatus": "Der Web-Live-Vergleich ist jetzt mit deinem eigenen OpenRouter-API-Schlüssel verfügbar; Demos verwenden simulierte Antworten."
   },
   "IT": {
     "title": "Poly-Glot nel browser",
@@ -282,7 +286,8 @@
     "saveBody": "Aggiungi la pagina ai preferiti o usa il menu Condividi del browser per salvare il link in un’app di note. Le anteprime possono mostrare una miniatura.",
     "copyLink": "Copia link dell’app",
     "copied": "Link copiato",
-    "copyFallback": "Seleziona e copia il link."
+    "copyFallback": "Seleziona e copia il link.",
+    "valueLiveStatus": "Il confronto web in tempo reale è ora disponibile con la tua chiave API OpenRouter; le demo usano risposte simulate."
   },
   "PT": {
     "title": "Poly-Glot no navegador",
@@ -339,7 +344,8 @@
     "saveBody": "Adicione esta página aos favoritos ou use o menu Compartilhar do navegador para salvar o link em um app de notas. A prévia pode mostrar uma miniatura.",
     "copyLink": "Copiar link do app",
     "copied": "Link copiado",
-    "copyFallback": "Selecione e copie o link."
+    "copyFallback": "Selecione e copie o link.",
+    "valueLiveStatus": "A comparação web ao vivo já está disponível com sua própria chave API do OpenRouter; as demonstrações usam respostas simuladas."
   },
   "NL": {
     "title": "Poly-Glot in je browser",
@@ -396,7 +402,8 @@
     "saveBody": "Maak een bladwijzer of gebruik het deelmenu van je browser om de link in een notitie-app te bewaren. Linkvoorbeelden kunnen een miniatuur tonen.",
     "copyLink": "App-link kopiëren",
     "copied": "Link gekopieerd",
-    "copyFallback": "Selecteer en kopieer de link."
+    "copyFallback": "Selecteer en kopieer de link.",
+    "valueLiveStatus": "Live vergelijken op het web is nu beschikbaar met je eigen OpenRouter-API-sleutel; demo’s gebruiken gesimuleerde antwoorden."
   },
   "RU": {
     "title": "Poly-Glot в браузере",
@@ -453,7 +460,8 @@
     "saveBody": "Добавьте страницу в закладки или используйте меню «Поделиться» браузера, чтобы сохранить ссылку в заметках. Предпросмотр ссылки может содержать миниатюру.",
     "copyLink": "Копировать ссылку приложения",
     "copied": "Ссылка скопирована",
-    "copyFallback": "Выделите и скопируйте ссылку."
+    "copyFallback": "Выделите и скопируйте ссылку.",
+    "valueLiveStatus": "Веб-сравнение в реальном времени уже доступно с вашим ключом API OpenRouter; в демонстрациях используются имитированные ответы."
   },
   "ZH": {
     "title": "在浏览器中使用 Poly-Glot",
@@ -510,7 +518,8 @@
     "saveBody": "为此页面添加书签，或使用浏览器的分享菜单将链接保存到笔记应用。链接预览可能显示缩略图。",
     "copyLink": "复制应用链接",
     "copied": "链接已复制",
-    "copyFallback": "请选择并复制链接。"
+    "copyFallback": "请选择并复制链接。",
+    "valueLiveStatus": "网页实时比较现已支持使用您自己的 OpenRouter API 密钥；演示使用模拟回答。"
   },
   "ZH_TW": {
     "title": "在瀏覽器中使用 Poly-Glot",
@@ -567,7 +576,8 @@
     "saveBody": "為此頁面加入書籤，或使用瀏覽器的分享選單將連結儲存到筆記應用程式。連結預覽可能顯示縮圖。",
     "copyLink": "複製應用程式連結",
     "copied": "連結已複製",
-    "copyFallback": "請選取並複製連結。"
+    "copyFallback": "請選取並複製連結。",
+    "valueLiveStatus": "網頁即時比較現已支援使用您自己的 OpenRouter API 金鑰；示範使用模擬回答。"
   },
   "JA": {
     "title": "ブラウザで Poly-Glot",
@@ -624,7 +634,8 @@
     "saveBody": "このページをブックマークするか、ブラウザの共有メニューからメモアプリにリンクを保存できます。リンクプレビューにはサムネイルが表示されることがあります。",
     "copyLink": "アプリのリンクをコピー",
     "copied": "リンクをコピーしました",
-    "copyFallback": "リンクを選択してコピーしてください。"
+    "copyFallback": "リンクを選択してコピーしてください。",
+    "valueLiveStatus": "ウェブのライブ比較は、ご自身のOpenRouter APIキーで利用できます。デモにはシミュレーションの回答を使用しています。"
   },
   "KO": {
     "title": "브라우저에서 Poly-Glot",
@@ -681,7 +692,8 @@
     "saveBody": "이 페이지를 북마크하거나 브라우저의 공유 메뉴에서 링크를 메모 앱에 저장하세요. 링크 미리보기에 썸네일이 표시될 수 있습니다.",
     "copyLink": "앱 링크 복사",
     "copied": "링크가 복사되었습니다",
-    "copyFallback": "링크를 선택하여 복사하세요."
+    "copyFallback": "링크를 선택하여 복사하세요.",
+    "valueLiveStatus": "웹 실시간 비교는 이제 본인의 OpenRouter API 키로 이용할 수 있으며 데모는 시뮬레이션 응답을 사용합니다."
   },
   "AR": {
     "title": "Poly-Glot في متصفحك",
@@ -738,7 +750,8 @@
     "saveBody": "أضف هذه الصفحة إلى الإشارات المرجعية أو استخدم قائمة المشاركة في المتصفح لحفظ الرابط في تطبيق الملاحظات. قد تعرض معاينة الرابط صورة مصغرة.",
     "copyLink": "نسخ رابط التطبيق",
     "copied": "تم نسخ الرابط",
-    "copyFallback": "حدد الرابط وانسخه."
+    "copyFallback": "حدد الرابط وانسخه.",
+    "valueLiveStatus": "المقارنة المباشرة على الويب متاحة الآن باستخدام مفتاح API الخاص بك من OpenRouter؛ تستخدم العروض إجابات محاكاة."
   },
   "HI": {
     "title": "अपने ब्राउज़र में Poly-Glot",
@@ -795,7 +808,8 @@
     "saveBody": "इस पृष्ठ को बुकमार्क करें या ब्राउज़र के शेयर मेनू से लिंक नोट्स ऐप में सहेजें। लिंक पूर्वावलोकन में थंबनेल दिख सकता है।",
     "copyLink": "ऐप लिंक कॉपी करें",
     "copied": "लिंक कॉपी हुआ",
-    "copyFallback": "लिंक चुनें और कॉपी करें।"
+    "copyFallback": "लिंक चुनें और कॉपी करें।",
+    "valueLiveStatus": "वेब लाइव तुलना अब आपकी अपनी OpenRouter API कुंजी के साथ उपलब्ध है; डेमो में सिमुलेटेड उत्तर हैं।"
   },
   "BN": {
     "title": "আপনার ব্রাউজারে Poly-Glot",
@@ -852,7 +866,8 @@
     "saveBody": "এই পৃষ্ঠা বুকমার্ক করুন বা ব্রাউজারের শেয়ার মেনু দিয়ে লিংক নোট অ্যাপে সংরক্ষণ করুন। লিংক প্রিভিউতে থাম্বনেইল দেখাতে পারে।",
     "copyLink": "অ্যাপ লিংক কপি করুন",
     "copied": "লিংক কপি হয়েছে",
-    "copyFallback": "লিংক নির্বাচন করে কপি করুন।"
+    "copyFallback": "লিংক নির্বাচন করে কপি করুন।",
+    "valueLiveStatus": "ওয়েব লাইভ তুলনা এখন নিজের OpenRouter API কী দিয়ে উপলব্ধ; ডেমোগুলো সিমুলেটেড উত্তর ব্যবহার করে।"
   },
   "TR": {
     "title": "Tarayıcınızda Poly-Glot",
@@ -909,7 +924,8 @@
     "saveBody": "Bu sayfayı yer imlerine ekleyin veya tarayıcının Paylaş menüsünden bağlantıyı not uygulamasına kaydedin. Bağlantı önizlemesi küçük resim gösterebilir.",
     "copyLink": "Uygulama bağlantısını kopyala",
     "copied": "Bağlantı kopyalandı",
-    "copyFallback": "Bağlantıyı seçip kopyalayın."
+    "copyFallback": "Bağlantıyı seçip kopyalayın.",
+    "valueLiveStatus": "Web canlı karşılaştırması artık kendi OpenRouter API anahtarınızla kullanılabilir; demolar simüle edilmiş yanıtlar kullanır."
   },
   "PL": {
     "title": "Poly-Glot w przeglądarce",
@@ -966,7 +982,8 @@
     "saveBody": "Dodaj stronę do zakładek lub użyj menu Udostępnij w przeglądarce, aby zapisać link w aplikacji notatek. Podgląd linku może wyświetlić miniaturę.",
     "copyLink": "Kopiuj link aplikacji",
     "copied": "Link skopiowany",
-    "copyFallback": "Zaznacz i skopiuj link."
+    "copyFallback": "Zaznacz i skopiuj link.",
+    "valueLiveStatus": "Porównanie na żywo w sieci jest już dostępne z własnym kluczem API OpenRouter; demonstracje używają symulowanych odpowiedzi."
   },
   "SV": {
     "title": "Poly-Glot i webbläsaren",
@@ -1023,7 +1040,8 @@
     "saveBody": "Bokmärk sidan eller använd webbläsarens delningsmeny för att spara länken i en anteckningsapp. Länkförhandsvisningar kan visa en miniatyrbild.",
     "copyLink": "Kopiera applänk",
     "copied": "Länk kopierad",
-    "copyFallback": "Markera och kopiera länken."
+    "copyFallback": "Markera och kopiera länken.",
+    "valueLiveStatus": "Livejämförelse på webben är nu tillgänglig med din egen OpenRouter API-nyckel; demonstrationer använder simulerade svar."
   },
   "NO": {
     "title": "Poly-Glot i nettleseren",
@@ -1080,7 +1098,8 @@
     "saveBody": "Bokmerk siden eller bruk nettleserens delemeny for å lagre lenken i en notatapp. Forhåndsvisninger kan vise et miniatyrbilde.",
     "copyLink": "Kopier applenke",
     "copied": "Lenke kopiert",
-    "copyFallback": "Velg og kopier lenken."
+    "copyFallback": "Velg og kopier lenken.",
+    "valueLiveStatus": "Direktesammenligning på nett er nå tilgjengelig med din egen OpenRouter API-nøkkel; demoer bruker simulerte svar."
   },
   "DA": {
     "title": "Poly-Glot i browseren",
@@ -1137,7 +1156,8 @@
     "saveBody": "Sæt bogmærke på siden, eller brug browserens delingsmenu til at gemme linket i en noteapp. Linkforhåndsvisninger kan vise en miniature.",
     "copyLink": "Kopiér applink",
     "copied": "Link kopieret",
-    "copyFallback": "Markér og kopiér linket."
+    "copyFallback": "Markér og kopiér linket.",
+    "valueLiveStatus": "Live-sammenligning på web er nu tilgængelig med din egen OpenRouter API-nøgle; demoer bruger simulerede svar."
   },
   "FI": {
     "title": "Poly-Glot selaimessasi",
@@ -1194,7 +1214,8 @@
     "saveBody": "Lisää sivu kirjanmerkkeihin tai tallenna linkki muistiinpanosovellukseen selaimen jakovalikosta. Linkin esikatselu voi näyttää pikkukuvan.",
     "copyLink": "Kopioi sovelluslinkki",
     "copied": "Linkki kopioitu",
-    "copyFallback": "Valitse ja kopioi linkki."
+    "copyFallback": "Valitse ja kopioi linkki.",
+    "valueLiveStatus": "Verkon reaaliaikainen vertailu on nyt käytettävissä omalla OpenRouter API -avaimellasi; demot käyttävät simuloituja vastauksia."
   },
   "EL": {
     "title": "Poly-Glot στο πρόγραμμα περιήγησης",
@@ -1251,7 +1272,8 @@
     "saveBody": "Προσθέστε τη σελίδα στους σελιδοδείκτες ή χρησιμοποιήστε το μενού κοινοποίησης του προγράμματος περιήγησης για να αποθηκεύσετε τον σύνδεσμο σε εφαρμογή σημειώσεων. Η προεπισκόπηση μπορεί να δείχνει μικρογραφία.",
     "copyLink": "Αντιγραφή συνδέσμου εφαρμογής",
     "copied": "Ο σύνδεσμος αντιγράφηκε",
-    "copyFallback": "Επιλέξτε και αντιγράψτε τον σύνδεσμο."
+    "copyFallback": "Επιλέξτε και αντιγράψτε τον σύνδεσμο.",
+    "valueLiveStatus": "Η ζωντανή σύγκριση web είναι πλέον διαθέσιμη με το δικό σας κλειδί API OpenRouter· οι επιδείξεις χρησιμοποιούν προσομοιωμένες απαντήσεις."
   },
   "HE": {
     "title": "Poly-Glot בדפדפן שלך",
@@ -1308,7 +1330,8 @@
     "saveBody": "הוסף את הדף לסימניות או השתמש בתפריט השיתוף של הדפדפן כדי לשמור את הקישור באפליקציית פתקים. תצוגת קישור מקדימה עשויה להציג תמונה ממוזערת.",
     "copyLink": "העתק קישור לאפליקציה",
     "copied": "הקישור הועתק",
-    "copyFallback": "בחר והעתק את הקישור."
+    "copyFallback": "בחר והעתק את הקישור.",
+    "valueLiveStatus": "השוואה חיה בדפדפן זמינה כעת עם מפתח ה-API האישי שלכם של OpenRouter; ההדגמות משתמשות בתשובות מדומות."
   },
   "ID": {
     "title": "Poly-Glot di browser Anda",
@@ -1365,7 +1388,8 @@
     "saveBody": "Tandai halaman ini atau gunakan menu Bagikan pada browser untuk menyimpan tautan ke aplikasi catatan. Pratinjau tautan mungkin menampilkan gambar mini.",
     "copyLink": "Salin tautan aplikasi",
     "copied": "Tautan disalin",
-    "copyFallback": "Pilih dan salin tautan."
+    "copyFallback": "Pilih dan salin tautan.",
+    "valueLiveStatus": "Perbandingan langsung web kini tersedia dengan kunci API OpenRouter Anda sendiri; demo memakai respons simulasi."
   },
   "MS": {
     "title": "Poly-Glot dalam pelayar anda",
@@ -1422,7 +1446,8 @@
     "saveBody": "Tandakan halaman ini atau gunakan menu Kongsi pelayar untuk menyimpan pautan dalam aplikasi nota. Pratonton pautan mungkin menunjukkan imej kecil.",
     "copyLink": "Salin pautan aplikasi",
     "copied": "Pautan disalin",
-    "copyFallback": "Pilih dan salin pautan."
+    "copyFallback": "Pilih dan salin pautan.",
+    "valueLiveStatus": "Perbandingan langsung web kini tersedia dengan kunci API OpenRouter anda sendiri; demo menggunakan respons simulasi."
   },
   "TH": {
     "title": "Poly-Glot ในเบราว์เซอร์ของคุณ",
@@ -1479,7 +1504,8 @@
     "saveBody": "บุ๊กมาร์กหน้านี้หรือใช้เมนูแชร์ในเบราว์เซอร์เพื่อบันทึกลิงก์ในแอปจดบันทึก ตัวอย่างลิงก์อาจแสดงภาพย่อ",
     "copyLink": "คัดลอกลิงก์แอป",
     "copied": "คัดลอกลิงก์แล้ว",
-    "copyFallback": "เลือกและคัดลอกลิงก์"
+    "copyFallback": "เลือกและคัดลอกลิงก์",
+    "valueLiveStatus": "การเปรียบเทียบสดบนเว็บพร้อมใช้งานแล้วด้วยคีย์ OpenRouter API ของคุณเอง เดโมใช้คำตอบจำลอง"
   },
   "VI": {
     "title": "Poly-Glot trong trình duyệt",
@@ -1536,7 +1562,8 @@
     "saveBody": "Đánh dấu trang này hoặc dùng menu Chia sẻ của trình duyệt để lưu liên kết vào ứng dụng ghi chú. Bản xem trước có thể hiển thị hình thu nhỏ.",
     "copyLink": "Sao chép liên kết ứng dụng",
     "copied": "Đã sao chép liên kết",
-    "copyFallback": "Chọn và sao chép liên kết."
+    "copyFallback": "Chọn và sao chép liên kết.",
+    "valueLiveStatus": "So sánh trực tiếp trên web hiện khả dụng với khóa API OpenRouter của riêng bạn; bản demo dùng phản hồi mô phỏng."
   },
   "UK": {
     "title": "Poly-Glot у браузері",
@@ -1593,7 +1620,8 @@
     "saveBody": "Додайте сторінку до закладок або скористайтеся меню «Поділитися» браузера, щоб зберегти посилання в нотатках. Попередній перегляд може показувати мініатюру.",
     "copyLink": "Копіювати посилання застосунку",
     "copied": "Посилання скопійовано",
-    "copyFallback": "Виберіть і скопіюйте посилання."
+    "copyFallback": "Виберіть і скопіюйте посилання.",
+    "valueLiveStatus": "Вебпорівняння наживо вже доступне з вашим ключем API OpenRouter; демонстрації використовують симульовані відповіді."
   },
   "CS": {
     "title": "Poly-Glot v prohlížeči",
@@ -1650,7 +1678,8 @@
     "saveBody": "Přidejte stránku do záložek nebo pomocí nabídky Sdílet v prohlížeči uložte odkaz do aplikace poznámek. Náhled odkazu může zobrazit miniaturu.",
     "copyLink": "Kopírovat odkaz aplikace",
     "copied": "Odkaz zkopírován",
-    "copyFallback": "Vyberte a zkopírujte odkaz."
+    "copyFallback": "Vyberte a zkopírujte odkaz.",
+    "valueLiveStatus": "Živé porovnání na webu je nyní dostupné s vlastním klíčem API OpenRouter; ukázky používají simulované odpovědi."
   },
   "RO": {
     "title": "Poly-Glot în browser",
@@ -1707,7 +1736,8 @@
     "saveBody": "Adaugă pagina la marcaje sau folosește meniul Distribuie al browserului pentru a salva linkul într-o aplicație de notițe. Previzualizarea linkului poate afișa o miniatură.",
     "copyLink": "Copiază linkul aplicației",
     "copied": "Link copiat",
-    "copyFallback": "Selectează și copiază linkul."
+    "copyFallback": "Selectează și copiază linkul.",
+    "valueLiveStatus": "Compararea live pe web este acum disponibilă cu propria cheie API OpenRouter; demo-urile folosesc răspunsuri simulate."
   },
   "HU": {
     "title": "Poly-Glot a böngészőben",
@@ -1764,7 +1794,8 @@
     "saveBody": "Jelöld meg könyvjelzővel az oldalt, vagy a böngésző megosztási menüjében mentsd a linket egy jegyzetappba. A linkelőnézet bélyegképet mutathat.",
     "copyLink": "Apphivatkozás másolása",
     "copied": "Hivatkozás másolva",
-    "copyFallback": "Jelöld ki és másold a hivatkozást."
+    "copyFallback": "Jelöld ki és másold a hivatkozást.",
+    "valueLiveStatus": "A webes élő összehasonlítás már elérhető saját OpenRouter API-kulccsal; a bemutatók szimulált válaszokat használnak."
   },
   "SK": {
     "title": "Poly-Glot v prehliadači",
@@ -1821,7 +1852,8 @@
     "saveBody": "Pridajte stránku do záložiek alebo pomocou ponuky Zdieľať v prehliadači uložte odkaz do aplikácie poznámok. Náhľad môže zobraziť miniatúru.",
     "copyLink": "Kopírovať odkaz aplikácie",
     "copied": "Odkaz skopírovaný",
-    "copyFallback": "Vyberte a skopírujte odkaz."
+    "copyFallback": "Vyberte a skopírujte odkaz.",
+    "valueLiveStatus": "Živé porovnanie na webe je už dostupné s vlastným kľúčom API OpenRouter; ukážky používajú simulované odpovede."
   },
   "HR": {
     "title": "Poly-Glot u pregledniku",
@@ -1878,7 +1910,8 @@
     "saveBody": "Dodajte stranicu u knjižne oznake ili koristite izbornik Dijeli u pregledniku da spremite poveznicu u aplikaciju za bilješke. Pretpregled može prikazati minijaturu.",
     "copyLink": "Kopiraj poveznicu aplikacije",
     "copied": "Poveznica kopirana",
-    "copyFallback": "Odaberite i kopirajte poveznicu."
+    "copyFallback": "Odaberite i kopirajte poveznicu.",
+    "valueLiveStatus": "Usporedba uživo na webu sada je dostupna s vlastitim OpenRouter API ključem; demonstracije koriste simulirane odgovore."
   },
   "CA": {
     "title": "Poly-Glot al navegador",
@@ -1935,7 +1968,8 @@
     "saveBody": "Afegeix aquesta pàgina a les adreces d’interès o usa el menú Comparteix del navegador per desar l’enllaç en una app de notes. La vista prèvia pot mostrar una miniatura.",
     "copyLink": "Copia l’enllaç de l’app",
     "copied": "Enllaç copiat",
-    "copyFallback": "Selecciona i copia l’enllaç."
+    "copyFallback": "Selecciona i copia l’enllaç.",
+    "valueLiveStatus": "La comparació web en directe ja està disponible amb la teva clau API d’OpenRouter; les demostracions utilitzen respostes simulades."
   },
   "AF": {
     "title": "Poly-Glot in jou blaaier",
@@ -1992,7 +2026,8 @@
     "saveBody": "Boekmerk dié bladsy of gebruik jou blaaier se Deel-kieslys om die skakel in ’n notas-app te stoor. Skakelvoorskoue kan ’n duimnael wys.",
     "copyLink": "Kopieer appskakel",
     "copied": "Skakel gekopieer",
-    "copyFallback": "Kies en kopieer die skakel."
+    "copyFallback": "Kies en kopieer die skakel.",
+    "valueLiveStatus": "Regstreekse webvergelyking is nou beskikbaar met jou eie OpenRouter API-sleutel; demonstrasies gebruik gesimuleerde antwoorde."
   },
   "SW": {
     "title": "Poly-Glot kwenye kivinjari chako",
@@ -2049,7 +2084,8 @@
     "saveBody": "Weka alamisho kwenye ukurasa huu au tumia menyu ya Kushiriki ya kivinjari kuhifadhi kiungo katika programu ya madokezo. Hakikisho la kiungo linaweza kuonyesha picha ndogo.",
     "copyLink": "Nakili kiungo cha programu",
     "copied": "Kiungo kimenakiliwa",
-    "copyFallback": "Chagua na unakili kiungo."
+    "copyFallback": "Chagua na unakili kiungo.",
+    "valueLiveStatus": "Ulinganisho wa moja kwa moja kwenye wavuti sasa unapatikana kwa ufunguo wako wa OpenRouter API; maonyesho hutumia majibu ya kuigwa."
   },
   "HA": {
     "title": "Poly-Glot a burauzarka",
@@ -2106,7 +2142,8 @@
     "saveBody": "Yi alamar shafi ko yi amfani da menu na Raba na burauza don ajiye mahaɗin a manhajar rubutu. Samfotin mahaɗi na iya nuna ƙaramin hoto.",
     "copyLink": "Kwafi mahaɗin manhaja",
     "copied": "An kwafi mahaɗi",
-    "copyFallback": "Zaɓi ka kwafi mahaɗin."
+    "copyFallback": "Zaɓi ka kwafi mahaɗin.",
+    "valueLiveStatus": "Kwatantawa kai tsaye a yanar gizo yanzu tana samuwa da maɓallin OpenRouter API naka; nunin yana amfani da amsoshin kwaikwayo."
   },
   "AM": {
     "title": "Poly-Glot በአሳሽዎ",
@@ -2163,6 +2200,7 @@
     "saveBody": "ይህን ገጽ ዕልባት ያድርጉ ወይም የአሳሽዎን የማጋራት ምናሌ በመጠቀም አገናኙን በማስታወሻ መተግበሪያ ያስቀምጡ። የአገናኝ ቅድመ እይታ ጥፍር አከል ምስል ሊያሳይ ይችላል።",
     "copyLink": "የመተግበሪያ አገናኝ ቅዳ",
     "copied": "አገናኙ ተቀድቷል",
-    "copyFallback": "አገናኙን መርጠው ይቅዱ።"
+    "copyFallback": "አገናኙን መርጠው ይቅዱ።",
+    "valueLiveStatus": "የድር ቀጥታ ንፅፅር አሁን በራስዎ የOpenRouter API ቁልፍ ይገኛል፤ ማሳያዎች የማስመሰል መልሶችን ይጠቀማሉ።"
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;root.PGWebPreviewCopy=copy;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-save-later]').forEach(e=>{e.querySelector('[data-pg-copy-feedback]').textContent='';e.querySelector('[data-pg-copy-fallback] input').setAttribute('aria-label',v.copyLink);});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status;const src=e.getAttribute('src');if(src?.includes('/web-preview/')||src?.startsWith('assets/img/web-preview/'))e.setAttribute('src',src.replace(/(web-preview\/)(?:[a-z]{2}(?:-[a-z]+)?\/)?coming-soon-launch\.webp$/, '$1'+(c==='EN'||!copy[c]?'':(({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase())+'/'))+'coming-soon-launch.webp'))});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.document.addEventListener('click',async event=>{const button=event.target.closest('[data-pg-copy-app-link]');if(!button)return;const card=button.closest('[data-pg-save-later]'),out=card.querySelector('[data-pg-copy-feedback]'),fallback=card.querySelector('[data-pg-copy-fallback]'),field=fallback.querySelector('input');const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;try{if(!navigator.clipboard?.writeText)throw new Error('clipboard unavailable');await navigator.clipboard.writeText('https://app.poly-glot.ai/');fallback.hidden=true;out.textContent=v.copied;}catch{out.textContent='';fallback.hidden=false;field.setAttribute('aria-label',v.copyLink);field.focus();field.select();}});root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
