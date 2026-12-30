@@ -139,3 +139,8 @@ html.pg-web-lightbox-open{overflow:hidden}
 .pg-value-disclosure p{font-size:.9rem;line-height:1.5;margin:.65rem 0;color:#dce8f9!important}
 .pg-value-disclosure a{color:#a8dfff!important}
 @media(max-width:700px){.pg-value-cards{grid-template-columns:minmax(0,1fr);gap:.55rem}.pg-value-card{padding:.8rem .9rem}.pg-web-preview-value h3{font-size:1.05rem}.pg-value-card p{font-size:.88rem}}
+/* Explicit action hierarchy: primary trial, quieter learning link, green status. */
+.pg-web-preview-callout > .pg-web-preview-link,.pg-web-preview-hero > div > .pg-web-preview-link{display:flex!important;width:fit-content;max-width:100%;clear:both;margin:.65rem 0;justify-content:center;text-align:center;min-height:44px}
+.pg-web-preview-callout [data-pg-trial-launch],.pg-web-preview-hero [data-pg-trial-launch]{background:linear-gradient(120deg,#6244c6,#2457ab)!important;border-color:#a49dec!important;color:#fff!important;box-shadow:0 5px 16px #161d6e55}
+.pg-web-preview-callout > .pg-web-preview-link:not([data-pg-trial-launch]),.pg-web-preview-hero > div > .pg-web-preview-link:not([data-pg-trial-launch]){background:#1a2a41!important;border-color:#7895bd!important;color:#dcecff!important}
+@media(max-width:700px){.pg-web-preview-callout > .pg-web-preview-link,.pg-web-preview-hero > div > .pg-web-preview-link{width:100%;box-sizing:border-box}.pg-web-preview-callout > .pg-available-badge,.pg-web-preview-hero > div > .pg-available-badge{display:flex;width:fit-content;clear:both}}
