@@ -669,6 +669,15 @@
       "phase": 2,
       "timeoutMs": 900000,
       "fixture": true
+    },
+    {
+      "id": "test-site-marketing-value",
+      "command": [
+        "node",
+        "scripts/test-site-marketing-value.cjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
     }
   ]
 }
