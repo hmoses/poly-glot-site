@@ -5,6 +5,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),asse
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8'),write=(p,s)=>{const dst=path.join(root,p);fs.mkdirSync(path.dirname(dst),{recursive:true});fs.writeFileSync(dst,s);};
 const labels=require('../assets/js/acquisition-copy.js');
 const preview=require('./build-web-preview.cjs');
+const workActive=require('../assets/js/work-active-status.json');
 const premium=require('../assets/js/premium-copy.json');
 const story=require('../assets/js/story-copy.json');
 const chatWindow={};vm.runInNewContext(read('assets/js/chat-i18n.js'),{window:chatWindow});
@@ -28,7 +29,7 @@ for(const {code} of LANGS){assert(labels[code]?.length===5&&compact[code]?.lengt
 const dir=(code,relative)=>'<div class="pg-locale-list">'+LANGS.map(l=>'<a lang="'+tag(l.code)+'" hreflang="'+tag(l.code)+'" href="'+(l.code==='EN'?relative:relative+'lang/'+slug(l.code)+'/')+'">'+e(tag(l.code).toUpperCase())+'</a>').join('')+'</div>';
 const homeLinks='<details class="pg-locale-directory"><summary data-pg-acquisition="4" data-no-translate>Languages</summary>'+dir('EN','./')+'</details>';
 function insert(s,start,end,content){const rx=new RegExp('<!-- '+start+' -->[\\s\\S]*?<!-- '+end+' -->');assert(rx.test(s),start);return s.replace(rx,'<!-- '+start+' -->\n'+content+'\n<!-- '+end+' -->');}
-let home=read('index.html');home=insert(home,'PG_HREFLANG_START','PG_HREFLANG_END',alternates);home=insert(home,'PG_LOCALE_DIRECTORY_START','PG_LOCALE_DIRECTORY_END',homeLinks);home=insert(home,'PG_WEB_PREVIEW_START','PG_WEB_PREVIEW_END',preview.callout('EN'));write('index.html',home);
+let home=read('index.html');home=home.replace(/AI Work — coming soon/g,workActive.EN.title);home=insert(home,'PG_HREFLANG_START','PG_HREFLANG_END',alternates);home=insert(home,'PG_LOCALE_DIRECTORY_START','PG_LOCALE_DIRECTORY_END',homeLinks);home=insert(home,'PG_WEB_PREVIEW_START','PG_WEB_PREVIEW_END',preview.callout('EN'));write('index.html',home);
 for(const {code} of LANGS){if(code==='EN')continue;
  const v=story[code],l=labels[code],c=compact[code],p=policy[code],rtl=['AR','HE'].includes(code),lang=tag(code),url=href(code);
  const desc=v[1]+' '+c[1],back='../../?lang='+code,store='https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&ct=pg-product-site&mt=8';
@@ -47,12 +48,12 @@ ${alternates}
 <p class="pg-native-download-note"><a href="https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&amp;ct=pg-product-site&amp;mt=8" data-app-store-auto="true" data-pg-cta="native_download_note">${e(l[1])}</a> · <span dir="ltr">iPhone · iPad · macOS</span></p>
 <p class="pg-locale-trial">${e(p[0]+' '+p[1]+' '+p[2])}</p><p class="pg-locale-note">${e(c[1])}</p>
 <a href="${back}#demo">${e(l[3])}</a> · iPhone · iPad · Mac</div>
-<figure><a href="${back}#demo"><img src="../../assets/img/current-ui/iphone-${code}-hero.webp" width="430" height="932" alt="${e(l[3])}" decoding="async" fetchpriority="high"></a><figcaption>${e(l[3])} · iOS ${e(release.ios.version)}</figcaption></figure></div>
+<figure><a href="${back}#demo"><img src="../../assets/img/current-ui/iphone-${code}-hero.webp" width="430" height="932" alt="${e(l[3])}" decoding="async" fetchpriority="high"></a><figcaption>${e(l[3])}</figcaption></figure></div>
 ${preview.callout(code,"../../")}
 <section class="pg-locale-story"><h2>${e(v[2])}</h2><p>${e(v[3])}</p><h3>${e(l[2])}</h3><ul>${c.slice(2,5).map(v=>'<li>'+e(v)+'</li>').join('')}</ul></section>
 <section class="pg-locale-story"><h2>${e(v[4])}</h2><p>${e(v[5])}</p><a href="${back}#pricing">${e(ctx.EXPORT.gt("navPrice1",code))}</a></section><section class="pg-premium-faq"><h2>${e(premium[code][5])}</h2><details><summary>${e(v[6])}</summary><p>${e(v[3])}</p></details><details><summary>${e(v[7])}</summary><p>${e(c[2])}</p><p>${e(c[3])}</p><p>${e(c[4])}</p></details><details><summary>${e(premium[code][2])}</summary><p>${e(c[4])}</p><a href="${back}#apps">Live Compare</a></details><details><summary>${e(premium[code][3])}</summary><p>${e(c[2])}</p><p>${e(c[3])}</p><p>${e(c[1])}</p></details><details><summary>${e(premium[code][4])}</summary><p>${e(p.slice(0,4).join(" "))}</p><a href="${back}#pricing">${e(l[1])}</a></details></section>${guideBlock}<footer><a href="${back}">Poly-Glot AI Workspace</a> · <a href="${back}#pricing">${e(ctx.EXPORT.gt('navPrice1',code)===ctx.EXPORT.gt('navPrice1','EN')?'App Store':ctx.EXPORT.gt('navPrice1',code))}</a>
 <h2>${e(l[4])}</h2>${dir(code,'../../')}</footer></main>
-<script defer src="../../assets/js/discovery-analytics.js?v=20261225-campaign"></script></body></html>`;
+<script defer src="../../assets/js/web-preview-copy.js?v=20261230-save-later"></script><script defer src="../../assets/js/discovery-analytics.js?v=20261225-campaign"></script></body></html>`;
  write('lang/'+slug(code)+'/index.html',html);
 }
 const sitemap=read('sitemap.xml').replace(/\s*<!-- PG_LOCALES_START -->[\s\S]*?<!-- PG_LOCALES_END -->/,'').replace('</urlset>','\n  <!-- PG_LOCALES_START -->\n'+LANGS.filter(l=>l.code!=='EN').map(({code})=>'  <url><loc>'+href(code)+'</loc><changefreq>weekly</changefreq></url>').join('\n')+'\n  <!-- PG_LOCALES_END -->\n</urlset>');

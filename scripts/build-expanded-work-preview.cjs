@@ -17,7 +17,7 @@ function generate(){const m=localized();assert.equal(Object.keys(guide).length,3
  const p=path.join(ROOT,file(l)),r=l==='EN'?'':'../../';let s=fs.readFileSync(p,'utf8');
  const prior=/<section id="expanded-work-preview"[\s\S]*?<\/section>\s*/;
  s=s.replace(prior,'').replace('web-preview-lightbox.js?v=20261228-work-lightbox','web-preview-lightbox.js?v=20261229-work-lightbox');
- s=s.replace(/web-preview\.css\?v=[a-z0-9-]+/gi,'web-preview.css?v=20261230-value-cards');
+ s=s.replace(/web-preview\.css\?v=[a-z0-9-]+/gi,'web-preview.css?v=20261230-save-later');
  const anchor='<section id="web-work-mode"';assert.equal(s.split(anchor).length,2,l);
  s=s.replace(anchor,render(l,m)+'\n'+anchor);
  const historic='<p id="work-prior-recordings" class="pg-web-preview-note">'+e(guide[l].historical)+'</p>';

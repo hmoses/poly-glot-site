@@ -688,6 +688,16 @@
       "phase": 2,
       "timeoutMs": 900000,
       "fixture": true
+    },
+    {
+      "id": "test-site-save-later",
+      "command": [
+        "node",
+        "scripts/test-site-save-later.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
     }
   ]
 }
