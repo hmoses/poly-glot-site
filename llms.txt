@@ -135,10 +135,11 @@ Ask Any AI obtains an answer. AI Work is designed to finish deliverables: choose
 - MCP assisted Work is available through the live remote MCP runtime (1.12.1): the host may use its tools after explicit user direction; the server returns prepared instructions and a reviewed text/Markdown draft. No server-side model, code or file execution, Live Compare streaming, private project persistence or API keys. External actions require the host's own authorization. Host capabilities vary.
 
 <!-- PG_WEB_PREVIEW_REF_START -->
-## Browser workspace informational preview (card-free trial planned)
+## Browser workspace card-free trial and informational preview
 
+- Public trial: https://app.poly-glot.ai/
 - Public preview: https://hmoses.github.io/poly-glot-site/web-preview.html
-- Planned United States-only rollout. The public preview has no sign-in, checkout, or AI provider calls.
-- Planned USD web pricing: $9.99/month or $79.99/year; planned 3-day card-free trial. No card, automatic subscription or automatic charge. Access locks after 72 hours unless the user subscribes. Web and native Apple subscriptions are separate.
+- United States first. Other markets to follow. The public preview has no sign-in, checkout, or AI provider calls.
+- Planned USD web pricing (web subscriptions are not available yet): $9.99/month or $79.99/year; 3-day card-free trial. No card, automatic subscription or automatic charge. Access ends after 72 hours. Web and native Apple subscriptions are separate.
 - The recordings show actual browser template, prompt, manual comparison, simulated Live Compare and local creative workflows using illustrative sample data. They are not native-app recordings or live AI-provider results.
 <!-- PG_WEB_PREVIEW_REF_END -->

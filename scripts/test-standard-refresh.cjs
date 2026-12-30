@@ -4,7 +4,7 @@ const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8913/').replace(/\/$/,'')
 const langs=Object.keys(copy),slug=l=>({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase());
 assert.equal(langs.length,38);
 for(const l of langs){const r=l==='EN'?'':'lang/'+slug(l)+'/';const h=fs.readFileSync(r+'index.html','utf8');assert(h.includes('href="#pg-web-preview-callout"'),l);assert(h.includes('id="pg-web-preview-callout"'),l)}
-const llms=fs.readFileSync('llms.txt','utf8');assert(llms.includes('1.12.1 / 17 tools')&&llms.includes('`prepare_work`, `review_work`')&&llms.includes('1.11.3'));assert(!llms.includes('app.poly-glot.ai'));
+const llms=fs.readFileSync('llms.txt','utf8');assert(llms.includes('1.12.1 / 17 tools')&&llms.includes('`prepare_work`, `review_work`')&&llms.includes('1.11.3'));assert.equal(llms.split('https://app.poly-glot.ai/').length,2);
 (async()=>{for(const engine of [chromium,webkit]){const b=await engine.launch();try{let ctx=await b.newContext({viewport:{width:390,height:844},serviceWorkers:'block'});await ctx.route('**/*',r=>r.request().url().startsWith(base)&&r.request().method()==='GET'?r.continue():r.abort());
 let p=await ctx.newPage();let errors=[];p.on('pageerror',e=>errors.push(e.message));
 await p.addInitScript(()=>{window.pgForcedScrollCalls=[];const f=window.scrollTo;window.scrollTo=function(...a){pgForcedScrollCalls.push(a);return f.apply(window,a)}});
