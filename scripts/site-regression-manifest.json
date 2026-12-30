@@ -659,6 +659,16 @@
       "phase": 2,
       "timeoutMs": 900000,
       "fixture": true
+    },
+    {
+      "id": "test-mobile-trial-cta",
+      "command": [
+        "node",
+        "scripts/test-mobile-trial-cta.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
     }
   ]
 }
