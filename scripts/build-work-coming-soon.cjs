@@ -2,6 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),ROOT=path.resolve(__dirname,'..');
 const work=require('../assets/js/work-mode-docs.js'),guide=require('../assets/js/expanded-work-guide.json');
 const preview=require('../assets/js/web-preview-copy.js'),cues=require('../assets/js/work-coming-soon-cues.json'),expanded=require('../assets/js/expanded-work-preview.json'),names=require('../assets/js/ai-work-names.json'),walk=require('../assets/js/work-walkthrough-preview.json'),premium=require('../assets/js/premium-copy.json'),live=require('../assets/img/live-iphone/manifest.json');
+const active=require('../assets/js/work-active-status.json');
 const icons=['🎯','📎','🤖','⚖️','✏️','📤'];
 const e=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const slug=l=>({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase()),lang=l=>({ZH:'zh-Hans',ZH_TW:'zh-Hant'}[l]||l.toLowerCase());
@@ -12,7 +13,7 @@ function data(){const m=JSON.parse(fs.readFileSync(manifestPath,'utf8'));assert(
   let description=Array.from(new Intl.Segmenter(lang(l),{granularity:'sentence'}).segment(work.copy[l][1])).slice(0,['ZH','ZH_TW'].includes(l)?1:2).map(x=>x.segment).join('').trim();
   if(l==='TH')description='ถาม AI เพื่อรับคำตอบ งานด้วย AI ช่วยให้คุณสร้างผลงานที่พร้อมส่งมอบ';
   assert(cues[l]?.labels?.length===6&&cues[l].provider&&expanded[l][1][3]);
-  rows[l]={title:work.copy[l][0],menu:names[l].work,description,cues:cues[l].labels,details:[walk[l].steps[0],walk[l].steps[1],walk[l].steps[2],preview[l].compare+" · "+preview[l].liveCompare,walk[l].review,walk[l].steps[5]],provider:cues[l].provider,availability:work.copy[l][2],cost:expanded[l][1][3],help:guide[l].heading,note:v.note||preview[l].screens,video:l+'/'+v.video,poster:l+'/'+v.poster,caption:v.caption||guide[l].heading,mobile:preview[l].mobile,previous:guide[l].previous,next:guide[l].next,replay:premium[l][1],stop:live.locales[l].labels.stop,frames:v.frames.flatMap((f,i)=>[({src:l+'/'+f.mobile,caption:guide[l].steps[i]}),...(f.mobileContinuation?[{src:l+'/'+f.mobileContinuation,caption:guide[l].steps[i]}]:[])]),route:l==='EN'?'web-preview.html':'lang/'+slug(l)+'/web-preview.html'};
+  rows[l]={title:active[l].title,menu:names[l].work,description,cues:cues[l].labels,details:[walk[l].steps[0],walk[l].steps[1],walk[l].steps[2],preview[l].compare+" · "+preview[l].liveCompare,walk[l].review,walk[l].steps[5]],provider:cues[l].provider,availability:work.copy[l][2],cost:expanded[l][1][3],help:guide[l].heading,note:v.note||preview[l].screens,video:l+'/'+v.video,poster:l+'/'+v.poster,caption:v.caption||guide[l].heading,mobile:preview[l].mobile,previous:guide[l].previous,next:guide[l].next,replay:premium[l][1],stop:live.locales[l].labels.stop,frames:v.frames.flatMap((f,i)=>[({src:l+'/'+f.mobile,caption:guide[l].steps[i]}),...(f.mobileContinuation?[{src:l+'/'+f.mobileContinuation,caption:guide[l].steps[i]}]:[])]),route:l==='EN'?'web-preview.html':'lang/'+slug(l)+'/web-preview.html'};
  }
  return rows;
 }
@@ -28,13 +29,13 @@ function generate(){const rows=data(),p=path.join(ROOT,'index.html');let h=fs.re
  // Existing navigation menu, shared by mobile and desktop.
  if(!h.includes('data-work-coming-nav'))h=h.replace('<li><a href="#pg-compare-guide"','<li><a href="#pg-ai-work-coming-soon" data-work-coming-nav data-no-translate>'+e(rows.EN.menu)+'</a></li><li><a href="#pg-compare-guide"',1);
  h=h.replace(marker,marker+'\n<!-- PG_WORK_COMING_SOON_START -->\n'+section('EN','',rows)+'\n<!-- PG_WORK_COMING_SOON_END -->');
- h=h.replace('</body>','<script defer src="assets/js/work-coming-soon.js?v=20261229-four-card-video"></script></body>');fs.writeFileSync(p,h);
+ h=h.replace('</body>','<script defer src="assets/js/work-coming-soon.js?v=20261230-work-active"></script></body>');fs.writeFileSync(p,h);
  for(const l of Object.keys(rows).filter(c=>c!=='EN')){const p=path.join(ROOT,'lang',slug(l),'index.html');let h=fs.readFileSync(p,'utf8');
   h=h.replace(/\s*<!-- PG_WORK_COMING_SOON_START -->[\s\S]*?<!-- PG_WORK_COMING_SOON_END -->/,'');
   h=h.replace(/web-preview\.css\?v=[a-z0-9-]+/gi,'web-preview.css?v=20261229-four-card-video');
   const start=h.indexOf('<section id="pg-web-preview-callout"');assert(start>=0,l);const end=h.indexOf('</section>',start)+10;assert(end>start,l);h=h.slice(0,end)+'\n<!-- PG_WORK_COMING_SOON_START -->\n'+section(l,'../../',rows)+'\n<!-- PG_WORK_COMING_SOON_END -->'+h.slice(end);h=h.replace(/<nav class="pg-work-locale-nav"[^>]*>[\s\S]*?<\/nav>/,'').replace(/<script defer src="\.\.\/\.\.\/assets\/js\/work-coming-soon\.js[^"]*"><\/script>/,'');
   h=h.replace(/(<a class="pg-locale-brand"[^>]*>[\s\S]*?<\/a>)/,'$1<nav class="pg-work-locale-nav" aria-label="'+e(rows[l].menu)+'"><a href="#pg-ai-work-coming-soon" data-work-coming-nav>'+e(rows[l].menu)+'</a> <a href="#pg-web-preview-callout">'+e(preview[l].cta)+'</a></nav>');
-  h=h.replace('</body>','<script defer src="../../assets/js/work-coming-soon.js?v=20261229-four-card-video"></script></body>');fs.writeFileSync(p,h);
+  h=h.replace('</body>','<script defer src="../../assets/js/work-coming-soon.js?v=20261230-work-active"></script></body>');fs.writeFileSync(p,h);
  }
  const runtime='(function(){\'use strict\';const rows='+JSON.stringify(rows)+';'+fs.readFileSync(path.join(ROOT,'scripts/work-coming-soon-runtime.js'),'utf8')+'})();\n';
  fs.writeFileSync(path.join(ROOT,'assets/js/work-coming-soon.js'),runtime);

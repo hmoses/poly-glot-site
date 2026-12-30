@@ -1,0 +1,154 @@
+{
+  "EN": {
+    "title": "AI Work — available on the web",
+    "availability": "Work, templates and Manual Compare are available in the web trial. Native AI Work is coming after Apple approval. Web Live Compare is not enabled; demos are simulated."
+  },
+  "ES": {
+    "title": "Trabajo con IA — disponible en la web",
+    "availability": "Trabajo, plantillas y comparación manual están disponibles en la prueba web. El trabajo con IA nativo llegará tras la aprobación de Apple. La comparación web en directo no está habilitada; las demos son simuladas."
+  },
+  "FR": {
+    "title": "Travail avec l’IA — disponible sur le web",
+    "availability": "Le travail, les modèles et la comparaison manuelle sont disponibles dans l’essai web. Le travail IA natif suivra après approbation d’Apple. La comparaison web en direct n’est pas activée ; les démos sont simulées."
+  },
+  "DE": {
+    "title": "KI-Arbeit — im Web verfügbar",
+    "availability": "Arbeit, Vorlagen und manueller Vergleich sind im Webtest verfügbar. Native KI-Arbeit folgt nach Freigabe durch Apple. Web-Live-Vergleich ist nicht aktiviert; Demos sind simuliert."
+  },
+  "IT": {
+    "title": "Lavoro con IA — disponibile sul web",
+    "availability": "Lavoro, modelli e confronto manuale sono disponibili nella prova web. Il lavoro IA nativo arriverà dopo l’approvazione di Apple. Il confronto web in tempo reale non è abilitato; le demo sono simulate."
+  },
+  "PT": {
+    "title": "Trabalho com IA — disponível na web",
+    "availability": "Trabalho, modelos e comparação manual estão disponíveis no teste web. O trabalho com IA nativo virá após aprovação da Apple. A comparação web ao vivo não está ativada; as demonstrações são simuladas."
+  },
+  "NL": {
+    "title": "AI-werk — beschikbaar op het web",
+    "availability": "Werk, sjablonen en handmatig vergelijken zijn beschikbaar in de webproef. Native AI-werk volgt na goedkeuring door Apple. Live vergelijken op het web is niet ingeschakeld; demo’s zijn gesimuleerd."
+  },
+  "RU": {
+    "title": "Работа с ИИ — доступна в веб-версии",
+    "availability": "Работа, шаблоны и ручное сравнение доступны в пробной веб-версии. Работа с ИИ в приложении появится после одобрения Apple. Веб-сравнение в реальном времени не включено; демонстрации имитируют ответы."
+  },
+  "ZH": {
+    "title": "AI 工作 — 网页版现已可用",
+    "availability": "网页试用支持工作、模板和手动比较。原生 AI 工作功能将在 Apple 审核通过后推出。网页实时比较尚未启用；演示使用模拟结果。"
+  },
+  "ZH_TW": {
+    "title": "AI 工作 — 網頁版現已可用",
+    "availability": "網頁試用支援工作、範本和手動比較。原生 AI 工作功能將在 Apple 審核通過後推出。網頁即時比較尚未啟用；示範使用模擬結果。"
+  },
+  "JA": {
+    "title": "AI 作業 — ウェブ版で利用可能",
+    "availability": "ウェブ体験ではワーク、テンプレート、手動比較が利用できます。ネイティブ版のAIワークはAppleの承認後に提供予定です。ウェブのライブ比較は未対応で、デモはシミュレーションです。"
+  },
+  "KO": {
+    "title": "AI 작업 — 웹에서 이용 가능",
+    "availability": "웹 체험에서 작업, 템플릿, 수동 비교를 이용할 수 있습니다. 네이티브 AI 작업은 Apple 승인 후 출시됩니다. 웹 실시간 비교는 활성화되지 않았으며 데모는 시뮬레이션입니다."
+  },
+  "AR": {
+    "title": "العمل بالذكاء الاصطناعي — متاح على الويب",
+    "availability": "العمل والقوالب والمقارنة اليدوية متاحة في تجربة الويب. سيصل العمل الأصلي بعد موافقة Apple. المقارنة المباشرة على الويب غير مفعّلة؛ العروض محاكاة."
+  },
+  "HI": {
+    "title": "AI कार्य — वेब पर उपलब्ध",
+    "availability": "वेब परीक्षण में कार्य, टेम्पलेट और मैन्युअल तुलना उपलब्ध हैं। मूल ऐप में एआई कार्य Apple की मंज़ूरी के बाद आएगा। वेब लाइव तुलना सक्रिय नहीं है; डेमो सिमुलेटेड हैं।"
+  },
+  "BN": {
+    "title": "AI কাজ — ওয়েবে উপলব্ধ",
+    "availability": "ওয়েব ট্রায়ালে কাজ, টেমপ্লেট ও ম্যানুয়াল তুলনা উপলব্ধ। Apple অনুমোদনের পরে নেটিভ এআই কাজ আসবে। ওয়েব লাইভ তুলনা চালু নয়; ডেমোগুলো সিমুলেটেড।"
+  },
+  "TR": {
+    "title": "Yapay zekâ ile çalışma — webde kullanılabilir",
+    "availability": "Çalışma, şablonlar ve manuel karşılaştırma web denemesinde kullanılabilir. Yerel yapay zekâ çalışması Apple onayından sonra gelecek. Web canlı karşılaştırması etkin değil; demolar simülasyondur."
+  },
+  "PL": {
+    "title": "Praca z AI — dostępna w wersji web",
+    "availability": "Praca, szablony i ręczne porównanie są dostępne w próbie web. Natywna praca z AI pojawi się po akceptacji Apple. Porównanie na żywo w sieci nie jest włączone; demonstracje są symulowane."
+  },
+  "SV": {
+    "title": "AI-arbete — tillgängligt på webben",
+    "availability": "Arbete, mallar och manuell jämförelse finns i webbtestet. AI-arbete i den inbyggda appen följer efter Apples godkännande. Livejämförelse på webben är inte aktiverad; demonstrationer är simulerade."
+  },
+  "NO": {
+    "title": "KI-arbeid — tilgjengelig på nett",
+    "availability": "Arbeid, maler og manuell sammenligning er tilgjengelig i nettprøven. KI-arbeid i den innebygde appen kommer etter Apples godkjenning. Direktesammenligning på nett er ikke aktivert; demoer er simulerte."
+  },
+  "DA": {
+    "title": "AI-arbejde — tilgængeligt på web",
+    "availability": "Arbejde, skabeloner og manuel sammenligning findes i webprøven. AI-arbejde i den native app følger efter Apples godkendelse. Live-sammenligning på web er ikke aktiveret; demoer er simulerede."
+  },
+  "FI": {
+    "title": "Tekoälytyö — saatavilla verkossa",
+    "availability": "Työ, mallit ja manuaalinen vertailu ovat käytössä verkkokokeilussa. Natiivisovelluksen tekoälytyö tulee Applen hyväksynnän jälkeen. Verkon reaaliaikainen vertailu ei ole käytössä; demot ovat simuloituja."
+  },
+  "EL": {
+    "title": "Εργασία με AI — διαθέσιμη στο web",
+    "availability": "Η εργασία, τα πρότυπα και η χειροκίνητη σύγκριση διατίθενται στη δοκιμή web. Η εγγενής εργασία με ΤΝ θα ακολουθήσει μετά την έγκριση της Apple. Η ζωντανή σύγκριση web δεν είναι ενεργή· οι επιδείξεις είναι προσομοιώσεις."
+  },
+  "HE": {
+    "title": "עבודה עם AI — זמינה בדפדפן",
+    "availability": "עבודה, תבניות והשוואה ידנית זמינות בניסיון בדפדפן. עבודה עם AI באפליקציה המקורית תגיע לאחר אישור Apple. השוואה חיה בדפדפן אינה מופעלת; ההדגמות מדומות."
+  },
+  "ID": {
+    "title": "Kerja dengan AI — tersedia di web",
+    "availability": "Pekerjaan, templat, dan perbandingan manual tersedia dalam uji coba web. Pekerjaan AI native menyusul setelah persetujuan Apple. Perbandingan langsung web belum aktif; demo disimulasikan."
+  },
+  "MS": {
+    "title": "Kerja dengan AI — tersedia di web",
+    "availability": "Kerja, templat dan perbandingan manual tersedia dalam percubaan web. Kerja AI natif menyusul selepas kelulusan Apple. Perbandingan langsung web tidak diaktifkan; demo disimulasikan."
+  },
+  "TH": {
+    "title": "งานด้วย AI — ใช้งานได้บนเว็บ",
+    "availability": "งาน เทมเพลต และการเปรียบเทียบด้วยตนเองใช้ได้ในช่วงทดลองบนเว็บ งานด้วย AI ในแอปเนทีฟจะตามมาหลัง Apple อนุมัติ การเปรียบเทียบสดบนเว็บยังไม่เปิดใช้งาน เดโมเป็นการจำลอง"
+  },
+  "VI": {
+    "title": "Công việc với AI — có trên web",
+    "availability": "Công việc, mẫu và so sánh thủ công có trong bản dùng thử web. Công việc AI trên ứng dụng gốc sẽ có sau khi Apple phê duyệt. So sánh trực tiếp trên web chưa bật; bản demo là mô phỏng."
+  },
+  "UK": {
+    "title": "Робота зі ШІ — доступна у вебверсії",
+    "availability": "Робота, шаблони та ручне порівняння доступні у пробній вебверсії. Робота з ШІ у застосунку з’явиться після схвалення Apple. Вебпорівняння наживо не ввімкнено; демонстрації симульовані."
+  },
+  "CS": {
+    "title": "Práce s AI — dostupná na webu",
+    "availability": "Práce, šablony a ruční porovnání jsou dostupné ve webové zkoušce. Práce s AI v nativní aplikaci přibude po schválení Apple. Živé porovnání na webu není aktivní; ukázky jsou simulované."
+  },
+  "RO": {
+    "title": "Lucru cu IA — disponibil pe web",
+    "availability": "Lucrul, șabloanele și compararea manuală sunt disponibile în proba web. Lucrul cu AI în aplicația nativă va urma după aprobarea Apple. Compararea live pe web nu este activată; demo-urile sunt simulate."
+  },
+  "HU": {
+    "title": "Munka AI-val — elérhető a weben",
+    "availability": "A munka, a sablonok és a kézi összehasonlítás elérhetők a webes próbában. A natív AI-munka az Apple jóváhagyása után érkezik. Webes élő összehasonlítás nincs engedélyezve; a bemutatók szimuláltak."
+  },
+  "SK": {
+    "title": "Práca s AI — dostupná na webe",
+    "availability": "Práca, šablóny a ručné porovnanie sú dostupné vo webovej skúške. Práca s AI v natívnej aplikácii pribudne po schválení Apple. Živé porovnanie na webe nie je zapnuté; ukážky sú simulované."
+  },
+  "HR": {
+    "title": "Rad s AI-jem — dostupan na webu",
+    "availability": "Rad, predlošci i ručna usporedba dostupni su u web-probi. AI rad u nativnoj aplikaciji slijedi nakon Appleova odobrenja. Usporedba uživo na webu nije uključena; demonstracije su simulirane."
+  },
+  "CA": {
+    "title": "Treball amb IA — disponible al web",
+    "availability": "El treball, les plantilles i la comparació manual estan disponibles a la prova web. El treball amb IA natiu arribarà després de l’aprovació d’Apple. La comparació web en directe no està habilitada; les demostracions són simulades."
+  },
+  "AF": {
+    "title": "KI-werk — beskikbaar op die web",
+    "availability": "Werk, sjablone en handmatige vergelyking is beskikbaar in die webproef. Inheemse KI-werk volg ná Apple se goedkeuring. Regstreekse webvergelyking is nie geaktiveer nie; demonstrasies is gesimuleer."
+  },
+  "SW": {
+    "title": "Kazi na AI — inapatikana kwenye wavuti",
+    "availability": "Kazi, violezo na ulinganisho wa mikono vinapatikana kwenye jaribio la wavuti. Kazi ya AI katika programu asilia itafuata baada ya idhini ya Apple. Ulinganisho wa moja kwa moja kwenye wavuti haujawashwa; maonyesho yameigwa."
+  },
+  "HA": {
+    "title": "Aiki da AI — yana samuwa a yanar gizo",
+    "availability": "Aiki, samfura da kwatantawa da hannu suna samuwa a gwajin yanar gizo. Aikin AI a manhajar asali zai biyo bayan amincewar Apple. Ba a kunna kwatantawa kai tsaye a yanar gizo ba; nunin kwaikwayo ne."
+  },
+  "AM": {
+    "title": "ሥራ ከ AI ጋር — በድር ላይ ይገኛል",
+    "availability": "ሥራ፣ አብነቶች እና በእጅ ማነፃፀር በድር ሙከራ ይገኛሉ። የቤተኛ መተግበሪያ AI ሥራ ከApple ፈቃድ በኋላ ይመጣል። የድር ቀጥታ ንፅፅር አልነቃም፤ ማሳያዎቹ የማስመሰል ናቸው።"
+  }
+}

@@ -39,7 +39,13 @@
     "hosted": "No Apple device required.",
     "liveCompare": "Live Compare · OpenRouter",
     "liveCompareCaption": "Choose models, enter your own OpenRouter API key, and stream responses side by side. This English demo uses simulated responses; real provider calls are not enabled here.",
-    "launchCTA": "Start your 3-day card-free trial"
+    "launchCTA": "Start your 3-day card-free trial",
+    "valueHeading": "8 AI destinations. One workspace.",
+    "valueSubscriptions": "Use your existing AI subscriptions or supported free AI services; these are not included.",
+    "valueCompare": "Compare different AI answers to see more perspectives and cross-check possible errors. Accuracy is not guaranteed.",
+    "valueLive": "Live Compare: use your own OpenRouter key for additional supported models. Separate model fees may apply.",
+    "valueFreeModels": "View OpenRouter free models",
+    "valueModelFees": "Most Live Compare models currently require OpenRouter credits. Loading models is free; free models have usage limits. Standard Compare needs no OpenRouter credits. Prices and availability can change."
   },
   "ES": {
     "title": "Poly-Glot en tu navegador",
@@ -81,7 +87,13 @@
     "hosted": "No necesitas un dispositivo Apple.",
     "liveCompare": "Comparación en directo · OpenRouter",
     "liveCompareCaption": "Selecciona modelos, usa tu propia clave API de OpenRouter y recibe respuestas en paralelo. Esta demostración en español usa respuestas simuladas; aquí no se realizan llamadas reales a proveedores.",
-    "launchCTA": "Inicia tu prueba de 3 días sin tarjeta"
+    "launchCTA": "Inicia tu prueba de 3 días sin tarjeta",
+    "valueHeading": "8 destinos de IA. Un espacio de trabajo.",
+    "valueSubscriptions": "Usa tus suscripciones de IA existentes o servicios gratuitos compatibles; no están incluidos.",
+    "valueCompare": "Compara respuestas de distintas IA para conocer otras perspectivas y contrastar posibles errores. No se garantiza la exactitud.",
+    "valueLive": "Comparación en directo: usa tu propia clave de OpenRouter para otros modelos compatibles. Pueden aplicarse cargos por modelo.",
+    "valueFreeModels": "Ver modelos gratuitos de OpenRouter",
+    "valueModelFees": "Actualmente, la mayoría de los modelos de comparación en vivo requieren créditos de OpenRouter. Cargar modelos es gratis; los gratuitos tienen límites. La comparación estándar no requiere créditos de OpenRouter. Los precios y la disponibilidad pueden cambiar."
   },
   "FR": {
     "title": "Poly-Glot dans votre navigateur",
@@ -123,7 +135,13 @@
     "hosted": "Aucun appareil Apple nécessaire.",
     "liveCompare": "Comparaison en direct · OpenRouter",
     "liveCompareCaption": "Choisissez les modèles, utilisez votre propre clé API OpenRouter et recevez les réponses côte à côte. Cette démo en français utilise des réponses simulées ; aucun appel fournisseur réel ici.",
-    "launchCTA": "Commencer l’essai de 3 jours sans carte"
+    "launchCTA": "Commencer l’essai de 3 jours sans carte",
+    "valueHeading": "8 destinations IA. Un seul espace de travail.",
+    "valueSubscriptions": "Utilisez vos abonnements IA existants ou des services IA gratuits compatibles ; ils ne sont pas inclus.",
+    "valueCompare": "Comparez les réponses de différentes IA pour découvrir d’autres perspectives et vérifier les erreurs possibles. L’exactitude n’est pas garantie.",
+    "valueLive": "Comparaison en direct : utilisez votre propre clé OpenRouter pour d’autres modèles compatibles. Des frais de modèle peuvent s’appliquer.",
+    "valueFreeModels": "Voir les modèles gratuits d’OpenRouter",
+    "valueModelFees": "La plupart des modèles de comparaison en direct nécessitent actuellement des crédits OpenRouter. Le chargement des modèles est gratuit ; les modèles gratuits ont des limites. La comparaison standard ne nécessite aucun crédit OpenRouter. Les prix et la disponibilité peuvent changer."
   },
   "DE": {
     "title": "Poly-Glot im Browser",
@@ -165,7 +183,13 @@
     "hosted": "Kein Apple-Gerät erforderlich.",
     "liveCompare": "Live-Vergleich · OpenRouter",
     "liveCompareCaption": "Modelle auswählen, eigenen OpenRouter-API-Schlüssel eingeben und Antworten nebeneinander streamen. Diese deutsche Demo nutzt simulierte Antworten; echte Anbieteraufrufe sind hier deaktiviert.",
-    "launchCTA": "3 Tage ohne Karte testen"
+    "launchCTA": "3 Tage ohne Karte testen",
+    "valueHeading": "8 KI-Ziele. Ein Arbeitsbereich.",
+    "valueSubscriptions": "Nutze deine bestehenden KI-Abos oder unterstützte kostenlose KI-Dienste; sie sind nicht inbegriffen.",
+    "valueCompare": "Vergleiche Antworten verschiedener KIs für weitere Perspektiven und überprüfe mögliche Fehler. Genauigkeit ist nicht garantiert.",
+    "valueLive": "Live-Vergleich: Nutze deinen eigenen OpenRouter-Schlüssel für weitere unterstützte Modelle. Separate Modellgebühren können anfallen.",
+    "valueFreeModels": "Kostenlose OpenRouter-Modelle ansehen",
+    "valueModelFees": "Die meisten Live-Vergleichsmodelle benötigen derzeit OpenRouter-Guthaben. Das Laden der Modelle ist kostenlos; kostenlose Modelle haben Limits. Der Standardvergleich benötigt kein OpenRouter-Guthaben. Preise und Verfügbarkeit können sich ändern."
   },
   "IT": {
     "title": "Poly-Glot nel browser",
@@ -207,7 +231,13 @@
     "hosted": "Non serve un dispositivo Apple.",
     "liveCompare": "Confronto in tempo reale · OpenRouter",
     "liveCompareCaption": "Scegli i modelli, inserisci la tua chiave API OpenRouter e ricevi le risposte affiancate. Questa demo in italiano usa risposte simulate; nessuna chiamata reale ai provider.",
-    "launchCTA": "Inizia la prova di 3 giorni senza carta"
+    "launchCTA": "Inizia la prova di 3 giorni senza carta",
+    "valueHeading": "8 destinazioni IA. Un unico spazio di lavoro.",
+    "valueSubscriptions": "Usa i tuoi abbonamenti IA esistenti o servizi IA gratuiti compatibili; non sono inclusi.",
+    "valueCompare": "Confronta le risposte di diverse IA per scoprire altre prospettive e verificare possibili errori. L’accuratezza non è garantita.",
+    "valueLive": "Confronto in tempo reale: usa la tua chiave OpenRouter per altri modelli compatibili. Possono applicarsi costi separati per i modelli.",
+    "valueFreeModels": "Vedi i modelli gratuiti di OpenRouter",
+    "valueModelFees": "La maggior parte dei modelli del confronto in tempo reale richiede attualmente crediti OpenRouter. Caricare i modelli è gratuito; i modelli gratuiti hanno limiti. Il confronto standard non richiede crediti OpenRouter. Prezzi e disponibilità possono cambiare."
   },
   "PT": {
     "title": "Poly-Glot no navegador",
@@ -249,7 +279,13 @@
     "hosted": "Não é necessário um dispositivo Apple.",
     "liveCompare": "Comparação em direto · OpenRouter",
     "liveCompareCaption": "Escolha modelos, use a sua chave API OpenRouter e receba respostas lado a lado. Esta demonstração em português usa respostas simuladas; não há chamadas reais aos fornecedores.",
-    "launchCTA": "Comece seu teste de 3 dias sem cartão"
+    "launchCTA": "Comece seu teste de 3 dias sem cartão",
+    "valueHeading": "8 destinos de IA. Um espaço de trabalho.",
+    "valueSubscriptions": "Use suas assinaturas de IA existentes ou serviços gratuitos compatíveis; eles não estão incluídos.",
+    "valueCompare": "Compare respostas de diferentes IAs para conhecer outras perspectivas e verificar possíveis erros. A precisão não é garantida.",
+    "valueLive": "Comparação ao vivo: use sua própria chave OpenRouter para outros modelos compatíveis. Podem ser cobradas taxas separadas dos modelos.",
+    "valueFreeModels": "Ver modelos gratuitos do OpenRouter",
+    "valueModelFees": "Atualmente, a maioria dos modelos da Comparação ao vivo exige créditos do OpenRouter. Carregar modelos é grátis; modelos gratuitos têm limites. A comparação padrão não exige créditos do OpenRouter. Preços e disponibilidade podem mudar."
   },
   "NL": {
     "title": "Poly-Glot in je browser",
@@ -291,7 +327,13 @@
     "hosted": "Geen Apple-apparaat nodig.",
     "liveCompare": "Live vergelijken · OpenRouter",
     "liveCompareCaption": "Kies modellen, gebruik uw eigen OpenRouter-API-sleutel en stream antwoorden naast elkaar. Deze Nederlandstalige demo gebruikt gesimuleerde antwoorden; echte provideroproepen zijn hier uitgeschakeld.",
-    "launchCTA": "Start uw proef van 3 dagen zonder kaart"
+    "launchCTA": "Start uw proef van 3 dagen zonder kaart",
+    "valueHeading": "8 AI-bestemmingen. Eén werkruimte.",
+    "valueSubscriptions": "Gebruik je bestaande AI-abonnementen of ondersteunde gratis AI-diensten; deze zijn niet inbegrepen.",
+    "valueCompare": "Vergelijk antwoorden van verschillende AI’s voor andere perspectieven en controleer mogelijke fouten. Nauwkeurigheid is niet gegarandeerd.",
+    "valueLive": "Live vergelijken: gebruik je eigen OpenRouter-sleutel voor extra ondersteunde modellen. Er kunnen aparte modelkosten gelden.",
+    "valueFreeModels": "Gratis OpenRouter-modellen bekijken",
+    "valueModelFees": "De meeste modellen voor live vergelijken vereisen momenteel OpenRouter-tegoed. Modellen laden is gratis; gratis modellen hebben limieten. Standaard vergelijken vereist geen OpenRouter-tegoed. Prijzen en beschikbaarheid kunnen veranderen."
   },
   "RU": {
     "title": "Poly-Glot в браузере",
@@ -333,7 +375,13 @@
     "hosted": "Устройство Apple не требуется.",
     "liveCompare": "Сравнение в реальном времени · OpenRouter",
     "liveCompareCaption": "Выберите модели, введите свой API-ключ OpenRouter и получайте ответы одновременно. Эта демонстрация на русском использует имитацию ответов; реальные запросы к поставщикам отключены.",
-    "launchCTA": "Начать 3-дневную пробную версию без карты"
+    "launchCTA": "Начать 3-дневную пробную версию без карты",
+    "valueHeading": "8 ИИ-сервисов. Одно рабочее пространство.",
+    "valueSubscriptions": "Используйте свои подписки на ИИ или поддерживаемые бесплатные сервисы; они не входят в стоимость.",
+    "valueCompare": "Сравнивайте ответы разных ИИ, чтобы увидеть другие точки зрения и проверить возможные ошибки. Точность не гарантируется.",
+    "valueLive": "Сравнение в реальном времени: используйте свой ключ OpenRouter для дополнительных поддерживаемых моделей. Возможна отдельная плата за модели.",
+    "valueFreeModels": "Посмотреть бесплатные модели OpenRouter",
+    "valueModelFees": "Большинство моделей для сравнения в реальном времени сейчас требуют кредитов OpenRouter. Загрузка моделей бесплатна; у бесплатных моделей есть ограничения. Для обычного сравнения кредиты OpenRouter не нужны. Цены и доступность могут измениться."
   },
   "ZH": {
     "title": "在浏览器中使用 Poly-Glot",
@@ -375,7 +423,13 @@
     "hosted": "无需 Apple 设备。",
     "liveCompare": "实时比较 · OpenRouter",
     "liveCompareCaption": "选择模型，输入自己的 OpenRouter API 密钥，并排流式显示回答。本简体中文演示使用模拟回答，此处未启用真实供应商调用。",
-    "launchCTA": "开始免绑卡 3 天试用"
+    "launchCTA": "开始免绑卡 3 天试用",
+    "valueHeading": "8 个 AI 服务入口，一个工作空间。",
+    "valueSubscriptions": "使用您已有的 AI 订阅或受支持的免费 AI 服务；这些服务不包含在内。",
+    "valueCompare": "比较不同 AI 的回答，了解更多观点并交叉核查可能的错误。不保证准确性。",
+    "valueLive": "实时比较：使用自己的 OpenRouter 密钥访问更多受支持的模型。可能另收模型费用。",
+    "valueFreeModels": "查看 OpenRouter 免费模型",
+    "valueModelFees": "目前大多数实时比较模型需要 OpenRouter 余额。加载模型列表免费；免费模型有使用限制。标准比较不需要 OpenRouter 余额。价格和可用性可能变化。"
   },
   "ZH_TW": {
     "title": "在瀏覽器中使用 Poly-Glot",
@@ -417,7 +471,13 @@
     "hosted": "無需 Apple 裝置。",
     "liveCompare": "即時比較 · OpenRouter",
     "liveCompareCaption": "選擇模型，輸入自己的 OpenRouter API 金鑰，並排串流顯示回答。本繁體中文示範使用模擬回答，此處未啟用真實供應商呼叫。",
-    "launchCTA": "開始免綁卡 3 天試用"
+    "launchCTA": "開始免綁卡 3 天試用",
+    "valueHeading": "8 個 AI 服務入口，一個工作空間。",
+    "valueSubscriptions": "使用您現有的 AI 訂閱或受支援的免費 AI 服務；這些服務不包含在內。",
+    "valueCompare": "比較不同 AI 的回答，了解更多觀點並交叉查核可能的錯誤。不保證準確性。",
+    "valueLive": "即時比較：使用自己的 OpenRouter 金鑰存取更多受支援的模型。可能另收模型費用。",
+    "valueFreeModels": "查看 OpenRouter 免費模型",
+    "valueModelFees": "目前大多數即時比較模型需要 OpenRouter 餘額。載入模型清單免費；免費模型有使用限制。標準比較不需要 OpenRouter 餘額。價格和可用性可能變動。"
   },
   "JA": {
     "title": "ブラウザで Poly-Glot",
@@ -459,7 +519,13 @@
     "hosted": "Apple デバイスは不要です。",
     "liveCompare": "ライブ比較 · OpenRouter",
     "liveCompareCaption": "モデルを選び、独自の OpenRouter API キーを入力して回答を並列表示します。この日本語デモは模擬回答を使用し、実際のプロバイダー呼び出しは行いません。",
-    "launchCTA": "カード不要の3日間無料体験を始める"
+    "launchCTA": "カード不要の3日間無料体験を始める",
+    "valueHeading": "8つのAI接続先。1つのワークスペース。",
+    "valueSubscriptions": "既存のAIサブスクリプションや対応する無料AIサービスを利用できます。いずれも料金に含まれません。",
+    "valueCompare": "異なるAIの回答を比較して、多様な視点を得たり、誤りの可能性を照合したりできます。正確性は保証されません。",
+    "valueLive": "ライブ比較：ご自身のOpenRouterキーで追加の対応モデルを利用できます。モデル利用料が別途かかる場合があります。",
+    "valueFreeModels": "OpenRouter の無料モデルを見る",
+    "valueModelFees": "現在、ライブ比較のほとんどのモデルには OpenRouter クレジットが必要です。モデルの読み込みは無料ですが、無料モデルには利用制限があります。標準比較には OpenRouter クレジットは不要です。価格と提供状況は変わることがあります。"
   },
   "KO": {
     "title": "브라우저에서 Poly-Glot",
@@ -501,7 +567,13 @@
     "hosted": "Apple 기기가 필요하지 않습니다.",
     "liveCompare": "실시간 비교 · OpenRouter",
     "liveCompareCaption": "모델을 선택하고 자신의 OpenRouter API 키를 입력해 응답을 나란히 스트리밍합니다. 이 한국어 데모는 모의 응답을 사용하며 실제 공급자 호출은 하지 않습니다.",
-    "launchCTA": "카드 없이 3일 체험 시작"
+    "launchCTA": "카드 없이 3일 체험 시작",
+    "valueHeading": "8개 AI 연결 대상. 하나의 작업 공간.",
+    "valueSubscriptions": "기존 AI 구독 또는 지원되는 무료 AI 서비스를 이용하세요. 해당 서비스는 포함되지 않습니다.",
+    "valueCompare": "여러 AI의 답변을 비교해 다양한 관점을 얻고 오류 가능성을 교차 확인하세요. 정확성은 보장되지 않습니다.",
+    "valueLive": "실시간 비교: 본인의 OpenRouter 키로 추가 지원 모델을 이용하세요. 별도의 모델 요금이 발생할 수 있습니다.",
+    "valueFreeModels": "OpenRouter 무료 모델 보기",
+    "valueModelFees": "현재 실시간 비교의 대부분 모델에는 OpenRouter 크레딧이 필요합니다. 모델 불러오기는 무료이며 무료 모델에는 사용량 제한이 있습니다. 일반 비교에는 OpenRouter 크레딧이 필요하지 않습니다. 가격과 제공 여부는 바뀔 수 있습니다."
   },
   "AR": {
     "title": "Poly-Glot في متصفحك",
@@ -543,7 +615,13 @@
     "hosted": "لا حاجة إلى جهاز Apple.",
     "liveCompare": "مقارنة مباشرة · OpenRouter",
     "liveCompareCaption": "اختر النماذج وأدخل مفتاح OpenRouter API الخاص بك واعرض الإجابات جنبًا إلى جنب. يستخدم هذا العرض بالعربية إجابات محاكاة؛ لا توجد اتصالات فعلية بمزودي الخدمة.",
-    "launchCTA": "ابدأ تجربتك لمدة 3 أيام دون بطاقة"
+    "launchCTA": "ابدأ تجربتك لمدة 3 أيام دون بطاقة",
+    "valueHeading": "8 وجهات للذكاء الاصطناعي. مساحة عمل واحدة.",
+    "valueSubscriptions": "استخدم اشتراكاتك الحالية في الذكاء الاصطناعي أو الخدمات المجانية المدعومة؛ وهي غير مشمولة.",
+    "valueCompare": "قارن إجابات أنظمة مختلفة للاطلاع على وجهات نظر أخرى والتحقق من الأخطاء المحتملة. الدقة غير مضمونة.",
+    "valueLive": "المقارنة المباشرة: استخدم مفتاح OpenRouter الخاص بك لنماذج إضافية مدعومة. قد تُفرض رسوم منفصلة للنماذج.",
+    "valueFreeModels": "عرض نماذج OpenRouter المجانية",
+    "valueModelFees": "تتطلب معظم نماذج المقارنة المباشرة حاليًا رصيد OpenRouter. تحميل قائمة النماذج مجاني، وللنماذج المجانية حدود استخدام. لا تتطلب المقارنة العادية رصيد OpenRouter. قد تتغير الأسعار والتوفر."
   },
   "HI": {
     "title": "अपने ब्राउज़र में Poly-Glot",
@@ -585,7 +663,13 @@
     "hosted": "Apple डिवाइस की आवश्यकता नहीं है।",
     "liveCompare": "लाइव तुलना · OpenRouter",
     "liveCompareCaption": "मॉडल चुनें, अपनी OpenRouter API कुंजी डालें और उत्तर साथ-साथ स्ट्रीम करें। यह हिंदी डेमो नकली उत्तरों का उपयोग करता है; यहाँ वास्तविक प्रदाता कॉल चालू नहीं हैं।",
-    "launchCTA": "बिना कार्ड के 3 दिन का ट्रायल शुरू करें"
+    "launchCTA": "बिना कार्ड के 3 दिन का ट्रायल शुरू करें",
+    "valueHeading": "8 एआई गंतव्य। एक कार्यक्षेत्र।",
+    "valueSubscriptions": "अपनी मौजूदा एआई सदस्यताओं या समर्थित मुफ़्त एआई सेवाओं का उपयोग करें; ये शामिल नहीं हैं।",
+    "valueCompare": "अलग-अलग एआई उत्तरों की तुलना करके अन्य दृष्टिकोण देखें और संभावित त्रुटियों की जाँच करें। सटीकता की गारंटी नहीं है।",
+    "valueLive": "लाइव तुलना: अतिरिक्त समर्थित मॉडलों के लिए अपनी OpenRouter कुंजी इस्तेमाल करें। अलग मॉडल शुल्क लग सकते हैं।",
+    "valueFreeModels": "OpenRouter के मुफ़्त मॉडल देखें",
+    "valueModelFees": "फ़िलहाल लाइव तुलना के अधिकांश मॉडलों को OpenRouter क्रेडिट चाहिए। मॉडल सूची लोड करना मुफ़्त है; मुफ़्त मॉडलों की उपयोग सीमाएँ हैं। सामान्य तुलना के लिए OpenRouter क्रेडिट नहीं चाहिए। कीमतें और उपलब्धता बदल सकती हैं।"
   },
   "BN": {
     "title": "আপনার ব্রাউজারে Poly-Glot",
@@ -627,7 +711,13 @@
     "hosted": "Apple ডিভাইসের প্রয়োজন নেই।",
     "liveCompare": "লাইভ তুলনা · OpenRouter",
     "liveCompareCaption": "মডেল বেছে নিন, নিজের OpenRouter API কী দিন এবং উত্তর পাশাপাশি স্ট্রিম করুন। এই বাংলা ডেমোতে অনুকৃত উত্তর রয়েছে; বাস্তব প্রদানকারী কল চালু নেই।",
-    "launchCTA": "কার্ড ছাড়া ৩ দিনের ট্রায়াল শুরু করুন"
+    "launchCTA": "কার্ড ছাড়া ৩ দিনের ট্রায়াল শুরু করুন",
+    "valueHeading": "৮টি এআই গন্তব্য। একটি কর্মক্ষেত্র।",
+    "valueSubscriptions": "আপনার বিদ্যমান এআই সাবস্ক্রিপশন বা সমর্থিত বিনামূল্যের এআই সেবা ব্যবহার করুন; এগুলো অন্তর্ভুক্ত নয়।",
+    "valueCompare": "ভিন্ন এআইয়ের উত্তর তুলনা করে অন্য দৃষ্টিভঙ্গি দেখুন এবং সম্ভাব্য ভুল যাচাই করুন। নির্ভুলতার নিশ্চয়তা নেই।",
+    "valueLive": "লাইভ তুলনা: অতিরিক্ত সমর্থিত মডেলের জন্য নিজের OpenRouter কী ব্যবহার করুন। আলাদা মডেল ফি লাগতে পারে।",
+    "valueFreeModels": "OpenRouter-এর বিনামূল্যের মডেল দেখুন",
+    "valueModelFees": "বর্তমানে লাইভ তুলনার অধিকাংশ মডেলে OpenRouter ক্রেডিট লাগে। মডেলের তালিকা লোড করা বিনামূল্যে; বিনামূল্যের মডেলে ব্যবহারসীমা আছে। সাধারণ তুলনায় OpenRouter ক্রেডিট লাগে না। মূল্য ও প্রাপ্যতা পরিবর্তিত হতে পারে।"
   },
   "TR": {
     "title": "Tarayıcınızda Poly-Glot",
@@ -669,7 +759,13 @@
     "hosted": "Apple cihazı gerekmez.",
     "liveCompare": "Canlı karşılaştırma · OpenRouter",
     "liveCompareCaption": "Modelleri seçin, kendi OpenRouter API anahtarınızı girin ve yanıtları yan yana akıtın. Türkçe demo simüle edilmiş yanıtlar kullanır; gerçek sağlayıcı çağrıları etkin değildir.",
-    "launchCTA": "Kartsız 3 günlük denemeyi başlat"
+    "launchCTA": "Kartsız 3 günlük denemeyi başlat",
+    "valueHeading": "8 yapay zekâ hedefi. Tek çalışma alanı.",
+    "valueSubscriptions": "Mevcut yapay zekâ aboneliklerinizi veya desteklenen ücretsiz hizmetleri kullanın; bunlar dahil değildir.",
+    "valueCompare": "Farklı yapay zekâ yanıtlarını karşılaştırarak başka bakış açıları edinin ve olası hataları çapraz kontrol edin. Doğruluk garanti edilmez.",
+    "valueLive": "Canlı Karşılaştırma: Ek desteklenen modeller için kendi OpenRouter anahtarınızı kullanın. Ayrı model ücretleri uygulanabilir.",
+    "valueFreeModels": "OpenRouter ücretsiz modellerini görüntüle",
+    "valueModelFees": "Canlı karşılaştırma modellerinin çoğu şu anda OpenRouter kredisi gerektirir. Model listesini yüklemek ücretsizdir; ücretsiz modellerin kullanım sınırları vardır. Standart karşılaştırma OpenRouter kredisi gerektirmez. Fiyatlar ve kullanılabilirlik değişebilir."
   },
   "PL": {
     "title": "Poly-Glot w przeglądarce",
@@ -711,7 +807,13 @@
     "hosted": "Urządzenie Apple nie jest potrzebne.",
     "liveCompare": "Porównanie na żywo · OpenRouter",
     "liveCompareCaption": "Wybierz modele, użyj własnego klucza API OpenRouter i wyświetlaj odpowiedzi obok siebie. Polska demonstracja wykorzystuje symulowane odpowiedzi; rzeczywiste wywołania dostawców są wyłączone.",
-    "launchCTA": "Rozpocznij 3-dniowy okres próbny bez karty"
+    "launchCTA": "Rozpocznij 3-dniowy okres próbny bez karty",
+    "valueHeading": "8 usług AI. Jedna przestrzeń robocza.",
+    "valueSubscriptions": "Korzystaj z posiadanych subskrypcji AI lub obsługiwanych bezpłatnych usług; nie są wliczone w cenę.",
+    "valueCompare": "Porównuj odpowiedzi różnych AI, aby poznać inne perspektywy i sprawdzić możliwe błędy. Dokładność nie jest gwarantowana.",
+    "valueLive": "Porównanie na żywo: użyj własnego klucza OpenRouter do dodatkowych obsługiwanych modeli. Mogą obowiązywać osobne opłaty za modele.",
+    "valueFreeModels": "Zobacz darmowe modele OpenRouter",
+    "valueModelFees": "Większość modeli porównania na żywo wymaga obecnie środków OpenRouter. Ładowanie listy modeli jest bezpłatne; darmowe modele mają limity. Standardowe porównanie nie wymaga środków OpenRouter. Ceny i dostępność mogą się zmieniać."
   },
   "SV": {
     "title": "Poly-Glot i webbläsaren",
@@ -753,7 +855,13 @@
     "hosted": "Ingen Apple-enhet behövs.",
     "liveCompare": "Livejämförelse · OpenRouter",
     "liveCompareCaption": "Välj modeller, ange din egen OpenRouter-API-nyckel och strömma svar sida vid sida. Den svenska demon använder simulerade svar; inga riktiga leverantörsanrop här.",
-    "launchCTA": "Starta 3 dagars provperiod utan kort"
+    "launchCTA": "Starta 3 dagars provperiod utan kort",
+    "valueHeading": "8 AI-tjänster. En arbetsyta.",
+    "valueSubscriptions": "Använd dina befintliga AI-prenumerationer eller stödda kostnadsfria AI-tjänster; dessa ingår inte.",
+    "valueCompare": "Jämför svar från olika AI-tjänster för att få fler perspektiv och kontrollera möjliga fel. Korrekthet garanteras inte.",
+    "valueLive": "Livejämförelse: använd din egen OpenRouter-nyckel för ytterligare modeller som stöds. Separata modellavgifter kan tillkomma.",
+    "valueFreeModels": "Visa gratis OpenRouter-modeller",
+    "valueModelFees": "De flesta modeller för livejämförelse kräver för närvarande OpenRouter-krediter. Modellistan läses in gratis; gratis modeller har gränser. Standardjämförelse kräver inga OpenRouter-krediter. Priser och tillgänglighet kan ändras."
   },
   "NO": {
     "title": "Poly-Glot i nettleseren",
@@ -795,7 +903,13 @@
     "hosted": "Ingen Apple-enhet er nødvendig.",
     "liveCompare": "Direktesammenligning · OpenRouter",
     "liveCompareCaption": "Velg modeller, bruk din egen OpenRouter API-nøkkel og strøm svar side om side. Den norske demoen bruker simulerte svar; ingen faktiske leverandørkall her.",
-    "launchCTA": "Start 3 dagers prøve uten kort"
+    "launchCTA": "Start 3 dagers prøve uten kort",
+    "valueHeading": "8 KI-tjenester. Ett arbeidsområde.",
+    "valueSubscriptions": "Bruk eksisterende KI-abonnementer eller støttede gratis KI-tjenester; de er ikke inkludert.",
+    "valueCompare": "Sammenlign svar fra ulike KI-er for flere perspektiver og kontroller mulige feil. Nøyaktighet garanteres ikke.",
+    "valueLive": "Direktesammenligning: bruk din egen OpenRouter-nøkkel for flere støttede modeller. Separate modellkostnader kan gjelde.",
+    "valueFreeModels": "Se gratis OpenRouter-modeller",
+    "valueModelFees": "De fleste modellene for direktesammenligning krever nå OpenRouter-kreditter. Modellisten lastes gratis; gratis modeller har bruksgrenser. Standard sammenligning krever ingen OpenRouter-kreditter. Priser og tilgjengelighet kan endres."
   },
   "DA": {
     "title": "Poly-Glot i browseren",
@@ -837,7 +951,13 @@
     "hosted": "Ingen Apple-enhed påkrævet.",
     "liveCompare": "Live-sammenligning · OpenRouter",
     "liveCompareCaption": "Vælg modeller, indtast din egen OpenRouter API-nøgle, og stream svar side om side. Den danske demo bruger simulerede svar; ingen rigtige leverandørkald her.",
-    "launchCTA": "Start din prøve på 3 dage uden kort"
+    "launchCTA": "Start din prøve på 3 dage uden kort",
+    "valueHeading": "8 AI-tjenester. Ét arbejdsområde.",
+    "valueSubscriptions": "Brug dine eksisterende AI-abonnementer eller understøttede gratis AI-tjenester; de er ikke inkluderet.",
+    "valueCompare": "Sammenlign svar fra forskellige AI-tjenester for flere perspektiver og kontrollér mulige fejl. Nøjagtighed garanteres ikke.",
+    "valueLive": "Live-sammenligning: brug din egen OpenRouter-nøgle til flere understøttede modeller. Separate modelgebyrer kan forekomme.",
+    "valueFreeModels": "Se gratis OpenRouter-modeller",
+    "valueModelFees": "De fleste modeller til live-sammenligning kræver i øjeblikket OpenRouter-kreditter. Modellisten indlæses gratis; gratis modeller har brugsgrænser. Standard-sammenligning kræver ingen OpenRouter-kreditter. Priser og tilgængelighed kan ændre sig."
   },
   "FI": {
     "title": "Poly-Glot selaimessasi",
@@ -879,7 +999,13 @@
     "hosted": "Apple-laitetta ei tarvita.",
     "liveCompare": "Reaaliaikainen vertailu · OpenRouter",
     "liveCompareCaption": "Valitse mallit, anna oma OpenRouter API -avaimesi ja suoratoista vastaukset rinnakkain. Suomenkielinen demo käyttää simuloituja vastauksia; oikeita palveluntarjoajakutsuja ei tehdä.",
-    "launchCTA": "Aloita kortiton 3 päivän kokeilu"
+    "launchCTA": "Aloita kortiton 3 päivän kokeilu",
+    "valueHeading": "8 tekoälypalvelua. Yksi työtila.",
+    "valueSubscriptions": "Käytä olemassa olevia tekoälytilauksiasi tai tuettuja maksuttomia palveluja; ne eivät sisälly hintaan.",
+    "valueCompare": "Vertaa eri tekoälyjen vastauksia saadaksesi muita näkökulmia ja tarkistaaksesi mahdollisia virheitä. Tarkkuutta ei taata.",
+    "valueLive": "Reaaliaikainen vertailu: käytä omaa OpenRouter-avaintasi muihin tuettuihin malleihin. Erillisiä mallimaksuja voi syntyä.",
+    "valueFreeModels": "Näytä ilmaiset OpenRouter-mallit",
+    "valueModelFees": "Useimmat reaaliaikaisen vertailun mallit vaativat tällä hetkellä OpenRouter-krediittejä. Mallilistan lataaminen on ilmaista; ilmaismalleilla on rajoituksia. Tavallinen vertailu ei vaadi OpenRouter-krediittejä. Hinnat ja saatavuus voivat muuttua."
   },
   "EL": {
     "title": "Poly-Glot στο πρόγραμμα περιήγησης",
@@ -921,7 +1047,13 @@
     "hosted": "Δεν απαιτείται συσκευή Apple.",
     "liveCompare": "Ζωντανή σύγκριση · OpenRouter",
     "liveCompareCaption": "Επιλέξτε μοντέλα, εισαγάγετε το δικό σας κλειδί API OpenRouter και δείτε απαντήσεις δίπλα δίπλα. Η ελληνική επίδειξη χρησιμοποιεί προσομοιωμένες απαντήσεις, χωρίς πραγματικές κλήσεις παρόχων.",
-    "launchCTA": "Ξεκινήστε τη 3ήμερη δοκιμή χωρίς κάρτα"
+    "launchCTA": "Ξεκινήστε τη 3ήμερη δοκιμή χωρίς κάρτα",
+    "valueHeading": "8 υπηρεσίες ΤΝ. Ένας χώρος εργασίας.",
+    "valueSubscriptions": "Χρησιμοποιήστε τις υπάρχουσες συνδρομές ΤΝ ή υποστηριζόμενες δωρεάν υπηρεσίες· δεν περιλαμβάνονται.",
+    "valueCompare": "Συγκρίνετε απαντήσεις διαφορετικών ΤΝ για περισσότερες οπτικές και διασταύρωση πιθανών σφαλμάτων. Η ακρίβεια δεν είναι εγγυημένη.",
+    "valueLive": "Ζωντανή σύγκριση: χρησιμοποιήστε το δικό σας κλειδί OpenRouter για επιπλέον υποστηριζόμενα μοντέλα. Ενδέχεται να ισχύουν ξεχωριστές χρεώσεις.",
+    "valueFreeModels": "Προβολή δωρεάν μοντέλων OpenRouter",
+    "valueModelFees": "Τα περισσότερα μοντέλα ζωντανής σύγκρισης απαιτούν προς το παρόν πιστώσεις OpenRouter. Η φόρτωση της λίστας μοντέλων είναι δωρεάν· τα δωρεάν μοντέλα έχουν όρια χρήσης. Η τυπική σύγκριση δεν απαιτεί πιστώσεις OpenRouter. Οι τιμές και η διαθεσιμότητα μπορεί να αλλάξουν."
   },
   "HE": {
     "title": "Poly-Glot בדפדפן שלך",
@@ -963,7 +1095,13 @@
     "hosted": "אין צורך במכשיר Apple.",
     "liveCompare": "השוואה חיה · OpenRouter",
     "liveCompareCaption": "בחרו מודלים, הזינו מפתח API של OpenRouter שלכם והציגו תשובות זו לצד זו. ההדגמה בעברית משתמשת בתשובות מדומות; אין כאן פניות אמיתיות לספקים.",
-    "launchCTA": "התחילו ניסיון ל-3 ימים ללא כרטיס"
+    "launchCTA": "התחילו ניסיון ל-3 ימים ללא כרטיס",
+    "valueHeading": "8 יעדי בינה מלאכותית. סביבת עבודה אחת.",
+    "valueSubscriptions": "השתמשו במינויי הבינה המלאכותית הקיימים שלכם או בשירותים חינמיים נתמכים; הם אינם כלולים.",
+    "valueCompare": "השוו תשובות של מערכות שונות כדי לראות נקודות מבט נוספות ולבדוק שגיאות אפשריות. הדיוק אינו מובטח.",
+    "valueLive": "השוואה בזמן אמת: השתמשו במפתח OpenRouter משלכם למודלים נתמכים נוספים. ייתכנו חיובים נפרדים בגין מודלים.",
+    "valueFreeModels": "הצגת מודלים חינמיים של OpenRouter",
+    "valueModelFees": "רוב המודלים להשוואה בזמן אמת דורשים כעת יתרת זכות ב־OpenRouter. טעינת רשימת המודלים חינמית; למודלים חינמיים יש מגבלות שימוש. השוואה רגילה אינה דורשת יתרת זכות ב־OpenRouter. המחירים והזמינות עשויים להשתנות."
   },
   "ID": {
     "title": "Poly-Glot di browser Anda",
@@ -1005,7 +1143,13 @@
     "hosted": "Tidak memerlukan perangkat Apple.",
     "liveCompare": "Bandingkan langsung · OpenRouter",
     "liveCompareCaption": "Pilih model, masukkan kunci API OpenRouter sendiri, dan alirkan jawaban berdampingan. Demo bahasa Indonesia ini memakai respons simulasi; panggilan penyedia nyata tidak diaktifkan.",
-    "launchCTA": "Mulai uji coba 3 hari tanpa kartu"
+    "launchCTA": "Mulai uji coba 3 hari tanpa kartu",
+    "valueHeading": "8 tujuan AI. Satu ruang kerja.",
+    "valueSubscriptions": "Gunakan langganan AI Anda yang sudah ada atau layanan AI gratis yang didukung; layanan itu tidak termasuk.",
+    "valueCompare": "Bandingkan jawaban AI yang berbeda untuk menemukan sudut pandang lain dan memeriksa potensi kesalahan. Akurasi tidak dijamin.",
+    "valueLive": "Perbandingan langsung: gunakan kunci OpenRouter Anda sendiri untuk model tambahan yang didukung. Biaya model terpisah mungkin berlaku.",
+    "valueFreeModels": "Lihat model gratis OpenRouter",
+    "valueModelFees": "Saat ini kebanyakan model perbandingan langsung memerlukan kredit OpenRouter. Memuat daftar model gratis; model gratis memiliki batas penggunaan. Perbandingan standar tidak memerlukan kredit OpenRouter. Harga dan ketersediaan dapat berubah."
   },
   "MS": {
     "title": "Poly-Glot dalam pelayar anda",
@@ -1047,7 +1191,13 @@
     "hosted": "Peranti Apple tidak diperlukan.",
     "liveCompare": "Perbandingan langsung · OpenRouter",
     "liveCompareCaption": "Pilih model, masukkan kunci API OpenRouter sendiri dan strim jawapan sebelah menyebelah. Demo bahasa Melayu ini menggunakan respons simulasi; tiada panggilan penyedia sebenar.",
-    "launchCTA": "Mulakan percubaan 3 hari tanpa kad"
+    "launchCTA": "Mulakan percubaan 3 hari tanpa kad",
+    "valueHeading": "8 destinasi AI. Satu ruang kerja.",
+    "valueSubscriptions": "Gunakan langganan AI sedia ada atau perkhidmatan AI percuma yang disokong; ia tidak disertakan.",
+    "valueCompare": "Bandingkan jawapan daripada AI berbeza untuk melihat perspektif lain dan menyemak kemungkinan kesilapan. Ketepatan tidak dijamin.",
+    "valueLive": "Perbandingan langsung: gunakan kunci OpenRouter anda sendiri untuk model tambahan yang disokong. Yuran model berasingan mungkin dikenakan.",
+    "valueFreeModels": "Lihat model percuma OpenRouter",
+    "valueModelFees": "Kebanyakan model perbandingan langsung kini memerlukan kredit OpenRouter. Memuatkan senarai model adalah percuma; model percuma mempunyai had penggunaan. Perbandingan standard tidak memerlukan kredit OpenRouter. Harga dan ketersediaan boleh berubah."
   },
   "TH": {
     "title": "Poly-Glot ในเบราว์เซอร์ของคุณ",
@@ -1089,7 +1239,13 @@
     "hosted": "ไม่จำเป็นต้องมีอุปกรณ์ Apple",
     "liveCompare": "เปรียบเทียบสด · OpenRouter",
     "liveCompareCaption": "เลือกโมเดล ใส่คีย์ API ของ OpenRouter ของคุณเอง และดูคำตอบแบบสตรีมเคียงข้างกัน เดโมภาษาไทยนี้ใช้คำตอบจำลอง ไม่มีการเรียกผู้ให้บริการจริง",
-    "launchCTA": "เริ่มทดลองใช้ฟรี 3 วันโดยไม่ใช้บัตร"
+    "launchCTA": "เริ่มทดลองใช้ฟรี 3 วันโดยไม่ใช้บัตร",
+    "valueHeading": "ปลายทาง AI 8 แห่ง พื้นที่ทำงานเดียว",
+    "valueSubscriptions": "ใช้การสมัครสมาชิก AI ที่มีอยู่หรือบริการ AI ฟรีที่รองรับ โดยไม่รวมบริการเหล่านั้นในราคา",
+    "valueCompare": "เปรียบเทียบคำตอบจาก AI ต่าง ๆ เพื่อดูมุมมองอื่นและตรวจสอบข้อผิดพลาดที่อาจเกิดขึ้น ไม่รับประกันความถูกต้อง",
+    "valueLive": "เปรียบเทียบสด: ใช้คีย์ OpenRouter ของคุณเองเพื่อเข้าถึงโมเดลเพิ่มเติมที่รองรับ อาจมีค่าบริการโมเดลแยกต่างหาก",
+    "valueFreeModels": "ดูโมเดลฟรีของ OpenRouter",
+    "valueModelFees": "ขณะนี้โมเดลเปรียบเทียบแบบสดส่วนใหญ่ต้องใช้เครดิต OpenRouter การโหลดรายการโมเดลไม่มีค่าใช้จ่าย แต่โมเดลฟรีมีข้อจำกัดการใช้งาน การเปรียบเทียบมาตรฐานไม่ต้องใช้เครดิต OpenRouter ราคาและความพร้อมใช้งานอาจเปลี่ยนแปลงได้"
   },
   "VI": {
     "title": "Poly-Glot trong trình duyệt",
@@ -1131,7 +1287,13 @@
     "hosted": "Không cần thiết bị Apple.",
     "liveCompare": "So sánh trực tiếp · OpenRouter",
     "liveCompareCaption": "Chọn mô hình, nhập khóa API OpenRouter của bạn và truyền câu trả lời song song. Bản demo tiếng Việt dùng phản hồi mô phỏng; không gọi nhà cung cấp thật.",
-    "launchCTA": "Bắt đầu dùng thử 3 ngày không cần thẻ"
+    "launchCTA": "Bắt đầu dùng thử 3 ngày không cần thẻ",
+    "valueHeading": "8 dịch vụ AI. Một không gian làm việc.",
+    "valueSubscriptions": "Dùng gói đăng ký AI hiện có hoặc các dịch vụ AI miễn phí được hỗ trợ; chúng không được bao gồm.",
+    "valueCompare": "So sánh câu trả lời của các AI khác nhau để có thêm góc nhìn và đối chiếu lỗi có thể xảy ra. Không đảm bảo độ chính xác.",
+    "valueLive": "So sánh trực tiếp: dùng khóa OpenRouter của riêng bạn cho các mô hình được hỗ trợ bổ sung. Có thể phát sinh phí mô hình riêng.",
+    "valueFreeModels": "Xem mô hình miễn phí OpenRouter",
+    "valueModelFees": "Hiện hầu hết mô hình so sánh trực tiếp cần tín dụng OpenRouter. Việc tải danh sách mô hình là miễn phí; mô hình miễn phí có giới hạn sử dụng. So sánh tiêu chuẩn không cần tín dụng OpenRouter. Giá và tính khả dụng có thể thay đổi."
   },
   "UK": {
     "title": "Poly-Glot у браузері",
@@ -1173,7 +1335,13 @@
     "hosted": "Пристрій Apple не потрібен.",
     "liveCompare": "Порівняння наживо · OpenRouter",
     "liveCompareCaption": "Виберіть моделі, введіть власний API-ключ OpenRouter й отримуйте відповіді поруч. Україномовна демонстрація використовує змодельовані відповіді; реальні запити до постачальників вимкнено.",
-    "launchCTA": "Почати 3-денний пробний доступ без картки"
+    "launchCTA": "Почати 3-денний пробний доступ без картки",
+    "valueHeading": "8 сервісів ШІ. Один робочий простір.",
+    "valueSubscriptions": "Використовуйте наявні підписки на ШІ або підтримувані безплатні сервіси; вони не включені.",
+    "valueCompare": "Порівнюйте відповіді різних ШІ, щоб побачити інші погляди й перевірити можливі помилки. Точність не гарантується.",
+    "valueLive": "Порівняння наживо: використовуйте власний ключ OpenRouter для додаткових підтримуваних моделей. Можлива окрема плата за моделі.",
+    "valueFreeModels": "Переглянути безкоштовні моделі OpenRouter",
+    "valueModelFees": "Більшість моделей для порівняння в реальному часі зараз потребують кредитів OpenRouter. Завантаження списку моделей безкоштовне; безкоштовні моделі мають обмеження. Звичайне порівняння не потребує кредитів OpenRouter. Ціни й доступність можуть змінюватися."
   },
   "CS": {
     "title": "Poly-Glot v prohlížeči",
@@ -1215,7 +1383,13 @@
     "hosted": "Zařízení Apple není potřeba.",
     "liveCompare": "Živé porovnání · OpenRouter",
     "liveCompareCaption": "Vyberte modely, zadejte vlastní API klíč OpenRouter a streamujte odpovědi vedle sebe. Česká ukázka používá simulované odpovědi; skutečná volání poskytovatelů nejsou povolena.",
-    "launchCTA": "Spustit 3denní zkušební verzi bez karty"
+    "launchCTA": "Spustit 3denní zkušební verzi bez karty",
+    "valueHeading": "8 služeb AI. Jeden pracovní prostor.",
+    "valueSubscriptions": "Používejte svá stávající předplatná AI nebo podporované bezplatné služby; nejsou zahrnuty.",
+    "valueCompare": "Porovnejte odpovědi různých AI a získejte jiné pohledy i možnost ověřit případné chyby. Přesnost není zaručena.",
+    "valueLive": "Živé porovnání: použijte vlastní klíč OpenRouter pro další podporované modely. Mohou se účtovat samostatné poplatky za modely.",
+    "valueFreeModels": "Zobrazit bezplatné modely OpenRouter",
+    "valueModelFees": "Většina modelů pro živé porovnávání aktuálně vyžaduje kredity OpenRouter. Načtení seznamu modelů je zdarma; bezplatné modely mají limity. Běžné porovnávání nevyžaduje kredity OpenRouter. Ceny a dostupnost se mohou měnit."
   },
   "RO": {
     "title": "Poly-Glot în browser",
@@ -1257,7 +1431,13 @@
     "hosted": "Nu ai nevoie de un dispozitiv Apple.",
     "liveCompare": "Comparație în timp real · OpenRouter",
     "liveCompareCaption": "Alege modele, introdu cheia API OpenRouter proprie și afișează răspunsuri în paralel. Demo-ul în română folosește răspunsuri simulate; apelurile reale către furnizori sunt dezactivate.",
-    "launchCTA": "Începeți testul de 3 zile fără card"
+    "launchCTA": "Începeți testul de 3 zile fără card",
+    "valueHeading": "8 destinații AI. Un singur spațiu de lucru.",
+    "valueSubscriptions": "Folosește abonamentele AI existente sau serviciile AI gratuite compatibile; acestea nu sunt incluse.",
+    "valueCompare": "Compară răspunsurile diferitelor AI pentru alte perspective și verificarea posibilelor erori. Precizia nu este garantată.",
+    "valueLive": "Comparare în timp real: folosește propria cheie OpenRouter pentru alte modele compatibile. Se pot aplica taxe separate pentru modele.",
+    "valueFreeModels": "Vezi modelele gratuite OpenRouter",
+    "valueModelFees": "Majoritatea modelelor de comparare în timp real necesită în prezent credite OpenRouter. Încărcarea listei de modele este gratuită; modelele gratuite au limite. Compararea standard nu necesită credite OpenRouter. Prețurile și disponibilitatea se pot schimba."
   },
   "HU": {
     "title": "Poly-Glot a böngészőben",
@@ -1299,7 +1479,13 @@
     "hosted": "Nincs szükség Apple-eszközre.",
     "liveCompare": "Élő összehasonlítás · OpenRouter",
     "liveCompareCaption": "Válasszon modelleket, adja meg saját OpenRouter API-kulcsát, és jelenítse meg a válaszokat egymás mellett. Az magyar bemutató szimulált válaszokat használ; valódi szolgáltatói hívások nincsenek.",
-    "launchCTA": "Kezdje el a 3 napos próbát kártya nélkül"
+    "launchCTA": "Kezdje el a 3 napos próbát kártya nélkül",
+    "valueHeading": "8 AI-szolgáltatás. Egy munkaterület.",
+    "valueSubscriptions": "Használd meglévő AI-előfizetéseidet vagy a támogatott ingyenes szolgáltatásokat; ezek nem részei a csomagnak.",
+    "valueCompare": "Hasonlítsd össze különböző AI-k válaszait más nézőpontokért és a lehetséges hibák ellenőrzéséért. A pontosság nem garantált.",
+    "valueLive": "Élő összehasonlítás: saját OpenRouter-kulcsoddal további támogatott modelleket használhatsz. Külön modelldíjak merülhetnek fel.",
+    "valueFreeModels": "Ingyenes OpenRouter-modellek megtekintése",
+    "valueModelFees": "A legtöbb élő összehasonlítási modellhez jelenleg OpenRouter-kredit szükséges. A modelllista betöltése ingyenes; az ingyenes modellek használata korlátozott. A normál összehasonlításhoz nem kell OpenRouter-kredit. Az árak és az elérhetőség változhatnak."
   },
   "SK": {
     "title": "Poly-Glot v prehliadači",
@@ -1341,7 +1527,13 @@
     "hosted": "Zariadenie Apple nie je potrebné.",
     "liveCompare": "Živé porovnanie · OpenRouter",
     "liveCompareCaption": "Vyberte modely, zadajte vlastný API kľúč OpenRouter a streamujte odpovede vedľa seba. Slovenská ukážka používa simulované odpovede; skutočné volania poskytovateľov sú vypnuté.",
-    "launchCTA": "Spustiť 3-dňovú skúšku bez karty"
+    "launchCTA": "Spustiť 3-dňovú skúšku bez karty",
+    "valueHeading": "8 služieb AI. Jeden pracovný priestor.",
+    "valueSubscriptions": "Používajte existujúce predplatné AI alebo podporované bezplatné služby; nie sú zahrnuté.",
+    "valueCompare": "Porovnajte odpovede rôznych AI, získajte iné pohľady a overte možné chyby. Presnosť nie je zaručená.",
+    "valueLive": "Živé porovnanie: použite vlastný kľúč OpenRouter pre ďalšie podporované modely. Môžu sa účtovať samostatné poplatky.",
+    "valueFreeModels": "Zobraziť bezplatné modely OpenRouter",
+    "valueModelFees": "Väčšina modelov pre živé porovnávanie momentálne vyžaduje kredity OpenRouter. Načítanie zoznamu modelov je zdarma; bezplatné modely majú limity. Bežné porovnávanie nevyžaduje kredity OpenRouter. Ceny a dostupnosť sa môžu meniť."
   },
   "HR": {
     "title": "Poly-Glot u pregledniku",
@@ -1383,7 +1575,13 @@
     "hosted": "Apple uređaj nije potreban.",
     "liveCompare": "Usporedba uživo · OpenRouter",
     "liveCompareCaption": "Odaberite modele, unesite vlastiti OpenRouter API ključ i prikazujte odgovore usporedno. Hrvatska demonstracija koristi simulirane odgovore; stvarni pozivi pružateljima nisu omogućeni.",
-    "launchCTA": "Pokreni 3-dnevno probno razdoblje bez kartice"
+    "launchCTA": "Pokreni 3-dnevno probno razdoblje bez kartice",
+    "valueHeading": "8 AI odredišta. Jedan radni prostor.",
+    "valueSubscriptions": "Koristite postojeće AI pretplate ili podržane besplatne AI usluge; nisu uključene.",
+    "valueCompare": "Usporedite odgovore različitih AI-ja radi drugih perspektiva i provjere mogućih pogrešaka. Točnost nije zajamčena.",
+    "valueLive": "Usporedba uživo: koristite vlastiti OpenRouter ključ za dodatne podržane modele. Moguće su posebne naknade za modele.",
+    "valueFreeModels": "Prikaži besplatne OpenRouter modele",
+    "valueModelFees": "Većina modela za usporedbu uživo trenutačno zahtijeva OpenRouter kredite. Učitavanje popisa modela je besplatno; besplatni modeli imaju ograničenja. Standardna usporedba ne zahtijeva OpenRouter kredite. Cijene i dostupnost mogu se promijeniti."
   },
   "CA": {
     "title": "Poly-Glot al navegador",
@@ -1425,7 +1623,13 @@
     "hosted": "No cal cap dispositiu Apple.",
     "liveCompare": "Comparació en directe · OpenRouter",
     "liveCompareCaption": "Tria models, introdueix la teva clau API d’OpenRouter i mostra respostes en paral·lel. La demostració en català utilitza respostes simulades; no hi ha crides reals als proveïdors.",
-    "launchCTA": "Inicia la prova de 3 dies sense targeta"
+    "launchCTA": "Inicia la prova de 3 dies sense targeta",
+    "valueHeading": "8 destinacions d’IA. Un espai de treball.",
+    "valueSubscriptions": "Fes servir les teves subscripcions d’IA existents o serveis gratuïts compatibles; no estan inclosos.",
+    "valueCompare": "Compara respostes de diferents IA per descobrir altres perspectives i contrastar possibles errors. No se’n garanteix l’exactitud.",
+    "valueLive": "Comparació en directe: utilitza la teva clau OpenRouter per a altres models compatibles. Es poden aplicar tarifes de model separades.",
+    "valueFreeModels": "Mostra models gratuïts d’OpenRouter",
+    "valueModelFees": "Actualment, la majoria de models de comparació en directe requereixen crèdits d’OpenRouter. Carregar la llista de models és gratuït; els models gratuïts tenen límits. La comparació estàndard no requereix crèdits d’OpenRouter. Els preus i la disponibilitat poden canviar."
   },
   "AF": {
     "title": "Poly-Glot in jou blaaier",
@@ -1467,7 +1671,13 @@
     "hosted": "Geen Apple-toestel nodig nie.",
     "liveCompare": "Regstreekse vergelyking · OpenRouter",
     "liveCompareCaption": "Kies modelle, voer jou eie OpenRouter API-sleutel in en stroom antwoorde langs mekaar. Die Afrikaanse demo gebruik gesimuleerde antwoorde; geen werklike verskafferoproepe hier nie.",
-    "launchCTA": "Begin jou 3 dae-proeftyd sonder kaart"
+    "launchCTA": "Begin jou 3 dae-proeftyd sonder kaart",
+    "valueHeading": "8 KI-bestemmings. Een werkruimte.",
+    "valueSubscriptions": "Gebruik jou bestaande KI-intekeninge of ondersteunde gratis KI-dienste; dit is nie ingesluit nie.",
+    "valueCompare": "Vergelyk antwoorde van verskillende KI’s vir ander perspektiewe en kontroleer moontlike foute. Akkuraatheid word nie gewaarborg nie.",
+    "valueLive": "Regstreekse vergelyking: gebruik jou eie OpenRouter-sleutel vir bykomende ondersteunde modelle. Afsonderlike modeltariewe kan geld.",
+    "valueFreeModels": "Sien gratis OpenRouter-modelle",
+    "valueModelFees": "Die meeste modelle vir regstreekse vergelyking benodig tans OpenRouter-krediete. Die laai van die modellys is gratis; gratis modelle het gebruiksperke. Standaardvergelyking vereis geen OpenRouter-krediete nie. Pryse en beskikbaarheid kan verander."
   },
   "SW": {
     "title": "Poly-Glot kwenye kivinjari chako",
@@ -1509,7 +1719,13 @@
     "hosted": "Huhitaji kifaa cha Apple.",
     "liveCompare": "Ulinganisho wa moja kwa moja · OpenRouter",
     "liveCompareCaption": "Chagua modeli, ingiza ufunguo wako wa API wa OpenRouter na tiririsha majibu sambamba. Demo hii ya Kiswahili hutumia majibu ya kuigiza; hakuna miito halisi kwa watoa huduma.",
-    "launchCTA": "Anza jaribio la siku 3 bila kadi"
+    "launchCTA": "Anza jaribio la siku 3 bila kadi",
+    "valueHeading": "Huduma 8 za AI. Sehemu moja ya kazi.",
+    "valueSubscriptions": "Tumia usajili wako wa AI uliopo au huduma za AI zisizolipiwa zinazotumika; hazijajumuishwa.",
+    "valueCompare": "Linganisha majibu ya AI tofauti ili kupata mitazamo mingine na kukagua makosa yanayowezekana. Usahihi hauhakikishwi.",
+    "valueLive": "Ulinganisho mubashara: tumia ufunguo wako wa OpenRouter kwa modeli nyingine zinazotumika. Ada tofauti za modeli zinaweza kutozwa.",
+    "valueFreeModels": "Tazama modeli za bure za OpenRouter",
+    "valueModelFees": "Modeli nyingi za ulinganisho wa moja kwa moja kwa sasa zinahitaji salio la OpenRouter. Kupakia orodha ya modeli ni bure; modeli za bure zina mipaka ya matumizi. Ulinganisho wa kawaida hauhitaji salio la OpenRouter. Bei na upatikanaji vinaweza kubadilika."
   },
   "HA": {
     "title": "Poly-Glot a burauzarka",
@@ -1551,7 +1767,13 @@
     "hosted": "Ba a buƙatar na’urar Apple.",
     "liveCompare": "Kwatantawa kai tsaye · OpenRouter",
     "liveCompareCaption": "Zaɓi samfura, shigar da maɓallin API na OpenRouter naka, kuma nuna amsoshi gefe da gefe. Wannan demo na Hausa yana amfani da amsoshin kwaikwayo; ba a kiran masu samar da sabis na gaske.",
-    "launchCTA": "Fara gwajin kwanaki 3 ba tare da kati ba"
+    "launchCTA": "Fara gwajin kwanaki 3 ba tare da kati ba",
+    "valueHeading": "Wuraren AI 8. Wurin aiki ɗaya.",
+    "valueSubscriptions": "Yi amfani da rajistar AI da kake da ita ko sabis na AI kyauta da ake tallafawa; ba a haɗa su ba.",
+    "valueCompare": "Kwatanta amsoshin AI daban-daban don ganin wasu mahangai da bincika yiwuwar kurakurai. Ba a tabbatar da daidaito ba.",
+    "valueLive": "Kwatantawa kai tsaye: yi amfani da maɓallin OpenRouter naka don ƙarin samfuran da ake tallafawa. Ana iya cajin kuɗin samfur dabam.",
+    "valueFreeModels": "Duba samfuran OpenRouter na kyauta",
+    "valueModelFees": "Yawancin samfuran kwatanta kai tsaye a yanzu suna buƙatar kuɗin OpenRouter. Loda jerin samfuran kyauta ne; samfuran kyauta suna da iyakokin amfani. Kwatantawa ta yau da kullum ba ta buƙatar kuɗin OpenRouter. Farashi da samuwa na iya canzawa."
   },
   "AM": {
     "title": "Poly-Glot በአሳሽዎ",
@@ -1593,6 +1815,12 @@
     "hosted": "የApple መሣሪያ አያስፈልግም።",
     "liveCompare": "ቀጥታ ማወዳደር · OpenRouter",
     "liveCompareCaption": "ሞዴሎችን ይምረጡ፣ የራስዎን OpenRouter API ቁልፍ ያስገቡ እና መልሶችን ጎን ለጎን ያሳዩ። ይህ የአማርኛ ማሳያ የተመሰሉ መልሶችን ይጠቀማል፤ እውነተኛ የአቅራቢ ጥሪዎች አልነቁም።",
-    "launchCTA": "ያለ ካርድ የ3 ቀን ሙከራ ይጀምሩ"
+    "launchCTA": "ያለ ካርድ የ3 ቀን ሙከራ ይጀምሩ",
+    "valueHeading": "8 የ AI መዳረሻዎች። አንድ የሥራ ቦታ።",
+    "valueSubscriptions": "ያሉዎትን የ AI ምዝገባዎች ወይም የሚደገፉ ነፃ የ AI አገልግሎቶችን ይጠቀሙ፤ እነዚህ አልተካተቱም።",
+    "valueCompare": "የተለያዩ AI መልሶችን በማነፃፀር ሌሎች አመለካከቶችን ያግኙ እና ሊሆኑ የሚችሉ ስህተቶችን ያጣሩ። ትክክለኛነት አይረጋገጥም።",
+    "valueLive": "ቀጥታ ንጽጽር፦ ለተጨማሪ የሚደገፉ ሞዴሎች የራስዎን OpenRouter ቁልፍ ይጠቀሙ። የሞዴል ክፍያ በተናጠል ሊኖር ይችላል።",
+    "valueFreeModels": "የ OpenRouter ነፃ ሞዴሎችን ይመልከቱ",
+    "valueModelFees": "አብዛኛዎቹ የቀጥታ ንጽጽር ሞዴሎች በአሁኑ ጊዜ የ OpenRouter ክሬዲት ይፈልጋሉ። የሞዴሎችን ዝርዝር መጫን ነፃ ነው፤ ነፃ ሞዴሎች የአጠቃቀም ገደቦች አሏቸው። መደበኛ ንጽጽር የ OpenRouter ክሬዲት አይፈልግም። ዋጋና መገኘት ሊለወጡ ይችላሉ።"
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;root.PGWebPreviewCopy=copy;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status;const src=e.getAttribute('src');if(src?.includes('/web-preview/')||src?.startsWith('assets/img/web-preview/'))e.setAttribute('src',src.replace(/(web-preview\/)(?:[a-z]{2}(?:-[a-z]+)?\/)?coming-soon-launch\.webp$/, '$1'+(c==='EN'||!copy[c]?'':(({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase())+'/'))+'coming-soon-launch.webp'))});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
