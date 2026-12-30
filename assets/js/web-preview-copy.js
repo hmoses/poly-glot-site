@@ -49,7 +49,12 @@
     "availableBadge": "Available now",
     "planHeading": "Your AI plans",
     "compareHeading": "Compare perspectives",
-    "liveHeading": "Live Compare preview"
+    "liveHeading": "Live Compare preview",
+    "saveTitle": "Save for later",
+    "saveBody": "Bookmark this page or use your browser’s Share menu to save the link in a notes app. Link previews may show a thumbnail.",
+    "copyLink": "Copy app link",
+    "copied": "Link copied",
+    "copyFallback": "Select and copy this link."
   },
   "ES": {
     "title": "Poly-Glot en tu navegador",
@@ -101,7 +106,12 @@
     "availableBadge": "Disponible ahora",
     "planHeading": "Tus planes de IA",
     "compareHeading": "Compara perspectivas",
-    "liveHeading": "Vista previa de comparación en directo"
+    "liveHeading": "Vista previa de comparación en directo",
+    "saveTitle": "Guardar para más tarde",
+    "saveBody": "Guarda esta página en marcadores o usa el menú Compartir del navegador para guardar el enlace en una app de notas. La vista previa puede mostrar una miniatura.",
+    "copyLink": "Copiar enlace de la app",
+    "copied": "Enlace copiado",
+    "copyFallback": "Selecciona y copia el enlace."
   },
   "FR": {
     "title": "Poly-Glot dans votre navigateur",
@@ -153,7 +163,12 @@
     "availableBadge": "Disponible maintenant",
     "planHeading": "Vos offres IA",
     "compareHeading": "Comparez les perspectives",
-    "liveHeading": "Aperçu de la comparaison en direct"
+    "liveHeading": "Aperçu de la comparaison en direct",
+    "saveTitle": "Enregistrer pour plus tard",
+    "saveBody": "Ajoutez cette page aux favoris ou utilisez le menu Partager du navigateur pour enregistrer le lien dans une application de notes. L’aperçu peut afficher une miniature.",
+    "copyLink": "Copier le lien de l’app",
+    "copied": "Lien copié",
+    "copyFallback": "Sélectionnez et copiez le lien."
   },
   "DE": {
     "title": "Poly-Glot im Browser",
@@ -205,7 +220,12 @@
     "availableBadge": "Jetzt verfügbar",
     "planHeading": "Deine KI-Abos",
     "compareHeading": "Perspektiven vergleichen",
-    "liveHeading": "Live-Vergleich Vorschau"
+    "liveHeading": "Live-Vergleich Vorschau",
+    "saveTitle": "Für später speichern",
+    "saveBody": "Speichere diese Seite als Lesezeichen oder nutze das Teilen-Menü des Browsers, um den Link in einer Notiz-App zu speichern. Linkvorschauen können ein Miniaturbild zeigen.",
+    "copyLink": "App-Link kopieren",
+    "copied": "Link kopiert",
+    "copyFallback": "Link auswählen und kopieren."
   },
   "IT": {
     "title": "Poly-Glot nel browser",
@@ -257,7 +277,12 @@
     "availableBadge": "Disponibile ora",
     "planHeading": "I tuoi piani IA",
     "compareHeading": "Confronta prospettive",
-    "liveHeading": "Anteprima confronto in tempo reale"
+    "liveHeading": "Anteprima confronto in tempo reale",
+    "saveTitle": "Salva per dopo",
+    "saveBody": "Aggiungi la pagina ai preferiti o usa il menu Condividi del browser per salvare il link in un’app di note. Le anteprime possono mostrare una miniatura.",
+    "copyLink": "Copia link dell’app",
+    "copied": "Link copiato",
+    "copyFallback": "Seleziona e copia il link."
   },
   "PT": {
     "title": "Poly-Glot no navegador",
@@ -309,7 +334,12 @@
     "availableBadge": "Disponível agora",
     "planHeading": "Seus planos de IA",
     "compareHeading": "Compare perspectivas",
-    "liveHeading": "Prévia da comparação ao vivo"
+    "liveHeading": "Prévia da comparação ao vivo",
+    "saveTitle": "Salvar para depois",
+    "saveBody": "Adicione esta página aos favoritos ou use o menu Compartilhar do navegador para salvar o link em um app de notas. A prévia pode mostrar uma miniatura.",
+    "copyLink": "Copiar link do app",
+    "copied": "Link copiado",
+    "copyFallback": "Selecione e copie o link."
   },
   "NL": {
     "title": "Poly-Glot in je browser",
@@ -361,7 +391,12 @@
     "availableBadge": "Nu beschikbaar",
     "planHeading": "Je AI-abonnementen",
     "compareHeading": "Vergelijk perspectieven",
-    "liveHeading": "Voorbeeld live vergelijken"
+    "liveHeading": "Voorbeeld live vergelijken",
+    "saveTitle": "Bewaar voor later",
+    "saveBody": "Maak een bladwijzer of gebruik het deelmenu van je browser om de link in een notitie-app te bewaren. Linkvoorbeelden kunnen een miniatuur tonen.",
+    "copyLink": "App-link kopiëren",
+    "copied": "Link gekopieerd",
+    "copyFallback": "Selecteer en kopieer de link."
   },
   "RU": {
     "title": "Poly-Glot в браузере",
@@ -413,7 +448,12 @@
     "availableBadge": "Уже доступно",
     "planHeading": "Ваши ИИ-подписки",
     "compareHeading": "Сравните точки зрения",
-    "liveHeading": "Демо сравнения в реальном времени"
+    "liveHeading": "Демо сравнения в реальном времени",
+    "saveTitle": "Сохранить на потом",
+    "saveBody": "Добавьте страницу в закладки или используйте меню «Поделиться» браузера, чтобы сохранить ссылку в заметках. Предпросмотр ссылки может содержать миниатюру.",
+    "copyLink": "Копировать ссылку приложения",
+    "copied": "Ссылка скопирована",
+    "copyFallback": "Выделите и скопируйте ссылку."
   },
   "ZH": {
     "title": "在浏览器中使用 Poly-Glot",
@@ -465,7 +505,12 @@
     "availableBadge": "现已可用",
     "planHeading": "您的 AI 套餐",
     "compareHeading": "比较不同观点",
-    "liveHeading": "实时比较预览"
+    "liveHeading": "实时比较预览",
+    "saveTitle": "保存以便稍后使用",
+    "saveBody": "为此页面添加书签，或使用浏览器的分享菜单将链接保存到笔记应用。链接预览可能显示缩略图。",
+    "copyLink": "复制应用链接",
+    "copied": "链接已复制",
+    "copyFallback": "请选择并复制链接。"
   },
   "ZH_TW": {
     "title": "在瀏覽器中使用 Poly-Glot",
@@ -517,7 +562,12 @@
     "availableBadge": "現已可用",
     "planHeading": "您的 AI 方案",
     "compareHeading": "比較不同觀點",
-    "liveHeading": "即時比較預覽"
+    "liveHeading": "即時比較預覽",
+    "saveTitle": "儲存以便稍後使用",
+    "saveBody": "為此頁面加入書籤，或使用瀏覽器的分享選單將連結儲存到筆記應用程式。連結預覽可能顯示縮圖。",
+    "copyLink": "複製應用程式連結",
+    "copied": "連結已複製",
+    "copyFallback": "請選取並複製連結。"
   },
   "JA": {
     "title": "ブラウザで Poly-Glot",
@@ -569,7 +619,12 @@
     "availableBadge": "利用可能",
     "planHeading": "ご利用中のAIプラン",
     "compareHeading": "視点を比較",
-    "liveHeading": "ライブ比較プレビュー"
+    "liveHeading": "ライブ比較プレビュー",
+    "saveTitle": "後で使うために保存",
+    "saveBody": "このページをブックマークするか、ブラウザの共有メニューからメモアプリにリンクを保存できます。リンクプレビューにはサムネイルが表示されることがあります。",
+    "copyLink": "アプリのリンクをコピー",
+    "copied": "リンクをコピーしました",
+    "copyFallback": "リンクを選択してコピーしてください。"
   },
   "KO": {
     "title": "브라우저에서 Poly-Glot",
@@ -621,7 +676,12 @@
     "availableBadge": "지금 이용 가능",
     "planHeading": "내 AI 요금제",
     "compareHeading": "관점 비교",
-    "liveHeading": "실시간 비교 미리보기"
+    "liveHeading": "실시간 비교 미리보기",
+    "saveTitle": "나중을 위해 저장",
+    "saveBody": "이 페이지를 북마크하거나 브라우저의 공유 메뉴에서 링크를 메모 앱에 저장하세요. 링크 미리보기에 썸네일이 표시될 수 있습니다.",
+    "copyLink": "앱 링크 복사",
+    "copied": "링크가 복사되었습니다",
+    "copyFallback": "링크를 선택하여 복사하세요."
   },
   "AR": {
     "title": "Poly-Glot في متصفحك",
@@ -673,7 +733,12 @@
     "availableBadge": "متاح الآن",
     "planHeading": "خطط الذكاء الاصطناعي الخاصة بك",
     "compareHeading": "قارن وجهات النظر",
-    "liveHeading": "معاينة المقارنة المباشرة"
+    "liveHeading": "معاينة المقارنة المباشرة",
+    "saveTitle": "احفظ لوقت لاحق",
+    "saveBody": "أضف هذه الصفحة إلى الإشارات المرجعية أو استخدم قائمة المشاركة في المتصفح لحفظ الرابط في تطبيق الملاحظات. قد تعرض معاينة الرابط صورة مصغرة.",
+    "copyLink": "نسخ رابط التطبيق",
+    "copied": "تم نسخ الرابط",
+    "copyFallback": "حدد الرابط وانسخه."
   },
   "HI": {
     "title": "अपने ब्राउज़र में Poly-Glot",
@@ -725,7 +790,12 @@
     "availableBadge": "अब उपलब्ध",
     "planHeading": "आपकी एआई योजनाएँ",
     "compareHeading": "दृष्टिकोणों की तुलना",
-    "liveHeading": "लाइव तुलना का पूर्वावलोकन"
+    "liveHeading": "लाइव तुलना का पूर्वावलोकन",
+    "saveTitle": "बाद के लिए सहेजें",
+    "saveBody": "इस पृष्ठ को बुकमार्क करें या ब्राउज़र के शेयर मेनू से लिंक नोट्स ऐप में सहेजें। लिंक पूर्वावलोकन में थंबनेल दिख सकता है।",
+    "copyLink": "ऐप लिंक कॉपी करें",
+    "copied": "लिंक कॉपी हुआ",
+    "copyFallback": "लिंक चुनें और कॉपी करें।"
   },
   "BN": {
     "title": "আপনার ব্রাউজারে Poly-Glot",
@@ -777,7 +847,12 @@
     "availableBadge": "এখন উপলব্ধ",
     "planHeading": "আপনার এআই প্ল্যান",
     "compareHeading": "দৃষ্টিভঙ্গি তুলনা",
-    "liveHeading": "লাইভ তুলনার প্রিভিউ"
+    "liveHeading": "লাইভ তুলনার প্রিভিউ",
+    "saveTitle": "পরে ব্যবহারের জন্য সংরক্ষণ",
+    "saveBody": "এই পৃষ্ঠা বুকমার্ক করুন বা ব্রাউজারের শেয়ার মেনু দিয়ে লিংক নোট অ্যাপে সংরক্ষণ করুন। লিংক প্রিভিউতে থাম্বনেইল দেখাতে পারে।",
+    "copyLink": "অ্যাপ লিংক কপি করুন",
+    "copied": "লিংক কপি হয়েছে",
+    "copyFallback": "লিংক নির্বাচন করে কপি করুন।"
   },
   "TR": {
     "title": "Tarayıcınızda Poly-Glot",
@@ -829,7 +904,12 @@
     "availableBadge": "Şimdi kullanılabilir",
     "planHeading": "Yapay zekâ planlarınız",
     "compareHeading": "Bakış açılarını karşılaştırın",
-    "liveHeading": "Canlı karşılaştırma önizlemesi"
+    "liveHeading": "Canlı karşılaştırma önizlemesi",
+    "saveTitle": "Daha sonra kullanmak üzere kaydet",
+    "saveBody": "Bu sayfayı yer imlerine ekleyin veya tarayıcının Paylaş menüsünden bağlantıyı not uygulamasına kaydedin. Bağlantı önizlemesi küçük resim gösterebilir.",
+    "copyLink": "Uygulama bağlantısını kopyala",
+    "copied": "Bağlantı kopyalandı",
+    "copyFallback": "Bağlantıyı seçip kopyalayın."
   },
   "PL": {
     "title": "Poly-Glot w przeglądarce",
@@ -881,7 +961,12 @@
     "availableBadge": "Już dostępne",
     "planHeading": "Twoje plany AI",
     "compareHeading": "Porównaj perspektywy",
-    "liveHeading": "Podgląd porównania na żywo"
+    "liveHeading": "Podgląd porównania na żywo",
+    "saveTitle": "Zapisz na później",
+    "saveBody": "Dodaj stronę do zakładek lub użyj menu Udostępnij w przeglądarce, aby zapisać link w aplikacji notatek. Podgląd linku może wyświetlić miniaturę.",
+    "copyLink": "Kopiuj link aplikacji",
+    "copied": "Link skopiowany",
+    "copyFallback": "Zaznacz i skopiuj link."
   },
   "SV": {
     "title": "Poly-Glot i webbläsaren",
@@ -933,7 +1018,12 @@
     "availableBadge": "Tillgängligt nu",
     "planHeading": "Dina AI-abonnemang",
     "compareHeading": "Jämför perspektiv",
-    "liveHeading": "Förhandsvisning av livejämförelse"
+    "liveHeading": "Förhandsvisning av livejämförelse",
+    "saveTitle": "Spara till senare",
+    "saveBody": "Bokmärk sidan eller använd webbläsarens delningsmeny för att spara länken i en anteckningsapp. Länkförhandsvisningar kan visa en miniatyrbild.",
+    "copyLink": "Kopiera applänk",
+    "copied": "Länk kopierad",
+    "copyFallback": "Markera och kopiera länken."
   },
   "NO": {
     "title": "Poly-Glot i nettleseren",
@@ -985,7 +1075,12 @@
     "availableBadge": "Tilgjengelig nå",
     "planHeading": "Dine KI-abonnementer",
     "compareHeading": "Sammenlign perspektiver",
-    "liveHeading": "Forhåndsvisning av direktesammenligning"
+    "liveHeading": "Forhåndsvisning av direktesammenligning",
+    "saveTitle": "Lagre til senere",
+    "saveBody": "Bokmerk siden eller bruk nettleserens delemeny for å lagre lenken i en notatapp. Forhåndsvisninger kan vise et miniatyrbilde.",
+    "copyLink": "Kopier applenke",
+    "copied": "Lenke kopiert",
+    "copyFallback": "Velg og kopier lenken."
   },
   "DA": {
     "title": "Poly-Glot i browseren",
@@ -1037,7 +1132,12 @@
     "availableBadge": "Tilgængelig nu",
     "planHeading": "Dine AI-abonnementer",
     "compareHeading": "Sammenlign perspektiver",
-    "liveHeading": "Forhåndsvisning af live-sammenligning"
+    "liveHeading": "Forhåndsvisning af live-sammenligning",
+    "saveTitle": "Gem til senere",
+    "saveBody": "Sæt bogmærke på siden, eller brug browserens delingsmenu til at gemme linket i en noteapp. Linkforhåndsvisninger kan vise en miniature.",
+    "copyLink": "Kopiér applink",
+    "copied": "Link kopieret",
+    "copyFallback": "Markér og kopiér linket."
   },
   "FI": {
     "title": "Poly-Glot selaimessasi",
@@ -1089,7 +1189,12 @@
     "availableBadge": "Saatavilla nyt",
     "planHeading": "Tekoälytilauksesi",
     "compareHeading": "Vertaa näkökulmia",
-    "liveHeading": "Reaaliaikaisen vertailun esikatselu"
+    "liveHeading": "Reaaliaikaisen vertailun esikatselu",
+    "saveTitle": "Tallenna myöhempää käyttöä varten",
+    "saveBody": "Lisää sivu kirjanmerkkeihin tai tallenna linkki muistiinpanosovellukseen selaimen jakovalikosta. Linkin esikatselu voi näyttää pikkukuvan.",
+    "copyLink": "Kopioi sovelluslinkki",
+    "copied": "Linkki kopioitu",
+    "copyFallback": "Valitse ja kopioi linkki."
   },
   "EL": {
     "title": "Poly-Glot στο πρόγραμμα περιήγησης",
@@ -1141,7 +1246,12 @@
     "availableBadge": "Διαθέσιμο τώρα",
     "planHeading": "Οι συνδρομές ΤΝ σας",
     "compareHeading": "Συγκρίνετε οπτικές",
-    "liveHeading": "Προεπισκόπηση ζωντανής σύγκρισης"
+    "liveHeading": "Προεπισκόπηση ζωντανής σύγκρισης",
+    "saveTitle": "Αποθηκεύστε για αργότερα",
+    "saveBody": "Προσθέστε τη σελίδα στους σελιδοδείκτες ή χρησιμοποιήστε το μενού κοινοποίησης του προγράμματος περιήγησης για να αποθηκεύσετε τον σύνδεσμο σε εφαρμογή σημειώσεων. Η προεπισκόπηση μπορεί να δείχνει μικρογραφία.",
+    "copyLink": "Αντιγραφή συνδέσμου εφαρμογής",
+    "copied": "Ο σύνδεσμος αντιγράφηκε",
+    "copyFallback": "Επιλέξτε και αντιγράψτε τον σύνδεσμο."
   },
   "HE": {
     "title": "Poly-Glot בדפדפן שלך",
@@ -1193,7 +1303,12 @@
     "availableBadge": "זמין עכשיו",
     "planHeading": "מינויי ה-AI שלך",
     "compareHeading": "השווה נקודות מבט",
-    "liveHeading": "תצוגה מקדימה של השוואה חיה"
+    "liveHeading": "תצוגה מקדימה של השוואה חיה",
+    "saveTitle": "שמור להמשך",
+    "saveBody": "הוסף את הדף לסימניות או השתמש בתפריט השיתוף של הדפדפן כדי לשמור את הקישור באפליקציית פתקים. תצוגת קישור מקדימה עשויה להציג תמונה ממוזערת.",
+    "copyLink": "העתק קישור לאפליקציה",
+    "copied": "הקישור הועתק",
+    "copyFallback": "בחר והעתק את הקישור."
   },
   "ID": {
     "title": "Poly-Glot di browser Anda",
@@ -1245,7 +1360,12 @@
     "availableBadge": "Tersedia sekarang",
     "planHeading": "Paket AI Anda",
     "compareHeading": "Bandingkan perspektif",
-    "liveHeading": "Pratinjau perbandingan langsung"
+    "liveHeading": "Pratinjau perbandingan langsung",
+    "saveTitle": "Simpan untuk nanti",
+    "saveBody": "Tandai halaman ini atau gunakan menu Bagikan pada browser untuk menyimpan tautan ke aplikasi catatan. Pratinjau tautan mungkin menampilkan gambar mini.",
+    "copyLink": "Salin tautan aplikasi",
+    "copied": "Tautan disalin",
+    "copyFallback": "Pilih dan salin tautan."
   },
   "MS": {
     "title": "Poly-Glot dalam pelayar anda",
@@ -1297,7 +1417,12 @@
     "availableBadge": "Tersedia sekarang",
     "planHeading": "Pelan AI anda",
     "compareHeading": "Bandingkan perspektif",
-    "liveHeading": "Pratonton perbandingan langsung"
+    "liveHeading": "Pratonton perbandingan langsung",
+    "saveTitle": "Simpan untuk kemudian",
+    "saveBody": "Tandakan halaman ini atau gunakan menu Kongsi pelayar untuk menyimpan pautan dalam aplikasi nota. Pratonton pautan mungkin menunjukkan imej kecil.",
+    "copyLink": "Salin pautan aplikasi",
+    "copied": "Pautan disalin",
+    "copyFallback": "Pilih dan salin pautan."
   },
   "TH": {
     "title": "Poly-Glot ในเบราว์เซอร์ของคุณ",
@@ -1349,7 +1474,12 @@
     "availableBadge": "พร้อมใช้งานแล้ว",
     "planHeading": "แผน AI ของคุณ",
     "compareHeading": "เปรียบเทียบมุมมอง",
-    "liveHeading": "ตัวอย่างการเปรียบเทียบสด"
+    "liveHeading": "ตัวอย่างการเปรียบเทียบสด",
+    "saveTitle": "บันทึกไว้ใช้ภายหลัง",
+    "saveBody": "บุ๊กมาร์กหน้านี้หรือใช้เมนูแชร์ในเบราว์เซอร์เพื่อบันทึกลิงก์ในแอปจดบันทึก ตัวอย่างลิงก์อาจแสดงภาพย่อ",
+    "copyLink": "คัดลอกลิงก์แอป",
+    "copied": "คัดลอกลิงก์แล้ว",
+    "copyFallback": "เลือกและคัดลอกลิงก์"
   },
   "VI": {
     "title": "Poly-Glot trong trình duyệt",
@@ -1401,7 +1531,12 @@
     "availableBadge": "Đã có sẵn",
     "planHeading": "Các gói AI của bạn",
     "compareHeading": "So sánh góc nhìn",
-    "liveHeading": "Xem trước so sánh trực tiếp"
+    "liveHeading": "Xem trước so sánh trực tiếp",
+    "saveTitle": "Lưu để dùng sau",
+    "saveBody": "Đánh dấu trang này hoặc dùng menu Chia sẻ của trình duyệt để lưu liên kết vào ứng dụng ghi chú. Bản xem trước có thể hiển thị hình thu nhỏ.",
+    "copyLink": "Sao chép liên kết ứng dụng",
+    "copied": "Đã sao chép liên kết",
+    "copyFallback": "Chọn và sao chép liên kết."
   },
   "UK": {
     "title": "Poly-Glot у браузері",
@@ -1453,7 +1588,12 @@
     "availableBadge": "Уже доступно",
     "planHeading": "Ваші підписки ШІ",
     "compareHeading": "Порівняйте погляди",
-    "liveHeading": "Попередній перегляд порівняння наживо"
+    "liveHeading": "Попередній перегляд порівняння наживо",
+    "saveTitle": "Зберегти на потім",
+    "saveBody": "Додайте сторінку до закладок або скористайтеся меню «Поділитися» браузера, щоб зберегти посилання в нотатках. Попередній перегляд може показувати мініатюру.",
+    "copyLink": "Копіювати посилання застосунку",
+    "copied": "Посилання скопійовано",
+    "copyFallback": "Виберіть і скопіюйте посилання."
   },
   "CS": {
     "title": "Poly-Glot v prohlížeči",
@@ -1505,7 +1645,12 @@
     "availableBadge": "Nyní dostupné",
     "planHeading": "Vaše předplatná AI",
     "compareHeading": "Porovnejte pohledy",
-    "liveHeading": "Náhled živého porovnání"
+    "liveHeading": "Náhled živého porovnání",
+    "saveTitle": "Uložit na později",
+    "saveBody": "Přidejte stránku do záložek nebo pomocí nabídky Sdílet v prohlížeči uložte odkaz do aplikace poznámek. Náhled odkazu může zobrazit miniaturu.",
+    "copyLink": "Kopírovat odkaz aplikace",
+    "copied": "Odkaz zkopírován",
+    "copyFallback": "Vyberte a zkopírujte odkaz."
   },
   "RO": {
     "title": "Poly-Glot în browser",
@@ -1557,7 +1702,12 @@
     "availableBadge": "Disponibil acum",
     "planHeading": "Abonamentele tale AI",
     "compareHeading": "Compară perspective",
-    "liveHeading": "Previzualizare comparare în timp real"
+    "liveHeading": "Previzualizare comparare în timp real",
+    "saveTitle": "Salvează pentru mai târziu",
+    "saveBody": "Adaugă pagina la marcaje sau folosește meniul Distribuie al browserului pentru a salva linkul într-o aplicație de notițe. Previzualizarea linkului poate afișa o miniatură.",
+    "copyLink": "Copiază linkul aplicației",
+    "copied": "Link copiat",
+    "copyFallback": "Selectează și copiază linkul."
   },
   "HU": {
     "title": "Poly-Glot a böngészőben",
@@ -1609,7 +1759,12 @@
     "availableBadge": "Már elérhető",
     "planHeading": "AI-előfizetéseid",
     "compareHeading": "Hasonlíts össze nézőpontokat",
-    "liveHeading": "Élő összehasonlítás előnézete"
+    "liveHeading": "Élő összehasonlítás előnézete",
+    "saveTitle": "Mentés későbbre",
+    "saveBody": "Jelöld meg könyvjelzővel az oldalt, vagy a böngésző megosztási menüjében mentsd a linket egy jegyzetappba. A linkelőnézet bélyegképet mutathat.",
+    "copyLink": "Apphivatkozás másolása",
+    "copied": "Hivatkozás másolva",
+    "copyFallback": "Jelöld ki és másold a hivatkozást."
   },
   "SK": {
     "title": "Poly-Glot v prehliadači",
@@ -1661,7 +1816,12 @@
     "availableBadge": "Teraz dostupné",
     "planHeading": "Vaše predplatné AI",
     "compareHeading": "Porovnajte pohľady",
-    "liveHeading": "Náhľad živého porovnania"
+    "liveHeading": "Náhľad živého porovnania",
+    "saveTitle": "Uložiť na neskôr",
+    "saveBody": "Pridajte stránku do záložiek alebo pomocou ponuky Zdieľať v prehliadači uložte odkaz do aplikácie poznámok. Náhľad môže zobraziť miniatúru.",
+    "copyLink": "Kopírovať odkaz aplikácie",
+    "copied": "Odkaz skopírovaný",
+    "copyFallback": "Vyberte a skopírujte odkaz."
   },
   "HR": {
     "title": "Poly-Glot u pregledniku",
@@ -1713,7 +1873,12 @@
     "availableBadge": "Dostupno sada",
     "planHeading": "Vaše AI pretplate",
     "compareHeading": "Usporedite perspektive",
-    "liveHeading": "Pregled usporedbe uživo"
+    "liveHeading": "Pregled usporedbe uživo",
+    "saveTitle": "Spremi za kasnije",
+    "saveBody": "Dodajte stranicu u knjižne oznake ili koristite izbornik Dijeli u pregledniku da spremite poveznicu u aplikaciju za bilješke. Pretpregled može prikazati minijaturu.",
+    "copyLink": "Kopiraj poveznicu aplikacije",
+    "copied": "Poveznica kopirana",
+    "copyFallback": "Odaberite i kopirajte poveznicu."
   },
   "CA": {
     "title": "Poly-Glot al navegador",
@@ -1765,7 +1930,12 @@
     "availableBadge": "Disponible ara",
     "planHeading": "Els teus plans d’IA",
     "compareHeading": "Compara perspectives",
-    "liveHeading": "Vista prèvia de comparació en directe"
+    "liveHeading": "Vista prèvia de comparació en directe",
+    "saveTitle": "Desa per més tard",
+    "saveBody": "Afegeix aquesta pàgina a les adreces d’interès o usa el menú Comparteix del navegador per desar l’enllaç en una app de notes. La vista prèvia pot mostrar una miniatura.",
+    "copyLink": "Copia l’enllaç de l’app",
+    "copied": "Enllaç copiat",
+    "copyFallback": "Selecciona i copia l’enllaç."
   },
   "AF": {
     "title": "Poly-Glot in jou blaaier",
@@ -1817,7 +1987,12 @@
     "availableBadge": "Nou beskikbaar",
     "planHeading": "Jou KI-intekeninge",
     "compareHeading": "Vergelyk perspektiewe",
-    "liveHeading": "Voorskou van regstreekse vergelyking"
+    "liveHeading": "Voorskou van regstreekse vergelyking",
+    "saveTitle": "Stoor vir later",
+    "saveBody": "Boekmerk dié bladsy of gebruik jou blaaier se Deel-kieslys om die skakel in ’n notas-app te stoor. Skakelvoorskoue kan ’n duimnael wys.",
+    "copyLink": "Kopieer appskakel",
+    "copied": "Skakel gekopieer",
+    "copyFallback": "Kies en kopieer die skakel."
   },
   "SW": {
     "title": "Poly-Glot kwenye kivinjari chako",
@@ -1869,7 +2044,12 @@
     "availableBadge": "Inapatikana sasa",
     "planHeading": "Mipango yako ya AI",
     "compareHeading": "Linganisha mitazamo",
-    "liveHeading": "Onyesho la ulinganisho mubashara"
+    "liveHeading": "Onyesho la ulinganisho mubashara",
+    "saveTitle": "Hifadhi kwa baadaye",
+    "saveBody": "Weka alamisho kwenye ukurasa huu au tumia menyu ya Kushiriki ya kivinjari kuhifadhi kiungo katika programu ya madokezo. Hakikisho la kiungo linaweza kuonyesha picha ndogo.",
+    "copyLink": "Nakili kiungo cha programu",
+    "copied": "Kiungo kimenakiliwa",
+    "copyFallback": "Chagua na unakili kiungo."
   },
   "HA": {
     "title": "Poly-Glot a burauzarka",
@@ -1921,7 +2101,12 @@
     "availableBadge": "Yana samuwa yanzu",
     "planHeading": "Shirye-shiryen AI naka",
     "compareHeading": "Kwatanta mahangai",
-    "liveHeading": "Samfotin kwatantawa kai tsaye"
+    "liveHeading": "Samfotin kwatantawa kai tsaye",
+    "saveTitle": "Ajiye don gaba",
+    "saveBody": "Yi alamar shafi ko yi amfani da menu na Raba na burauza don ajiye mahaɗin a manhajar rubutu. Samfotin mahaɗi na iya nuna ƙaramin hoto.",
+    "copyLink": "Kwafi mahaɗin manhaja",
+    "copied": "An kwafi mahaɗi",
+    "copyFallback": "Zaɓi ka kwafi mahaɗin."
   },
   "AM": {
     "title": "Poly-Glot በአሳሽዎ",
@@ -1973,6 +2158,11 @@
     "availableBadge": "አሁን ይገኛል",
     "planHeading": "የእርስዎ AI ዕቅዶች",
     "compareHeading": "አመለካከቶችን ያነፃፅሩ",
-    "liveHeading": "የቀጥታ ንፅፅር ቅድመ እይታ"
+    "liveHeading": "የቀጥታ ንፅፅር ቅድመ እይታ",
+    "saveTitle": "ለበኋላ ያስቀምጡ",
+    "saveBody": "ይህን ገጽ ዕልባት ያድርጉ ወይም የአሳሽዎን የማጋራት ምናሌ በመጠቀም አገናኙን በማስታወሻ መተግበሪያ ያስቀምጡ። የአገናኝ ቅድመ እይታ ጥፍር አከል ምስል ሊያሳይ ይችላል።",
+    "copyLink": "የመተግበሪያ አገናኝ ቅዳ",
+    "copied": "አገናኙ ተቀድቷል",
+    "copyFallback": "አገናኙን መርጠው ይቅዱ።"
   }
-};if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;root.PGWebPreviewCopy=copy;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status;const src=e.getAttribute('src');if(src?.includes('/web-preview/')||src?.startsWith('assets/img/web-preview/'))e.setAttribute('src',src.replace(/(web-preview\/)(?:[a-z]{2}(?:-[a-z]+)?\/)?coming-soon-launch\.webp$/, '$1'+(c==='EN'||!copy[c]?'':(({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase())+'/'))+'coming-soon-launch.webp'))});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
+};if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;root.PGWebPreviewCopy=copy;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-save-later]').forEach(e=>{e.querySelector('[data-pg-copy-feedback]').textContent='';e.querySelector('[data-pg-copy-fallback] input').setAttribute('aria-label',v.copyLink);});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status;const src=e.getAttribute('src');if(src?.includes('/web-preview/')||src?.startsWith('assets/img/web-preview/'))e.setAttribute('src',src.replace(/(web-preview\/)(?:[a-z]{2}(?:-[a-z]+)?\/)?coming-soon-launch\.webp$/, '$1'+(c==='EN'||!copy[c]?'':(({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase())+'/'))+'coming-soon-launch.webp'))});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.document.addEventListener('click',async event=>{const button=event.target.closest('[data-pg-copy-app-link]');if(!button)return;const card=button.closest('[data-pg-save-later]'),out=card.querySelector('[data-pg-copy-feedback]'),fallback=card.querySelector('[data-pg-copy-fallback]'),field=fallback.querySelector('input');const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;try{if(!navigator.clipboard?.writeText)throw new Error('clipboard unavailable');await navigator.clipboard.writeText('https://app.poly-glot.ai/');fallback.hidden=true;out.textContent=v.copied;}catch{out.textContent='';fallback.hidden=false;field.setAttribute('aria-label',v.copyLink);field.focus();field.select();}});root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
