@@ -10,6 +10,7 @@ const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
 const vars=['--pg-bg-y','--pg-bg-opacity','--pg-item-y','--pg-item-scale','--pg-item-opacity','--pg-card-y','--pg-card-scale','--pg-card-opacity'];
 let initialized=false,frame=0,sections=[],cards=[],headings=[],faqs=[],motionEnabled=false;
 const safe=e=>!e.closest('.nav,.nav-links,nav,[role="dialog"],.modal,#pgGlobalLangPicker,#pgGlobalLangDD,.code-block,.phone-screen,.pg-phone-screen');
+// Collect only eligible content elements; navigation and interactive controls are excluded.
 function discover(){
   // Only content sections get depth layers, never navigation, provider embeds or controls.
   sections=unique('header.hero,main > section,body > section,.section,#knowledge-center,body > main,body > .wrap,body > .container')
@@ -23,6 +24,7 @@ function discover(){
    .filter(safe);
   faqs=unique('.faq-item,main.wrap article,.mcp-troubleshoot .mcp-error-guide details').filter(safe);
 }
+// Adds motion classes and schedules visual updates without changing document content.
 function enable(){
  if(!document.body)return;
  motionEnabled=true;
@@ -34,6 +36,7 @@ function enable(){
  headings.forEach(e=>e.classList.add('pg-motion-item'));
  schedule();
 }
+// Removes every class and inline CSS variable owned by this module (accessibility fallback).
 function disable(){
  if(frame)cancelAnimationFrame(frame);frame=0;motionEnabled=false;
  for(const e of [...sections,...cards,...headings,document.body]){
@@ -43,6 +46,7 @@ function disable(){
  }
  document.body?.classList.remove('pg-subpage-motion','pg-motion-document');
 }
+// Computes viewport-relative CSS variables; animation itself remains in the stylesheet.
 function apply(){
  frame=0;
  if(!motionEnabled||document.hidden||reduced&&reduced.matches)return;
@@ -81,10 +85,12 @@ function apply(){
   e.style.setProperty('--pg-card-opacity',((isFAQ?.8:.5)+(isFAQ?.2:.5)*smooth).toFixed(3));
  }
 }
+// Coalesces scroll/resize work into one animation frame to avoid repeated layout work.
 function schedule(){
  if(!motionEnabled||document.hidden||reduced&&reduced.matches)return;
  if(!frame)frame=requestAnimationFrame(apply);
 }
+// Initializes once after the DOM is ready and respects the reduced-motion preference.
 function boot(){
  if(initialized||!document.body)return;
  initialized=true;discover();
