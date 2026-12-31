@@ -3,7 +3,7 @@
     [
       "AI app features",
       "Copy task → Open workspace. Choose this feature in the provider if available, then paste and send your task there. Availability, sign-in, plans, limits and costs depend on the provider; Poly-Glot does not include these features. Return to Work and paste the reply.",
-      "Use existing AI subscriptions or supported free browser AI services. Sign in directly with each provider; you do not need to buy the same AI subscription again. Poly-Glot web is one separate subscription; provider and API costs remain separate."
+      "Use your existing AI subscriptions or supported free AI services; these are not included. 3-day free web trial. No card required. Access ends after 72 hours. No automatic subscription or charge. Web subscriptions are not available yet."
     ],
     [
       "Live Compare · OpenRouter",
@@ -40,7 +40,7 @@
     [
       "Λειτουργίες εφαρμογών AI",
       "Αντιγραφή εργασίας → Άνοιγμα χώρου εργασίας. Επιλέξτε τη λειτουργία στον πάροχο, αν είναι διαθέσιμη, και επικολλήστε και στείλτε εκεί την εργασία. Η διαθεσιμότητα, η σύνδεση, τα προγράμματα, τα όρια και το κόστος εξαρτώνται από τον πάροχο· το Poly-Glot δεν περιλαμβάνει αυτές τις λειτουργίες. Επιστρέψτε στην Εργασία και επικολλήστε την απάντηση.",
-      "Χρησιμοποιήστε τις υπάρχουσες συνδρομές AI ή υποστηριζόμενες δωρεάν υπηρεσίες AI στον browser. Συνδεθείτε απευθείας σε κάθε πάροχο· δεν χρειάζεται να αγοράσετε ξανά την ίδια συνδρομή AI. Το Poly-Glot web έχει ξεχωριστή συνδρομή· οι χρεώσεις παρόχων και API είναι χωριστές."
+      "Χρησιμοποιήστε τις υπάρχουσες συνδρομές ΤΝ ή υποστηριζόμενες δωρεάν υπηρεσίες· δεν περιλαμβάνονται. Δωρεάν δοκιμή web 3 ημερών χωρίς κάρτα. Η πρόσβαση λήγει μετά από 72 ώρες. Καμία αυτόματη συνδρομή ή χρέωση. Οι συνδρομές web δεν είναι ακόμη διαθέσιμες."
     ],
     [
       "Live Compare · OpenRouter",
@@ -77,7 +77,7 @@
     [
       "Funciones de las apps de IA",
       "Copiar tarea → Abrir espacio de trabajo. Elige esta función en el proveedor si está disponible y pega y envía allí tu tarea. La disponibilidad, el acceso, los planes, los límites y los costes dependen del proveedor; Poly-Glot no incluye estas funciones. Vuelve a Trabajo y pega la respuesta.",
-      "Usa tus suscripciones de IA actuales o servicios de IA gratuitos compatibles en el navegador. Inicia sesión directamente con cada proveedor; no tienes que comprar otra vez la misma suscripción de IA. Poly-Glot web tiene una suscripción independiente; los costes del proveedor y de API son aparte."
+      "Usa tus suscripciones de IA existentes o servicios gratuitos compatibles; no están incluidos. Prueba web gratuita de 3 días sin tarjeta. El acceso termina a las 72 horas. Sin suscripción ni cobro automático. Las suscripciones web aún no están disponibles."
     ],
     [
       "Live Compare · OpenRouter",
@@ -114,7 +114,7 @@
     [
       "Fonctions des apps d’IA",
       "Copier la tâche → Ouvrir l’espace de travail. Choisissez cette fonction chez le fournisseur si elle est disponible, puis collez et envoyez votre tâche. La disponibilité, la connexion, les offres, les limites et les coûts dépendent du fournisseur ; Poly-Glot n’inclut pas ces fonctions. Revenez à Travail et collez la réponse.",
-      "Utilisez vos abonnements IA existants ou les services IA gratuits compatibles dans le navigateur. Connectez-vous directement auprès de chaque fournisseur ; inutile de racheter le même abonnement IA. Poly-Glot web a son propre abonnement ; les frais du fournisseur et de l’API restent distincts."
+      "Utilisez vos abonnements IA existants ou des services IA gratuits compatibles ; ils ne sont pas inclus. Essai web gratuit de 3 jours sans carte. L’accès prend fin après 72 heures. Aucun abonnement ni prélèvement automatique. Les abonnements web ne sont pas encore disponibles."
     ],
     [
       "Live Compare · OpenRouter",
@@ -151,7 +151,7 @@
     [
       "Funktionen der KI-Apps",
       "Aufgabe kopieren → Arbeitsbereich öffnen. Wähle diese Funktion beim Anbieter, falls verfügbar, und füge dort deine Aufgabe ein und sende sie. Verfügbarkeit, Anmeldung, Tarife, Limits und Kosten hängen vom Anbieter ab; Poly-Glot enthält diese Funktionen nicht. Kehren Sie zu Arbeit zurück und fügen Sie die Antwort ein.",
-      "Nutzen Sie Ihre bestehenden KI-Abonnements oder unterstützte kostenlose KI-Browserdienste. Melden Sie sich direkt beim Anbieter an; Sie müssen dasselbe KI-Abonnement nicht erneut kaufen. Poly-Glot Web hat ein separates Abonnement; Anbieter- und API-Kosten bleiben getrennt."
+      "Nutze deine bestehenden KI-Abos oder unterstützte kostenlose KI-Dienste; sie sind nicht inbegriffen. Kostenloser Web-Test für 3 Tage ohne Karte. Der Zugang endet nach 72 Stunden. Kein automatisches Abo und keine automatische Abbuchung. Web-Abos sind noch nicht verfügbar."
     ],
     [
       "Live Compare · OpenRouter",
@@ -188,7 +188,7 @@
     [
       "Funzioni delle app IA",
       "Copia attività → Apri area di lavoro. Se disponibile, scegli questa funzione nel servizio, quindi incolla e invia l’attività. Disponibilità, accesso, piani, limiti e costi dipendono dal fornitore; Poly-Glot non include queste funzioni. Torna a Lavoro e incolla la risposta.",
-      "Usa i tuoi abbonamenti IA esistenti o i servizi IA gratuiti compatibili nel browser. Accedi direttamente a ogni fornitore; non devi riacquistare lo stesso abbonamento IA. Poly-Glot web ha un abbonamento separato; i costi di provider e API sono distinti."
+      "Usa i tuoi abbonamenti IA esistenti o servizi IA gratuiti compatibili; non sono inclusi. Prova web gratuita di 3 giorni senza carta. L’accesso termina dopo 72 ore. Nessun abbonamento o addebito automatico. Gli abbonamenti web non sono ancora disponibili."
     ],
     [
       "Live Compare · OpenRouter",
@@ -225,7 +225,7 @@
     [
       "Funcionalidades das apps de IA",
       "Copiar tarefa → Abrir espaço de trabalho. Escolha esta função no serviço, se disponível, e cole e envie sua tarefa. A disponibilidade, o início de sessão, os planos, os limites e os custos dependem do fornecedor; Poly-Glot não inclui estas funcionalidades. Volte a Trabalho e cole a resposta.",
-      "Use suas assinaturas de IA existentes ou serviços de IA gratuitos compatíveis no navegador. Entre diretamente em cada provedor; não é necessário comprar novamente a mesma assinatura de IA. O Poly-Glot web tem uma assinatura separada; custos de provedores e API são separados."
+      "Use suas assinaturas de IA existentes ou serviços gratuitos compatíveis; eles não estão incluídos. Teste web gratuito de 3 dias sem cartão. O acesso termina após 72 horas. Nenhuma assinatura ou cobrança automática. Assinaturas web ainda não estão disponíveis."
     ],
     [
       "Live Compare · OpenRouter",
@@ -262,7 +262,7 @@
     [
       "Functies van AI-apps",
       "Taak kopiëren → Werkruimte openen. Kies deze functie bij de aanbieder indien beschikbaar, plak de taak en verstuur deze daar. Beschikbaarheid, aanmelding, abonnementen, limieten en kosten hangen af van de aanbieder; Poly-Glot bevat deze functies niet. Ga terug naar Werk en plak het antwoord.",
-      "Gebruik uw bestaande AI-abonnementen of ondersteunde gratis AI-diensten in de browser. Meld u rechtstreeks aan bij elke aanbieder; u hoeft hetzelfde AI-abonnement niet opnieuw te kopen. Poly-Glot web heeft een apart abonnement; aanbieder- en API-kosten blijven gescheiden."
+      "Gebruik je bestaande AI-abonnementen of ondersteunde gratis AI-diensten; deze zijn niet inbegrepen. Gratis webproef van 3 dagen zonder kaart. Toegang eindigt na 72 uur. Geen automatisch abonnement of afschrijving. Webabonnementen zijn nog niet beschikbaar."
     ],
     [
       "Live Compare · OpenRouter",
@@ -299,7 +299,7 @@
     [
       "Функции приложений ИИ",
       "Копировать задачу → Открыть рабочую область. Выберите эту функцию у поставщика, если она доступна, вставьте и отправьте задачу. Доступность, вход, тарифы, лимиты и стоимость зависят от поставщика; Poly-Glot не включает эти функции. Вернитесь в Работу и вставьте ответ.",
-      "Используйте существующие подписки на ИИ или поддерживаемые бесплатные ИИ-сервисы в браузере. Входите напрямую у каждого поставщика; не нужно снова покупать ту же подписку. Веб-версия Poly-Glot имеет отдельную подписку; расходы на поставщиков и API отдельные."
+      "Используйте свои подписки на ИИ или поддерживаемые бесплатные сервисы; они не входят в стоимость. Бесплатный веб-доступ на 3 дня без карты. Доступ заканчивается через 72 часа. Нет автоматической подписки или списания. Веб-подписки пока недоступны."
     ],
     [
       "Live Compare · OpenRouter",
@@ -336,7 +336,7 @@
     [
       "AI 应用功能",
       "复制任务 → 打开工作区. 如果服务提供此功能，请选择该功能，然后在其中粘贴并发送任务。 可用性、登录、套餐、限制和费用取决于提供商；Poly-Glot 不包含这些功能。返回工作并粘贴回复。",
-      "使用现有 AI 订阅或受支持的免费浏览器 AI 服务。直接登录各提供商，无需重复购买同一 AI 订阅。Poly-Glot 网页版是独立订阅；提供商和 API 费用另计。"
+      "使用您已有的 AI 订阅或受支持的免费 AI 服务；这些服务不包含在内。 3 天免费网页试用，无需银行卡。访问权限将在 72 小时后结束。不会自动订阅或扣费。网页订阅尚未开放。"
     ],
     [
       "Live Compare · OpenRouter",
@@ -373,7 +373,7 @@
     [
       "AI 應用程式功能",
       "複製任務 → 開啟工作區. 如果服務提供此功能，請選取該功能，然後在其中貼上並傳送任務。 可用性、登入、方案、限制與費用取決於提供者；Poly-Glot 不包含這些功能。返回工作並貼上回覆。",
-      "使用現有 AI 訂閱或受支援的免費瀏覽器 AI 服務。直接登入各提供商，無需重複購買同一 AI 訂閱。Poly-Glot 網頁版是獨立訂閱；提供商和 API 費用另計。"
+      "使用您現有的 AI 訂閱或受支援的免費 AI 服務；這些服務不包含在內。 3 天免費網頁試用，無需信用卡。存取權限將於 72 小時後結束。不會自動訂閱或扣款。網頁訂閱尚未開放。"
     ],
     [
       "Live Compare · OpenRouter",
@@ -410,7 +410,7 @@
     [
       "AIアプリの機能",
       "タスクをコピー → ワークスペースを開く. AIサービスでこの機能が利用可能な場合は選択し、タスクを貼り付けて送信してください。 提供状況、ログイン、プラン、制限、料金は提供元によって異なり、Poly-Glotにこれらの機能は含まれません。作業に戻って回答を貼り付けます。",
-      "既存の AI サブスクリプションや対応する無料のブラウザ AI サービスを利用できます。各プロバイダーに直接ログインしてください。同じ AI 契約を買い直す必要はありません。Poly-Glot ウェブ版は別契約で、プロバイダーと API の料金も別です。"
+      "既存のAIサブスクリプションや対応する無料AIサービスを利用できます。いずれも料金に含まれません。 カード不要の3日間無料ウェブ体験。72時間後にアクセスが終了します。自動契約や請求はありません。ウェブ版の有料契約はまだ利用できません。"
     ],
     [
       "Live Compare · OpenRouter",
@@ -447,7 +447,7 @@
     [
       "AI 앱 기능",
       "작업 복사 → 작업 공간 열기. 제공업체에서 이 기능을 사용할 수 있으면 선택한 후 작업을 붙여넣고 전송하세요. 사용 가능 여부, 로그인, 요금제, 제한 및 비용은 제공업체에 따라 다르며 Poly-Glot에는 이러한 기능이 포함되지 않습니다. 작업으로 돌아와 답변을 붙여넣으세요.",
-      "기존 AI 구독이나 지원되는 무료 브라우저 AI 서비스를 사용하세요. 각 제공업체에 직접 로그인하면 같은 AI 구독을 다시 구매할 필요가 없습니다. Poly-Glot 웹은 별도 구독이며 제공업체 및 API 비용도 별도입니다."
+      "기존 AI 구독 또는 지원되는 무료 AI 서비스를 이용하세요. 해당 서비스는 포함되지 않습니다. 카드 없이 3일간 무료 웹 체험. 72시간 후 이용이 종료됩니다. 자동 구독이나 결제는 없습니다. 웹 구독은 아직 이용할 수 없습니다."
     ],
     [
       "Live Compare · OpenRouter",
@@ -484,7 +484,7 @@
     [
       "ميزات تطبيقات الذكاء الاصطناعي",
       "نسخ المهمة → فتح مساحة العمل. اختر هذه الميزة لدى مزود الخدمة إن كانت متاحة، ثم الصق مهمتك وأرسلها هناك. يعتمد التوفر وتسجيل الدخول والخطط والحدود والتكاليف على المزود؛ ولا يتضمن Poly-Glot هذه الميزات. ارجع إلى العمل والصق الرد.",
-      "استخدم اشتراكات الذكاء الاصطناعي الحالية أو خدمات الذكاء الاصطناعي المجانية المدعومة في المتصفح. سجّل الدخول مباشرة لدى كل مزوّد؛ لا تحتاج إلى شراء الاشتراك نفسه مرة أخرى. اشتراك Poly-Glot للويب منفصل، وكذلك رسوم المزوّد وواجهة API."
+      "استخدم اشتراكاتك الحالية في الذكاء الاصطناعي أو الخدمات المجانية المدعومة؛ وهي غير مشمولة. تجربة ويب مجانية لمدة 3 أيام دون بطاقة. ينتهي الوصول بعد 72 ساعة. لا اشتراك أو رسوم تلقائية. اشتراكات الويب غير متاحة بعد."
     ],
     [
       "Live Compare · OpenRouter",
@@ -521,7 +521,7 @@
     [
       "AI ऐप की सुविधाएँ",
       "कार्य कॉपी करें → कार्यस्थल खोलें. यदि उपलब्ध हो, तो प्रदाता में यह सुविधा चुनें और वहाँ अपना कार्य पेस्ट करके भेजें। उपलब्धता, साइन-इन, योजनाएँ, सीमाएँ और लागत प्रदाता पर निर्भर हैं; Poly-Glot में ये सुविधाएँ शामिल नहीं हैं। कार्य पर वापस आकर उत्तर पेस्ट करें।",
-      "अपनी मौजूदा AI सदस्यताएँ या समर्थित मुफ़्त ब्राउज़र AI सेवाएँ उपयोग करें। हर प्रदाता में सीधे साइन इन करें; वही AI सदस्यता फिर से खरीदने की ज़रूरत नहीं है। Poly-Glot वेब की अलग सदस्यता है; प्रदाता और API की लागत अलग है।"
+      "अपनी मौजूदा एआई सदस्यताओं या समर्थित मुफ़्त एआई सेवाओं का उपयोग करें; ये शामिल नहीं हैं। 3 दिन का मुफ़्त वेब परीक्षण, कार्ड की ज़रूरत नहीं। 72 घंटे बाद पहुँच समाप्त होगी। कोई स्वचालित सदस्यता या शुल्क नहीं। वेब सदस्यताएँ अभी उपलब्ध नहीं हैं।"
     ],
     [
       "Live Compare · OpenRouter",
@@ -558,7 +558,7 @@
     [
       "AI অ্যাপের সুবিধাসমূহ",
       "কাজ কপি করুন → কর্মক্ষেত্র খুলুন. সুবিধাটি থাকলে সেবাদাতার কাছে সেটি বেছে নিয়ে সেখানে কাজটি পেস্ট করে পাঠান। প্রাপ্যতা, সাইন-ইন, প্ল্যান, সীমা ও খরচ প্রদানকারীর ওপর নির্ভর করে; Poly-Glot এই সুবিধাগুলো অন্তর্ভুক্ত করে না। কাজে ফিরে উত্তর পেস্ট করুন।",
-      "বিদ্যমান AI সাবস্ক্রিপশন বা সমর্থিত বিনামূল্যের ব্রাউজার AI পরিষেবা ব্যবহার করুন। প্রতিটি প্রদানকারীর কাছে সরাসরি সাইন ইন করুন; একই AI সাবস্ক্রিপশন আবার কিনতে হবে না। Poly-Glot ওয়েবের আলাদা সাবস্ক্রিপশন; প্রদানকারী ও API খরচ পৃথক।"
+      "আপনার বিদ্যমান এআই সাবস্ক্রিপশন বা সমর্থিত বিনামূল্যের এআই সেবা ব্যবহার করুন; এগুলো অন্তর্ভুক্ত নয়। কার্ড ছাড়া ৩ দিনের বিনামূল্যের ওয়েব ট্রায়াল। ৭২ ঘণ্টা পর অ্যাক্সেস শেষ হবে। স্বয়ংক্রিয় সাবস্ক্রিপশন বা চার্জ নেই। ওয়েব সাবস্ক্রিপশন এখনও উপলব্ধ নয়।"
     ],
     [
       "Live Compare · OpenRouter",
@@ -595,7 +595,7 @@
     [
       "Yapay zekâ uygulaması özellikleri",
       "Görevi kopyala → Çalışma alanını aç. Varsa sağlayıcıda bu özelliği seçin, görevinizi oraya yapıştırıp gönderin. Kullanılabilirlik, oturum açma, planlar, sınırlar ve ücretler sağlayıcıya bağlıdır; Poly-Glot bu özellikleri içermez. İş bölümüne dönüp yanıtı yapıştırın.",
-      "Mevcut yapay zekâ aboneliklerinizi veya desteklenen ücretsiz tarayıcı hizmetlerini kullanın. Her sağlayıcıda doğrudan oturum açın; aynı yapay zekâ aboneliğini yeniden satın almanız gerekmez. Poly-Glot web ayrı bir aboneliktir; sağlayıcı ve API maliyetleri ayrıdır."
+      "Mevcut yapay zekâ aboneliklerinizi veya desteklenen ücretsiz hizmetleri kullanın; bunlar dahil değildir. Kart gerektirmeyen 3 günlük ücretsiz web denemesi. Erişim 72 saat sonra sona erer. Otomatik abonelik veya ücret yoktur. Web abonelikleri henüz kullanılamaz."
     ],
     [
       "Live Compare · OpenRouter",
@@ -632,7 +632,7 @@
     [
       "Funkcje aplikacji AI",
       "Kopiuj zadanie → Otwórz obszar roboczy. Wybierz tę funkcję u dostawcy, jeśli jest dostępna, a następnie wklej i wyślij zadanie. Dostępność, logowanie, plany, limity i koszty zależą od dostawcy; Poly-Glot nie obejmuje tych funkcji. Wróć do Pracy i wklej odpowiedź.",
-      "Korzystaj z posiadanych subskrypcji AI lub obsługiwanych bezpłatnych usług AI w przeglądarce. Loguj się bezpośrednio u dostawców; nie musisz kupować ponownie tej samej subskrypcji AI. Poly-Glot web ma osobną subskrypcję; koszty dostawców i API są oddzielne."
+      "Korzystaj z posiadanych subskrypcji AI lub obsługiwanych bezpłatnych usług; nie są wliczone w cenę. 3-dniowy bezpłatny okres próbny w wersji web, bez karty. Dostęp kończy się po 72 godzinach. Bez automatycznej subskrypcji lub opłaty. Subskrypcje web nie są jeszcze dostępne."
     ],
     [
       "Live Compare · OpenRouter",
@@ -669,7 +669,7 @@
     [
       "Funktioner i AI-appar",
       "Kopiera uppgift → Öppna arbetsyta. Välj funktionen hos leverantören om den är tillgänglig, klistra sedan in och skicka uppgiften. Tillgänglighet, inloggning, abonnemang, gränser och kostnader beror på leverantören; dessa funktioner ingår inte i Poly-Glot. Gå tillbaka till Arbete och klistra in svaret.",
-      "Använd dina befintliga AI-prenumerationer eller kompatibla kostnadsfria AI-webbtjänster. Logga in direkt hos varje leverantör; du behöver inte köpa samma AI-prenumeration igen. Poly-Glot web har en separat prenumeration; leverantörs- och API-kostnader är separata."
+      "Använd dina befintliga AI-prenumerationer eller stödda kostnadsfria AI-tjänster; dessa ingår inte. 3 dagars gratis webbtest utan kort. Åtkomsten upphör efter 72 timmar. Ingen automatisk prenumeration eller debitering. Webbprenumerationer är ännu inte tillgängliga."
     ],
     [
       "Live Compare · OpenRouter",
@@ -706,7 +706,7 @@
     [
       "Funksjoner i KI-apper",
       "Kopier oppgave → Åpne arbeidsområde. Velg funksjonen hos leverandøren hvis tilgjengelig, lim inn og send oppgaven der. Tilgjengelighet, innlogging, abonnementer, grenser og kostnader avhenger av leverandøren; disse funksjonene inngår ikke i Poly-Glot. Gå tilbake til Arbeid og lim inn svaret.",
-      "Bruk eksisterende AI-abonnementer eller støttede gratis AI-nettjenester. Logg inn direkte hos hver leverandør; du trenger ikke kjøpe samme AI-abonnement på nytt. Poly-Glot web har et eget abonnement; leverandør- og API-kostnader er separate."
+      "Bruk eksisterende KI-abonnementer eller støttede gratis KI-tjenester; de er ikke inkludert. 3 dagers gratis nettprøve uten kort. Tilgangen avsluttes etter 72 timer. Ingen automatisk abonnementsstart eller belastning. Nettabonnementer er ennå ikke tilgjengelige."
     ],
     [
       "Live Compare · OpenRouter",
@@ -743,7 +743,7 @@
     [
       "Funktioner i AI-apps",
       "Kopiér opgave → Åbn arbejdsområde. Vælg funktionen hos udbyderen, hvis den er tilgængelig, og indsæt og send opgaven der. Tilgængelighed, login, abonnementer, grænser og priser afhænger af udbyderen; Poly-Glot indeholder ikke disse funktioner. Gå tilbage til Arbejde og indsæt svaret.",
-      "Brug dine eksisterende AI-abonnementer eller understøttede gratis AI-tjenester i browseren. Log ind direkte hos hver udbyder; du behøver ikke købe det samme AI-abonnement igen. Poly-Glot web har et separat abonnement; udbyder- og API-omkostninger er adskilte."
+      "Brug dine eksisterende AI-abonnementer eller understøttede gratis AI-tjenester; de er ikke inkluderet. 3 dages gratis webprøve uden kort. Adgangen slutter efter 72 timer. Intet automatisk abonnement eller træk. Webabonnementer er endnu ikke tilgængelige."
     ],
     [
       "Live Compare · OpenRouter",
@@ -780,7 +780,7 @@
     [
       "Tekoälysovellusten ominaisuudet",
       "Kopioi tehtävä → Avaa työtila. Valitse toiminto palvelussa, jos se on käytettävissä, ja liitä sekä lähetä tehtävä siellä. Saatavuus, kirjautuminen, tilaukset, rajoitukset ja hinnat riippuvat palveluntarjoajasta; Poly-Glot ei sisällä näitä ominaisuuksia. Palaa Työhön ja liitä vastaus.",
-      "Käytä nykyisiä tekoälytilauksiasi tai tuettuja maksuttomia selaimen tekoälypalveluja. Kirjaudu suoraan palveluntarjoajalle; samaa tekoälytilausta ei tarvitse ostaa uudelleen. Poly-Glot-verkko on erillinen tilaus; palveluntarjoajan ja API:n kustannukset ovat erillisiä."
+      "Käytä olemassa olevia tekoälytilauksiasi tai tuettuja maksuttomia palveluja; ne eivät sisälly hintaan. 3 päivän maksuton verkkokokeilu ilman korttia. Käyttöoikeus päättyy 72 tunnin kuluttua. Ei automaattista tilausta tai veloitusta. Verkkotilaukset eivät ole vielä saatavilla."
     ],
     [
       "Live Compare · OpenRouter",
@@ -817,7 +817,7 @@
     [
       "תכונות של יישומי AI",
       "העתקת משימה → פתיחת סביבת עבודה. בחרו בתכונה אצל הספק אם היא זמינה, והדביקו ושלחו שם את המשימה. הזמינות, ההתחברות, המסלולים, המגבלות והעלויות תלויים בספק; Poly-Glot אינה כוללת תכונות אלה. חזרו לעבודה והדביקו את התשובה.",
-      "אפשר להשתמש במינויי AI קיימים או בשירותי AI חינמיים נתמכים בדפדפן. יש להיכנס ישירות לכל ספק; אין צורך לקנות שוב אותו מינוי AI. ל-Poly-Glot בדפדפן מינוי נפרד, ועלויות הספק וה-API נפרדות."
+      "השתמשו במינויי הבינה המלאכותית הקיימים שלכם או בשירותים חינמיים נתמכים; הם אינם כלולים. 3 ימי ניסיון חינם בדפדפן ללא כרטיס. הגישה מסתיימת לאחר 72 שעות. אין מינוי או חיוב אוטומטי. מינויי הדפדפן עדיין אינם זמינים."
     ],
     [
       "Live Compare · OpenRouter",
@@ -854,7 +854,7 @@
     [
       "Fitur aplikasi AI",
       "Salin tugas → Buka ruang kerja. Pilih fitur ini di layanan jika tersedia, lalu tempel dan kirim tugas di sana. Ketersediaan, masuk, paket, batas, dan biaya bergantung pada penyedia; Poly-Glot tidak mencakup fitur ini. Kembali ke Pekerjaan dan tempel balasan.",
-      "Gunakan langganan AI yang sudah Anda miliki atau layanan AI browser gratis yang didukung. Masuk langsung ke setiap penyedia; Anda tidak perlu membeli ulang langganan AI yang sama. Poly-Glot web memiliki langganan terpisah; biaya penyedia dan API juga terpisah."
+      "Gunakan langganan AI Anda yang sudah ada atau layanan AI gratis yang didukung; layanan itu tidak termasuk. Uji coba web gratis 3 hari tanpa kartu. Akses berakhir setelah 72 jam. Tidak ada langganan atau tagihan otomatis. Langganan web belum tersedia."
     ],
     [
       "Live Compare · OpenRouter",
@@ -891,7 +891,7 @@
     [
       "Ciri aplikasi AI",
       "Salin tugas → Buka ruang kerja. Pilih ciri ini dalam perkhidmatan jika tersedia, kemudian tampal dan hantar tugas di sana. Ketersediaan, log masuk, pelan, had dan kos bergantung pada penyedia; Poly-Glot tidak merangkumi ciri ini. Kembali ke Kerja dan tampal balasan.",
-      "Gunakan langganan AI sedia ada atau perkhidmatan AI pelayar percuma yang disokong. Log masuk terus ke setiap penyedia; anda tidak perlu membeli semula langganan AI yang sama. Poly-Glot web mempunyai langganan berasingan; kos penyedia dan API juga berasingan."
+      "Gunakan langganan AI sedia ada atau perkhidmatan AI percuma yang disokong; ia tidak disertakan. Percubaan web percuma 3 hari tanpa kad. Akses tamat selepas 72 jam. Tiada langganan atau caj automatik. Langganan web belum tersedia."
     ],
     [
       "Live Compare · OpenRouter",
@@ -928,7 +928,7 @@
     [
       "คุณสมบัติของแอป AI",
       "คัดลอกงาน → เปิดพื้นที่ทำงาน. เลือกฟีเจอร์นี้ในบริการหากมีให้ใช้ จากนั้นวางและส่งงานที่นั่น ความพร้อมใช้งาน การเข้าสู่ระบบ แพ็กเกจ ข้อจำกัด และค่าใช้จ่ายขึ้นอยู่กับผู้ให้บริการ โดย Poly-Glot ไม่รวมคุณสมบัติเหล่านี้ กลับไปที่งานแล้ววางคำตอบ",
-      "ใช้การสมัคร AI ที่มีอยู่หรือบริการ AI ฟรีบนเบราว์เซอร์ที่รองรับ ลงชื่อเข้าใช้โดยตรงกับผู้ให้บริการแต่ละราย คุณไม่จำเป็นต้องซื้อการสมัคร AI เดิมอีกครั้ง Poly-Glot เว็บเป็นการสมัครแยกต่างหาก และค่าใช้จ่ายผู้ให้บริการและ API ก็แยกกัน"
+      "ใช้การสมัครสมาชิก AI ที่มีอยู่หรือบริการ AI ฟรีที่รองรับ โดยไม่รวมบริการเหล่านั้นในราคา ทดลองเว็บฟรี 3 วันโดยไม่ต้องใช้บัตร สิทธิ์เข้าถึงจะสิ้นสุดหลัง 72 ชั่วโมง ไม่มีการสมัครหรือเรียกเก็บเงินอัตโนมัติ ยังไม่เปิดให้สมัครสมาชิกบนเว็บ"
     ],
     [
       "Live Compare · OpenRouter",
@@ -965,7 +965,7 @@
     [
       "Tính năng ứng dụng AI",
       "Sao chép nhiệm vụ → Mở không gian làm việc. Chọn tính năng này ở nhà cung cấp nếu có, rồi dán và gửi nhiệm vụ tại đó. Tính khả dụng, đăng nhập, gói, giới hạn và chi phí tùy nhà cung cấp; Poly-Glot không bao gồm các tính năng này. Quay lại Công việc và dán câu trả lời.",
-      "Sử dụng các gói đăng ký AI hiện có hoặc dịch vụ AI miễn phí được hỗ trợ trên trình duyệt. Đăng nhập trực tiếp với từng nhà cung cấp; bạn không cần mua lại cùng gói đăng ký AI. Poly-Glot web có gói riêng; phí nhà cung cấp và API được tính riêng."
+      "Dùng gói đăng ký AI hiện có hoặc các dịch vụ AI miễn phí được hỗ trợ; chúng không được bao gồm. Dùng thử web miễn phí 3 ngày, không cần thẻ. Quyền truy cập kết thúc sau 72 giờ. Không tự động đăng ký hay tính phí. Gói đăng ký web chưa khả dụng."
     ],
     [
       "Live Compare · OpenRouter",
@@ -1002,7 +1002,7 @@
     [
       "Функції застосунків ШІ",
       "Копіювати завдання → Відкрити робочий простір. Виберіть цю функцію в постачальника, якщо доступна, вставте й надішліть завдання. Доступність, вхід, плани, ліміти й вартість залежать від постачальника; Poly-Glot не містить цих функцій. Поверніться до Роботи й вставте відповідь.",
-      "Використовуйте наявні підписки на ШІ або підтримувані безплатні сервіси ШІ в браузері. Входьте безпосередньо до кожного постачальника; не потрібно купувати ту саму підписку повторно. Вебверсія Poly-Glot має окрему підписку; витрати на постачальників і API окремі."
+      "Використовуйте наявні підписки на ШІ або підтримувані безплатні сервіси; вони не включені. Безплатний веб-доступ на 3 дні без картки. Доступ завершується через 72 години. Без автоматичної підписки чи списання. Вебпідписки поки недоступні."
     ],
     [
       "Live Compare · OpenRouter",
@@ -1039,7 +1039,7 @@
     [
       "Funkce aplikací AI",
       "Kopírovat úkol → Otevřít pracovní prostor. Vyberte tuto funkci u poskytovatele, pokud je dostupná, a vložte a odešlete tam úkol. Dostupnost, přihlášení, tarify, limity a náklady závisí na poskytovateli; Poly-Glot tyto funkce nezahrnuje. Vraťte se do Práce a vložte odpověď.",
-      "Používejte stávající předplatná AI nebo podporované bezplatné AI služby v prohlížeči. Přihlašujte se přímo u každého poskytovatele; stejné předplatné AI nemusíte kupovat znovu. Poly-Glot web má samostatné předplatné; poplatky poskytovatelů a API jsou oddělené."
+      "Používejte svá stávající předplatná AI nebo podporované bezplatné služby; nejsou zahrnuty. Bezplatná webová zkouška na 3 dny bez karty. Přístup končí po 72 hodinách. Bez automatického předplatného či poplatku. Webová předplatná zatím nejsou dostupná."
     ],
     [
       "Live Compare · OpenRouter",
@@ -1076,7 +1076,7 @@
     [
       "Funcționalități ale aplicațiilor IA",
       "Copiază sarcina → Deschide spațiul de lucru. Alege această funcție la furnizor dacă este disponibilă, apoi lipește și trimite sarcina acolo. Disponibilitatea, autentificarea, planurile, limitele și costurile depind de furnizor; Poly-Glot nu include aceste funcționalități. Revino la Lucru și lipește răspunsul.",
-      "Utilizați abonamentele AI existente sau serviciile AI gratuite compatibile din browser. Autentificați-vă direct la fiecare furnizor; nu trebuie să cumpărați din nou același abonament AI. Poly-Glot web are un abonament separat; costurile furnizorilor și API sunt separate."
+      "Folosește abonamentele AI existente sau serviciile AI gratuite compatibile; acestea nu sunt incluse. Probă web gratuită de 3 zile fără card. Accesul se încheie după 72 de ore. Fără abonament sau debitare automată. Abonamentele web nu sunt încă disponibile."
     ],
     [
       "Live Compare · OpenRouter",
@@ -1113,7 +1113,7 @@
     [
       "AI-alkalmazások funkciói",
       "Feladat másolása → Munkaterület megnyitása. Válaszd ezt a funkciót a szolgáltatónál, ha elérhető, majd illeszd be és küldd el a feladatot. Az elérhetőség, bejelentkezés, csomagok, korlátok és költségek a szolgáltatótól függenek; a Poly-Glot nem tartalmazza ezeket a funkciókat. Térj vissza a Munkához, és illeszd be a választ.",
-      "Használja meglévő AI-előfizetéseit vagy a támogatott ingyenes böngészős AI-szolgáltatásokat. Jelentkezzen be közvetlenül az egyes szolgáltatóknál; ugyanazt az AI-előfizetést nem kell újra megvásárolnia. A Poly-Glot web külön előfizetés; a szolgáltatói és API-költségek különállóak."
+      "Használd meglévő AI-előfizetéseidet vagy a támogatott ingyenes szolgáltatásokat; ezek nem részei a csomagnak. 3 napos ingyenes webes próba kártya nélkül. A hozzáférés 72 óra után véget ér. Nincs automatikus előfizetés vagy terhelés. Webes előfizetések még nem érhetők el."
     ],
     [
       "Live Compare · OpenRouter",
@@ -1150,7 +1150,7 @@
     [
       "Funkcie aplikácií AI",
       "Kopírovať úlohu → Otvoriť pracovný priestor. Vyberte túto funkciu u poskytovateľa, ak je dostupná, a vložte a odošlite tam úlohu. Dostupnosť, prihlásenie, tarify, limity a náklady závisia od poskytovateľa; Poly-Glot tieto funkcie nezahŕňa. Vráťte sa do Práce a vložte odpoveď.",
-      "Používajte existujúce predplatné AI alebo podporované bezplatné AI služby v prehliadači. Prihlasujte sa priamo u každého poskytovateľa; rovnaké predplatné AI nemusíte kupovať znova. Poly-Glot web má samostatné predplatné; náklady poskytovateľov a API sú oddelené."
+      "Používajte existujúce predplatné AI alebo podporované bezplatné služby; nie sú zahrnuté. Bezplatná webová skúška na 3 dni bez karty. Prístup končí po 72 hodinách. Žiadne automatické predplatné ani poplatky. Webové predplatné zatiaľ nie je dostupné."
     ],
     [
       "Live Compare · OpenRouter",
@@ -1187,7 +1187,7 @@
     [
       "Značajke AI aplikacija",
       "Kopiraj zadatak → Otvori radni prostor. Odaberi ovu značajku kod pružatelja ako je dostupna, zatim zalijepi i pošalji zadatak. Dostupnost, prijava, paketi, ograničenja i troškovi ovise o pružatelju; Poly-Glot ne uključuje te značajke. Vratite se u Rad i zalijepite odgovor.",
-      "Upotrijebite postojeće AI pretplate ili podržane besplatne AI usluge u pregledniku. Prijavite se izravno kod svakog pružatelja; istu AI pretplatu ne morate kupiti ponovno. Poly-Glot web ima zasebnu pretplatu; troškovi pružatelja i API-ja su odvojeni."
+      "Koristite postojeće AI pretplate ili podržane besplatne AI usluge; nisu uključene. Besplatna web-proba od 3 dana bez kartice. Pristup završava nakon 72 sata. Nema automatske pretplate ni naplate. Web-pretplate još nisu dostupne."
     ],
     [
       "Live Compare · OpenRouter",
@@ -1224,7 +1224,7 @@
     [
       "Funcions de les apps d’IA",
       "Copia la tasca → Obre l’espai de treball. Tria aquesta funció al proveïdor si està disponible i enganxa i envia-hi la tasca. La disponibilitat, l’inici de sessió, els plans, els límits i els costos depenen del proveïdor; Poly-Glot no inclou aquestes funcions. Torna a Treball i enganxa la resposta.",
-      "Utilitza les subscripcions d’IA que ja tens o els serveis d’IA gratuïts compatibles al navegador. Inicia sessió directament amb cada proveïdor; no cal tornar a comprar la mateixa subscripció d’IA. Poly-Glot web té una subscripció independent; els costos de proveïdor i API són separats."
+      "Fes servir les teves subscripcions d’IA existents o serveis gratuïts compatibles; no estan inclosos. Prova web gratuïta de 3 dies sense targeta. L’accés acaba al cap de 72 hores. Sense subscripció ni cobrament automàtic. Les subscripcions web encara no estan disponibles."
     ],
     [
       "Live Compare · OpenRouter",
@@ -1261,7 +1261,7 @@
     [
       "KI-toepassingskenmerke",
       "Kopieer taak → Maak werkruimte oop. Kies die funksie by die verskaffer indien beskikbaar, plak en stuur jou taak daar. Beskikbaarheid, aanmelding, planne, perke en koste hang van die verskaffer af; Poly-Glot sluit nie hierdie kenmerke in nie. Keer terug na Werk en plak die antwoord.",
-      "Gebruik jou bestaande KI-intekeninge of ondersteunde gratis KI-blaaierdienste. Meld direk by elke verskaffer aan; jy hoef nie dieselfde KI-intekening weer te koop nie. Poly-Glot web het ’n aparte intekening; verskaffer- en API-koste bly apart."
+      "Gebruik jou bestaande KI-intekeninge of ondersteunde gratis KI-dienste; dit is nie ingesluit nie. Gratis webproef van 3 dae sonder kaart. Toegang eindig ná 72 uur. Geen outomatiese intekening of heffing nie. Webintekeninge is nog nie beskikbaar nie."
     ],
     [
       "Live Compare · OpenRouter",
@@ -1298,7 +1298,7 @@
     [
       "Vipengele vya programu za AI",
       "Nakili kazi → Fungua eneo la kazi. Chagua kipengele hiki kwa mtoa huduma kikipatikana, kisha bandika na utume kazi yako huko. Upatikanaji, kuingia, mipango, mipaka na gharama hutegemea mtoa huduma; Poly-Glot haijumuishi vipengele hivi. Rudi kwenye Kazi na ubandike jibu.",
-      "Tumia usajili wako uliopo wa AI au huduma za AI za bure zinazotumika kwenye kivinjari. Ingia moja kwa moja kwa kila mtoa huduma; huhitaji kununua usajili uleule wa AI tena. Poly-Glot web ina usajili tofauti; gharama za mtoa huduma na API ni tofauti."
+      "Tumia usajili wako wa AI uliopo au huduma za AI zisizolipiwa zinazotumika; hazijajumuishwa. Jaribio la wavuti la siku 3 bila malipo na bila kadi. Ufikiaji unaisha baada ya saa 72. Hakuna usajili au malipo ya kiotomatiki. Usajili wa wavuti bado haupatikani."
     ],
     [
       "Live Compare · OpenRouter",
@@ -1335,7 +1335,7 @@
     [
       "Fasalolin manhajojin AI",
       "Kwafi aiki → Buɗe wurin aiki. Zaɓi wannan fasalin a wurin mai bayarwa idan yana nan, sannan liƙa ka aika aikinka a can. Samuwa, shiga, tsare-tsare, iyakoki da kuɗi sun dogara ga mai bayarwa; Poly-Glot ba ya haɗa waɗannan fasalolin. Koma Aiki ka liƙa amsar.",
-      "Yi amfani da rajistar AI da kake da ita ko sabis na AI kyauta da ake tallafawa a burauza. Shiga kai tsaye wurin kowane mai ba da sabis; ba sai ka sake sayen rajistar AI ɗin ba. Poly-Glot web tana da rajista dabam; kuɗin masu ba da sabis da API dabam suke."
+      "Yi amfani da rajistar AI da kake da ita ko sabis na AI kyauta da ake tallafawa; ba a haɗa su ba. Gwajin yanar gizo na kyauta na kwanaki 3 ba tare da kati ba. Samun dama yana ƙarewa bayan sa'o'i 72. Babu rajista ko caji ta atomatik. Har yanzu babu rajistar biyan kuɗi ta yanar gizo."
     ],
     [
       "Live Compare · OpenRouter",
@@ -1372,7 +1372,7 @@
     [
       "የAI መተግበሪያ ባህሪያት",
       "ተግባሩን ቅዳ → የሥራ ቦታ ክፈት. ይህ ባህሪ በአቅራቢው ካለ ምረጥ፣ ተግባርህን እዚያ ለጥፍና ላክ። መገኘት፣ መግባት፣ ዕቅዶች፣ ገደቦችና ወጪዎች በአቅራቢው ይወሰናሉ፤ Poly-Glot እነዚህን ባህሪያት አያካትትም። ወደ ሥራ ተመልሰው መልሱን ይለጥፉ።",
-      "አስቀድሞ ያሉዎትን የAI ምዝገባዎች ወይም የሚደገፉ ነፃ የአሳሽ AI አገልግሎቶች ይጠቀሙ። በእያንዳንዱ አቅራቢ በቀጥታ ይግቡ፤ ተመሳሳይ የAI ምዝገባ እንደገና መግዛት አያስፈልግም። Poly-Glot web የተለየ ምዝገባ ነው፤ የአቅራቢ እና የAPI ወጪዎች የተለዩ ናቸው።"
+      "ያሉዎትን የ AI ምዝገባዎች ወይም የሚደገፉ ነፃ የ AI አገልግሎቶችን ይጠቀሙ፤ እነዚህ አልተካተቱም። ካርድ የማይጠይቅ የ3 ቀን ነፃ የድር ሙከራ። መዳረሻው ከ72 ሰዓታት በኋላ ያበቃል። ራስ-ሰር ምዝገባ ወይም ክፍያ የለም። የድር ምዝገባዎች ገና አይገኙም።"
     ],
     [
       "Live Compare · OpenRouter",

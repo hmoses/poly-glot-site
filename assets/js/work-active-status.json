@@ -1,154 +1,154 @@
 {
   "EN": {
-    "title": "AI Work — available on the web",
-    "availability": "Work, templates and Manual Compare are available in the web trial. Native AI Work is coming after Apple approval. Web Live Compare is available now with your own OpenRouter API key; demos use simulated responses."
+    "title": "AI Work — available on the web · iPhone · iPad",
+    "availability": "Work, templates and Manual Compare are available in the web trial. AI Work is now available on iPhone and iPad. The macOS update is still pending Apple approval. Web Live Compare is available now with your own OpenRouter API key; demos use simulated responses."
   },
   "ES": {
-    "title": "Trabajo con IA — disponible en la web",
-    "availability": "Trabajo, plantillas y comparación manual están disponibles en la prueba web. El trabajo con IA nativo llegará tras la aprobación de Apple. La comparación web en directo ya está disponible con tu propia clave API de OpenRouter; las demos usan respuestas simuladas."
+    "title": "Trabajo con IA — disponible en la web · iPhone · iPad",
+    "availability": "Trabajo, plantillas y comparación manual están disponibles en la prueba web. El trabajo con IA ya está disponible en iPhone y iPad. La actualización de macOS sigue pendiente de aprobación por Apple. La comparación web en directo ya está disponible con tu propia clave API de OpenRouter; las demos usan respuestas simuladas."
   },
   "FR": {
-    "title": "Travail avec l’IA — disponible sur le web",
-    "availability": "Le travail, les modèles et la comparaison manuelle sont disponibles dans l’essai web. Le travail IA natif suivra après approbation d’Apple. La comparaison web en direct est maintenant disponible avec votre propre clé API OpenRouter ; les démos utilisent des réponses simulées."
+    "title": "Travail avec l’IA — disponible sur le web · iPhone · iPad",
+    "availability": "Le travail, les modèles et la comparaison manuelle sont disponibles dans l’essai web. Le travail avec l’IA est maintenant disponible sur iPhone et iPad. La mise à jour macOS reste en attente d’approbation par Apple. La comparaison web en direct est maintenant disponible avec votre propre clé API OpenRouter ; les démos utilisent des réponses simulées."
   },
   "DE": {
-    "title": "KI-Arbeit — im Web verfügbar",
-    "availability": "Arbeit, Vorlagen und manueller Vergleich sind im Webtest verfügbar. Native KI-Arbeit folgt nach Freigabe durch Apple. Der Web-Live-Vergleich ist jetzt mit deinem eigenen OpenRouter-API-Schlüssel verfügbar; Demos verwenden simulierte Antworten."
+    "title": "KI-Arbeit — im Web verfügbar · iPhone · iPad",
+    "availability": "Arbeit, Vorlagen und manueller Vergleich sind im Webtest verfügbar. KI-Arbeit ist jetzt auf iPhone und iPad verfügbar. Das macOS-Update wartet noch auf die Freigabe durch Apple. Der Web-Live-Vergleich ist jetzt mit deinem eigenen OpenRouter-API-Schlüssel verfügbar; Demos verwenden simulierte Antworten."
   },
   "IT": {
-    "title": "Lavoro con IA — disponibile sul web",
-    "availability": "Lavoro, modelli e confronto manuale sono disponibili nella prova web. Il lavoro IA nativo arriverà dopo l’approvazione di Apple. Il confronto web in tempo reale è ora disponibile con la tua chiave API OpenRouter; le demo usano risposte simulate."
+    "title": "Lavoro con IA — disponibile sul web · iPhone · iPad",
+    "availability": "Lavoro, modelli e confronto manuale sono disponibili nella prova web. Il lavoro con IA è ora disponibile su iPhone e iPad. L’aggiornamento macOS è ancora in attesa di approvazione da parte di Apple. Il confronto web in tempo reale è ora disponibile con la tua chiave API OpenRouter; le demo usano risposte simulate."
   },
   "PT": {
-    "title": "Trabalho com IA — disponível na web",
-    "availability": "Trabalho, modelos e comparação manual estão disponíveis no teste web. O trabalho com IA nativo virá após aprovação da Apple. A comparação web ao vivo já está disponível com sua própria chave API do OpenRouter; as demonstrações usam respostas simuladas."
+    "title": "Trabalho com IA — disponível na web · iPhone · iPad",
+    "availability": "Trabalho, modelos e comparação manual estão disponíveis no teste web. O trabalho com IA já está disponível no iPhone e iPad. A atualização do macOS ainda aguarda aprovação da Apple. A comparação web ao vivo já está disponível com sua própria chave API do OpenRouter; as demonstrações usam respostas simuladas."
   },
   "NL": {
-    "title": "AI-werk — beschikbaar op het web",
-    "availability": "Werk, sjablonen en handmatig vergelijken zijn beschikbaar in de webproef. Native AI-werk volgt na goedkeuring door Apple. Live vergelijken op het web is nu beschikbaar met je eigen OpenRouter-API-sleutel; demo’s gebruiken gesimuleerde antwoorden."
+    "title": "AI-werk — beschikbaar op het web · iPhone · iPad",
+    "availability": "Werk, sjablonen en handmatig vergelijken zijn beschikbaar in de webproef. AI-werk is nu beschikbaar op iPhone en iPad. De macOS-update wacht nog op goedkeuring door Apple. Live vergelijken op het web is nu beschikbaar met je eigen OpenRouter-API-sleutel; demo’s gebruiken gesimuleerde antwoorden."
   },
   "RU": {
-    "title": "Работа с ИИ — доступна в веб-версии",
-    "availability": "Работа, шаблоны и ручное сравнение доступны в пробной веб-версии. Работа с ИИ в приложении появится после одобрения Apple. Веб-сравнение в реальном времени уже доступно с вашим ключом API OpenRouter; в демонстрациях используются имитированные ответы."
+    "title": "Работа с ИИ — доступна в веб-версии · iPhone · iPad",
+    "availability": "Работа, шаблоны и ручное сравнение доступны в пробной веб-версии. Работа с ИИ теперь доступна на iPhone и iPad. Обновление macOS ещё ожидает одобрения Apple. Веб-сравнение в реальном времени уже доступно с вашим ключом API OpenRouter; в демонстрациях используются имитированные ответы."
   },
   "ZH": {
-    "title": "AI 工作 — 网页版现已可用",
-    "availability": "网页试用支持工作、模板和手动比较。原生 AI 工作功能将在 Apple 审核通过后推出。 网页实时比较现已支持使用您自己的 OpenRouter API 密钥；演示使用模拟回答。"
+    "title": "AI 工作 — 网页版现已可用 · iPhone · iPad",
+    "availability": "网页试用支持工作、模板和手动比较。AI 工作现已在 iPhone 和 iPad 上提供。macOS 更新仍在等待 Apple 审核。网页实时比较现已支持使用您自己的 OpenRouter API 密钥；演示使用模拟回答。"
   },
   "ZH_TW": {
-    "title": "AI 工作 — 網頁版現已可用",
-    "availability": "網頁試用支援工作、範本和手動比較。原生 AI 工作功能將在 Apple 審核通過後推出。 網頁即時比較現已支援使用您自己的 OpenRouter API 金鑰；示範使用模擬回答。"
+    "title": "AI 工作 — 網頁版現已可用 · iPhone · iPad",
+    "availability": "網頁試用支援工作、範本和手動比較。AI 工作現已在 iPhone 和 iPad 上提供。macOS 更新仍在等待 Apple 審核。網頁即時比較現已支援使用您自己的 OpenRouter API 金鑰；示範使用模擬回答。"
   },
   "JA": {
-    "title": "AI 作業 — ウェブ版で利用可能",
-    "availability": "ウェブ体験ではワーク、テンプレート、手動比較が利用できます。ネイティブ版のAIワークはAppleの承認後に提供予定です。 ウェブのライブ比較は、ご自身のOpenRouter APIキーで利用できます。デモにはシミュレーションの回答を使用しています。"
+    "title": "AI 作業 — ウェブ版で利用可能 · iPhone · iPad",
+    "availability": "ウェブ体験ではワーク、テンプレート、手動比較が利用できます。AI ワークは iPhone と iPad で利用可能になりました。macOS のアップデートは現在 Apple の承認待ちです。ウェブのライブ比較は、ご自身のOpenRouter APIキーで利用できます。デモにはシミュレーションの回答を使用しています。"
   },
   "KO": {
-    "title": "AI 작업 — 웹에서 이용 가능",
-    "availability": "웹 체험에서 작업, 템플릿, 수동 비교를 이용할 수 있습니다. 네이티브 AI 작업은 Apple 승인 후 출시됩니다. 웹 실시간 비교는 이제 본인의 OpenRouter API 키로 이용할 수 있으며 데모는 시뮬레이션 응답을 사용합니다."
+    "title": "AI 작업 — 웹에서 이용 가능 · iPhone · iPad",
+    "availability": "웹 체험에서 작업, 템플릿, 수동 비교를 이용할 수 있습니다. AI 작업은 이제 iPhone과 iPad에서 사용할 수 있습니다. macOS 업데이트는 아직 Apple 승인을 기다리고 있습니다. 웹 실시간 비교는 이제 본인의 OpenRouter API 키로 이용할 수 있으며 데모는 시뮬레이션 응답을 사용합니다."
   },
   "AR": {
-    "title": "العمل بالذكاء الاصطناعي — متاح على الويب",
-    "availability": "العمل والقوالب والمقارنة اليدوية متاحة في تجربة الويب. سيصل العمل الأصلي بعد موافقة Apple. المقارنة المباشرة على الويب متاحة الآن باستخدام مفتاح API الخاص بك من OpenRouter؛ تستخدم العروض إجابات محاكاة."
+    "title": "العمل بالذكاء الاصطناعي — متاح على الويب · iPhone · iPad",
+    "availability": "العمل والقوالب والمقارنة اليدوية متاحة في تجربة الويب. العمل بالذكاء الاصطناعي متاح الآن على iPhone وiPad. لا يزال تحديث macOS في انتظار موافقة Apple. المقارنة المباشرة على الويب متاحة الآن باستخدام مفتاح API الخاص بك من OpenRouter؛ تستخدم العروض إجابات محاكاة."
   },
   "HI": {
-    "title": "AI कार्य — वेब पर उपलब्ध",
-    "availability": "वेब परीक्षण में कार्य, टेम्पलेट और मैन्युअल तुलना उपलब्ध हैं। मूल ऐप में एआई कार्य Apple की मंज़ूरी के बाद आएगा। वेब लाइव तुलना अब आपकी अपनी OpenRouter API कुंजी के साथ उपलब्ध है; डेमो में सिमुलेटेड उत्तर हैं।"
+    "title": "AI कार्य — वेब पर उपलब्ध · iPhone · iPad",
+    "availability": "वेब परीक्षण में कार्य, टेम्पलेट और मैन्युअल तुलना उपलब्ध हैं। AI कार्य अब iPhone और iPad पर उपलब्ध है। macOS अपडेट अभी Apple की मंज़ूरी की प्रतीक्षा में है। वेब लाइव तुलना अब आपकी अपनी OpenRouter API कुंजी के साथ उपलब्ध है; डेमो में सिमुलेटेड उत्तर हैं।"
   },
   "BN": {
-    "title": "AI কাজ — ওয়েবে উপলব্ধ",
-    "availability": "ওয়েব ট্রায়ালে কাজ, টেমপ্লেট ও ম্যানুয়াল তুলনা উপলব্ধ। Apple অনুমোদনের পরে নেটিভ এআই কাজ আসবে। ওয়েব লাইভ তুলনা এখন নিজের OpenRouter API কী দিয়ে উপলব্ধ; ডেমোগুলো সিমুলেটেড উত্তর ব্যবহার করে।"
+    "title": "AI কাজ — ওয়েবে উপলব্ধ · iPhone · iPad",
+    "availability": "ওয়েব ট্রায়ালে কাজ, টেমপ্লেট ও ম্যানুয়াল তুলনা উপলব্ধ। AI কাজ এখন iPhone ও iPad-এ উপলব্ধ। macOS আপডেট এখনও Apple-এর অনুমোদনের অপেক্ষায়। ওয়েব লাইভ তুলনা এখন নিজের OpenRouter API কী দিয়ে উপলব্ধ; ডেমোগুলো সিমুলেটেড উত্তর ব্যবহার করে।"
   },
   "TR": {
-    "title": "Yapay zekâ ile çalışma — webde kullanılabilir",
-    "availability": "Çalışma, şablonlar ve manuel karşılaştırma web denemesinde kullanılabilir. Yerel yapay zekâ çalışması Apple onayından sonra gelecek. Web canlı karşılaştırması artık kendi OpenRouter API anahtarınızla kullanılabilir; demolar simüle edilmiş yanıtlar kullanır."
+    "title": "Yapay zekâ ile çalışma — webde kullanılabilir · iPhone · iPad",
+    "availability": "Çalışma, şablonlar ve manuel karşılaştırma web denemesinde kullanılabilir. Yapay zekâ ile çalışma artık iPhone ve iPad’de kullanılabilir. macOS güncellemesi hâlâ Apple onayını bekliyor. Web canlı karşılaştırması artık kendi OpenRouter API anahtarınızla kullanılabilir; demolar simüle edilmiş yanıtlar kullanır."
   },
   "PL": {
-    "title": "Praca z AI — dostępna w wersji web",
-    "availability": "Praca, szablony i ręczne porównanie są dostępne w próbie web. Natywna praca z AI pojawi się po akceptacji Apple. Porównanie na żywo w sieci jest już dostępne z własnym kluczem API OpenRouter; demonstracje używają symulowanych odpowiedzi."
+    "title": "Praca z AI — dostępna w wersji web · iPhone · iPad",
+    "availability": "Praca, szablony i ręczne porównanie są dostępne w próbie web. Praca z AI jest teraz dostępna na iPhone i iPadzie. Aktualizacja macOS nadal oczekuje na akceptację Apple. Porównanie na żywo w sieci jest już dostępne z własnym kluczem API OpenRouter; demonstracje używają symulowanych odpowiedzi."
   },
   "SV": {
-    "title": "AI-arbete — tillgängligt på webben",
-    "availability": "Arbete, mallar och manuell jämförelse finns i webbtestet. AI-arbete i den inbyggda appen följer efter Apples godkännande. Livejämförelse på webben är nu tillgänglig med din egen OpenRouter API-nyckel; demonstrationer använder simulerade svar."
+    "title": "AI-arbete — tillgängligt på webben · iPhone · iPad",
+    "availability": "Arbete, mallar och manuell jämförelse finns i webbtestet. AI-arbete finns nu på iPhone och iPad. Uppdateringen för macOS väntar fortfarande på Apples godkännande. Livejämförelse på webben är nu tillgänglig med din egen OpenRouter API-nyckel; demonstrationer använder simulerade svar."
   },
   "NO": {
-    "title": "KI-arbeid — tilgjengelig på nett",
-    "availability": "Arbeid, maler og manuell sammenligning er tilgjengelig i nettprøven. KI-arbeid i den innebygde appen kommer etter Apples godkjenning. Direktesammenligning på nett er nå tilgjengelig med din egen OpenRouter API-nøkkel; demoer bruker simulerte svar."
+    "title": "KI-arbeid — tilgjengelig på nett · iPhone · iPad",
+    "availability": "Arbeid, maler og manuell sammenligning er tilgjengelig i nettprøven. KI-arbeid er nå tilgjengelig på iPhone og iPad. macOS-oppdateringen venter fortsatt på Apples godkjenning. Direktesammenligning på nett er nå tilgjengelig med din egen OpenRouter API-nøkkel; demoer bruker simulerte svar."
   },
   "DA": {
-    "title": "AI-arbejde — tilgængeligt på web",
-    "availability": "Arbejde, skabeloner og manuel sammenligning findes i webprøven. AI-arbejde i den native app følger efter Apples godkendelse. Live-sammenligning på web er nu tilgængelig med din egen OpenRouter API-nøgle; demoer bruger simulerede svar."
+    "title": "AI-arbejde — tilgængeligt på web · iPhone · iPad",
+    "availability": "Arbejde, skabeloner og manuel sammenligning findes i webprøven. AI-arbejde er nu tilgængeligt på iPhone og iPad. Opdateringen til macOS afventer stadig Apples godkendelse. Live-sammenligning på web er nu tilgængelig med din egen OpenRouter API-nøgle; demoer bruger simulerede svar."
   },
   "FI": {
-    "title": "Tekoälytyö — saatavilla verkossa",
-    "availability": "Työ, mallit ja manuaalinen vertailu ovat käytössä verkkokokeilussa. Natiivisovelluksen tekoälytyö tulee Applen hyväksynnän jälkeen. Verkon reaaliaikainen vertailu on nyt käytettävissä omalla OpenRouter API -avaimellasi; demot käyttävät simuloituja vastauksia."
+    "title": "Tekoälytyö — saatavilla verkossa · iPhone · iPad",
+    "availability": "Työ, mallit ja manuaalinen vertailu ovat käytössä verkkokokeilussa. Tekoälytyö on nyt saatavilla iPhonessa ja iPadissa. macOS-päivitys odottaa edelleen Applen hyväksyntää. Verkon reaaliaikainen vertailu on nyt käytettävissä omalla OpenRouter API -avaimellasi; demot käyttävät simuloituja vastauksia."
   },
   "EL": {
-    "title": "Εργασία με AI — διαθέσιμη στο web",
-    "availability": "Η εργασία, τα πρότυπα και η χειροκίνητη σύγκριση διατίθενται στη δοκιμή web. Η εγγενής εργασία με ΤΝ θα ακολουθήσει μετά την έγκριση της Apple. Η ζωντανή σύγκριση web είναι πλέον διαθέσιμη με το δικό σας κλειδί API OpenRouter· οι επιδείξεις χρησιμοποιούν προσομοιωμένες απαντήσεις."
+    "title": "Εργασία με AI — διαθέσιμη στο web · iPhone · iPad",
+    "availability": "Η εργασία, τα πρότυπα και η χειροκίνητη σύγκριση διατίθενται στη δοκιμή web. Η εργασία με AI είναι πλέον διαθέσιμη σε iPhone και iPad. Η ενημέρωση macOS εξακολουθεί να αναμένει την έγκριση της Apple. Η ζωντανή σύγκριση web είναι πλέον διαθέσιμη με το δικό σας κλειδί API OpenRouter· οι επιδείξεις χρησιμοποιούν προσομοιωμένες απαντήσεις."
   },
   "HE": {
-    "title": "עבודה עם AI — זמינה בדפדפן",
-    "availability": "עבודה, תבניות והשוואה ידנית זמינות בניסיון בדפדפן. עבודה עם AI באפליקציה המקורית תגיע לאחר אישור Apple. השוואה חיה בדפדפן זמינה כעת עם מפתח ה-API האישי שלכם של OpenRouter; ההדגמות משתמשות בתשובות מדומות."
+    "title": "עבודה עם AI — זמינה בדפדפן · iPhone · iPad",
+    "availability": "עבודה, תבניות והשוואה ידנית זמינות בניסיון בדפדפן. עבודה עם AI זמינה כעת ב-iPhone וב-iPad. עדכון macOS עדיין ממתין לאישור Apple. השוואה חיה בדפדפן זמינה כעת עם מפתח ה-API האישי שלכם של OpenRouter; ההדגמות משתמשות בתשובות מדומות."
   },
   "ID": {
-    "title": "Kerja dengan AI — tersedia di web",
-    "availability": "Pekerjaan, templat, dan perbandingan manual tersedia dalam uji coba web. Pekerjaan AI native menyusul setelah persetujuan Apple. Perbandingan langsung web kini tersedia dengan kunci API OpenRouter Anda sendiri; demo memakai respons simulasi."
+    "title": "Kerja dengan AI — tersedia di web · iPhone · iPad",
+    "availability": "Pekerjaan, templat, dan perbandingan manual tersedia dalam uji coba web. Kerja dengan AI kini tersedia di iPhone dan iPad. Pembaruan macOS masih menunggu persetujuan Apple. Perbandingan langsung web kini tersedia dengan kunci API OpenRouter Anda sendiri; demo memakai respons simulasi."
   },
   "MS": {
-    "title": "Kerja dengan AI — tersedia di web",
-    "availability": "Kerja, templat dan perbandingan manual tersedia dalam percubaan web. Kerja AI natif menyusul selepas kelulusan Apple. Perbandingan langsung web kini tersedia dengan kunci API OpenRouter anda sendiri; demo menggunakan respons simulasi."
+    "title": "Kerja dengan AI — tersedia di web · iPhone · iPad",
+    "availability": "Kerja, templat dan perbandingan manual tersedia dalam percubaan web. Kerja dengan AI kini tersedia pada iPhone dan iPad. Kemas kini macOS masih menunggu kelulusan Apple. Perbandingan langsung web kini tersedia dengan kunci API OpenRouter anda sendiri; demo menggunakan respons simulasi."
   },
   "TH": {
-    "title": "งานด้วย AI — ใช้งานได้บนเว็บ",
-    "availability": "งาน เทมเพลต และการเปรียบเทียบด้วยตนเองใช้ได้ในช่วงทดลองบนเว็บ งานด้วย AI ในแอปเนทีฟจะตามมาหลัง Apple อนุมัติ การเปรียบเทียบสดบนเว็บพร้อมใช้งานแล้วด้วยคีย์ OpenRouter API ของคุณเอง เดโมใช้คำตอบจำลอง"
+    "title": "งานด้วย AI — ใช้งานได้บนเว็บ · iPhone · iPad",
+    "availability": "งาน เทมเพลต และการเปรียบเทียบด้วยตนเองใช้ได้ในช่วงทดลองบนเว็บ งานด้วย AI พร้อมใช้งานบน iPhone และ iPad แล้ว การอัปเดต macOS ยังรอการอนุมัติจาก Apple การเปรียบเทียบสดบนเว็บพร้อมใช้งานแล้วด้วยคีย์ OpenRouter API ของคุณเอง เดโมใช้คำตอบจำลอง"
   },
   "VI": {
-    "title": "Công việc với AI — có trên web",
-    "availability": "Công việc, mẫu và so sánh thủ công có trong bản dùng thử web. Công việc AI trên ứng dụng gốc sẽ có sau khi Apple phê duyệt. So sánh trực tiếp trên web hiện khả dụng với khóa API OpenRouter của riêng bạn; bản demo dùng phản hồi mô phỏng."
+    "title": "Công việc với AI — có trên web · iPhone · iPad",
+    "availability": "Công việc, mẫu và so sánh thủ công có trong bản dùng thử web. Công việc với AI hiện có trên iPhone và iPad. Bản cập nhật macOS vẫn đang chờ Apple phê duyệt. So sánh trực tiếp trên web hiện khả dụng với khóa API OpenRouter của riêng bạn; bản demo dùng phản hồi mô phỏng."
   },
   "UK": {
-    "title": "Робота зі ШІ — доступна у вебверсії",
-    "availability": "Робота, шаблони та ручне порівняння доступні у пробній вебверсії. Робота з ШІ у застосунку з’явиться після схвалення Apple. Вебпорівняння наживо вже доступне з вашим ключем API OpenRouter; демонстрації використовують симульовані відповіді."
+    "title": "Робота зі ШІ — доступна у вебверсії · iPhone · iPad",
+    "availability": "Робота, шаблони та ручне порівняння доступні у пробній вебверсії. Робота зі ШІ тепер доступна на iPhone та iPad. Оновлення macOS ще очікує на схвалення Apple. Вебпорівняння наживо вже доступне з вашим ключем API OpenRouter; демонстрації використовують симульовані відповіді."
   },
   "CS": {
-    "title": "Práce s AI — dostupná na webu",
-    "availability": "Práce, šablony a ruční porovnání jsou dostupné ve webové zkoušce. Práce s AI v nativní aplikaci přibude po schválení Apple. Živé porovnání na webu je nyní dostupné s vlastním klíčem API OpenRouter; ukázky používají simulované odpovědi."
+    "title": "Práce s AI — dostupná na webu · iPhone · iPad",
+    "availability": "Práce, šablony a ruční porovnání jsou dostupné ve webové zkoušce. Práce s AI je nyní dostupná na iPhone a iPadu. Aktualizace macOS stále čeká na schválení Apple. Živé porovnání na webu je nyní dostupné s vlastním klíčem API OpenRouter; ukázky používají simulované odpovědi."
   },
   "RO": {
-    "title": "Lucru cu IA — disponibil pe web",
-    "availability": "Lucrul, șabloanele și compararea manuală sunt disponibile în proba web. Lucrul cu AI în aplicația nativă va urma după aprobarea Apple. Compararea live pe web este acum disponibilă cu propria cheie API OpenRouter; demo-urile folosesc răspunsuri simulate."
+    "title": "Lucru cu IA — disponibil pe web · iPhone · iPad",
+    "availability": "Lucrul, șabloanele și compararea manuală sunt disponibile în proba web. Lucrul cu IA este acum disponibil pe iPhone și iPad. Actualizarea macOS încă așteaptă aprobarea Apple. Compararea live pe web este acum disponibilă cu propria cheie API OpenRouter; demo-urile folosesc răspunsuri simulate."
   },
   "HU": {
-    "title": "Munka AI-val — elérhető a weben",
-    "availability": "A munka, a sablonok és a kézi összehasonlítás elérhetők a webes próbában. A natív AI-munka az Apple jóváhagyása után érkezik. A webes élő összehasonlítás már elérhető saját OpenRouter API-kulccsal; a bemutatók szimulált válaszokat használnak."
+    "title": "Munka AI-val — elérhető a weben · iPhone · iPad",
+    "availability": "A munka, a sablonok és a kézi összehasonlítás elérhetők a webes próbában. A munka AI-val már elérhető iPhone-on és iPaden. A macOS-frissítés még az Apple jóváhagyására vár. A webes élő összehasonlítás már elérhető saját OpenRouter API-kulccsal; a bemutatók szimulált válaszokat használnak."
   },
   "SK": {
-    "title": "Práca s AI — dostupná na webe",
-    "availability": "Práca, šablóny a ručné porovnanie sú dostupné vo webovej skúške. Práca s AI v natívnej aplikácii pribudne po schválení Apple. Živé porovnanie na webe je už dostupné s vlastným kľúčom API OpenRouter; ukážky používajú simulované odpovede."
+    "title": "Práca s AI — dostupná na webe · iPhone · iPad",
+    "availability": "Práca, šablóny a ručné porovnanie sú dostupné vo webovej skúške. Práca s AI je teraz dostupná na iPhone a iPade. Aktualizácia macOS stále čaká na schválenie Apple. Živé porovnanie na webe je už dostupné s vlastným kľúčom API OpenRouter; ukážky používajú simulované odpovede."
   },
   "HR": {
-    "title": "Rad s AI-jem — dostupan na webu",
-    "availability": "Rad, predlošci i ručna usporedba dostupni su u web-probi. AI rad u nativnoj aplikaciji slijedi nakon Appleova odobrenja. Usporedba uživo na webu sada je dostupna s vlastitim OpenRouter API ključem; demonstracije koriste simulirane odgovore."
+    "title": "Rad s AI-jem — dostupan na webu · iPhone · iPad",
+    "availability": "Rad, predlošci i ručna usporedba dostupni su u web-probi. Rad s AI-jem sada je dostupan na iPhoneu i iPadu. Ažuriranje za macOS još čeka Appleovo odobrenje. Usporedba uživo na webu sada je dostupna s vlastitim OpenRouter API ključem; demonstracije koriste simulirane odgovore."
   },
   "CA": {
-    "title": "Treball amb IA — disponible al web",
-    "availability": "El treball, les plantilles i la comparació manual estan disponibles a la prova web. El treball amb IA natiu arribarà després de l’aprovació d’Apple. La comparació web en directe ja està disponible amb la teva clau API d’OpenRouter; les demostracions utilitzen respostes simulades."
+    "title": "Treball amb IA — disponible al web · iPhone · iPad",
+    "availability": "El treball, les plantilles i la comparació manual estan disponibles a la prova web. El treball amb IA ja està disponible a iPhone i iPad. L’actualització de macOS encara espera l’aprovació d’Apple. La comparació web en directe ja està disponible amb la teva clau API d’OpenRouter; les demostracions utilitzen respostes simulades."
   },
   "AF": {
-    "title": "KI-werk — beskikbaar op die web",
-    "availability": "Werk, sjablone en handmatige vergelyking is beskikbaar in die webproef. Inheemse KI-werk volg ná Apple se goedkeuring. Regstreekse webvergelyking is nou beskikbaar met jou eie OpenRouter API-sleutel; demonstrasies gebruik gesimuleerde antwoorde."
+    "title": "KI-werk — beskikbaar op die web · iPhone · iPad",
+    "availability": "Werk, sjablone en handmatige vergelyking is beskikbaar in die webproef. KI-werk is nou op iPhone en iPad beskikbaar. Die macOS-opdatering wag steeds op Apple se goedkeuring. Regstreekse webvergelyking is nou beskikbaar met jou eie OpenRouter API-sleutel; demonstrasies gebruik gesimuleerde antwoorde."
   },
   "SW": {
-    "title": "Kazi na AI — inapatikana kwenye wavuti",
-    "availability": "Kazi, violezo na ulinganisho wa mikono vinapatikana kwenye jaribio la wavuti. Kazi ya AI katika programu asilia itafuata baada ya idhini ya Apple. Ulinganisho wa moja kwa moja kwenye wavuti sasa unapatikana kwa ufunguo wako wa OpenRouter API; maonyesho hutumia majibu ya kuigwa."
+    "title": "Kazi na AI — inapatikana kwenye wavuti · iPhone · iPad",
+    "availability": "Kazi, violezo na ulinganisho wa mikono vinapatikana kwenye jaribio la wavuti. Kazi na AI sasa inapatikana kwenye iPhone na iPad. Sasisho la macOS bado linasubiri idhini ya Apple. Ulinganisho wa moja kwa moja kwenye wavuti sasa unapatikana kwa ufunguo wako wa OpenRouter API; maonyesho hutumia majibu ya kuigwa."
   },
   "HA": {
-    "title": "Aiki da AI — yana samuwa a yanar gizo",
-    "availability": "Aiki, samfura da kwatantawa da hannu suna samuwa a gwajin yanar gizo. Aikin AI a manhajar asali zai biyo bayan amincewar Apple. Kwatantawa kai tsaye a yanar gizo yanzu tana samuwa da maɓallin OpenRouter API naka; nunin yana amfani da amsoshin kwaikwayo."
+    "title": "Aiki da AI — yana samuwa a yanar gizo · iPhone · iPad",
+    "availability": "Aiki, samfura da kwatantawa da hannu suna samuwa a gwajin yanar gizo. Aikin AI yanzu yana samuwa a iPhone da iPad. Sabuntawar macOS har yanzu tana jiran amincewar Apple. Kwatantawa kai tsaye a yanar gizo yanzu tana samuwa da maɓallin OpenRouter API naka; nunin yana amfani da amsoshin kwaikwayo."
   },
   "AM": {
-    "title": "ሥራ ከ AI ጋር — በድር ላይ ይገኛል",
-    "availability": "ሥራ፣ አብነቶች እና በእጅ ማነፃፀር በድር ሙከራ ይገኛሉ። የቤተኛ መተግበሪያ AI ሥራ ከApple ፈቃድ በኋላ ይመጣል። የድር ቀጥታ ንፅፅር አሁን በራስዎ የOpenRouter API ቁልፍ ይገኛል፤ ማሳያዎች የማስመሰል መልሶችን ይጠቀማሉ።"
+    "title": "ሥራ ከ AI ጋር — በድር ላይ ይገኛል · iPhone · iPad",
+    "availability": "ሥራ፣ አብነቶች እና በእጅ ማነፃፀር በድር ሙከራ ይገኛሉ። የAI ሥራ አሁን በiPhone እና iPad ላይ ይገኛል። የmacOS ዝማኔ አሁንም የApple ፈቃድ እየጠበቀ ነው። የድር ቀጥታ ንፅፅር አሁን በራስዎ የOpenRouter API ቁልፍ ይገኛል፤ ማሳያዎች የማስመሰል መልሶችን ይጠቀማሉ።"
   }
 }

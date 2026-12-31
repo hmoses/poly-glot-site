@@ -2,9 +2,10 @@
 """Verify public MCP connectivity and the anonymous Apple entitlement gate.
 These calls use no credentials, start no trial and do not invoke an external AI provider.
 """
-import json,urllib.request as u,urllib.error as e
+import json,re,urllib.request as u,urllib.error as e
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
+facts=json.loads(re.search(r'const facts=(.+);', (ROOT/'assets/js/mcp-contract-facts.js').read_text()).group(1))
 base='https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech'
 url=base+'/mcp'
 headers={'Content-Type':'application/json','Accept':'application/json, text/event-stream','User-Agent':'PolyGlot-Website-Regression/1.0'}
@@ -27,13 +28,13 @@ def call(name,args,id):
  if 'structuredContent' in data:return data['structuredContent']
  return json.loads(data['content'][0]['text'])
 health=get(base+'/')
-assert (health['status'],health['tools'],health['templates'],health['supportedLanguages'],health['freeTemplates'])==('ok',17,2075,38,0)
+assert (health['status'],health['tools'],health['templates'],health['supportedLanguages'],health['freeTemplates'])==('ok',facts['toolsCount'],facts['templateCount'],facts['languageCount'],0)
 assert health['trial']['requiresApplePurchaseAuthorization'] and health['trial']['renewsAutomaticallyUnlessCanceled']
 assert health['pricing']['dailyFreeSends']==0
 registry=get('https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest')['server']
 assert registry['remotes'][0]['url']==url and registry['remotes'][0]['type']=='streamable-http'
 assert f"Official MCP Registry · v{registry['version']}" in (ROOT/'mcp-integrations.html').read_text()
-assert health['version']=='1.12.0' and registry['version'] in ('1.11.3','1.12.0'),('registry/runtime version',registry['version'],health['version'])
+assert health['version']==facts['runtimeVersion'] and registry['version']==facts['registryVersion'],('registry/runtime version',registry['version'],health['version'])
 print('PASS registry/runtime',registry['version'],health['version'],flush=True)
 oauth=get(base+'/.well-known/oauth-protected-resource/mcp')
 assert 'mcp:read' in oauth['scopes_supported'] and oauth['authorization_servers']
@@ -46,6 +47,9 @@ assert init['serverInfo']['version']==health['version'],('initialize/registry ve
 headers['MCP-Protocol-Version']=init['protocolVersion']
 rpc('notifications/initialized')
 tools=rpc('tools/list',{},2)['tools']
+assert {t['name'] for t in tools}==set(facts['toolNames'])
+mode=next(t for t in tools if t['name']=='prepare_work')['inputSchema']['properties']['executionMode']
+assert mode['enum']==[facts['executionMode']['default'],facts['executionMode']['optional']]
 assert len(tools)==17 and len({t['name'] for t in tools})==17
 assert {'get_subscription_status','search_templates','get_template','build_prompt','prepare_work','review_work'}<=set(t['name'] for t in tools)
 status=call('get_subscription_status',{},3)['entitlement']

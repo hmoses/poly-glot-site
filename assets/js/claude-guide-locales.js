@@ -22,7 +22,7 @@ function load(lang){
  var base="assets/locales/";
  cache[lang]=Promise.all([
   fetch(base+"mcp-troubleshooting/"+lang.toLowerCase()+".json?v=20261010-2",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("MCP locale missing");return r.json();}),
-  fetch(base+"mcp-technical/"+lang.toLowerCase()+".json?v=20261108-tech-rtl-qa1",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("Technical locale missing");return r.json();}),
+  fetch(base+"mcp-technical/"+lang.toLowerCase()+".json?v=20261230-mcp-v121",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("Technical locale missing");return r.json();}),
   fetch(base+"subpages/"+lang.toLowerCase()+".json?v=20261010-faq38",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("Page locale missing");return r.json();})
  ]).then(function(data){return {tr:data[0].strings,tech:data[1].strings,sub:data[2]};}).catch(function(e){delete cache[lang];console.warn("[Poly-Glot Claude guide]",e.message);return null;});
  return cache[lang];
@@ -108,7 +108,7 @@ function apply(lang,bundle){
    translated[2]="并非所有 AI 助手都能连接。客户端必须支持远程 Streamable HTTP MCP，并完成身份验证和工具授权。";
    translated[3]="请查看 Poly-Glot 首页的 MCP 设置区域，获取正式版端点、兼容性和接入说明。";
   }
-  if(isLocalized&&window.PGWorkModeDocs)translated[1]="MCP 1.12.0 · 17 (7 + 4 + 4 + 2). "+window.PGWorkModeDocs.copy[lang][3];
+  if(isLocalized&&window.PGWorkModeDocs)translated[1]="MCP 1.12.1 · 17 (7 + 4 + 4 + 2). "+window.PGWorkModeDocs.copy[lang][3];
   faq.forEach(function(article,index){
    var p=article.querySelector(":scope > p");if(!p)return;
    if(!original.has(p))original.set(p,p.textContent);

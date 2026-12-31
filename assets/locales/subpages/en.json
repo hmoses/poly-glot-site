@@ -564,7 +564,7 @@
   "The App is provided as-is without warranty of any kind. AI-generated responses are produced by third-party services and may contain errors. Poly-Glot is not responsible for AI output. Templates are provided for informational purposes only and do not constitute professional advice (legal, medical, financial, or otherwise).",
   "The App offers auto-renewable subscriptions that unlock all features:",
   "The App offers auto-renewable subscriptions via Apple's In-App Purchase system. All payment processing is handled exclusively by Apple. We do not receive or store any payment information.",
-  "The live MCP server 1.12.0 registers 17 tools: seven core tools, four BYOM tools, four language and audio tools, and two Work Mode tools. Discovery depends on client support and permissions; protected Work Mode tools require a verified Apple-authorized trial or Pro.",
+  "The live MCP server 1.12.1 registers 17 tools: seven core tools, four BYOM tools, four language and audio tools, and two Work Mode tools. Discovery depends on client support and permissions; protected Work Mode tools require a verified Apple-authorized trial or Pro.",
   "The current Poly-Glot integration documentation describes 17 MCP tools.",
   "The following features require a Pro subscription after the trial:",
   "The free-send allowance resets 24 hours after the last successful free send. One send covers either Ask Any AI or a free template — not both.",
