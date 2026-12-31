@@ -45,11 +45,11 @@ For Magic Studio, an optional reference image and instructions transfer into Ask
 
 Standard Compare uses your chosen AI apps or browser services: copy answers back into Poly-Glot and select Paste response for each provider. It does not require an OpenRouter key or credits; provider accounts, limits and Poly-Glot Pro access remain separate. Live Compare streams text from selected compatible models using your own OpenRouter API key or HTTPS relay. Creating an OpenRouter API key and loading models are free; free models have usage limits and most Live Compare models require OpenRouter credits. Prices and availability may change. Poly-Glot supplies no API credits. See [OpenRouter free models](https://openrouter.ai/collections/free-models) and [model pricing](https://openrouter.ai/models). If signup fails, try a trusted network or contact OpenRouter support. For a genuine incomplete response, check credits and model availability, shorten the prompt, or wait and retry after a rate or connection error.
 
-## AI Work — coming soon
+## AI Work — available on web, iPhone and iPad
 
 Ask Any AI is for answers; AI Work is designed to finish deliverables. Start with the outcome (write, revise, analyze, debug or create), import or paste source, choose a provider, and explicitly send the task in its available work or chat experience. Compare returned responses manually (copy, send and paste; no API key) or, where available, use optional Live Compare (supported OpenRouter streaming models with your API key and possible usage charges). Select the useful result explicitly, review and edit it, and export. The connected provider’s output is a draft, not a verified result.
 
-Planned routing: iPhone/iPad use verified supported app schemes or universal links where installed, falling back to browser; macOS uses supported LaunchServices app detection and browser fallback. Web uses provider browser destinations. Provider accounts, subscription plans, region and free limits are separate; Poly-Glot cannot infer your provider subscription. No automatic submission, execution, unsupported deep links, or automatic agent launches.
+iPhone/iPad use supported app schemes or universal links where installed, falling back to browser; equivalent macOS Work routing is pending that update. Web uses provider browser destinations. Provider accounts, subscription plans, region and free limits are separate; Poly-Glot cannot infer your provider subscription. No automatic submission, execution, unsupported deep links, or automatic agent launches.
 
 Official provider guidance (availability varies):
 - [ChatGPT Work if available](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)
@@ -63,12 +63,12 @@ Official provider guidance (availability varies):
 
 These provider features are not included in Poly-Glot subscriptions and may require separate provider access or fees.
 
-## AI Work expansion — staged, not released
+## AI Work expansion — availability varies by platform
 
 - Consumer AI Work prepares the reviewed task and opens the supported provider. Choose the provider's Work/Cowork/Canvas/Computer or chat feature if available, paste and submit there, then paste the result into Poly-Glot. Provider account, device, plan, region and fees apply; there is no automatic consumer-agent activation.
 - Live Compare is separate model-response streaming via the user's OpenRouter API key. It is not agent or tool execution. Most models need credits; free models have limits.
-- Planned local Work projects use encrypted storage and portable encrypted .pgwork files. Save or resume deliberately; transfer manually to another supported device and unlock with the same passphrase. Automatic cloud sync is not enabled.
+- Work projects on iPhone/iPad 1.1.26 use encrypted local storage and portable encrypted .pgwork files. Save or resume deliberately; transfer manually to another supported device and unlock with the same passphrase. Automatic cloud sync is not enabled.
 - Reusable workflows store reviewed instructions and field definitions, not sources, results or credentials; loading a draft never submits it automatically.
-- Staged document and code deliverables support PDF/DOCX editable extracted text and new-layout output, CSV and code formats. Original page layout/images are not preserved; scanned PDF needs OCR, incomplete extraction needs review, and spreadsheet formulas may require neutralization. Some PDF fonts cannot render every character; use Print/Save as PDF or DOCX.
+- Where supported, document and code deliverables support PDF/DOCX editable extracted text and new-layout output, CSV and code formats. Original page layout/images are not preserved; scanned PDF needs OCR, incomplete extraction needs review, and spreadsheet formulas may require neutralization. Some PDF fonts cannot render every character; use Print/Save as PDF or DOCX.
 - Direct API agent jobs are gated until real provider and hosted verification succeeds; use provider handoff instead. API agent jobs are separate from a consumer subscription and separate provider API fees may apply.
 - MCP assisted Work is a proposed expansion: the host may use its tools after explicit user direction; the server returns prepared instructions and a reviewed text/Markdown draft. No server-side model, code or file execution, Live Compare streaming, private project persistence or API keys. External actions require the host's own authorization. Host capabilities vary.
