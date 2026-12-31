@@ -105,3 +105,5 @@ html[data-appearance] .pg-premium-home .nav-links#pg-mobile-menu.show-mobile a:h
 html[data-appearance] .pg-site-appearance-menu{border-color:var(--pg-design-control)}
 html[data-appearance] .pg-site-appearance-menu .pg-site-appearance-label{color:var(--pg-design-ink)}
 html[data-appearance=light] .pg-premium-home #pg-current-hero-label{color:var(--pg-design-purple)!important}
+/* A theme change is atomic: never interpolate light foreground on a new white panel. */
+html[data-appearance] .pg-premium-home .nav-links#pg-mobile-menu.show-mobile,html[data-appearance] .pg-premium-home .nav-links#pg-mobile-menu.show-mobile a{transition:none!important}
