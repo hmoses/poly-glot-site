@@ -56,7 +56,16 @@
     "copied": "Link copied",
     "copyFallback": "Select and copy this link.",
     "valueLiveStatus": "Web Live Compare is available now with your own OpenRouter API key; demos use simulated responses.",
-    "modelLimit": "Choose two or three supported models for each web Live Compare run. Regular AI handoff still supports eight destinations."
+    "modelLimit": "Choose two or three supported models for each web Live Compare run. Regular AI handoff still supports eight destinations.",
+    "inputVoiceStart": "🎙️ Talk",
+    "inputVoiceConsent": "Allow speech recognition. Your browser may send audio to its speech service.",
+    "inputVoiceFallback": "Use keyboard dictation or type instead. Check microphone permission.",
+    "inputPhotoTitle": "Photo to AI",
+    "inputPhotoInstructions": "Choose or take photo → Copy photo or save it → Open AI → Paste or attach it there.",
+    "inputPhotoPrivacy": "Photos leave your device only when you share them. When you share a photo, the selected app can process or store it under its own privacy policy.",
+    "inputPhotoManual": "Add your question or instructions beside the image in the AI chat before sending. Image paste or attachment depends on the AI provider.",
+    "inputIDEChoose": "Open local project file",
+    "inputIDEGuide": "Select a saved IDE file. If unavailable, attach it or drag it into Source."
   },
   "ES": {
     "title": "Poly-Glot en tu navegador",
@@ -115,7 +124,16 @@
     "copied": "Enlace copiado",
     "copyFallback": "Selecciona y copia el enlace.",
     "valueLiveStatus": "La comparación web en directo ya está disponible con tu propia clave API de OpenRouter; las demos usan respuestas simuladas.",
-    "modelLimit": "Elige dos o tres modelos compatibles para cada comparación web en directo. El envío normal a IA sigue admitiendo ocho destinos."
+    "modelLimit": "Elige dos o tres modelos compatibles para cada comparación web en directo. El envío normal a IA sigue admitiendo ocho destinos.",
+    "inputVoiceStart": "🎙️ Hablar",
+    "inputVoiceConsent": "Permite el reconocimiento de voz. Tu navegador puede enviar audio a su servicio de voz.",
+    "inputVoiceFallback": "Usa el dictado del teclado o escribe. Comprueba el permiso del micrófono.",
+    "inputPhotoTitle": "Foto a IA",
+    "inputPhotoInstructions": "Elige o toma una foto → Cópiala o guárdala → Abre la IA → Pégala o adjúntala allí.",
+    "inputPhotoPrivacy": "Las fotos solo salen del dispositivo si las compartes. Al compartir una foto, la app elegida puede procesarla o guardarla según su política de privacidad.",
+    "inputPhotoManual": "Añade tu pregunta o instrucciones junto a la imagen en el chat de IA antes de enviarla. Pegar o adjuntar imágenes depende del proveedor de IA.",
+    "inputIDEChoose": "Abrir archivo local del proyecto",
+    "inputIDEGuide": "Selecciona un archivo guardado del IDE. Si no está disponible, adjúntalo o arrástralo a Fuente."
   },
   "FR": {
     "title": "Poly-Glot dans votre navigateur",
@@ -174,7 +192,16 @@
     "copied": "Lien copié",
     "copyFallback": "Sélectionnez et copiez le lien.",
     "valueLiveStatus": "La comparaison web en direct est maintenant disponible avec votre propre clé API OpenRouter ; les démos utilisent des réponses simulées.",
-    "modelLimit": "Choisissez deux ou trois modèles compatibles par comparaison web en direct. Le transfert IA standard prend toujours en charge huit destinations."
+    "modelLimit": "Choisissez deux ou trois modèles compatibles par comparaison web en direct. Le transfert IA standard prend toujours en charge huit destinations.",
+    "inputVoiceStart": "🎙️ Parler",
+    "inputVoiceConsent": "Autorisez la reconnaissance vocale. Votre navigateur peut envoyer l’audio à son service vocal.",
+    "inputVoiceFallback": "Utilisez la dictée du clavier ou tapez. Vérifiez l’autorisation du microphone.",
+    "inputPhotoTitle": "Photo vers IA",
+    "inputPhotoInstructions": "Choisissez ou prenez une photo → Copiez-la ou enregistrez-la → Ouvrez l’IA → Collez-la ou joignez-la.",
+    "inputPhotoPrivacy": "Les photos quittent l’appareil uniquement si vous les partagez. Une app destinataire peut traiter ou conserver les photos partagées selon sa politique de confidentialité.",
+    "inputPhotoManual": "Ajoutez votre question ou vos instructions à côté de l’image dans la discussion avant l’envoi. Le collage ou l’ajout d’images dépend du service d’IA.",
+    "inputIDEChoose": "Ouvrir un fichier local du projet",
+    "inputIDEGuide": "Sélectionnez un fichier IDE enregistré. Sinon, joignez-le ou glissez-le dans Source."
   },
   "DE": {
     "title": "Poly-Glot im Browser",
@@ -233,7 +260,16 @@
     "copied": "Link kopiert",
     "copyFallback": "Link auswählen und kopieren.",
     "valueLiveStatus": "Der Web-Live-Vergleich ist jetzt mit deinem eigenen OpenRouter-API-Schlüssel verfügbar; Demos verwenden simulierte Antworten.",
-    "modelLimit": "Wähle für jeden Web-Live-Vergleich zwei oder drei unterstützte Modelle. Die normale KI-Weitergabe unterstützt weiterhin acht Ziele."
+    "modelLimit": "Wähle für jeden Web-Live-Vergleich zwei oder drei unterstützte Modelle. Die normale KI-Weitergabe unterstützt weiterhin acht Ziele.",
+    "inputVoiceStart": "🎙️ Sprechen",
+    "inputVoiceConsent": "Spracherkennung erlauben. Ihr Browser kann Audio an seinen Sprachdienst senden.",
+    "inputVoiceFallback": "Verwenden Sie die Tastatur-Diktierfunktion oder tippen Sie. Prüfen Sie die Mikrofonberechtigung.",
+    "inputPhotoTitle": "Foto an KI",
+    "inputPhotoInstructions": "Foto wählen oder aufnehmen → Kopieren oder speichern → KI öffnen → Dort einfügen oder anhängen.",
+    "inputPhotoPrivacy": "Fotos verlassen dein Gerät nur beim Teilen. Empfänger-Apps können geteilte Fotos gemäß ihrer eigenen Datenschutzrichtlinie verarbeiten oder speichern.",
+    "inputPhotoManual": "Füge deine Frage oder Anweisungen neben dem Bild im KI-Chat hinzu, bevor du sendest. Ob Bilder eingefügt oder angehängt werden können, hängt vom KI-Anbieter ab.",
+    "inputIDEChoose": "Lokale Projektdatei öffnen",
+    "inputIDEGuide": "Wählen Sie eine gespeicherte IDE-Datei. Alternativ anhängen oder in Quelle ziehen."
   },
   "IT": {
     "title": "Poly-Glot nel browser",
@@ -292,7 +328,16 @@
     "copied": "Link copiato",
     "copyFallback": "Seleziona e copia il link.",
     "valueLiveStatus": "Il confronto web in tempo reale è ora disponibile con la tua chiave API OpenRouter; le demo usano risposte simulate.",
-    "modelLimit": "Scegli due o tre modelli compatibili per ogni confronto web in tempo reale. L’invio normale a IA supporta ancora otto destinazioni."
+    "modelLimit": "Scegli due o tre modelli compatibili per ogni confronto web in tempo reale. L’invio normale a IA supporta ancora otto destinazioni.",
+    "inputVoiceStart": "🎙️ Parla",
+    "inputVoiceConsent": "Consenti il riconoscimento vocale. Il browser potrebbe inviare audio al suo servizio vocale.",
+    "inputVoiceFallback": "Usa la dettatura della tastiera o digita. Controlla il permesso del microfono.",
+    "inputPhotoTitle": "Foto all’IA",
+    "inputPhotoInstructions": "Scegli o scatta una foto → Copiala o salvala → Apri l’IA → Incollala o allegala lì.",
+    "inputPhotoPrivacy": "Le foto lasciano il dispositivo solo se le condividi. Le app destinatarie possono elaborare o conservare le foto condivise secondo la loro informativa privacy.",
+    "inputPhotoManual": "Aggiungi la domanda o le istruzioni accanto all’immagine nella chat dell’IA prima di inviare. Incollare o allegare immagini dipende dal servizio di IA.",
+    "inputIDEChoose": "Apri file di progetto locale",
+    "inputIDEGuide": "Seleziona un file IDE salvato. In alternativa, allegalo o trascinalo in Sorgente."
   },
   "PT": {
     "title": "Poly-Glot no navegador",
@@ -351,7 +396,16 @@
     "copied": "Link copiado",
     "copyFallback": "Selecione e copie o link.",
     "valueLiveStatus": "A comparação web ao vivo já está disponível com sua própria chave API do OpenRouter; as demonstrações usam respostas simuladas.",
-    "modelLimit": "Escolha dois ou três modelos compatíveis por comparação web ao vivo. O envio normal a IAs continua aceitando oito destinos."
+    "modelLimit": "Escolha dois ou três modelos compatíveis por comparação web ao vivo. O envio normal a IAs continua aceitando oito destinos.",
+    "inputVoiceStart": "🎙️ Falar",
+    "inputVoiceConsent": "Permita o reconhecimento de fala. O navegador pode enviar áudio ao serviço de voz.",
+    "inputVoiceFallback": "Use o ditado do teclado ou digite. Verifique a permissão do microfone.",
+    "inputPhotoTitle": "Foto para IA",
+    "inputPhotoInstructions": "Escolha ou tire uma foto → Copie ou salve → Abra a IA → Cole ou anexe lá.",
+    "inputPhotoPrivacy": "Fotos só saem do aparelho quando você compartilha. Apps destinatários podem processar ou armazenar fotos compartilhadas segundo suas políticas de privacidade.",
+    "inputPhotoManual": "Adicione sua pergunta ou instruções junto da imagem na conversa com a IA antes de enviar. Colar ou anexar imagens depende do serviço de IA.",
+    "inputIDEChoose": "Abrir arquivo local do projeto",
+    "inputIDEGuide": "Selecione um arquivo IDE salvo. Se indisponível, anexe ou arraste para Fonte."
   },
   "NL": {
     "title": "Poly-Glot in je browser",
@@ -410,7 +464,16 @@
     "copied": "Link gekopieerd",
     "copyFallback": "Selecteer en kopieer de link.",
     "valueLiveStatus": "Live vergelijken op het web is nu beschikbaar met je eigen OpenRouter-API-sleutel; demo’s gebruiken gesimuleerde antwoorden.",
-    "modelLimit": "Kies twee of drie ondersteunde modellen per livevergelijking op het web. Normale AI-overdracht ondersteunt nog steeds acht bestemmingen."
+    "modelLimit": "Kies twee of drie ondersteunde modellen per livevergelijking op het web. Normale AI-overdracht ondersteunt nog steeds acht bestemmingen.",
+    "inputVoiceStart": "🎙️ Praten",
+    "inputVoiceConsent": "Sta spraakherkenning toe. Je browser kan audio naar zijn spraakdienst sturen.",
+    "inputVoiceFallback": "Gebruik toetsenborddicteren of typ. Controleer de microfoontoestemming.",
+    "inputPhotoTitle": "Foto naar AI",
+    "inputPhotoInstructions": "Kies of maak een foto → Kopieer of sla op → Open AI → Plak of voeg daar toe.",
+    "inputPhotoPrivacy": "Foto's verlaten je apparaat alleen als je ze deelt. Ontvangende apps kunnen gedeelde foto's verwerken of bewaren volgens hun eigen privacybeleid.",
+    "inputPhotoManual": "Voeg je vraag of instructies naast de afbeelding toe in de AI-chat voordat je verzendt. Of je afbeeldingen kunt plakken of bijvoegen, hangt af van de AI-dienst.",
+    "inputIDEChoose": "Lokaal projectbestand openen",
+    "inputIDEGuide": "Kies een opgeslagen IDE-bestand. Anders bijvoegen of naar Bron slepen."
   },
   "RU": {
     "title": "Poly-Glot в браузере",
@@ -469,7 +532,16 @@
     "copied": "Ссылка скопирована",
     "copyFallback": "Выделите и скопируйте ссылку.",
     "valueLiveStatus": "Веб-сравнение в реальном времени уже доступно с вашим ключом API OpenRouter; в демонстрациях используются имитированные ответы.",
-    "modelLimit": "Выберите две или три поддерживаемые модели для каждого веб-сравнения в реальном времени. Обычная передача запроса ИИ по-прежнему поддерживает восемь сервисов."
+    "modelLimit": "Выберите две или три поддерживаемые модели для каждого веб-сравнения в реальном времени. Обычная передача запроса ИИ по-прежнему поддерживает восемь сервисов.",
+    "inputVoiceStart": "🎙️ Говорить",
+    "inputVoiceConsent": "Разрешите распознавание речи. Браузер может отправлять аудио в свою речевую службу.",
+    "inputVoiceFallback": "Используйте диктовку клавиатуры или введите текст. Проверьте разрешение микрофона.",
+    "inputPhotoTitle": "Фото для ИИ",
+    "inputPhotoInstructions": "Выберите или снимите фото → Скопируйте или сохраните → Откройте ИИ → Вставьте или прикрепите там.",
+    "inputPhotoPrivacy": "Фото покидают устройство, только если вы их отправляете. Приложения-получатели могут обрабатывать или хранить фото по собственным правилам конфиденциальности.",
+    "inputPhotoManual": "Добавьте вопрос или инструкции рядом с изображением в чате ИИ перед отправкой. Возможность вставки или прикрепления изображения зависит от сервиса ИИ.",
+    "inputIDEChoose": "Открыть локальный файл проекта",
+    "inputIDEGuide": "Выберите сохранённый файл IDE. Если недоступно, прикрепите или перетащите в Источник."
   },
   "ZH": {
     "title": "在浏览器中使用 Poly-Glot",
@@ -528,7 +600,16 @@
     "copied": "链接已复制",
     "copyFallback": "请选择并复制链接。",
     "valueLiveStatus": "网页实时比较现已支持使用您自己的 OpenRouter API 密钥；演示使用模拟回答。",
-    "modelLimit": "每次网页实时比较请选择两个或三个受支持的模型。常规 AI 手动转交仍支持八个服务入口。"
+    "modelLimit": "每次网页实时比较请选择两个或三个受支持的模型。常规 AI 手动转交仍支持八个服务入口。",
+    "inputVoiceStart": "🎙️ 说话",
+    "inputVoiceConsent": "允许语音识别。浏览器可能将音频发送至其语音服务。",
+    "inputVoiceFallback": "请使用键盘听写或输入文字。检查麦克风权限。",
+    "inputPhotoTitle": "照片给 AI",
+    "inputPhotoInstructions": "选择或拍摄照片 → 复制或保存 → 打开 AI → 在那里粘贴或附加。",
+    "inputPhotoPrivacy": "只有主动分享时照片才会离开设备。 接收应用可能依据其隐私政策处理或保存你分享的照片。",
+    "inputPhotoManual": "发送前，请在 AI 聊天中随图片输入问题或说明。 能否粘贴或附加图片取决于所选 AI 服务。",
+    "inputIDEChoose": "打开本地项目文件",
+    "inputIDEGuide": "选择已保存的 IDE 文件。如果不可用，请附加文件或拖入源内容。"
   },
   "ZH_TW": {
     "title": "在瀏覽器中使用 Poly-Glot",
@@ -587,7 +668,16 @@
     "copied": "連結已複製",
     "copyFallback": "請選取並複製連結。",
     "valueLiveStatus": "網頁即時比較現已支援使用您自己的 OpenRouter API 金鑰；示範使用模擬回答。",
-    "modelLimit": "每次網頁即時比較請選擇兩個或三個受支援的模型。一般 AI 手動轉交仍支援八個服務入口。"
+    "modelLimit": "每次網頁即時比較請選擇兩個或三個受支援的模型。一般 AI 手動轉交仍支援八個服務入口。",
+    "inputVoiceStart": "🎙️ 說話",
+    "inputVoiceConsent": "允許語音辨識。瀏覽器可能將音訊傳送至其語音服務。",
+    "inputVoiceFallback": "請使用鍵盤聽寫或輸入文字。檢查麥克風權限。",
+    "inputPhotoTitle": "照片給 AI",
+    "inputPhotoInstructions": "選擇或拍攝照片 → 複製或儲存 → 開啟 AI → 在該處貼上或附加。",
+    "inputPhotoPrivacy": "只有主動分享時照片才會離開裝置。 接收 App 可能依其隱私權政策處理或儲存你分享的照片。",
+    "inputPhotoManual": "傳送前，請在 AI 聊天中隨圖片輸入問題或指示。 能否貼上或附加圖片取決於所選 AI 服務。",
+    "inputIDEChoose": "開啟本機專案檔案",
+    "inputIDEGuide": "選擇已儲存的 IDE 檔案。若無法使用，請附加或拖入來源。"
   },
   "JA": {
     "title": "ブラウザで Poly-Glot",
@@ -646,7 +736,16 @@
     "copied": "リンクをコピーしました",
     "copyFallback": "リンクを選択してコピーしてください。",
     "valueLiveStatus": "ウェブのライブ比較は、ご自身のOpenRouter APIキーで利用できます。デモにはシミュレーションの回答を使用しています。",
-    "modelLimit": "ウェブのライブ比較1回につき、対応モデルを2つまたは3つ選択します。通常のAI引き渡しは引き続き8つの接続先に対応します。"
+    "modelLimit": "ウェブのライブ比較1回につき、対応モデルを2つまたは3つ選択します。通常のAI引き渡しは引き続き8つの接続先に対応します。",
+    "inputVoiceStart": "🎙️ 話す",
+    "inputVoiceConsent": "音声認識を許可します。ブラウザーが音声サービスに音声を送信する場合があります。",
+    "inputVoiceFallback": "キーボードの音声入力または文字入力を使用してください。マイクの権限を確認してください。",
+    "inputPhotoTitle": "写真をAIへ",
+    "inputPhotoInstructions": "写真を選択・撮影 → コピーまたは保存 → AI を開く → 貼り付けまたは添付。",
+    "inputPhotoPrivacy": "写真は共有した場合のみ端末外へ送られます。 共有先アプリは独自のプライバシーポリシーに基づき写真を処理・保存する場合があります。",
+    "inputPhotoManual": "送信前に AI チャットで画像と一緒に質問や指示を入力してください。 画像を貼り付け・添付できるかどうかは、AIサービスによって異なります。",
+    "inputIDEChoose": "ローカルプロジェクトファイルを開く",
+    "inputIDEGuide": "保存済みの IDE ファイルを選択します。使えない場合は添付するかソースにドラッグします。"
   },
   "KO": {
     "title": "브라우저에서 Poly-Glot",
@@ -705,7 +804,16 @@
     "copied": "링크가 복사되었습니다",
     "copyFallback": "링크를 선택하여 복사하세요.",
     "valueLiveStatus": "웹 실시간 비교는 이제 본인의 OpenRouter API 키로 이용할 수 있으며 데모는 시뮬레이션 응답을 사용합니다.",
-    "modelLimit": "웹 실시간 비교를 실행할 때마다 지원 모델을 2개 또는 3개 선택하세요. 일반 AI 전달은 여전히 8개 연결 대상을 지원합니다."
+    "modelLimit": "웹 실시간 비교를 실행할 때마다 지원 모델을 2개 또는 3개 선택하세요. 일반 AI 전달은 여전히 8개 연결 대상을 지원합니다.",
+    "inputVoiceStart": "🎙️ 말하기",
+    "inputVoiceConsent": "음성 인식을 허용하세요. 브라우저가 음성 서비스로 오디오를 전송할 수 있습니다.",
+    "inputVoiceFallback": "키보드 받아쓰기 또는 직접 입력을 사용하세요. 마이크 권한을 확인하세요.",
+    "inputPhotoTitle": "사진을 AI로",
+    "inputPhotoInstructions": "사진 선택 또는 촬영 → 복사 또는 저장 → AI 열기 → 붙여넣기 또는 첨부.",
+    "inputPhotoPrivacy": "사진은 직접 공유할 때만 기기 밖으로 전송됩니다. 공유받은 앱은 자체 개인정보처리방침에 따라 사진을 처리하거나 저장할 수 있습니다.",
+    "inputPhotoManual": "전송하기 전에 AI 채팅에서 이미지와 함께 질문이나 지시 사항을 입력하세요. 이미지 붙여넣기 및 첨부 지원 여부는 AI 서비스에 따라 다릅니다.",
+    "inputIDEChoose": "로컬 프로젝트 파일 열기",
+    "inputIDEGuide": "저장한 IDE 파일을 선택하세요. 사용할 수 없으면 첨부하거나 소스에 끌어 놓으세요."
   },
   "AR": {
     "title": "Poly-Glot في متصفحك",
@@ -764,7 +872,16 @@
     "copied": "تم نسخ الرابط",
     "copyFallback": "حدد الرابط وانسخه.",
     "valueLiveStatus": "المقارنة المباشرة على الويب متاحة الآن باستخدام مفتاح API الخاص بك من OpenRouter؛ تستخدم العروض إجابات محاكاة.",
-    "modelLimit": "اختر نموذجين أو ثلاثة نماذج مدعومة لكل مقارنة مباشرة على الويب. لا يزال التسليم العادي للذكاء الاصطناعي يدعم ثماني وجهات."
+    "modelLimit": "اختر نموذجين أو ثلاثة نماذج مدعومة لكل مقارنة مباشرة على الويب. لا يزال التسليم العادي للذكاء الاصطناعي يدعم ثماني وجهات.",
+    "inputVoiceStart": "🎙️ تحدث",
+    "inputVoiceConsent": "اسمح بالتعرف على الكلام. قد يرسل المتصفح الصوت إلى خدمة التعرف على الكلام الخاصة به.",
+    "inputVoiceFallback": "استخدم إملاء لوحة المفاتيح أو اكتب بدلاً من ذلك. تحقق من إذن الميكروفون.",
+    "inputPhotoTitle": "الصورة إلى AI",
+    "inputPhotoInstructions": "اختر صورة أو التقطها ← انسخها أو احفظها ← افتح الذكاء الاصطناعي ← الصقها أو أرفقها هناك.",
+    "inputPhotoPrivacy": "لا تغادر الصور جهازك إلا إذا اخترت مشاركتها. قد يعالج التطبيق المستلِم الصور المشتركة أو يحتفظ بها وفق سياسة خصوصيته.",
+    "inputPhotoManual": "أضف سؤالك أو تعليماتك بجانب الصورة في محادثة الذكاء الاصطناعي قبل الإرسال. إمكانية لصق الصور أو إرفاقها تعتمد على خدمة الذكاء الاصطناعي.",
+    "inputIDEChoose": "افتح ملف مشروع محليًا",
+    "inputIDEGuide": "اختر ملف IDE محفوظًا. إن لم يكن متاحًا، أرفقه أو اسحبه إلى المصدر."
   },
   "HI": {
     "title": "अपने ब्राउज़र में Poly-Glot",
@@ -823,7 +940,16 @@
     "copied": "लिंक कॉपी हुआ",
     "copyFallback": "लिंक चुनें और कॉपी करें।",
     "valueLiveStatus": "वेब लाइव तुलना अब आपकी अपनी OpenRouter API कुंजी के साथ उपलब्ध है; डेमो में सिमुलेटेड उत्तर हैं।",
-    "modelLimit": "हर वेब लाइव तुलना के लिए दो या तीन समर्थित मॉडल चुनें। सामान्य एआई हस्तांतरण अब भी आठ गंतव्यों का समर्थन करता है।"
+    "modelLimit": "हर वेब लाइव तुलना के लिए दो या तीन समर्थित मॉडल चुनें। सामान्य एआई हस्तांतरण अब भी आठ गंतव्यों का समर्थन करता है।",
+    "inputVoiceStart": "🎙️ बोलें",
+    "inputVoiceConsent": "वाक् पहचान की अनुमति दें। ब्राउज़र ऑडियो अपनी वाक् सेवा को भेज सकता है।",
+    "inputVoiceFallback": "कीबोर्ड डिक्टेशन या टाइपिंग का उपयोग करें। माइक्रोफ़ोन अनुमति जाँचें।",
+    "inputPhotoTitle": "AI को फ़ोटो",
+    "inputPhotoInstructions": "फ़ोटो चुनें या लें → कॉपी करें या सहेजें → AI खोलें → वहाँ पेस्ट या संलग्न करें।",
+    "inputPhotoPrivacy": "फ़ोटो तभी डिवाइस से बाहर जाती है जब आप साझा करें। फ़ोटो प्राप्त करने वाला ऐप अपनी गोपनीयता नीति के अनुसार उन्हें संसाधित या संग्रहीत कर सकता है।",
+    "inputPhotoManual": "भेजने से पहले AI चैट में चित्र के साथ अपना सवाल या निर्देश जोड़ें। छवि पेस्ट या अटैच करने की सुविधा AI सेवा पर निर्भर करती है।",
+    "inputIDEChoose": "स्थानीय प्रोजेक्ट फ़ाइल खोलें",
+    "inputIDEGuide": "सहेजी गई IDE फ़ाइल चुनें। यदि उपलब्ध नहीं है, संलग्न करें या स्रोत में खींचें।"
   },
   "BN": {
     "title": "আপনার ব্রাউজারে Poly-Glot",
@@ -882,7 +1008,16 @@
     "copied": "লিংক কপি হয়েছে",
     "copyFallback": "লিংক নির্বাচন করে কপি করুন।",
     "valueLiveStatus": "ওয়েব লাইভ তুলনা এখন নিজের OpenRouter API কী দিয়ে উপলব্ধ; ডেমোগুলো সিমুলেটেড উত্তর ব্যবহার করে।",
-    "modelLimit": "প্রতি ওয়েব লাইভ তুলনায় দুই বা তিনটি সমর্থিত মডেল বেছে নিন। সাধারণ এআই হ্যান্ডঅফ এখনও আটটি গন্তব্য সমর্থন করে।"
+    "modelLimit": "প্রতি ওয়েব লাইভ তুলনায় দুই বা তিনটি সমর্থিত মডেল বেছে নিন। সাধারণ এআই হ্যান্ডঅফ এখনও আটটি গন্তব্য সমর্থন করে।",
+    "inputVoiceStart": "🎙️ বলুন",
+    "inputVoiceConsent": "কথা শনাক্তকরণের অনুমতি দিন। ব্রাউজার তার ভয়েস সেবায় অডিও পাঠাতে পারে।",
+    "inputVoiceFallback": "কীবোর্ড ডিকটেশন ব্যবহার করুন অথবা টাইপ করুন। মাইক্রোফোনের অনুমতি দেখুন।",
+    "inputPhotoTitle": "AI-তে ছবি",
+    "inputPhotoInstructions": "ছবি বাছুন বা তুলুন → কপি বা সংরক্ষণ করুন → AI খুলুন → সেখানে পেস্ট বা সংযুক্ত করুন।",
+    "inputPhotoPrivacy": "শেয়ার করলেই শুধু ছবি ডিভাইসের বাইরে যায়। গ্রহণকারী অ্যাপ নিজস্ব গোপনীয়তা নীতি অনুযায়ী ছবি প্রক্রিয়া বা সংরক্ষণ করতে পারে।",
+    "inputPhotoManual": "পাঠানোর আগে AI চ্যাটে ছবির সঙ্গে আপনার প্রশ্ন বা নির্দেশনা যোগ করুন। ছবি পেস্ট বা সংযুক্ত করার সুবিধা AI পরিষেবার ওপর নির্ভর করে।",
+    "inputIDEChoose": "স্থানীয় প্রকল্প ফাইল খুলুন",
+    "inputIDEGuide": "সংরক্ষিত IDE ফাইল বাছুন। না হলে সংযুক্ত করুন বা উৎসে টেনে আনুন।"
   },
   "TR": {
     "title": "Tarayıcınızda Poly-Glot",
@@ -941,7 +1076,16 @@
     "copied": "Bağlantı kopyalandı",
     "copyFallback": "Bağlantıyı seçip kopyalayın.",
     "valueLiveStatus": "Web canlı karşılaştırması artık kendi OpenRouter API anahtarınızla kullanılabilir; demolar simüle edilmiş yanıtlar kullanır.",
-    "modelLimit": "Her web canlı karşılaştırması için iki veya üç desteklenen model seçin. Normal yapay zekâ aktarımı sekiz hedefi desteklemeye devam eder."
+    "modelLimit": "Her web canlı karşılaştırması için iki veya üç desteklenen model seçin. Normal yapay zekâ aktarımı sekiz hedefi desteklemeye devam eder.",
+    "inputVoiceStart": "🎙️ Konuş",
+    "inputVoiceConsent": "Konuşma tanımaya izin verin. Tarayıcınız sesi konuşma hizmetine gönderebilir.",
+    "inputVoiceFallback": "Klavye diktesini kullanın veya yazın. Mikrofon iznini kontrol edin.",
+    "inputPhotoTitle": "AI'ya fotoğraf",
+    "inputPhotoInstructions": "Fotoğraf seç veya çek → Kopyala veya kaydet → AI aç → Orada yapıştır veya ekle.",
+    "inputPhotoPrivacy": "Fotoğraflar yalnızca paylaşınca cihazdan çıkar. Alıcı uygulama fotoğrafları kendi gizlilik politikasına göre işleyebilir veya saklayabilir.",
+    "inputPhotoManual": "Göndermeden önce yapay zekâ sohbetinde görselin yanına sorunuzu veya talimatlarınızı ekleyin. Görsel yapıştırma veya ekleme desteği, AI sağlayıcısına bağlıdır.",
+    "inputIDEChoose": "Yerel proje dosyasını aç",
+    "inputIDEGuide": "Kaydedilmiş IDE dosyasını seçin. Kullanılamıyorsa ekleyin veya Kaynak alanına sürükleyin."
   },
   "PL": {
     "title": "Poly-Glot w przeglądarce",
@@ -1000,7 +1144,16 @@
     "copied": "Link skopiowany",
     "copyFallback": "Zaznacz i skopiuj link.",
     "valueLiveStatus": "Porównanie na żywo w sieci jest już dostępne z własnym kluczem API OpenRouter; demonstracje używają symulowanych odpowiedzi.",
-    "modelLimit": "Wybierz dwa lub trzy obsługiwane modele do każdego porównania na żywo w sieci. Standardowe przekazywanie do AI nadal obsługuje osiem usług."
+    "modelLimit": "Wybierz dwa lub trzy obsługiwane modele do każdego porównania na żywo w sieci. Standardowe przekazywanie do AI nadal obsługuje osiem usług.",
+    "inputVoiceStart": "🎙️ Mów",
+    "inputVoiceConsent": "Zezwól na rozpoznawanie mowy. Przeglądarka może wysłać dźwięk do swojej usługi mowy.",
+    "inputVoiceFallback": "Użyj dyktowania z klawiatury lub wpisz tekst. Sprawdź uprawnienia mikrofonu.",
+    "inputPhotoTitle": "Zdjęcie dla AI",
+    "inputPhotoInstructions": "Wybierz lub zrób zdjęcie → Skopiuj lub zapisz → Otwórz AI → Wklej lub załącz tam.",
+    "inputPhotoPrivacy": "Zdjęcia opuszczają urządzenie tylko po udostępnieniu. Aplikacja odbierająca może przetwarzać lub zapisywać zdjęcia zgodnie ze swoją polityką prywatności.",
+    "inputPhotoManual": "Przed wysłaniem dodaj pytanie lub instrukcje obok obrazu w czacie AI. Możliwość wklejania i dołączania obrazów zależy od dostawcy AI.",
+    "inputIDEChoose": "Otwórz lokalny plik projektu",
+    "inputIDEGuide": "Wybierz zapisany plik IDE. Jeśli to niemożliwe, załącz lub przeciągnij do Źródła."
   },
   "SV": {
     "title": "Poly-Glot i webbläsaren",
@@ -1059,7 +1212,16 @@
     "copied": "Länk kopierad",
     "copyFallback": "Markera och kopiera länken.",
     "valueLiveStatus": "Livejämförelse på webben är nu tillgänglig med din egen OpenRouter API-nyckel; demonstrationer använder simulerade svar.",
-    "modelLimit": "Välj två eller tre modeller som stöds för varje livejämförelse på webben. Vanlig AI-överlämning stöder fortfarande åtta tjänster."
+    "modelLimit": "Välj två eller tre modeller som stöds för varje livejämförelse på webben. Vanlig AI-överlämning stöder fortfarande åtta tjänster.",
+    "inputVoiceStart": "🎙️ Tala",
+    "inputVoiceConsent": "Tillåt taligenkänning. Webbläsaren kan skicka ljud till sin taltjänst.",
+    "inputVoiceFallback": "Använd tangentbordets diktering eller skriv. Kontrollera mikrofonbehörigheten.",
+    "inputPhotoTitle": "Foto till AI",
+    "inputPhotoInstructions": "Välj eller ta foto → Kopiera eller spara → Öppna AI → Klistra in eller bifoga där.",
+    "inputPhotoPrivacy": "Foton lämnar enheten bara när du delar dem. Mottagarappen kan behandla eller lagra delade foton enligt sin integritetspolicy.",
+    "inputPhotoManual": "Lägg till din fråga eller dina instruktioner bredvid bilden i AI-chatten innan du skickar. Stöd för att klistra in eller bifoga bilder beror på AI-tjänsten.",
+    "inputIDEChoose": "Öppna lokal projektfil",
+    "inputIDEGuide": "Välj en sparad IDE-fil. Om det inte går, bifoga eller dra till Källa."
   },
   "NO": {
     "title": "Poly-Glot i nettleseren",
@@ -1118,7 +1280,16 @@
     "copied": "Lenke kopiert",
     "copyFallback": "Velg og kopier lenken.",
     "valueLiveStatus": "Direktesammenligning på nett er nå tilgjengelig med din egen OpenRouter API-nøkkel; demoer bruker simulerte svar.",
-    "modelLimit": "Velg to eller tre støttede modeller for hver direktesammenligning på nett. Vanlig KI-overlevering støtter fortsatt åtte tjenester."
+    "modelLimit": "Velg to eller tre støttede modeller for hver direktesammenligning på nett. Vanlig KI-overlevering støtter fortsatt åtte tjenester.",
+    "inputVoiceStart": "🎙️ Snakk",
+    "inputVoiceConsent": "Tillat talegjenkjenning. Nettleseren kan sende lyd til taletjenesten sin.",
+    "inputVoiceFallback": "Bruk tastaturdiktering eller skriv. Sjekk mikrofontillatelsen.",
+    "inputPhotoTitle": "Foto til KI",
+    "inputPhotoInstructions": "Velg eller ta bilde → Kopier eller lagre → Åpne AI → Lim inn eller legg ved der.",
+    "inputPhotoPrivacy": "Bilder forlater bare enheten når du deler dem. Mottakerappen kan behandle eller lagre delte bilder etter sine egne personvernregler.",
+    "inputPhotoManual": "Legg til spørsmålet eller instruksjonene ved siden av bildet i KI-chatten før du sender. Muligheten til å lime inn eller legge ved bilder avhenger av AI-tjenesten.",
+    "inputIDEChoose": "Åpne lokal prosjektfil",
+    "inputIDEGuide": "Velg en lagret IDE-fil. Hvis utilgjengelig, legg ved eller dra til Kilde."
   },
   "DA": {
     "title": "Poly-Glot i browseren",
@@ -1177,7 +1348,16 @@
     "copied": "Link kopieret",
     "copyFallback": "Markér og kopiér linket.",
     "valueLiveStatus": "Live-sammenligning på web er nu tilgængelig med din egen OpenRouter API-nøgle; demoer bruger simulerede svar.",
-    "modelLimit": "Vælg to eller tre understøttede modeller til hver live-sammenligning på web. Almindelig AI-overdragelse understøtter stadig otte tjenester."
+    "modelLimit": "Vælg to eller tre understøttede modeller til hver live-sammenligning på web. Almindelig AI-overdragelse understøtter stadig otte tjenester.",
+    "inputVoiceStart": "🎙️ Tal",
+    "inputVoiceConsent": "Tillad talegenkendelse. Browseren kan sende lyd til sin taletjeneste.",
+    "inputVoiceFallback": "Brug tastaturdiktering eller skriv. Tjek mikrofontilladelsen.",
+    "inputPhotoTitle": "Foto til AI",
+    "inputPhotoInstructions": "Vælg eller tag foto → Kopiér eller gem → Åbn AI → Indsæt eller vedhæft der.",
+    "inputPhotoPrivacy": "Fotos forlader kun enheden, når du deler dem. Modtagerappen kan behandle eller gemme delte fotos efter sin egen privatlivspolitik.",
+    "inputPhotoManual": "Tilføj dit spørgsmål eller dine instruktioner ved billedet i AI-chatten før afsendelse. Muligheden for at indsætte eller vedhæfte billeder afhænger af AI-tjenesten.",
+    "inputIDEChoose": "Åbn lokal projektfil",
+    "inputIDEGuide": "Vælg en gemt IDE-fil. Hvis ikke muligt, vedhæft eller træk til Kilde."
   },
   "FI": {
     "title": "Poly-Glot selaimessasi",
@@ -1236,7 +1416,16 @@
     "copied": "Linkki kopioitu",
     "copyFallback": "Valitse ja kopioi linkki.",
     "valueLiveStatus": "Verkon reaaliaikainen vertailu on nyt käytettävissä omalla OpenRouter API -avaimellasi; demot käyttävät simuloituja vastauksia.",
-    "modelLimit": "Valitse kaksi tai kolme tuettua mallia kutakin verkon reaaliaikaista vertailua varten. Tavallinen tekoälysiirto tukee edelleen kahdeksaa palvelua."
+    "modelLimit": "Valitse kaksi tai kolme tuettua mallia kutakin verkon reaaliaikaista vertailua varten. Tavallinen tekoälysiirto tukee edelleen kahdeksaa palvelua.",
+    "inputVoiceStart": "🎙️ Puhu",
+    "inputVoiceConsent": "Salli puheentunnistus. Selain voi lähettää ääntä puhepalveluunsa.",
+    "inputVoiceFallback": "Käytä näppäimistösanelua tai kirjoita. Tarkista mikrofonin käyttöoikeus.",
+    "inputPhotoTitle": "Kuva tekoälylle",
+    "inputPhotoInstructions": "Valitse tai ota kuva → Kopioi tai tallenna → Avaa AI → Liitä tai lisää liite.",
+    "inputPhotoPrivacy": "Kuvat poistuvat laitteelta vain jakaessasi ne. Vastaanottava sovellus voi käsitellä tai tallentaa jaettuja kuvia oman tietosuojakäytäntönsä mukaan.",
+    "inputPhotoManual": "Lisää kysymyksesi tai ohjeesi kuvan yhteyteen tekoälykeskustelussa ennen lähettämistä. Kuvien liittäminen tai lisääminen riippuu tekoälypalvelusta.",
+    "inputIDEChoose": "Avaa paikallinen projektitiedosto",
+    "inputIDEGuide": "Valitse tallennettu IDE-tiedosto. Jos ei onnistu, liitä tai vedä Lähde-kenttään."
   },
   "EL": {
     "title": "Poly-Glot στο πρόγραμμα περιήγησης",
@@ -1295,7 +1484,16 @@
     "copied": "Ο σύνδεσμος αντιγράφηκε",
     "copyFallback": "Επιλέξτε και αντιγράψτε τον σύνδεσμο.",
     "valueLiveStatus": "Η ζωντανή σύγκριση web είναι πλέον διαθέσιμη με το δικό σας κλειδί API OpenRouter· οι επιδείξεις χρησιμοποιούν προσομοιωμένες απαντήσεις.",
-    "modelLimit": "Επιλέξτε δύο ή τρία υποστηριζόμενα μοντέλα για κάθε ζωντανή σύγκριση web. Η κανονική μεταβίβαση σε ΤΝ εξακολουθεί να υποστηρίζει οκτώ υπηρεσίες."
+    "modelLimit": "Επιλέξτε δύο ή τρία υποστηριζόμενα μοντέλα για κάθε ζωντανή σύγκριση web. Η κανονική μεταβίβαση σε ΤΝ εξακολουθεί να υποστηρίζει οκτώ υπηρεσίες.",
+    "inputVoiceStart": "🎙️ Μιλήστε",
+    "inputVoiceConsent": "Επιτρέψτε την αναγνώριση ομιλίας. Το πρόγραμμα περιήγησης μπορεί να στείλει ήχο στην υπηρεσία ομιλίας του.",
+    "inputVoiceFallback": "Χρησιμοποιήστε υπαγόρευση πληκτρολογίου ή πληκτρολογήστε. Ελέγξτε την άδεια μικροφώνου.",
+    "inputPhotoTitle": "Φωτογραφία στο AI",
+    "inputPhotoInstructions": "Επιλέξτε ή τραβήξτε φωτογραφία → Αντιγράψτε ή αποθηκεύστε τη → Ανοίξτε AI → Επικολλήστε ή επισυνάψτε τη εκεί.",
+    "inputPhotoPrivacy": "Οι φωτογραφίες φεύγουν μόνο αν τις μοιραστείτε. Η εφαρμογή παραλήπτης μπορεί να επεξεργάζεται ή να αποθηκεύει φωτογραφίες βάσει της πολιτικής απορρήτου της.",
+    "inputPhotoManual": "Προσθέστε την ερώτηση ή τις οδηγίες σας δίπλα στην εικόνα στη συνομιλία AI πριν την αποστολή. Η επικόλληση ή επισύναψη εικόνων εξαρτάται από την υπηρεσία AI.",
+    "inputIDEChoose": "Άνοιγμα τοπικού αρχείου έργου",
+    "inputIDEGuide": "Επιλέξτε ένα αποθηκευμένο αρχείο IDE. Εναλλακτικά, επισυνάψτε το ή σύρετέ το στην Πηγή."
   },
   "HE": {
     "title": "Poly-Glot בדפדפן שלך",
@@ -1354,7 +1552,16 @@
     "copied": "הקישור הועתק",
     "copyFallback": "בחר והעתק את הקישור.",
     "valueLiveStatus": "השוואה חיה בדפדפן זמינה כעת עם מפתח ה-API האישי שלכם של OpenRouter; ההדגמות משתמשות בתשובות מדומות.",
-    "modelLimit": "בחרו שניים או שלושה מודלים נתמכים לכל השוואה חיה בדפדפן. העברת AI רגילה עדיין תומכת בשמונה יעדים."
+    "modelLimit": "בחרו שניים או שלושה מודלים נתמכים לכל השוואה חיה בדפדפן. העברת AI רגילה עדיין תומכת בשמונה יעדים.",
+    "inputVoiceStart": "🎙️ דבר",
+    "inputVoiceConsent": "אפשרו זיהוי דיבור. הדפדפן עשוי לשלוח שמע לשירות הדיבור שלו.",
+    "inputVoiceFallback": "השתמשו בהכתבה מהמקלדת או הקלידו. בדקו את הרשאת המיקרופון.",
+    "inputPhotoTitle": "תמונה ל-AI",
+    "inputPhotoInstructions": "בחרו או צלמו תמונה ← העתיקו או שמרו ← פתחו AI ← הדביקו או צרפו שם.",
+    "inputPhotoPrivacy": "תמונות יוצאות מהמכשיר רק כשתבחרו לשתף. האפליקציה המקבלת עשויה לעבד או לשמור תמונות בהתאם למדיניות הפרטיות שלה.",
+    "inputPhotoManual": "הוסיפו את השאלה או ההוראות לצד התמונה בצ'אט ה-AI לפני השליחה. האפשרות להדביק או לצרף תמונות תלויה בשירות הבינה המלאכותית.",
+    "inputIDEChoose": "פתחו קובץ פרויקט מקומי",
+    "inputIDEGuide": "בחרו קובץ IDE שמור. אם אין אפשרות, צרפו או גררו למקור."
   },
   "ID": {
     "title": "Poly-Glot di browser Anda",
@@ -1413,7 +1620,16 @@
     "copied": "Tautan disalin",
     "copyFallback": "Pilih dan salin tautan.",
     "valueLiveStatus": "Perbandingan langsung web kini tersedia dengan kunci API OpenRouter Anda sendiri; demo memakai respons simulasi.",
-    "modelLimit": "Pilih dua atau tiga model yang didukung setiap kali melakukan perbandingan langsung web. Pengalihan AI biasa tetap mendukung delapan tujuan."
+    "modelLimit": "Pilih dua atau tiga model yang didukung setiap kali melakukan perbandingan langsung web. Pengalihan AI biasa tetap mendukung delapan tujuan.",
+    "inputVoiceStart": "🎙️ Bicara",
+    "inputVoiceConsent": "Izinkan pengenalan suara. Browser dapat mengirim audio ke layanan suara.",
+    "inputVoiceFallback": "Gunakan dikte papan ketik atau ketik. Periksa izin mikrofon.",
+    "inputPhotoTitle": "Foto ke AI",
+    "inputPhotoInstructions": "Pilih atau ambil foto → Salin atau simpan → Buka AI → Tempel atau lampirkan di sana.",
+    "inputPhotoPrivacy": "Foto hanya meninggalkan perangkat jika dibagikan. Aplikasi penerima dapat memproses atau menyimpan foto sesuai kebijakan privasinya.",
+    "inputPhotoManual": "Tambahkan pertanyaan atau instruksi bersama gambar di obrolan AI sebelum mengirim. Kemampuan menempel atau melampirkan gambar bergantung pada layanan AI.",
+    "inputIDEChoose": "Buka file proyek lokal",
+    "inputIDEGuide": "Pilih file IDE yang disimpan. Jika tidak tersedia, lampirkan atau seret ke Sumber."
   },
   "MS": {
     "title": "Poly-Glot dalam pelayar anda",
@@ -1472,7 +1688,16 @@
     "copied": "Pautan disalin",
     "copyFallback": "Pilih dan salin pautan.",
     "valueLiveStatus": "Perbandingan langsung web kini tersedia dengan kunci API OpenRouter anda sendiri; demo menggunakan respons simulasi.",
-    "modelLimit": "Pilih dua atau tiga model yang disokong untuk setiap perbandingan langsung web. Penyerahan AI biasa masih menyokong lapan destinasi."
+    "modelLimit": "Pilih dua atau tiga model yang disokong untuk setiap perbandingan langsung web. Penyerahan AI biasa masih menyokong lapan destinasi.",
+    "inputVoiceStart": "🎙️ Cakap",
+    "inputVoiceConsent": "Benarkan pengecaman pertuturan. Pelayar mungkin menghantar audio ke perkhidmatan suaranya.",
+    "inputVoiceFallback": "Gunakan imlak papan kekunci atau taip. Semak kebenaran mikrofon.",
+    "inputPhotoTitle": "Foto kepada AI",
+    "inputPhotoInstructions": "Pilih atau ambil foto → Salin atau simpan → Buka AI → Tampal atau lampirkan di sana.",
+    "inputPhotoPrivacy": "Foto hanya keluar daripada peranti jika anda berkongsinya. Aplikasi penerima mungkin memproses atau menyimpan foto mengikut dasar privasinya.",
+    "inputPhotoManual": "Tambah soalan atau arahan bersama imej dalam sembang AI sebelum menghantar. Sokongan tampal atau lampirkan imej bergantung pada perkhidmatan AI.",
+    "inputIDEChoose": "Buka fail projek tempatan",
+    "inputIDEGuide": "Pilih fail IDE yang disimpan. Jika tidak tersedia, lampirkan atau seret ke Sumber."
   },
   "TH": {
     "title": "Poly-Glot ในเบราว์เซอร์ของคุณ",
@@ -1531,7 +1756,16 @@
     "copied": "คัดลอกลิงก์แล้ว",
     "copyFallback": "เลือกและคัดลอกลิงก์",
     "valueLiveStatus": "การเปรียบเทียบสดบนเว็บพร้อมใช้งานแล้วด้วยคีย์ OpenRouter API ของคุณเอง เดโมใช้คำตอบจำลอง",
-    "modelLimit": "เลือกโมเดลที่รองรับสองหรือสามโมเดลสำหรับการเปรียบเทียบสดบนเว็บแต่ละครั้ง การส่งต่อ AI แบบปกติยังรองรับแปดปลายทาง"
+    "modelLimit": "เลือกโมเดลที่รองรับสองหรือสามโมเดลสำหรับการเปรียบเทียบสดบนเว็บแต่ละครั้ง การส่งต่อ AI แบบปกติยังรองรับแปดปลายทาง",
+    "inputVoiceStart": "🎙️ พูด",
+    "inputVoiceConsent": "อนุญาตการรู้จำเสียงพูด เบราว์เซอร์อาจส่งเสียงไปยังบริการรู้จำเสียง",
+    "inputVoiceFallback": "ใช้การเขียนตามคำบอกบนแป้นพิมพ์หรือพิมพ์ ตรวจสอบสิทธิ์ไมโครโฟน",
+    "inputPhotoTitle": "ภาพไปยัง AI",
+    "inputPhotoInstructions": "เลือกหรือถ่ายภาพ → คัดลอกหรือบันทึก → เปิด AI → วางหรือแนบที่นั่น",
+    "inputPhotoPrivacy": "ภาพจะออกจากอุปกรณ์ต่อเมื่อคุณแชร์เท่านั้น แอปปลายทางอาจประมวลผลหรือเก็บรูปที่แชร์ตามนโยบายความเป็นส่วนตัวของตน",
+    "inputPhotoManual": "พิมพ์คำถามหรือคำสั่งพร้อมรูปภาพในแชต AI ก่อนส่ง การวางหรือแนบรูปภาพขึ้นอยู่กับบริการ AI ที่เลือก",
+    "inputIDEChoose": "เปิดไฟล์โปรเจกต์ในเครื่อง",
+    "inputIDEGuide": "เลือกไฟล์ IDE ที่บันทึกไว้ หากไม่พร้อมใช้งาน ให้แนบหรือลากไปที่แหล่งข้อมูล"
   },
   "VI": {
     "title": "Poly-Glot trong trình duyệt",
@@ -1590,7 +1824,16 @@
     "copied": "Đã sao chép liên kết",
     "copyFallback": "Chọn và sao chép liên kết.",
     "valueLiveStatus": "So sánh trực tiếp trên web hiện khả dụng với khóa API OpenRouter của riêng bạn; bản demo dùng phản hồi mô phỏng.",
-    "modelLimit": "Chọn hai hoặc ba mô hình được hỗ trợ cho mỗi lần so sánh trực tiếp trên web. Chuyển giao AI thông thường vẫn hỗ trợ tám dịch vụ."
+    "modelLimit": "Chọn hai hoặc ba mô hình được hỗ trợ cho mỗi lần so sánh trực tiếp trên web. Chuyển giao AI thông thường vẫn hỗ trợ tám dịch vụ.",
+    "inputVoiceStart": "🎙️ Nói",
+    "inputVoiceConsent": "Cho phép nhận dạng giọng nói. Trình duyệt có thể gửi âm thanh đến dịch vụ giọng nói của nó.",
+    "inputVoiceFallback": "Dùng đọc chính tả bàn phím hoặc nhập chữ. Kiểm tra quyền micro.",
+    "inputPhotoTitle": "Ảnh tới AI",
+    "inputPhotoInstructions": "Chọn hoặc chụp ảnh → Sao chép hoặc lưu → Mở AI → Dán hoặc đính kèm ở đó.",
+    "inputPhotoPrivacy": "Ảnh chỉ rời thiết bị khi bạn chia sẻ. Ứng dụng nhận có thể xử lý hoặc lưu ảnh đã chia sẻ theo chính sách quyền riêng tư riêng.",
+    "inputPhotoManual": "Thêm câu hỏi hoặc hướng dẫn cùng với ảnh trong cuộc trò chuyện AI trước khi gửi. Khả năng dán hoặc đính kèm ảnh phụ thuộc vào dịch vụ AI.",
+    "inputIDEChoose": "Mở tệp dự án cục bộ",
+    "inputIDEGuide": "Chọn tệp IDE đã lưu. Nếu không có, đính kèm hoặc kéo vào Nguồn."
   },
   "UK": {
     "title": "Poly-Glot у браузері",
@@ -1649,7 +1892,16 @@
     "copied": "Посилання скопійовано",
     "copyFallback": "Виберіть і скопіюйте посилання.",
     "valueLiveStatus": "Вебпорівняння наживо вже доступне з вашим ключем API OpenRouter; демонстрації використовують симульовані відповіді.",
-    "modelLimit": "Виберіть дві або три підтримувані моделі для кожного вебпорівняння наживо. Звичайна передача запиту до ШІ й надалі підтримує вісім сервісів."
+    "modelLimit": "Виберіть дві або три підтримувані моделі для кожного вебпорівняння наживо. Звичайна передача запиту до ШІ й надалі підтримує вісім сервісів.",
+    "inputVoiceStart": "🎙️ Говоріть",
+    "inputVoiceConsent": "Дозвольте розпізнавання мовлення. Браузер може надіслати аудіо до своєї служби мовлення.",
+    "inputVoiceFallback": "Скористайтеся диктуванням клавіатури або введіть текст. Перевірте дозвіл мікрофона.",
+    "inputPhotoTitle": "Фото для ШІ",
+    "inputPhotoInstructions": "Виберіть або зробіть фото → Скопіюйте або збережіть → Відкрийте ШІ → Вставте або прикріпіть там.",
+    "inputPhotoPrivacy": "Фото залишають пристрій тільки коли ви ними ділитеся. Застосунок-одержувач може обробляти або зберігати фото згідно зі своєю політикою приватності.",
+    "inputPhotoManual": "Перед надсиланням додайте запитання або інструкції поруч із зображенням у чаті ШІ. Можливість вставлення чи прикріплення зображень залежить від сервісу ШІ.",
+    "inputIDEChoose": "Відкрити локальний файл проєкту",
+    "inputIDEGuide": "Виберіть збережений файл IDE. Якщо недоступно, прикріпіть або перетягніть до Джерела."
   },
   "CS": {
     "title": "Poly-Glot v prohlížeči",
@@ -1708,7 +1960,16 @@
     "copied": "Odkaz zkopírován",
     "copyFallback": "Vyberte a zkopírujte odkaz.",
     "valueLiveStatus": "Živé porovnání na webu je nyní dostupné s vlastním klíčem API OpenRouter; ukázky používají simulované odpovědi.",
-    "modelLimit": "Vyberte dva nebo tři podporované modely pro každé živé porovnání na webu. Běžné předání AI stále podporuje osm služeb."
+    "modelLimit": "Vyberte dva nebo tři podporované modely pro každé živé porovnání na webu. Běžné předání AI stále podporuje osm služeb.",
+    "inputVoiceStart": "🎙️ Mluvte",
+    "inputVoiceConsent": "Povolte rozpoznávání řeči. Prohlížeč může odeslat zvuk své řečové službě.",
+    "inputVoiceFallback": "Použijte diktování klávesnice nebo pište. Zkontrolujte oprávnění mikrofonu.",
+    "inputPhotoTitle": "Fotka pro AI",
+    "inputPhotoInstructions": "Vyberte nebo pořiďte fotku → Zkopírujte nebo uložte → Otevřete AI → Vložte nebo přiložte tam.",
+    "inputPhotoPrivacy": "Fotky opustí zařízení jen při sdílení. Přijímající aplikace mohou sdílené fotky zpracovávat nebo ukládat podle vlastních zásad ochrany soukromí.",
+    "inputPhotoManual": "Před odesláním přidejte do chatu AI k obrázku svůj dotaz nebo pokyny. Možnost vložení nebo přiložení obrázků závisí na službě AI.",
+    "inputIDEChoose": "Otevřít místní soubor projektu",
+    "inputIDEGuide": "Vyberte uložený soubor IDE. Není-li dostupný, přiložte nebo přetáhněte do Zdroje."
   },
   "RO": {
     "title": "Poly-Glot în browser",
@@ -1767,7 +2028,16 @@
     "copied": "Link copiat",
     "copyFallback": "Selectează și copiază linkul.",
     "valueLiveStatus": "Compararea live pe web este acum disponibilă cu propria cheie API OpenRouter; demo-urile folosesc răspunsuri simulate.",
-    "modelLimit": "Alege două sau trei modele compatibile pentru fiecare comparare live pe web. Transferul AI obișnuit acceptă în continuare opt destinații."
+    "modelLimit": "Alege două sau trei modele compatibile pentru fiecare comparare live pe web. Transferul AI obișnuit acceptă în continuare opt destinații.",
+    "inputVoiceStart": "🎙️ Vorbiți",
+    "inputVoiceConsent": "Permite recunoașterea vocală. Browserul poate trimite sunetul către serviciul său vocal.",
+    "inputVoiceFallback": "Folosește dictarea tastaturii sau tastează. Verifică permisiunea microfonului.",
+    "inputPhotoTitle": "Fotografie pentru AI",
+    "inputPhotoInstructions": "Alege sau fă o fotografie → Copiază sau salvează → Deschide IA → Lipește sau atașează acolo.",
+    "inputPhotoPrivacy": "Fotografiile părăsesc dispozitivul doar când le partajezi. Aplicația destinatară poate procesa sau stoca fotografiile conform politicii proprii de confidențialitate.",
+    "inputPhotoManual": "Adăugați întrebarea sau instrucțiunile lângă imagine în chatul AI înainte de trimitere. Lipirea sau atașarea imaginilor depinde de serviciul AI.",
+    "inputIDEChoose": "Deschide fișierul local al proiectului",
+    "inputIDEGuide": "Alege un fișier IDE salvat. Dacă nu este disponibil, atașează-l sau trage-l în Sursă."
   },
   "HU": {
     "title": "Poly-Glot a böngészőben",
@@ -1826,7 +2096,16 @@
     "copied": "Hivatkozás másolva",
     "copyFallback": "Jelöld ki és másold a hivatkozást.",
     "valueLiveStatus": "A webes élő összehasonlítás már elérhető saját OpenRouter API-kulccsal; a bemutatók szimulált válaszokat használnak.",
-    "modelLimit": "Válassz két vagy három támogatott modellt minden webes élő összehasonlításhoz. A hagyományos AI-átadás továbbra is nyolc célpontot támogat."
+    "modelLimit": "Válassz két vagy három támogatott modellt minden webes élő összehasonlításhoz. A hagyományos AI-átadás továbbra is nyolc célpontot támogat.",
+    "inputVoiceStart": "🎙️ Beszéljen",
+    "inputVoiceConsent": "Engedélyezze a beszédfelismerést. A böngésző elküldheti a hangot a beszédszolgáltatásának.",
+    "inputVoiceFallback": "Használjon billentyűzetes diktálást vagy gépeljen. Ellenőrizze a mikrofonengedélyt.",
+    "inputPhotoTitle": "Fotó AI-nak",
+    "inputPhotoInstructions": "Válasszon vagy készítsen fotót → Másolja vagy mentse → Nyissa meg az AI-t → Illessze be vagy csatolja ott.",
+    "inputPhotoPrivacy": "A fotók csak megosztáskor hagyják el az eszközt. A fogadó alkalmazás saját adatvédelmi szabályzata szerint feldolgozhatja vagy tárolhatja a fotókat.",
+    "inputPhotoManual": "Küldés előtt adja hozzá kérdését vagy utasításait a kép mellé az AI-csevegésben. A képek beillesztése vagy csatolása az AI-szolgáltatástól függ.",
+    "inputIDEChoose": "Helyi projektfájl megnyitása",
+    "inputIDEGuide": "Válasszon mentett IDE-fájlt. Ha nem elérhető, csatolja vagy húzza a Forrás mezőbe."
   },
   "SK": {
     "title": "Poly-Glot v prehliadači",
@@ -1885,7 +2164,16 @@
     "copied": "Odkaz skopírovaný",
     "copyFallback": "Vyberte a skopírujte odkaz.",
     "valueLiveStatus": "Živé porovnanie na webe je už dostupné s vlastným kľúčom API OpenRouter; ukážky používajú simulované odpovede.",
-    "modelLimit": "Vyberte dva alebo tri podporované modely pre každé živé porovnanie na webe. Bežné odovzdanie AI stále podporuje osem služieb."
+    "modelLimit": "Vyberte dva alebo tri podporované modely pre každé živé porovnanie na webe. Bežné odovzdanie AI stále podporuje osem služieb.",
+    "inputVoiceStart": "🎙️ Hovorte",
+    "inputVoiceConsent": "Povoľte rozpoznávanie reči. Prehliadač môže odoslať zvuk do svojej rečovej služby.",
+    "inputVoiceFallback": "Použite diktovanie klávesnice alebo píšte. Skontrolujte povolenie mikrofónu.",
+    "inputPhotoTitle": "Fotka pre AI",
+    "inputPhotoInstructions": "Vyberte alebo odfoťte fotku → Skopírujte alebo uložte → Otvorte AI → Prilepte alebo priložte tam.",
+    "inputPhotoPrivacy": "Fotky opustia zariadenie len pri zdieľaní. Prijímajúca aplikácia môže zdieľané fotky spracovať alebo uložiť podľa vlastných pravidiel ochrany súkromia.",
+    "inputPhotoManual": "Pred odoslaním pridajte otázku alebo pokyny k obrázku v chate AI. Možnosť vložiť alebo priložiť obrázky závisí od služby AI.",
+    "inputIDEChoose": "Otvoriť miestny súbor projektu",
+    "inputIDEGuide": "Vyberte uložený súbor IDE. Ak nie je dostupný, priložte alebo presuňte do Zdroja."
   },
   "HR": {
     "title": "Poly-Glot u pregledniku",
@@ -1944,7 +2232,16 @@
     "copied": "Poveznica kopirana",
     "copyFallback": "Odaberite i kopirajte poveznicu.",
     "valueLiveStatus": "Usporedba uživo na webu sada je dostupna s vlastitim OpenRouter API ključem; demonstracije koriste simulirane odgovore.",
-    "modelLimit": "Odaberite dva ili tri podržana modela za svaku usporedbu uživo na webu. Uobičajeni prijenos AI-ju i dalje podržava osam odredišta."
+    "modelLimit": "Odaberite dva ili tri podržana modela za svaku usporedbu uživo na webu. Uobičajeni prijenos AI-ju i dalje podržava osam odredišta.",
+    "inputVoiceStart": "🎙️ Govorite",
+    "inputVoiceConsent": "Dopustite prepoznavanje govora. Preglednik može poslati zvuk svojoj govornoj usluzi.",
+    "inputVoiceFallback": "Koristite diktiranje tipkovnicom ili upišite tekst. Provjerite dopuštenje mikrofona.",
+    "inputPhotoTitle": "Fotografija za AI",
+    "inputPhotoInstructions": "Odaberite ili snimite fotografiju → Kopirajte ili spremite → Otvorite AI → Zalijepite ili priložite ondje.",
+    "inputPhotoPrivacy": "Fotografije napuštaju uređaj samo kad ih dijelite. Aplikacija primatelj može obrađivati ili čuvati fotografije prema vlastitim pravilima privatnosti.",
+    "inputPhotoManual": "Dodajte pitanje ili upute uz sliku u AI razgovoru prije slanja. Mogućnost lijepljenja ili prilaganja slika ovisi o AI usluzi.",
+    "inputIDEChoose": "Otvori lokalnu datoteku projekta",
+    "inputIDEGuide": "Odaberite spremljenu IDE datoteku. Ako nije dostupna, priložite ili povucite u Izvor."
   },
   "CA": {
     "title": "Poly-Glot al navegador",
@@ -2003,7 +2300,16 @@
     "copied": "Enllaç copiat",
     "copyFallback": "Selecciona i copia l’enllaç.",
     "valueLiveStatus": "La comparació web en directe ja està disponible amb la teva clau API d’OpenRouter; les demostracions utilitzen respostes simulades.",
-    "modelLimit": "Tria dos o tres models compatibles per a cada comparació web en directe. L’enviament habitual a IA continua admetent vuit destinacions."
+    "modelLimit": "Tria dos o tres models compatibles per a cada comparació web en directe. L’enviament habitual a IA continua admetent vuit destinacions.",
+    "inputVoiceStart": "🎙️ Parla",
+    "inputVoiceConsent": "Permet el reconeixement de veu. El navegador pot enviar àudio al seu servei de veu.",
+    "inputVoiceFallback": "Fes servir el dictat del teclat o escriu. Comprova el permís del micròfon.",
+    "inputPhotoTitle": "Foto a la IA",
+    "inputPhotoInstructions": "Tria o fes una foto → Copia-la o desa-la → Obre la IA → Enganxa-la o adjunta-la.",
+    "inputPhotoPrivacy": "Les fotos només surten del dispositiu quan les comparteixes. L’app receptora pot processar o desar les fotos compartides segons la seva política de privadesa.",
+    "inputPhotoManual": "Afegeix la pregunta o les instruccions al costat de la imatge al xat d'IA abans d'enviar-la. Poder enganxar o adjuntar imatges depèn del servei d’IA.",
+    "inputIDEChoose": "Obre un fitxer local del projecte",
+    "inputIDEGuide": "Selecciona un fitxer IDE desat. Si no està disponible, adjunta’l o arrossega’l a Font."
   },
   "AF": {
     "title": "Poly-Glot in jou blaaier",
@@ -2062,7 +2368,16 @@
     "copied": "Skakel gekopieer",
     "copyFallback": "Kies en kopieer die skakel.",
     "valueLiveStatus": "Regstreekse webvergelyking is nou beskikbaar met jou eie OpenRouter API-sleutel; demonstrasies gebruik gesimuleerde antwoorde.",
-    "modelLimit": "Kies twee of drie ondersteunde modelle vir elke regstreekse webvergelyking. Gewone KI-oordrag ondersteun steeds agt bestemmings."
+    "modelLimit": "Kies twee of drie ondersteunde modelle vir elke regstreekse webvergelyking. Gewone KI-oordrag ondersteun steeds agt bestemmings.",
+    "inputVoiceStart": "🎙️ Praat",
+    "inputVoiceConsent": "Laat spraakherkenning toe. Jou blaaier kan oudio na sy spraakdiens stuur.",
+    "inputVoiceFallback": "Gebruik sleutelborddikteer of tik. Kontroleer mikrofoontoestemming.",
+    "inputPhotoTitle": "Foto na KI",
+    "inputPhotoInstructions": "Kies of neem foto → Kopieer of stoor → Maak KI oop → Plak of heg daar aan.",
+    "inputPhotoPrivacy": "Foto's verlaat die toestel slegs wanneer jy deel. Die ontvangende toepassing kan foto's volgens sy eie privaatheidsbeleid verwerk of stoor.",
+    "inputPhotoManual": "Voeg jou vraag of instruksies saam met die beeld in die KI-klets by voordat jy stuur. Of beelde geplak of aangeheg kan word, hang van die KI-diens af.",
+    "inputIDEChoose": "Maak plaaslike projeklêer oop",
+    "inputIDEGuide": "Kies ’n gestoorde IDE-lêer. Indien nie beskikbaar nie, heg aan of sleep na Bron."
   },
   "SW": {
     "title": "Poly-Glot kwenye kivinjari chako",
@@ -2121,7 +2436,16 @@
     "copied": "Kiungo kimenakiliwa",
     "copyFallback": "Chagua na unakili kiungo.",
     "valueLiveStatus": "Ulinganisho wa moja kwa moja kwenye wavuti sasa unapatikana kwa ufunguo wako wa OpenRouter API; maonyesho hutumia majibu ya kuigwa.",
-    "modelLimit": "Chagua modeli mbili au tatu zinazotumika kwa kila ulinganisho wa moja kwa moja kwenye wavuti. Uhamishaji wa kawaida wa AI bado unaauni huduma nane."
+    "modelLimit": "Chagua modeli mbili au tatu zinazotumika kwa kila ulinganisho wa moja kwa moja kwenye wavuti. Uhamishaji wa kawaida wa AI bado unaauni huduma nane.",
+    "inputVoiceStart": "🎙️ Ongea",
+    "inputVoiceConsent": "Ruhusu utambuzi wa sauti. Kivinjari kinaweza kutuma sauti kwa huduma yake ya utambuzi.",
+    "inputVoiceFallback": "Tumia imla ya kibodi au andika. Angalia ruhusa ya maikrofoni.",
+    "inputPhotoTitle": "Picha kwa AI",
+    "inputPhotoInstructions": "Chagua au piga picha → Nakili au hifadhi → Fungua AI → Bandika au ambatisha hapo.",
+    "inputPhotoPrivacy": "Picha huondoka kwenye kifaa unapoishiriki tu. Programu inayopokea inaweza kuchakata au kuhifadhi picha kulingana na sera yake ya faragha.",
+    "inputPhotoManual": "Ongeza swali au maelekezo yako pamoja na picha katika mazungumzo ya AI kabla ya kutuma. Uwezo wa kubandika au kuambatisha picha hutegemea huduma ya AI.",
+    "inputIDEChoose": "Fungua faili la mradi la kifaa hiki",
+    "inputIDEGuide": "Chagua faili la IDE lililohifadhiwa. Lisipopatikana, ambatisha au buruta hadi Chanzo."
   },
   "HA": {
     "title": "Poly-Glot a burauzarka",
@@ -2180,7 +2504,16 @@
     "copied": "An kwafi mahaɗi",
     "copyFallback": "Zaɓi ka kwafi mahaɗin.",
     "valueLiveStatus": "Kwatantawa kai tsaye a yanar gizo yanzu tana samuwa da maɓallin OpenRouter API naka; nunin yana amfani da amsoshin kwaikwayo.",
-    "modelLimit": "Zaɓi samfura biyu ko uku da ake tallafawa ga kowace kwatantawa kai tsaye a yanar gizo. Miƙa buƙatar AI na yau da kullum har yanzu yana tallafawa wurare takwas."
+    "modelLimit": "Zaɓi samfura biyu ko uku da ake tallafawa ga kowace kwatantawa kai tsaye a yanar gizo. Miƙa buƙatar AI na yau da kullum har yanzu yana tallafawa wurare takwas.",
+    "inputVoiceStart": "🎙️ Yi magana",
+    "inputVoiceConsent": "Bada izinin gane magana. Mai binciken yanar gizo na iya aika sauti zuwa sabis ɗin maganarsa.",
+    "inputVoiceFallback": "Yi amfani da furucin madannai ko ka rubuta. Duba izinin makirufo.",
+    "inputPhotoTitle": "Hoto zuwa AI",
+    "inputPhotoInstructions": "Zaɓi ko ɗauki hoto → Kwafa ko ajiye → Buɗe AI → Manna ko haɗa a can.",
+    "inputPhotoPrivacy": "Hotuna suna fita daga na'urar idan ka raba su kawai. Manhajar da ta karɓi hoto na iya sarrafa ko ajiye shi bisa ƙa'idar sirrinta.",
+    "inputPhotoManual": "Ƙara tambayarka ko umarninka tare da hoton a tattaunawar AI kafin aikawa. Iya manna ko haɗa hoto ya danganta da sabis ɗin AI.",
+    "inputIDEChoose": "Buɗe fayil ɗin aiki na na’ura",
+    "inputIDEGuide": "Zaɓi fayil ɗin IDE da aka ajiye. Idan babu, haɗa shi ko ja zuwa Tushen."
   },
   "AM": {
     "title": "Poly-Glot በአሳሽዎ",
@@ -2239,6 +2572,15 @@
     "copied": "አገናኙ ተቀድቷል",
     "copyFallback": "አገናኙን መርጠው ይቅዱ።",
     "valueLiveStatus": "የድር ቀጥታ ንፅፅር አሁን በራስዎ የOpenRouter API ቁልፍ ይገኛል፤ ማሳያዎች የማስመሰል መልሶችን ይጠቀማሉ።",
-    "modelLimit": "ለእያንዳንዱ የድር ቀጥታ ንፅፅር ሁለት ወይም ሦስት የሚደገፉ ሞዴሎችን ይምረጡ። መደበኛ የ AI ማስተላለፍ አሁንም ስምንት መዳረሻዎችን ይደግፋል።"
+    "modelLimit": "ለእያንዳንዱ የድር ቀጥታ ንፅፅር ሁለት ወይም ሦስት የሚደገፉ ሞዴሎችን ይምረጡ። መደበኛ የ AI ማስተላለፍ አሁንም ስምንት መዳረሻዎችን ይደግፋል።",
+    "inputVoiceStart": "🎙️ ተናገር",
+    "inputVoiceConsent": "የንግግር ማወቂያን ይፍቀዱ። አሳሽዎ ድምፅን ወደ ንግግር አገልግሎቱ ሊልክ ይችላል።",
+    "inputVoiceFallback": "የቁልፍ ሰሌዳ ድምፅ ጽሑፍ መቀየሪያ ይጠቀሙ ወይም ይተይቡ። የማይክሮፎን ፈቃድን ያረጋግጡ።",
+    "inputPhotoTitle": "ፎቶ ወደ AI",
+    "inputPhotoInstructions": "ፎቶ ይምረጡ ወይም ያንሱ → ይገልብጡ ወይም ያስቀምጡ → AI ይክፈቱ → እዚያ ይለጥፉ ወይም ያያይዙ።",
+    "inputPhotoPrivacy": "ፎቶዎች የሚላኩት ሲያጋሩ ብቻ ነው። ተቀባዩ መተግበሪያ በራሱ የግላዊነት ፖሊሲ መሠረት ፎቶዎችን ሊያስኬድ ወይም ሊያከማች ይችላል።",
+    "inputPhotoManual": "ከመላክዎ በፊት በAI ውይይት ውስጥ ከምስሉ ጋር ጥያቄዎን ወይም መመሪያዎን ያክሉ። ምስሎችን መለጠፍ ወይም ማያያዝ በ AI አገልግሎቱ ላይ ይመረኮዛል።",
+    "inputIDEChoose": "የአካባቢ ፕሮጀክት ፋይል ይክፈቱ",
+    "inputIDEGuide": "የተቀመጠ IDE ፋይል ይምረጡ። ካልተቻለ፣ ያያይዙ ወይም ወደ ምንጭ ይጎትቱ።"
   }
 };if(typeof module!=='undefined'&&module.exports)module.exports=copy;if(!root.document)return;root.PGWebPreviewCopy=copy;function render(){const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;document.querySelectorAll('[data-pg-preview-copy]').forEach(e=>{const t=v[e.dataset.pgPreviewCopy];if(t)e.textContent=t});document.querySelectorAll('[data-pg-save-later]').forEach(e=>{e.querySelector('[data-pg-copy-feedback]').textContent='';e.querySelector('[data-pg-copy-fallback] input').setAttribute('aria-label',v.copyLink);});document.querySelectorAll('[data-pg-preview-alt]').forEach(e=>{e.alt=v.title+' — '+v.status;const src=e.getAttribute('src');if(src?.includes('/web-preview/')||src?.startsWith('assets/img/web-preview/'))e.setAttribute('src',src.replace(/(web-preview\/)(?:[a-z]{2}(?:-[a-z]+)?\/)?coming-soon-launch\.webp$/, '$1'+(c==='EN'||!copy[c]?'':(({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase())+'/'))+'coming-soon-launch.webp'))});document.querySelectorAll('[data-pg-preview-link]').forEach(e=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[c]||c.toLowerCase());e.setAttribute('href',c==='EN'||!copy[c]?'web-preview.html':'lang/'+slug+'/web-preview.html')});}root.document.addEventListener('click',async event=>{const button=event.target.closest('[data-pg-copy-app-link]');if(!button)return;const card=button.closest('[data-pg-save-later]'),out=card.querySelector('[data-pg-copy-feedback]'),fallback=card.querySelector('[data-pg-copy-fallback]'),field=fallback.querySelector('input');const c=String(root._pgI18n?.curLang?.()||document.documentElement.lang||'EN').toUpperCase().replace(/-/g,'_').replace('ZH_HANT','ZH_TW').replace('ZH_HANS','ZH');const v=copy[c]||copy.EN;try{if(!navigator.clipboard?.writeText)throw new Error('clipboard unavailable');await navigator.clipboard.writeText('https://app.poly-glot.ai/');fallback.hidden=true;out.textContent=v.copied;}catch{out.textContent='';fallback.hidden=false;field.setAttribute('aria-label',v.copyLink);field.focus();field.select();}});root.addEventListener('pg:languagechange',render);root.addEventListener('pageshow',render);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render,{once:true});else render();})(typeof window!=='undefined'?window:globalThis);
