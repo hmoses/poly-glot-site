@@ -727,6 +727,24 @@
       ],
       "phase": 1,
       "timeoutMs": 900000
+    },
+    {
+      "id": "test-mcp-contract-facts",
+      "command": [
+        "python3",
+        "scripts/test-mcp-contract-facts.py"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
+    },
+    {
+      "id": "test-mcp-contract-render",
+      "command": [
+        "node",
+        "scripts/test-mcp-contract-render.cjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
     }
   ]
 }
