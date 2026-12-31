@@ -16,6 +16,7 @@ function recent(l){l=key(l);const r=locales[l],f=w.PGProductFacts?.facts;
 }
 function lookup(q,l){l=key(l);q=normalize(q);if(!q)return null;
  const security=w.PGAISecurityCopy?.[l];if(security&&(q==='ai security'||q.includes(normalize(security[0]))||/prompt injection|prompt flood|request flood|flood of prompts|ddos|denial of service|malicious prompt|prompt attack/.test(q)))return 'ai security';
+ const input=w.PGWebPreviewCopy?.[l];if(input&&(/\b(?:voice input|speech recognition|photo to ai|ide import|local project file|microphone permission)\b/.test(q)||['inputVoiceStart','inputPhotoTitle','inputIDEChoose'].some(k=>q.includes(normalize(input[k])))))return 'web inputs';
  if(w.PGWorkModeDocs?.lookup(q,l))return 'work mode';
  const live=w.PGProductFacts?.facts?.live?.[l]?.[0];
  if(/\bopen\s*router\b|\bbyom\b|live compare|custom relay|\bfree models?\b|model pricing|api credits/.test(q)||(live&&q.includes(normalize(live))))return 'live compare';
@@ -30,6 +31,7 @@ function lookup(q,l){l=key(l);q=normalize(q);if(!q)return null;
  return null;
 }
 function answerTopic(topic,l,answer){l=key(l);const f=w.PGProductFacts?.facts,dict=w._pgI18n?.dictionary?.[l]||{},r=provider(l);
+ if(topic==='web inputs'){const v=w.PGWebPreviewCopy?.[l];if(v)return join(v.inputVoiceStart,v.inputVoiceConsent,v.inputVoiceFallback,v.inputPhotoTitle,v.inputPhotoInstructions,v.inputPhotoManual,v.inputPhotoPrivacy,v.inputIDEChoose,v.inputIDEGuide);}
  if(topic==='work mode'&&w.PGWorkModeDocs)return w.PGWorkModeDocs.answer(l);
  if(topic==='ai security'&&w.PGAISecurityCopy?.[l])return join('**'+w.PGAISecurityCopy[l][0]+'**',w.PGAISecurityCopy[l][1]);
  if(topic==='live compare'&&w.PGProductFacts?.liveAnswer)return join(w.PGProductFacts.liveAnswer(l),w.PGProductFacts.pricingMarkdown(l));

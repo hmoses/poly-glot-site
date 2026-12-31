@@ -708,6 +708,16 @@
       "phase": 2,
       "timeoutMs": 900000,
       "fixture": true
+    },
+    {
+      "id": "test-site-input-guidance",
+      "command": [
+        "node",
+        "scripts/test-site-input-guidance.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
     }
   ]
 }
