@@ -755,6 +755,16 @@
       "phase": 2,
       "timeoutMs": 900000,
       "fixture": true
+    },
+    {
+      "id": "test-site-design-consistency",
+      "command": [
+        "node",
+        "scripts/test-site-design-consistency.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
     }
   ]
 }

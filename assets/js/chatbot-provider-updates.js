@@ -16,6 +16,7 @@ function recent(l){l=key(l);const r=locales[l],f=w.PGProductFacts?.facts;
 }
 function lookup(q,l){l=key(l);q=normalize(q);if(!q)return null;
  const security=w.PGAISecurityCopy?.[l];if(security&&(q==='ai security'||q.includes(normalize(security[0]))||/prompt injection|prompt flood|request flood|flood of prompts|ddos|denial of service|malicious prompt|prompt attack/.test(q)))return 'ai security';
+ const web=w.PGWebPreviewCopy?.[l];if(web&&(/\b(?:web version|web app|web trial|web subscription|web pricing|card.free trial|browser trial|web payment)\b/.test(q)||['title','status','launchCTA','faqPrice'].some(k=>q===normalize(web[k]))))return 'web trial';
  const input=w.PGWebPreviewCopy?.[l];if(input&&(/\b(?:voice input|speech recognition|photo to ai|ide import|local project file|microphone permission)\b/.test(q)||['inputVoiceStart','inputPhotoTitle','inputIDEChoose'].some(k=>q.includes(normalize(input[k])))))return 'web inputs';
  if(w.PGWorkModeDocs?.lookup(q,l))return 'work mode';
  const live=w.PGProductFacts?.facts?.live?.[l]?.[0];
@@ -31,7 +32,8 @@ function lookup(q,l){l=key(l);q=normalize(q);if(!q)return null;
  return null;
 }
 function answerTopic(topic,l,answer){l=key(l);const f=w.PGProductFacts?.facts,dict=w._pgI18n?.dictionary?.[l]||{},r=provider(l);
- if(topic==='web inputs'){const v=w.PGWebPreviewCopy?.[l];if(v)return join(v.inputVoiceStart,v.inputVoiceConsent,v.inputVoiceFallback,v.inputPhotoTitle,v.inputPhotoInstructions,v.inputPhotoManual,v.inputPhotoPrivacy,v.inputIDEChoose,v.inputIDEGuide);}
+ if(topic==='web trial'){const v=w.PGWebPreviewCopy?.[l];if(v)return join('**'+v.status+'**',v.region,v.terms,v.valueSubscriptions,v.valueModelFees,'['+v.launchCTA+'](https://app.poly-glot.ai/)', '['+v.cta+'](https://hmoses.github.io/poly-glot-site/'+(l==='EN'?'':'lang/'+({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase())+'/')+'web-preview.html)');}
+ if(topic==='web inputs'){const v=w.PGWebPreviewCopy?.[l];if(v)return join(v.inputVoiceStart,v.inputVoiceConsent,v.inputVoiceFallback,v.inputPhotoTitle,v.inputPhotoInstructions,v.inputPhotoManual,v.inputPhotoPrivacy,v.inputIDEChoose,v.inputIDEGuide,'['+v.cta+'](https://hmoses.github.io/poly-glot-site/'+(l==='EN'?'':'lang/'+({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase())+'/')+'web-preview.html)');}
  if(topic==='work mode'&&w.PGWorkModeDocs)return w.PGWorkModeDocs.answer(l);
  if(topic==='ai security'&&w.PGAISecurityCopy?.[l])return join('**'+w.PGAISecurityCopy[l][0]+'**',w.PGAISecurityCopy[l][1]);
  if(topic==='live compare'&&w.PGProductFacts?.liveAnswer)return join(w.PGProductFacts.liveAnswer(l),w.PGProductFacts.pricingMarkdown(l));
