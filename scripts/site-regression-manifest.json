@@ -784,6 +784,16 @@
       "phase": 2,
       "timeoutMs": 900000,
       "fixture": true
+    },
+    {
+      "id": "test-web-input-workflows-media",
+      "command": [
+        "node",
+        "scripts/test-web-input-workflows-media.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
     }
   ]
 }
