@@ -107,3 +107,6 @@ html[data-appearance] .pg-site-appearance-menu .pg-site-appearance-label{color:v
 html[data-appearance=light] .pg-premium-home #pg-current-hero-label{color:var(--pg-design-purple)!important}
 /* A theme change is atomic: never interpolate light foreground on a new white panel. */
 html[data-appearance] .pg-premium-home .nav-links#pg-mobile-menu.show-mobile,html[data-appearance] .pg-premium-home .nav-links#pg-mobile-menu.show-mobile a{transition:none!important}
+/* Safari's native select can ignore min-height: retain semantics with an explicit visual control. */
+.pg-site-appearance{appearance:none;-webkit-appearance:none;height:44px;min-height:44px;padding-inline:10px 28px;background-image:none}
+.pg-site-appearance-wrap::after{content:'▾';position:absolute;inset-inline-end:9px;top:50%;transform:translateY(-50%);color:var(--pg-design-ink);font-size:.8rem;pointer-events:none}
