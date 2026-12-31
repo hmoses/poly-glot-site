@@ -745,6 +745,16 @@
       ],
       "phase": 1,
       "timeoutMs": 900000
+    },
+    {
+      "id": "test-ios-mcp-public-browser",
+      "command": [
+        "node",
+        "scripts/test-ios-mcp-public-browser.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
     }
   ]
 }
