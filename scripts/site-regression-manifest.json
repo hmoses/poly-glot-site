@@ -765,6 +765,15 @@
       "phase": 2,
       "timeoutMs": 900000,
       "fixture": true
+    },
+    {
+      "id": "test-seo-web-faq",
+      "command": [
+        "node",
+        "scripts/test-seo-web-faq.cjs"
+      ],
+      "phase": 1,
+      "timeoutMs": 900000
     }
   ]
 }
