@@ -41,7 +41,7 @@ async function inspect(page,file,lang,width,engine){
  check(metrics.blocks.every(x=>!x.overflow&&!x.overlap),[engine,file,lang,width,metrics.blocks.filter(x=>x.overflow||x.overlap)]);
  if(file!=='seo-setup.html'){
   check(metrics.blocks.some(x=>x.kind==='endpoint'&&x.text.includes(endpoint)),[file,lang,'endpoint']);
-  check(metrics.blocks.some(x=>x.kind==='shell'&&x.text.includes('claude mcp login poly-glot')),[file,lang,'command']);
+  check(metrics.blocks.some(x=>x.kind==='shell'&&x.text.includes('claude mcp get poly-glot')),[file,lang,'command']);
   check(metrics.blocks.some(x=>x.kind==='prompt'),[file,lang,'prompt']);
   check(metrics.commands.includes('claude')&&metrics.flags.includes('--scope')&&metrics.strings.some(t=>t.includes(endpoint)),[file,lang,'shell colors']);
   check(metrics.literals.some(x=>x.includes('get_subscription_status')),[file,lang,'bare tool literal']);

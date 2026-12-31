@@ -18,7 +18,7 @@ for k,v in strings.items():
 for f in FILES:
  s=(ROOT/f).read_text()
  assert s.count('id="pg-mcp-account-guide"')==1
- assert 'claude mcp login poly-glot' in s and re.search(r'Official MCP Registry · v\d+\.\d+\.\d+',s)
+ assert 'claude mcp get poly-glot' in s and re.search(r'Official MCP Registry · v\d+\.\d+\.\d+',s)
  assert 'mcp-account-guide-locales.js?' in s
  assert 'get_subscription_status → search_templates → get_template → build_prompt' in s
  if f!='mcp-integrations.html': assert 'href="mcp-integrations.html#pg-mcp-client-demos"' in s
@@ -73,7 +73,7 @@ with sync_playwright() as p:
  page.locator('[data-pg-mcp-auth-key="4"]').locator('..').locator('[data-pg-copy-button]').click()
  assert page.evaluate('navigator.clipboard.readText()')==strings['EN'][4]
  page.locator('[data-pg-mcp-auth] .pg-code-snippet').nth(2).locator('[data-pg-copy-button]').click()
- assert 'claude mcp login poly-glot' in page.evaluate('navigator.clipboard.readText()')
+ assert 'claude mcp get poly-glot' in page.evaluate('navigator.clipboard.readText()')
  print('PASS real clipboard: prompt and Claude Code setup',flush=True)
  assert page.locator('#pg-mcp-account-guide').evaluate("(e)=>e.scrollWidth<=e.clientWidth+2")
  for name in CLIENTS:

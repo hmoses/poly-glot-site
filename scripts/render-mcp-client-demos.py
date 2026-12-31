@@ -10,7 +10,7 @@ OUT=ROOT/'assets/video/mcp'; OUT.mkdir(parents=True,exist_ok=True)
 URL='https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp'
 CLIENTS={
  'chatgpt': ('ChatGPT','Eligible managed workspaces','Plugins → Add custom MCP server','Choose OAuth and install the plugin','Business, Enterprise or Edu; authorized creator'),
- 'claude-code': ('Claude Code','Terminal · HTTP transport','claude mcp add --scope user --transport http poly-glot','claude mcp login poly-glot','Sign in through the browser; approve access'),
+ 'claude-code': ('Claude Code','Terminal · HTTP transport','claude mcp add --scope local --transport http poly-glot-http','Claude Code: /mcp','Sign in through the browser; approve access'),
  'cursor': ('Cursor','Remote HTTP client','Settings → Tools & MCP → Add server','Add the remote HTTP server and approve tools','Check your edition and organization policy'),
  'goose': ('Goose','Remote Streamable HTTP','Extensions → Add custom extension','Select Streamable HTTP and connect','Complete any sign-in and tool permissions'),
  'vscode': ('VS Code','MCP-enabled client','MCP: Add Server → HTTP','Start the server and approve access','Workspace trust and organization policy apply'),
