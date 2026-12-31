@@ -774,6 +774,16 @@
       ],
       "phase": 1,
       "timeoutMs": 900000
+    },
+    {
+      "id": "test-seo-web-faq-browser",
+      "command": [
+        "node",
+        "scripts/test-seo-web-faq-browser.cjs"
+      ],
+      "phase": 2,
+      "timeoutMs": 900000,
+      "fixture": true
     }
   ]
 }
