@@ -5,6 +5,7 @@ card-free trial; this script never reads rendered text as its expected value.
 """
 import json
 import re
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parent.parent
@@ -21,8 +22,38 @@ RUNTIME_EN=source_object("assets/js/mcp-technical-accuracy.js",r"var EN")
 assert set(NATIVE_OLD)==set(NATIVE_NEW) and len(NATIVE_OLD)==38
 assert all(len(v)==4 and all(v) for v in [*NATIVE_OLD.values(),*NATIVE_NEW.values()])
 
+class TechnicalHTML(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.key=None
+        self.values={}
+    def handle_starttag(self,tag,attrs):
+        key=dict(attrs).get("data-pg-tech")
+        if key:
+            self.key=key
+            self.values[key]=""
+    def handle_data(self,data):
+        if self.key:
+            self.values[self.key]+=data
+    def handle_endtag(self,tag):
+        if tag=="p": self.key=None
+
+mcp_html=TechnicalHTML()
+mcp_html.feed((ROOT/"mcp-integrations.html").read_text(encoding="utf-8"))
+MCP_FAQ_EN=mcp_html.values
+assert set(MCP_FAQ_EN)=={"mcpIntro","mcpCount"}
+assert all(term in MCP_FAQ_EN["mcpCount"] for term in (
+    "17 tools","seven core tools","four BYOM tools","four language and audio tools",
+    "two AI Work tools","authenticated trial or Pro account"))
+assert all(term in MCP_FAQ_EN["mcpIntro"] for term in (
+    "Streamable HTTP","Read-only discovery does not start a trial","verified server-side entitlements"))
+
 def expected_text(page,lang,key,catalog):
     """Expected final text, using the exact native source for each page."""
+    # The reviewed EN FAQ is the static page copy: the dedicated FAQ
+    # locale runtime preserves that original EN text on language restore.
+    if page=="mcp-integrations.html" and lang=="EN" and key in MCP_FAQ_EN:
+        return MCP_FAQ_EN[key]
     if page=="mcp-integrations.html" and lang!="EN" and key in ("mcpIntro","mcpCount"):
         # Dedicated localized troubleshooting FAQ has its own reviewed
         # overrides (checked separately), not raw catalog text.
