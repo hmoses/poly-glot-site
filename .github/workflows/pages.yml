@@ -14,8 +14,124 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
+  localized-preview-gate:
+    runs-on: ubuntu-24.04 # Playwright 1.55 uses Ubuntu 24.04 browser dependencies
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - engine: webkit
+            partition: all
+          - engine: chromium
+            partition: '0'
+          - engine: chromium
+            partition: '1'
+          - engine: chromium
+            partition: '2'
+          - engine: chromium
+            partition: '3'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build-localized-landings.cjs
+      - run: npm install --no-save --no-package-lock playwright@1.55.0
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/test-current-ui-preview.cjs
+        env:
+          PG_PREVIEW_ENGINE: ${{ matrix.engine }}
+          PG_PREVIEW_PARTITION: ${{ matrix.partition }}
+
+  browser-content-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build-localized-landings.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Verify exact browser fixture coverage
+        run: |
+          node scripts/serve-regression-http.cjs "$PWD" 8897 > /tmp/polyglot-site-test.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
+          curl --silent --fail http://127.0.0.1:8897/ >/dev/null
+          # All browser scripts share this live local fixture, not their standalone fallback ports.
+          export PG_TEST_URL=http://127.0.0.1:8897
+          export PG_SITE_URL="$PG_TEST_URL/"
+          node scripts/test-chatbot-live-preview.cjs
+          node scripts/test-chatbot-ai-security-browser.cjs
+          node scripts/test-live-compare-pricing.cjs
+          node scripts/test-compact-marketing.cjs
+          node scripts/test-acquisition-browser.cjs
+          node scripts/test-web-public-preview-browser.cjs
+          node scripts/test-work-mode-transcripts.cjs
+          node scripts/test-web-preview-analytics.cjs
+  browser-media-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build-localized-landings.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Verify exact browser fixture coverage
+        run: |
+          node scripts/serve-regression-http.cjs "$PWD" 8897 > /tmp/polyglot-site-test.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
+          curl --silent --fail http://127.0.0.1:8897/ >/dev/null
+          # All browser scripts share this live local fixture, not their standalone fallback ports.
+          export PG_TEST_URL=http://127.0.0.1:8897
+          export PG_SITE_URL="$PG_TEST_URL/"
+          node scripts/test-all-preview-playback.cjs
+          node scripts/test-web-preview-lightbox.cjs
+          node scripts/test-web-coming-soon-browser.cjs
+          node scripts/test-work-coming-soon.cjs
+          node scripts/test-ai-work-chunked-menu.cjs
+          node scripts/test-web-preview-language-menu.cjs
+  browser-design-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build-localized-landings.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Verify exact browser fixture coverage
+        run: |
+          node scripts/serve-regression-http.cjs "$PWD" 8897 > /tmp/polyglot-site-test.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
+          curl --silent --fail http://127.0.0.1:8897/ >/dev/null
+          # All browser scripts share this live local fixture, not their standalone fallback ports.
+          export PG_TEST_URL=http://127.0.0.1:8897
+          export PG_SITE_URL="$PG_TEST_URL/"
+          node scripts/test-premium-redesign.cjs
+          node scripts/test-compare-response-transition.cjs
+          node scripts/test-story-animation.cjs
+          node scripts/test-separate-localization-demo.cjs
+          node scripts/test-global-language-flags.cjs
+          node scripts/test-code-highlighting.cjs
+          node --check assets/js/code-highlighting.js
   deploy:
-    runs-on: ubuntu-latest
+    needs: [localized-preview-gate, browser-content-gate, browser-media-gate, browser-design-gate]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -56,40 +172,8 @@ jobs:
           node --check assets/js/mcp-tool-descriptions-1.js
           node --check assets/js/mcp-tool-descriptions-2.js
           node --check assets/js/zh-tw-page-polish.js
-      - name: Test localized actual-device previews and chatbot
-        run: |
-          npm install --no-save playwright
-          npx playwright install --with-deps chromium webkit
-          node scripts/test-current-ui-preview.cjs
-          node scripts/serve-regression-http.cjs "$PWD" 8897 > /tmp/polyglot-site-test.log 2>&1 &
-          SERVER_PID=$!
-          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
-          for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
-          curl --silent --fail http://127.0.0.1:8897/ >/dev/null
-          # All browser scripts share this live local fixture, not their standalone fallback ports.
-          export PG_TEST_URL=http://127.0.0.1:8897/
-          export PG_SITE_URL="$PG_TEST_URL"
-          node scripts/test-chatbot-live-preview.cjs
-          node scripts/test-chatbot-ai-security-browser.cjs
-          node scripts/test-live-compare-pricing.cjs
-          node scripts/test-compact-marketing.cjs
-          node scripts/test-acquisition-browser.cjs
-          node scripts/test-web-public-preview-browser.cjs
-          node scripts/test-work-mode-transcripts.cjs
-          node scripts/test-web-preview-analytics.cjs
-          node scripts/test-all-preview-playback.cjs
-          node scripts/test-web-preview-lightbox.cjs
-          node scripts/test-web-coming-soon-browser.cjs
-          node scripts/test-work-coming-soon.cjs
-          node scripts/test-ai-work-chunked-menu.cjs
-          node scripts/test-web-preview-language-menu.cjs
-          node scripts/test-premium-redesign.cjs
-          node scripts/test-compare-response-transition.cjs
-          node scripts/test-story-animation.cjs
-          node scripts/test-separate-localization-demo.cjs
-          node scripts/test-global-language-flags.cjs
-          node scripts/test-code-highlighting.cjs
-          node --check assets/js/code-highlighting.js
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

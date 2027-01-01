@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),vm=require('node:vm');
 const {chromium}=require('playwright');
-const base=process.env.PG_TEST_URL||'http://127.0.0.1:8897';
+const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8897').replace(/\/+$/,'');
 const codes=[...fs.readFileSync('assets/js/i18n.js','utf8').matchAll(/\{code:"([A-Z_]+)",flag:/g)].map(m=>m[1]);
 const nodes=Array.from({length:10},(_,i)=>({dataset:{pgCompact:String(i)}}));
 let lang='EN',change;
