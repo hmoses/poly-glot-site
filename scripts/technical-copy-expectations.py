@@ -45,6 +45,8 @@ assert set(MCP_FAQ_EN)=={"mcpIntro","mcpCount"}
 assert all(term in MCP_FAQ_EN["mcpCount"] for term in (
     "17 tools","seven core tools","four BYOM tools","four language and audio tools",
     "two AI Work tools","authenticated trial or Pro account"))
+assert all(term in RUNTIME_EN["mcpCount"] for term in ("17 tools","seven core tools","four BYOM tools","four language and audio tools","two AI Work tools","verified Apple-authorized trial or Pro"))
+assert all(term in RUNTIME_EN["mcpIntro"] for term in ("Streamable HTTP","Read-only discovery does not start a trial","verified server-side entitlements"))
 assert all(term in MCP_FAQ_EN["mcpIntro"] for term in (
     "Streamable HTTP","Read-only discovery does not start a trial","verified server-side entitlements"))
 
@@ -52,8 +54,10 @@ def expected_text(page,lang,key,catalog):
     """Expected final text, using the exact native source for each page."""
     # The reviewed EN FAQ is the static page copy: the dedicated FAQ
     # locale runtime preserves that original EN text on language restore.
+    # Technical accuracy may reapply its independently reviewed EN wording.
+    # Both sources must satisfy the hard semantic assertions above.
     if page=="mcp-integrations.html" and lang=="EN" and key in MCP_FAQ_EN:
-        return MCP_FAQ_EN[key]
+        return sorted({MCP_FAQ_EN[key],RUNTIME_EN[key]})
     if page=="mcp-integrations.html" and lang!="EN" and key in ("mcpIntro","mcpCount"):
         # Dedicated localized troubleshooting FAQ has its own reviewed
         # overrides (checked separately), not raw catalog text.

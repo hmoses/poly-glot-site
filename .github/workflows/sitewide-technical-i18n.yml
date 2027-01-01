@@ -91,10 +91,15 @@ jobs:
                       # Wait for the reviewed source contracts to finish their documented
                       # localization passes, not for a fixed scheduler delay.
                       expected_values={key:expected_text(name,lang,key,catalog) for key in catalog}
-                      page.wait_for_function(r"""expected=>[...document.querySelectorAll('[data-pg-tech]')].every(e=>{
+                      try:
+                          page.wait_for_function(r"""expected=>[...document.querySelectorAll('[data-pg-tech]')].every(e=>{
                         const key=e.dataset.pgTech, want=expected[key];
-                        return want===null ? !!e.textContent.trim() : e.textContent.trim().replace(/\s+/g,' ')===want.trim().replace(/\s+/g,' ');
+                        const normalize=x=>x.trim().replace(/\s+/g,' ');
+                        return want===null ? !!e.textContent.trim() : (Array.isArray(want)?want:[want]).map(normalize).includes(normalize(e.textContent));
                       })""",arg=expected_values,timeout=10000)
+                      except Exception:
+                          print("TECH WAIT FAIL",name,lang,page.locator("[data-pg-tech]").evaluate_all("els=>Object.fromEntries(els.map(e=>[e.dataset.pgTech,e.textContent.trim()]))"),flush=True)
+                          raise
                       values=page.locator("[data-pg-tech]").evaluate_all("""els => Object.fromEntries(els.map(e=>[e.dataset.pgTech,e.textContent.trim()]))""")
                       assert values,(name,lang,"missing technical content")
                       for key,actual in values.items():
@@ -103,9 +108,9 @@ jobs:
                               assert actual and actual!=english[key],(name,lang,key,"unlocalized fallback")
                               continue
                           got=' '.join(actual.split())
-                          want=' '.join(expected.split())
-                          if got!=want:
-                              print('TECH DIFF',name,lang,key,'actual=',repr(got[:1300]),'expected=',repr(want[:1300]),flush=True)
+                          want=[' '.join(v.split()) for v in (expected if isinstance(expected,list) else [expected])]
+                          if got not in want:
+                              print('TECH DIFF',name,lang,key,'actual=',repr(got[:1300]),'expected=',repr(want) ,flush=True)
                               raise AssertionError((name,lang,key,'rendered text differs from reviewed locale catalog'))
                       if lang in ("AR","HE"):
                           assert page.evaluate("document.documentElement.dataset.pgRtl")=="true",(name,lang,"RTL language flag missing")
