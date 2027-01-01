@@ -1,6 +1,9 @@
 'use strict';
 const fs=require('node:fs'),assert=require('node:assert/strict'),path=require('node:path'),http=require('node:http');
 const {chromium,webkit}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const engineFilter=process.env.PG_PREVIEW_ENGINE;
+if(engineFilter&&!['webkit','chromium'].includes(engineFilter))throw Error('Unknown preview engine: '+engineFilter);
+const engines=engineFilter?[{webkit,chromium}[engineFilter]]:[webkit,chromium];
 const labels=JSON.parse(fs.readFileSync('assets/img/current-ui/labels.json'));
 const workflow=JSON.parse(fs.readFileSync('assets/img/standard-animation/manifest.json')).devices;
 const dims={mac:[1200,850],iphone:[390,844],ipad:[1024,768]},demoSteps=['create-tab','providers','collect','results'];
@@ -9,7 +12,7 @@ for(const device of devices){assert.equal(Object.keys(labels[device]).length,38)
 const mime={'.html':'text/html','.js':'application/javascript','.css':'text/css','.json':'application/json','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg'};
 const server=http.createServer((req,res)=>{const f=path.resolve('.','.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));const name=fs.existsSync(f)&&fs.statSync(f).isDirectory()?path.join(f,'index.html'):f;if(!name.startsWith(process.cwd()+path.sep)){res.writeHead(403).end();return;}fs.readFile(name,(e,b)=>{if(e){res.writeHead(404).end();return;}res.writeHead(200,{'Content-Type':mime[path.extname(name)]||'application/octet-stream'});res.end(b);});});
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;
-for(const engine of [webkit,chromium]){const b=await engine.launch();try{
+for(const engine of engines){const b=await engine.launch();try{
  const page=await b.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});await page.route('**/*',r=>r.request().url().startsWith(base+'/')?r.continue():r.abort());
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});await page.waitForFunction(()=>window.PGCurrentPreview?.state.ready&&window._pgI18n);
  // Mac artwork aperture must not become an oversized dark rectangle on
