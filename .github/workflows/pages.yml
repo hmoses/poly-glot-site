@@ -14,6 +14,83 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
+  manual-compare-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node scripts/build-localized-landings.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: python -m pip install --disable-pip-version-check playwright Pillow
+      - run: python -m playwright install chromium
+      - name: Verify exact localized browser workflows
+        run: |
+          node scripts/serve-regression-http.cjs "$PWD" 8897 > /tmp/polyglot-manual-compare-test.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
+          curl --silent --fail http://127.0.0.1:8897/ >/dev/null
+          python scripts/test-interactive-standard-compare.py http://127.0.0.1:8897/
+          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-work-mode-docs.cjs
+  expanded-work-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node scripts/build-localized-landings.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: python -m pip install --disable-pip-version-check playwright Pillow
+      - run: python -m playwright install chromium
+      - name: Verify exact localized browser workflows
+        run: |
+          node scripts/serve-regression-http.cjs "$PWD" 8897 > /tmp/polyglot-manual-compare-test.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
+          curl --silent --fail http://127.0.0.1:8897/ >/dev/null
+          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-expanded-work-site.cjs
+          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-expanded-work-guide.cjs
+  work-responsive-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node scripts/build-localized-landings.cjs
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: python -m pip install --disable-pip-version-check playwright Pillow
+      - run: python -m playwright install chromium
+      - name: Verify exact localized browser workflows
+        run: |
+          node scripts/serve-regression-http.cjs "$PWD" 8897 > /tmp/polyglot-manual-compare-test.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
+          curl --silent --fail http://127.0.0.1:8897/ >/dev/null
+          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-mobile-containment.cjs
+          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-standard-refresh.cjs
+          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-work-preview-walkthrough.cjs
+          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-ai-work-naming.cjs
   localized-preview-gate:
     runs-on: ubuntu-24.04 # Playwright 1.55 uses Ubuntu 24.04 browser dependencies
     timeout-minutes: 25
@@ -129,7 +206,7 @@ jobs:
           node scripts/test-code-highlighting.cjs
           node --check assets/js/code-highlighting.js
   deploy:
-    needs: [localized-preview-gate, browser-content-gate, browser-media-gate, browser-design-gate]
+    needs: [localized-preview-gate, browser-content-gate, browser-media-gate, browser-design-gate, manual-compare-gate, expanded-work-gate, work-responsive-gate]
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
@@ -183,22 +260,6 @@ jobs:
           python -m playwright install chromium
           python scripts/test-mcp-account-guide.py
           python scripts/test-mcp-demo-lightbox.py
-      - name: Verify Manual Compare capture taps and 38 localized practice workflows
-        run: |
-          python -m pip install --disable-pip-version-check Pillow
-          node scripts/serve-regression-http.cjs "$PWD" 8897 > /tmp/polyglot-manual-compare-test.log 2>&1 &
-          SERVER_PID=$!
-          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
-          for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
-          curl --silent --fail http://127.0.0.1:8897/ >/dev/null
-          python scripts/test-interactive-standard-compare.py http://127.0.0.1:8897/
-          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-work-mode-docs.cjs
-          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-expanded-work-site.cjs
-          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-expanded-work-guide.cjs
-          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-mobile-containment.cjs
-          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-standard-refresh.cjs
-          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-work-preview-walkthrough.cjs
-          PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-ai-work-naming.cjs
       - name: Generate social preview with official icon
         run: |
           python -m pip install --disable-pip-version-check Pillow
