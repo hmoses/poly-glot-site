@@ -65,6 +65,10 @@ jobs:
           SERVER_PID=$!
           trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do curl --silent --fail http://127.0.0.1:8897/ >/dev/null && break; sleep 1; done
+          curl --silent --fail http://127.0.0.1:8897/ >/dev/null
+          # All browser scripts share this live local fixture, not their standalone fallback ports.
+          export PG_TEST_URL=http://127.0.0.1:8897/
+          export PG_SITE_URL="$PG_TEST_URL"
           node scripts/test-chatbot-live-preview.cjs
           node scripts/test-chatbot-ai-security-browser.cjs
           node scripts/test-live-compare-pricing.cjs
