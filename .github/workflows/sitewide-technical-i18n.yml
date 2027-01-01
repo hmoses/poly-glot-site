@@ -6,6 +6,8 @@ on:
       - 'assets/locales/mcp-technical/**'
       - 'assets/js/mcp-technical-accuracy.js'
       - 'assets/js/secondary-page-localization.js'
+      - 'assets/js/subscription-funnel*'
+      - 'scripts/technical-copy-expectations.py'
       - 'connect.html'
       - 'mcp-integrations.html'
       - 'index.html'
@@ -15,6 +17,13 @@ on:
       - 'compare-ai-tools.html'
       - 'prompt-templates.html'
       - 'multilingual-ai-workspace.html'
+      - '.github/workflows/sitewide-technical-i18n.yml'
+  pull_request:
+    paths:
+      - 'assets/locales/mcp-technical/**'
+      - 'assets/js/mcp-technical-accuracy.js'
+      - 'assets/js/subscription-funnel*'
+      - 'scripts/technical-copy-expectations.py'
       - '.github/workflows/sitewide-technical-i18n.yml'
   workflow_dispatch:
 permissions:
@@ -52,7 +61,7 @@ jobs:
         run: |
           python -m http.server 8765 --bind 127.0.0.1 >/tmp/pg-tech-site.log 2>&1 &
           python - <<'PY'
-          import json,os
+          import json,os,runpy
           from pathlib import Path
           from playwright.sync_api import sync_playwright
           base="http://127.0.0.1:8765/"
@@ -60,6 +69,7 @@ jobs:
           english=json.loads((folder/"en.json").read_text(encoding="utf-8"))["strings"]
           langs="EN ES FR DE IT PT NL RU ZH ZH_TW JA KO AR HI BN TR PL SV NO DA FI EL HE ID MS TH VI UK CS RO HU SK HR CA AF SW HA AM".split()
           pages=os.environ["PG_PAGES"].split(",")
+          expected_text=runpy.run_path("scripts/technical-copy-expectations.py")["expected_text"]
           with sync_playwright() as p:
               browser=p.chromium.launch(headless=True)
               page=browser.new_page(viewport={"width":1280,"height":960},reduced_motion="reduce")
@@ -78,11 +88,17 @@ jobs:
                             keys:[...document.querySelectorAll('[data-pg-tech]')].map(x=>x.dataset.pgTech)
                           })"""),flush=True)
                           raise
-                      page.wait_for_timeout(150)
+                      # Wait for the reviewed source contracts to finish their documented
+                      # localization passes, not for a fixed scheduler delay.
+                      expected_values={key:expected_text(name,lang,key,catalog) for key in catalog}
+                      page.wait_for_function(r"""expected=>[...document.querySelectorAll('[data-pg-tech]')].every(e=>{
+                        const key=e.dataset.pgTech, want=expected[key];
+                        return want===null ? !!e.textContent.trim() : e.textContent.trim().replace(/\s+/g,' ')===want.trim().replace(/\s+/g,' ');
+                      })""",arg=expected_values,timeout=10000)
                       values=page.locator("[data-pg-tech]").evaluate_all("""els => Object.fromEntries(els.map(e=>[e.dataset.pgTech,e.textContent.trim()]))""")
                       assert values,(name,lang,"missing technical content")
                       for key,actual in values.items():
-                          expected=catalog[key]
+                          expected=expected_values[key]
                           if name=="mcp-integrations.html" and lang!="EN" and key in ("mcpIntro","mcpCount"):
                               assert actual and actual!=english[key],(name,lang,key,"unlocalized fallback")
                               continue

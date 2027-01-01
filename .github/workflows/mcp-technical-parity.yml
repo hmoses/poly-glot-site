@@ -17,6 +17,9 @@ on:
       - 'assets/js/mcp-technical-accuracy.js'
       - 'assets/locales/mcp-technical/**'
       - '.github/workflows/mcp-technical-parity.yml'
+  pull_request:
+    paths:
+      - '.github/workflows/mcp-technical-parity.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -43,6 +46,11 @@ jobs:
           const languages=fs.readFileSync('polyglot-mcp-backend/localization.js','utf8');
           const docs=fs.readFileSync('connect.html','utf8');
           const en=JSON.parse(fs.readFileSync('assets/locales/mcp-technical/en.json','utf8')).strings;
+          const nativePolicy=JSON.parse(fs.readFileSync('assets/js/subscription-funnel-locales-2026.js','utf8').match(/const policy=(\{[^\n]+\});/)[1]).EN;
+          assert.ok(nativePolicy[0].includes('Apple checkout'));
+          assert.ok(nativePolicy[1].includes('Unless canceled')&&nativePolicy[1].includes('renews automatically'));
+          assert.ok(nativePolicy[2].includes('active Pro subscription')&&nativePolicy[2].includes('no ongoing free Send'));
+          assert.ok(nativePolicy[3].includes('without separate Apple subscription approval'));
           const tools=[...server.matchAll(/registerAppTool\(server,\s*"([^"]+)"/g),...server.matchAll(/server\.registerTool\(\s*"([^"]+)"/g),...cross.matchAll(/registerTool\(\s*"([^"]+)"/g)].map(m=>m[1]);
           const workRegistration=server.match(/for\s*\(const\s*\[name,\s*isPreparation\]\s*of\s*(\[\["prepare_work",true\],\["review_work",false\]\])\)\s*\{\s*registerAppTool\(server,name,/);
           assert.ok(workRegistration,'Missing actual Work Mode tool registration loop');
@@ -64,14 +72,14 @@ jobs:
           assert.equal(Object.keys(en).length,37);
           for(const page of ['index.html','connect.html','privacy.html','terms.html','privacy-and-pricing.html','compare-ai-tools.html','prompt-templates.html','multilingual-ai-workspace.html','mcp-integrations.html']){
             const html=fs.readFileSync(page,'utf8');
-            assert.ok(html.includes('assets/js/mcp-technical-accuracy.js?v=20261010-tech-v4'),page+' missing current localized corrections');
+            assert.ok(html.includes('assets/js/mcp-technical-accuracy.js?v=20261230-mcp-v121'),page+' missing current localized corrections');
           }
-          for(const [key,term] of [['termsPrivacy','operational metadata'],['termsCompare','does not itself'],['pricingTrial','does not automatically'],['mcpCount','17 tools'],['templatesPro','verified account'],['languagesCount','38 named']]){
+          for(const [key,term] of [['termsPrivacy','operational metadata'],['termsCompare','does not itself'],['mcpCount','17 tools'],['templatesPro','verified account'],['languagesCount','38 named']]){
             assert.ok(en[key]?.includes(term),'Missing verified technical claim '+key);
           }
           assert.ok(en.homeMcp.includes('does not automatically contact'));
           assert.ok(en.compareExample.includes('does not automatically'));
-          assert.ok(en.freeAnswer.includes('account verification'));
+          assert.ok(en.appAnswer.includes('verified Poly-Glot account'));
           assert.ok(en.privacyServices.includes('Google Analytics'));
           console.log('PASS backend 17 tools',tools);
           console.log('PASS backend 38 languages',codes);
@@ -127,7 +135,15 @@ jobs:
                            root.dataset.pgTechnicalL10n===(c==='EN'?'english':'complete');
                       }""",arg=code,timeout=25000)
                       assert page.locator('[data-pg-tech]').count()==count,(path,code)
-                      assert page.locator('[data-pg-tech]').first.inner_text().strip()
+                      # Every technical DOM node must contain localized text. The
+                      # homepage MCP card can be offscreen/collapsed; inner_text
+                      # is not a reliable content check for that state.
+                      nodes=page.locator('[data-pg-tech]')
+                      assert all(t.strip() for t in nodes.all_text_contents()),(path,code,'empty technical DOM statement')
+                      first=nodes.first
+                      if first.is_visible():
+                          first.scroll_into_view_if_needed()
+                          assert first.inner_text().strip(),(path,code,'empty visible statement')
                       print('PASS',path,code,'technical accuracy',flush=True)
               # Test switching languages without reloading the page
               page.goto(base+'connect.html?lang=EN',wait_until='domcontentloaded')
