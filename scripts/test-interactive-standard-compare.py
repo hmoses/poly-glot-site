@@ -149,7 +149,14 @@ with sync_playwright() as p:
         walk.locator("[data-pg-demo-link]").click()
         page.wait_for_function("location.hash==='#pg-compare-guide' && document.querySelector('#pg-compare-guide')?.closest('details')?.open")
         page.locator("#pg-compare-guide").wait_for(state="visible")
-        assert page.locator("#pg-compare-practice").is_visible()
+        practice=page.locator("#pg-compare-practice")
+        try:
+            practice.wait_for(state="visible",timeout=15000)
+            page.wait_for_function("""c=>{const p=document.querySelector('#pg-compare-practice');return p&&!p.hidden&&p.getAttribute('dir')===(['AR','HE'].includes(c)?'rtl':'ltr')&&p.querySelector('.pc-prompt')?.textContent.trim()&&p.querySelector('.pc-note')?.textContent===window.PGWorkspaceRecoveryCopy?.[c]?.[4]}""",arg=lang,timeout=15000)
+        except Exception as exc:
+            observed=page.evaluate("""()=>{const p=document.querySelector('#pg-compare-practice');return {exists:!!p,hidden:p?.hidden,locale:window._pgI18n?.curLang?.(),dir:p?.dir,deviceUI:!!window._pgDeviceUI,replyData:!!window._pgMacDemoResponses,disclosure:!!window.PGWorkspaceRecoveryCopy}}""")
+            raise AssertionError(f"{lang}: localized Manual Compare practice did not become visible and ready: {observed}") from exc
+        assert practice.is_visible()
         page.close()
     page=offline_page(viewport={"width":1200,"height":900},reduced_motion="no-preference")
     page.goto(URL,wait_until="domcontentloaded")

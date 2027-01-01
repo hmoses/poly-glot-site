@@ -18,7 +18,15 @@ for(const l of [...langs,'EN']){
  await p.waitForFunction(l=>document.querySelector('#pg-ai-work-coming-soon')?.dataset.workComingLocale===l&&document.querySelector('#pg-mobile-menu [href="#pg-web-preview-callout"]')?.textContent===PGWebPreviewCopy[l].cta,l);
  assert.equal(await p.locator('#pg-mobile-menu [data-work-coming-nav]').textContent(),names[l].work);
  assert.equal(await p.locator('html').getAttribute('dir'),['AR','HE'].includes(l)?'rtl':'ltr');
- const toggle=p.locator('.nav-mobile-toggle');await toggle.click();assert.equal(await toggle.getAttribute('aria-expanded'),'true');assert(await p.locator('#pg-mobile-menu [href="#pg-web-preview-callout"]').isVisible());await p.keyboard.press('Escape');assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+ const toggle=p.locator('.nav-mobile-toggle'),menu=p.locator('#pg-mobile-menu'),link=menu.locator('[href="#pg-web-preview-callout"]'),label=engine.name()+' '+l;
+ // After changing locale, await the actual closed menu and a stable button
+ // position across animation frames, including RTL layout reflow.
+ await p.waitForFunction(()=>{const b=document.querySelector('.nav-mobile-toggle'),m=document.querySelector('#pg-mobile-menu');return b?.getAttribute('aria-expanded')==='false'&&!m?.classList.contains('show-mobile');});
+ await toggle.scrollIntoViewIfNeeded();
+ await toggle.evaluate(async b=>{let before=null;for(let i=0;i<120;i++){await new Promise(requestAnimationFrame);const r=b.getBoundingClientRect(),v=[r.x,r.y,r.width,r.height];if(before&&v.every((n,i)=>Math.abs(n-before[i])<.1))return;before=v;}throw Error('Navigation button layout did not stabilize');});
+ await toggle.click();
+ await p.waitForFunction(()=>{const b=document.querySelector('.nav-mobile-toggle'),m=document.querySelector('#pg-mobile-menu');return b?.getAttribute('aria-expanded')==='true'&&m?.classList.contains('show-mobile');},null,{timeout:10000}).catch(async e=>{const state=await p.evaluate(()=>{const b=document.querySelector('.nav-mobile-toggle'),r=b.getBoundingClientRect(),m=document.querySelector('#pg-mobile-menu');return {expanded:b.getAttribute('aria-expanded'),menu:m.className,locale:window._pgI18n?.curLang(),direction:document.documentElement.dir,hit:document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.outerHTML.slice(0,200)};});throw Error(label+' real navigation open failed: '+JSON.stringify(state)+' '+e.message);});
+ assert.equal(await toggle.getAttribute('aria-expanded'),'true');await link.waitFor({state:'visible'});assert(await link.isVisible());await p.keyboard.press('Escape');await p.waitForFunction(()=>document.querySelector('.nav-mobile-toggle')?.getAttribute('aria-expanded')==='false');assert.equal(await toggle.getAttribute('aria-expanded'),'false');
  console.log('PASS',engine.name(),l,'menu language/RTL/open/close');
 }
 await p.locator('.nav-mobile-toggle').click();await p.locator('#pg-mobile-menu [href="#pg-web-preview-callout"]').click();await p.waitForFunction(()=>location.hash==='#pg-web-preview-callout');assert.equal(await p.locator('.nav-mobile-toggle').getAttribute('aria-expanded'),'false');

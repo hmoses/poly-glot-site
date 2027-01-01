@@ -1,0 +1,458 @@
+{
+  "EN": {
+    "ask": [
+      "Ask Any AI",
+      "Actual browser recordings in English with sample data. Silent, pauseable demos; no AI provider calls.",
+      "Choose one or more AIs Send to next AI Compare replies"
+    ],
+    "talk": [
+      "🎤 Talk · Keyboard dictation",
+      "Simulated speech. No real microphone or external AI request.",
+      "Allow speech recognition. Your browser may send audio to its speech service. Use keyboard dictation or type instead. Check microphone permission."
+    ]
+  },
+  "EL": {
+    "ask": [
+      "Ρωτήστε οποιοδήποτε AI",
+      "Πραγματικές εγγραφές του browser στα αγγλικά με ενδεικτικά δεδομένα. Αθόρυβα βίντεο με δυνατότητα παύσης· χωρίς κλήσεις σε παρόχους AI.",
+      "Επιλέξτε μία ή περισσότερες AI Αποστολή στην επόμενη AI Σύγκριση απαντήσεων"
+    ],
+    "talk": [
+      "🎤 Μιλήστε · Υπαγόρευση πληκτρολογίου",
+      "Προσομοιωμένη ομιλία. Χωρίς πραγματικό μικρόφωνο ή εξωτερικό αίτημα AI.",
+      "Επιτρέψτε την αναγνώριση ομιλίας. Το πρόγραμμα περιήγησης μπορεί να στείλει ήχο στην υπηρεσία ομιλίας του. Χρησιμοποιήστε υπαγόρευση πληκτρολογίου ή πληκτρολογήστε. Ελέγξτε την άδεια μικροφώνου."
+    ]
+  },
+  "ES": {
+    "ask": [
+      "Pregunta a cualquier IA",
+      "Grabaciones reales del navegador en inglés con datos de ejemplo. Demostraciones sin sonido, con pausa; sin llamadas a proveedores de IA.",
+      "Elige una o más IA Enviar a la siguiente IA Comparar respuestas"
+    ],
+    "talk": [
+      "🎤 Hablar · Dictado del teclado",
+      "Voz simulada. Sin micrófono real ni solicitudes externas de IA.",
+      "Permite el reconocimiento de voz. Tu navegador puede enviar audio a su servicio de voz. Usa el dictado del teclado o escribe. Comprueba el permiso del micrófono."
+    ]
+  },
+  "FR": {
+    "ask": [
+      "Demandez à n&#x27;importe quelle IA",
+      "Enregistrements réels du navigateur en anglais avec données d’exemple. Démonstrations silencieuses, pouvant être mises en pause ; aucun appel de fournisseur IA.",
+      "Choisissez une ou plusieurs IA Envoyer à l’IA suivante Comparer les réponses"
+    ],
+    "talk": [
+      "🎤 Parler · Dictée du clavier",
+      "Parole simulée. Aucun microphone réel ni requête IA externe.",
+      "Autorisez la reconnaissance vocale. Votre navigateur peut envoyer l’audio à son service vocal. Utilisez la dictée du clavier ou tapez. Vérifiez l’autorisation du microphone."
+    ]
+  },
+  "DE": {
+    "ask": [
+      "Frag jede KI",
+      "Tatsächliche Browseraufnahmen auf Englisch mit Beispieldaten. Stille, pausierbare Demos; keine KI-Anbieteraufrufe.",
+      "Eine oder mehrere KIs auswählen An nächste KI senden Antworten vergleichen"
+    ],
+    "talk": [
+      "🎤 Sprechen · Tastaturdiktat",
+      "Simulierte Sprache. Kein echtes Mikrofon und keine externe KI-Anfrage.",
+      "Spracherkennung erlauben. Ihr Browser kann Audio an seinen Sprachdienst senden. Verwenden Sie die Tastatur-Diktierfunktion oder tippen Sie. Prüfen Sie die Mikrofonberechtigung."
+    ]
+  },
+  "IT": {
+    "ask": [
+      "Chiedi a qualsiasi IA",
+      "Registrazioni effettive del browser in inglese con dati di esempio. Dimostrazioni silenziose e sospendibili; nessuna chiamata a fornitori AI.",
+      "Scegli una o più IA Invia alla prossima IA Confronta risposte"
+    ],
+    "talk": [
+      "🎤 Parla · Dettatura da tastiera",
+      "Voce simulata. Nessun microfono reale o richiesta AI esterna.",
+      "Consenti il riconoscimento vocale. Il browser potrebbe inviare audio al suo servizio vocale. Usa la dettatura della tastiera o digita. Controlla il permesso del microfono."
+    ]
+  },
+  "PT": {
+    "ask": [
+      "Pergunte a qualquer IA",
+      "Gravações reais do navegador em inglês com dados de exemplo. Demonstrações silenciosas e com pausa; sem chamadas a fornecedores de IA.",
+      "Escolha uma ou mais IAs Enviar à próxima IA Comparar respostas"
+    ],
+    "talk": [
+      "🎤 Falar · Ditado do teclado",
+      "Fala simulada. Sem microfone real ou solicitação externa de IA.",
+      "Permita o reconhecimento de fala. O navegador pode enviar áudio ao serviço de voz. Use o ditado do teclado ou digite. Verifique a permissão do microfone."
+    ]
+  },
+  "NL": {
+    "ask": [
+      "Vraag het aan elke AI",
+      "Echte browseropnamen in het Engels met voorbeeldgegevens. Stille demo’s die kunnen worden gepauzeerd; geen aanroepen naar AI-aanbieders.",
+      "Kies een of meer AI’s Naar volgende AI sturen Antwoorden vergelijken"
+    ],
+    "talk": [
+      "🎤 Praten · Toetsenborddicteren",
+      "Gesimuleerde spraak. Geen echte microfoon of externe AI-aanvraag.",
+      "Sta spraakherkenning toe. Je browser kan audio naar zijn spraakdienst sturen. Gebruik toetsenborddicteren of typ. Controleer de microfoontoestemming."
+    ]
+  },
+  "RU": {
+    "ask": [
+      "Спросите любой ИИ",
+      "Реальные записи браузера на английском с демонстрационными данными. Без звука, с паузой; без вызовов ИИ-поставщиков.",
+      "Выберите один или несколько ИИ Отправить следующему ИИ Сравнить ответы"
+    ],
+    "talk": [
+      "🎤 Говорить · Диктовка с клавиатуры",
+      "Имитация речи. Без реального микрофона и внешнего запроса к ИИ.",
+      "Разрешите распознавание речи. Браузер может отправлять аудио в свою речевую службу. Используйте диктовку клавиатуры или введите текст. Проверьте разрешение микрофона."
+    ]
+  },
+  "ZH": {
+    "ask": [
+      "问任何AI",
+      "使用示例数据的真实英文浏览器录制。无声、可暂停；不调用 AI 服务商。",
+      "选择一个或多个 AI 发送给下一个 AI 比较回复"
+    ],
+    "talk": [
+      "🎤 说话 · 键盘听写",
+      "模拟语音。未使用真实麦克风或外部 AI 请求。",
+      "允许语音识别。浏览器可能将音频发送至其语音服务。 请使用键盘听写或输入文字。检查麦克风权限。"
+    ]
+  },
+  "ZH_TW": {
+    "ask": [
+      "問任何AI",
+      "使用示例資料的實際英文瀏覽器錄影。無聲、可暫停的示範；未呼叫 AI 服務商。",
+      "選擇一個或多個 AI 傳送給下一個 AI 比較回覆"
+    ],
+    "talk": [
+      "🎤 說話 · 鍵盤聽寫",
+      "模擬語音。未使用真實麥克風或外部 AI 請求。",
+      "允許語音辨識。瀏覽器可能將音訊傳送至其語音服務。 請使用鍵盤聽寫或輸入文字。檢查麥克風權限。"
+    ]
+  },
+  "JA": {
+    "ask": [
+      "どのAIにも聞ける",
+      "サンプルデータを使用した英語の実際のブラウザ録画。無音で一時停止可能なデモです。AI プロバイダーは呼び出していません。",
+      "AI を1つ以上選択 次の AI に送信 回答を比較"
+    ],
+    "talk": [
+      "🎤 話す · キーボード音声入力",
+      "音声はシミュレーションです。実際のマイクや外部 AI リクエストは使用していません。",
+      "音声認識を許可します。ブラウザーが音声サービスに音声を送信する場合があります。 キーボードの音声入力または文字入力を使用してください。マイクの権限を確認してください。"
+    ]
+  },
+  "KO": {
+    "ask": [
+      "아무 AI에게 물어봐",
+      "샘플 데이터를 사용한 실제 영어 브라우저 녹화입니다. 무음이며 일시 정지할 수 있고 AI 제공업체 호출은 없습니다.",
+      "AI 하나 이상 선택 다음 AI에 보내기 답변 비교"
+    ],
+    "talk": [
+      "🎤 말하기 · 키보드 받아쓰기",
+      "모의 음성입니다. 실제 마이크나 외부 AI 요청은 사용하지 않았습니다.",
+      "음성 인식을 허용하세요. 브라우저가 음성 서비스로 오디오를 전송할 수 있습니다. 키보드 받아쓰기 또는 직접 입력을 사용하세요. 마이크 권한을 확인하세요."
+    ]
+  },
+  "AR": {
+    "ask": [
+      "اسأل أي ذكاء اصطناعي",
+      "تسجيلات فعلية للمتصفح باللغة الإنجليزية ببيانات نموذجية. عروض صامتة قابلة للإيقاف المؤقت؛ دون استدعاء مزود ذكاء اصطناعي.",
+      "اختر ذكاءً اصطناعياً واحداً أو أكثر أرسل إلى الذكاء الاصطناعي التالي قارن الردود"
+    ],
+    "talk": [
+      "🎤 تحدث · الإملاء بلوحة المفاتيح",
+      "كلام محاكى. لم يُستخدم ميكروفون حقيقي أو طلب ذكاء اصطناعي خارجي.",
+      "اسمح بالتعرف على الكلام. قد يرسل المتصفح الصوت إلى خدمة التعرف على الكلام الخاصة به. استخدم إملاء لوحة المفاتيح أو اكتب بدلاً من ذلك. تحقق من إذن الميكروفون."
+    ]
+  },
+  "HI": {
+    "ask": [
+      "किसी भी AI से पूछें",
+      "नमूना डेटा के साथ अंग्रेज़ी में वास्तविक ब्राउज़र रिकॉर्डिंग। मौन, रोकने योग्य डेमो; कोई AI प्रदाता कॉल नहीं।",
+      "एक या अधिक AI चुनें अगले AI को भेजें उत्तर तुलना करें"
+    ],
+    "talk": [
+      "🎤 बोलें · कीबोर्ड डिक्टेशन",
+      "सिम्युलेट की गई आवाज़। वास्तविक माइक्रोफ़ोन या बाहरी AI अनुरोध नहीं।",
+      "वाक् पहचान की अनुमति दें। ब्राउज़र ऑडियो अपनी वाक् सेवा को भेज सकता है। कीबोर्ड डिक्टेशन या टाइपिंग का उपयोग करें। माइक्रोफ़ोन अनुमति जाँचें।"
+    ]
+  },
+  "BN": {
+    "ask": [
+      "যেকোনো AI কে জিজ্ঞাসা করুন",
+      "নমুনা ডেটাসহ ইংরেজিতে প্রকৃত ব্রাউজার রেকর্ডিং। নিঃশব্দ ও বিরতি দেওয়া যায় এমন ডেমো; কোনো AI প্রদানকারী কল নেই।",
+      "এক বা একাধিক AI বেছে নিন পরের AI-তে পাঠান উত্তর তুলনা করুন"
+    ],
+    "talk": [
+      "🎤 বলুন · কীবোর্ডে ডিক্টেশন",
+      "সিমুলেট করা কথন। বাস্তব মাইক্রোফোন বা বাহ্যিক AI অনুরোধ নেই।",
+      "কথা শনাক্তকরণের অনুমতি দিন। ব্রাউজার তার ভয়েস সেবায় অডিও পাঠাতে পারে। কীবোর্ড ডিকটেশন ব্যবহার করুন অথবা টাইপ করুন। মাইক্রোফোনের অনুমতি দেখুন।"
+    ]
+  },
+  "TR": {
+    "ask": [
+      "Herhangi bir Yapay Zekaya Sor",
+      "Örnek verilerle İngilizce gerçek tarayıcı kayıtları. Sessiz, duraklatılabilir gösterimler; AI sağlayıcı çağrısı yoktur.",
+      "Bir veya daha fazla yapay zekâ seçin Sonraki YZ’ye gönder Yanıtları karşılaştır"
+    ],
+    "talk": [
+      "🎤 Konuş · Klavyeyle dikte",
+      "Simüle edilmiş konuşma. Gerçek mikrofon veya harici AI isteği yok.",
+      "Konuşma tanımaya izin verin. Tarayıcınız sesi konuşma hizmetine gönderebilir. Klavye diktesini kullanın veya yazın. Mikrofon iznini kontrol edin."
+    ]
+  },
+  "PL": {
+    "ask": [
+      "Zapytaj dowolne AI",
+      "Rzeczywiste nagrania przeglądarki w języku angielskim z danymi przykładowymi. Nieme demonstracje z możliwością zatrzymania; bez wywołań dostawców AI.",
+      "Wybierz jedną lub więcej AI Wyślij do następnej AI Porównaj odpowiedzi"
+    ],
+    "talk": [
+      "🎤 Mów · Dyktowanie klawiaturą",
+      "Symulowana mowa. Bez prawdziwego mikrofonu ani zewnętrznych zapytań AI.",
+      "Zezwól na rozpoznawanie mowy. Przeglądarka może wysłać dźwięk do swojej usługi mowy. Użyj dyktowania z klawiatury lub wpisz tekst. Sprawdź uprawnienia mikrofonu."
+    ]
+  },
+  "SV": {
+    "ask": [
+      "Fråga vilken AI som helst",
+      "Verkliga webbläsarinspelningar på engelska med exempeldata. Tysta demonstrationer som kan pausas; inga AI-leverantörsanrop.",
+      "Välj en eller flera AI Skicka till nästa AI Jämför svar"
+    ],
+    "talk": [
+      "🎤 Tala · Tangentbordsdiktering",
+      "Simulerat tal. Ingen riktig mikrofon eller extern AI-förfrågan.",
+      "Tillåt taligenkänning. Webbläsaren kan skicka ljud till sin taltjänst. Använd tangentbordets diktering eller skriv. Kontrollera mikrofonbehörigheten."
+    ]
+  },
+  "NO": {
+    "ask": [
+      "Spør hvilken som helst AI",
+      "Faktiske nettleseropptak på engelsk med eksempeldata. Lydløse demonstrasjoner som kan settes på pause; ingen AI-leverandørkall.",
+      "Velg én eller flere KI-er Send til neste KI Sammenlign svar"
+    ],
+    "talk": [
+      "🎤 Snakk · Tastaturdiktering",
+      "Simulert tale. Ingen ekte mikrofon eller ekstern AI-forespørsel.",
+      "Tillat talegjenkjenning. Nettleseren kan sende lyd til taletjenesten sin. Bruk tastaturdiktering eller skriv. Sjekk mikrofontillatelsen."
+    ]
+  },
+  "DA": {
+    "ask": [
+      "Spørg enhver AI",
+      "Faktiske browseroptagelser på engelsk med eksempeldata. Lydløse demonstrationer, der kan sættes på pause; ingen AI-udbyderkald.",
+      "Vælg én eller flere AI’er Send til næste AI Sammenlign svar"
+    ],
+    "talk": [
+      "🎤 Tal · Tastaturdiktering",
+      "Simuleret tale. Ingen rigtig mikrofon eller ekstern AI-anmodning.",
+      "Tillad talegenkendelse. Browseren kan sende lyd til sin taletjeneste. Brug tastaturdiktering eller skriv. Tjek mikrofontilladelsen."
+    ]
+  },
+  "FI": {
+    "ask": [
+      "Kysy miltä tahansa tekoälyltä",
+      "Todellisia englanninkielisiä selaintallenteita esimerkkitiedoilla. Äänettömiä, keskeytettäviä esittelyjä; ei tekoälypalvelujen kutsuja.",
+      "Valitse yksi tai useampi tekoäly Lähetä seuraavalle tekoälylle Vertaa vastauksia"
+    ],
+    "talk": [
+      "🎤 Puhu · Näppäimistön sanelu",
+      "Simuloitu puhe. Ei oikeaa mikrofonia eikä ulkoista AI-pyyntöä.",
+      "Salli puheentunnistus. Selain voi lähettää ääntä puhepalveluunsa. Käytä näppäimistösanelua tai kirjoita. Tarkista mikrofonin käyttöoikeus."
+    ]
+  },
+  "HE": {
+    "ask": [
+      "שאל כל AI",
+      "הקלטות דפדפן אמיתיות באנגלית עם נתוני דוגמה. הדגמות ללא שמע שניתן להשהות; אין פניות לספקי AI.",
+      "בחרו בינה מלאכותית אחת או יותר שלחו ל-AI הבא השוואת תשובות"
+    ],
+    "talk": [
+      "🎤 דבר · הכתבה במקלדת",
+      "דיבור מדומה. ללא מיקרופון אמיתי או בקשת AI חיצונית.",
+      "אפשרו זיהוי דיבור. הדפדפן עשוי לשלוח שמע לשירות הדיבור שלו. השתמשו בהכתבה מהמקלדת או הקלידו. בדקו את הרשאת המיקרופון."
+    ]
+  },
+  "ID": {
+    "ask": [
+      "Tanya AI Mana Saja",
+      "Rekaman peramban nyata dalam bahasa Inggris menggunakan data contoh. Demo tanpa suara yang dapat dijeda; tidak ada panggilan penyedia AI.",
+      "Pilih satu atau lebih AI Kirim ke AI berikutnya Bandingkan jawaban"
+    ],
+    "talk": [
+      "🎤 Bicara · Dikte papan ketik",
+      "Ucapan simulasi. Tanpa mikrofon nyata atau permintaan AI eksternal.",
+      "Izinkan pengenalan suara. Browser dapat mengirim audio ke layanan suara. Gunakan dikte papan ketik atau ketik. Periksa izin mikrofon."
+    ]
+  },
+  "MS": {
+    "ask": [
+      "Tanya Mana-mana AI",
+      "Rakaman pelayar sebenar dalam bahasa Inggeris menggunakan data contoh. Demo senyap yang boleh dijeda; tiada panggilan penyedia AI.",
+      "Pilih satu atau lebih AI Hantar ke AI seterusnya Bandingkan jawapan"
+    ],
+    "talk": [
+      "🎤 Cakap · Dikte papan kekunci",
+      "Pertuturan simulasi. Tiada mikrofon sebenar atau permintaan AI luaran.",
+      "Benarkan pengecaman pertuturan. Pelayar mungkin menghantar audio ke perkhidmatan suaranya. Gunakan imlak papan kekunci atau taip. Semak kebenaran mikrofon."
+    ]
+  },
+  "TH": {
+    "ask": [
+      "ถามAIตัวไหนก็ได้",
+      "บันทึกเบราว์เซอร์จริงเป็นภาษาอังกฤษโดยใช้ข้อมูลตัวอย่าง การสาธิตไม่มีเสียงและหยุดชั่วคราวได้ ไม่มีการเรียกผู้ให้บริการ AI",
+      "เลือก AI หนึ่งรายการหรือมากกว่า ส่งไปยัง AI ถัดไป เปรียบเทียบคำตอบ"
+    ],
+    "talk": [
+      "🎤 พูด · การป้อนตามคำบอกด้วยแป้นพิมพ์",
+      "เสียงพูดจำลอง ไม่ใช้ไมโครโฟนจริงหรือคำขอ AI ภายนอก",
+      "อนุญาตการรู้จำเสียงพูด เบราว์เซอร์อาจส่งเสียงไปยังบริการรู้จำเสียง ใช้การเขียนตามคำบอกบนแป้นพิมพ์หรือพิมพ์ ตรวจสอบสิทธิ์ไมโครโฟน"
+    ]
+  },
+  "VI": {
+    "ask": [
+      "Hỏi bất kỳ AI nào",
+      "Bản ghi trình duyệt thực tế bằng tiếng Anh với dữ liệu mẫu. Video minh họa không âm thanh, có thể tạm dừng; không gọi nhà cung cấp AI.",
+      "Chọn một hoặc nhiều AI Gửi đến AI tiếp theo So sánh câu trả lời"
+    ],
+    "talk": [
+      "🎤 Nói · Đọc chính tả bằng bàn phím",
+      "Giọng nói mô phỏng. Không dùng micrô thật hoặc gửi yêu cầu AI bên ngoài.",
+      "Cho phép nhận dạng giọng nói. Trình duyệt có thể gửi âm thanh đến dịch vụ giọng nói của nó. Dùng đọc chính tả bàn phím hoặc nhập chữ. Kiểm tra quyền micro."
+    ]
+  },
+  "UK": {
+    "ask": [
+      "Запитайте будь-який ШІ",
+      "Справжні записи браузера англійською з демонстраційними даними. Беззвучні демонстрації з можливістю паузи; без викликів ШІ-постачальників.",
+      "Виберіть один або кілька ШІ Надіслати наступному ШІ Порівняти відповіді"
+    ],
+    "talk": [
+      "🎤 Говоріть · Диктування з клавіатури",
+      "Імітація мовлення. Без справжнього мікрофона чи зовнішнього запиту до ШІ.",
+      "Дозвольте розпізнавання мовлення. Браузер може надіслати аудіо до своєї служби мовлення. Скористайтеся диктуванням клавіатури або введіть текст. Перевірте дозвіл мікрофона."
+    ]
+  },
+  "CS": {
+    "ask": [
+      "Zeptejte se jakéhokoli AI",
+      "Skutečné záznamy prohlížeče v angličtině s ukázkovými daty. Tiché ukázky s možností pozastavení; žádná volání poskytovatelů AI.",
+      "Vyberte jednu nebo více AI Odeslat další AI Porovnat odpovědi"
+    ],
+    "talk": [
+      "🎤 Mluvte · Diktování klávesnicí",
+      "Simulovaná řeč. Bez skutečného mikrofonu nebo externího požadavku AI.",
+      "Povolte rozpoznávání řeči. Prohlížeč může odeslat zvuk své řečové službě. Použijte diktování klávesnice nebo pište. Zkontrolujte oprávnění mikrofonu."
+    ]
+  },
+  "RO": {
+    "ask": [
+      "Întreabă orice AI",
+      "Înregistrări reale din browser, în engleză, cu date demonstrative. Demonstrații fără sunet, cu posibilitatea de pauză; fără apeluri către furnizori AI.",
+      "Alegeți una sau mai multe AI Trimiteți către următoarea AI Compară răspunsurile"
+    ],
+    "talk": [
+      "🎤 Vorbiți · Dictare de la tastatură",
+      "Vorbire simulată. Fără microfon real sau solicitare AI externă.",
+      "Permite recunoașterea vocală. Browserul poate trimite sunetul către serviciul său vocal. Folosește dictarea tastaturii sau tastează. Verifică permisiunea microfonului."
+    ]
+  },
+  "HU": {
+    "ask": [
+      "Kérdezz bármely AI-t",
+      "Valódi angol nyelvű böngészőfelvételek mintaadatokkal. Néma, szüneteltethető bemutatók; nincs AI-szolgáltatóhívás.",
+      "Válasszon egy vagy több AI-t Küldés a következő AI-nak Válaszok összehasonlítása"
+    ],
+    "talk": [
+      "🎤 Beszéljen · Billentyűzetes diktálás",
+      "Szimulált beszéd. Nincs valódi mikrofon vagy külső AI-kérés.",
+      "Engedélyezze a beszédfelismerést. A böngésző elküldheti a hangot a beszédszolgáltatásának. Használjon billentyűzetes diktálást vagy gépeljen. Ellenőrizze a mikrofonengedélyt."
+    ]
+  },
+  "SK": {
+    "ask": [
+      "Opýtajte sa akéhokoľvek AI",
+      "Skutočné záznamy prehliadača v angličtine s ukážkovými dátami. Tiché ukážky s možnosťou pozastavenia; žiadne volania poskytovateľov AI.",
+      "Vyberte jednu alebo viac AI Odoslať ďalšej AI Porovnať odpovede"
+    ],
+    "talk": [
+      "🎤 Hovorte · Diktovanie klávesnicou",
+      "Simulovaná reč. Bez skutočného mikrofónu alebo externej požiadavky AI.",
+      "Povoľte rozpoznávanie reči. Prehliadač môže odoslať zvuk do svojej rečovej služby. Použite diktovanie klávesnice alebo píšte. Skontrolujte povolenie mikrofónu."
+    ]
+  },
+  "HR": {
+    "ask": [
+      "Pitajte bilo koji AI",
+      "Stvarne snimke preglednika na engleskom s oglednim podacima. Tihe demonstracije s mogućnošću pauze; bez poziva AI pružatelja.",
+      "Odaberite jedan ili više AI sustava Pošalji sljedećem AI-ju Usporedi odgovore"
+    ],
+    "talk": [
+      "🎤 Govorite · Diktiranje tipkovnicom",
+      "Simulirani govor. Bez pravog mikrofona ili vanjskog AI zahtjeva.",
+      "Dopustite prepoznavanje govora. Preglednik može poslati zvuk svojoj govornoj usluzi. Koristite diktiranje tipkovnicom ili upišite tekst. Provjerite dopuštenje mikrofona."
+    ]
+  },
+  "CA": {
+    "ask": [
+      "Pregunta a qualsevol IA",
+      "Gravacions reals del navegador en anglès amb dades d’exemple. Demostracions silencioses, que es poden posar en pausa; sense crides a proveïdors d’IA.",
+      "Tria una o més IA Envia a la següent IA Compara respostes"
+    ],
+    "talk": [
+      "🎤 Parla · Dictat del teclat",
+      "Veu simulada. Sense micròfon real ni sol·licitud d’IA externa.",
+      "Permet el reconeixement de veu. El navegador pot enviar àudio al seu servei de veu. Fes servir el dictat del teclat o escriu. Comprova el permís del micròfon."
+    ]
+  },
+  "AF": {
+    "ask": [
+      "Vra enige KI",
+      "Werklike blaaieropnames in Engels met voorbeelddata. Stil, onderbreekbare demonstrasies; geen KI-verskafferoproepe nie.",
+      "Kies een of meer KI’s Stuur na die volgende KI Vergelyk antwoorde"
+    ],
+    "talk": [
+      "🎤 Praat · Sleutelborddiktee",
+      "Gesimuleerde spraak. Geen regte mikrofoon of eksterne KI-versoek nie.",
+      "Laat spraakherkenning toe. Jou blaaier kan oudio na sy spraakdiens stuur. Gebruik sleutelborddikteer of tik. Kontroleer mikrofoontoestemming."
+    ]
+  },
+  "SW": {
+    "ask": [
+      "Uliza AI yoyote",
+      "Rekodi halisi za kivinjari kwa Kiingereza zikitumia data ya mfano. Maonyesho yasiyo na sauti yanayoweza kusimamishwa kwa muda; hakuna maombi kwa watoa huduma wa AI.",
+      "Chagua AI moja au zaidi Tuma kwa AI inayofuata Linganisha majibu"
+    ],
+    "talk": [
+      "🎤 Ongea · Imla kwa kibodi",
+      "Usemi wa kuigiza. Hakuna maikrofoni halisi au ombi la AI la nje.",
+      "Ruhusu utambuzi wa sauti. Kivinjari kinaweza kutuma sauti kwa huduma yake ya utambuzi. Tumia imla ya kibodi au andika. Angalia ruhusa ya maikrofoni."
+    ]
+  },
+  "HA": {
+    "ask": [
+      "Tambayi kowane AI",
+      "Rikodin burauza na gaske a Turanci da bayanan misali. Nunin ba shi da sauti kuma ana iya dakatar da shi; ba a kiran sabis na AI.",
+      "Zaɓi AI ɗaya ko fiye Aika zuwa AI na gaba Kwatanta amsoshi"
+    ],
+    "talk": [
+      "🎤 Yi magana · Faɗar rubutu ta madannai",
+      "Magana ta kwaikwayo. Babu makirufo na gaske ko buƙatar AI ta waje.",
+      "Bada izinin gane magana. Mai binciken yanar gizo na iya aika sauti zuwa sabis ɗin maganarsa. Yi amfani da furucin madannai ko ka rubuta. Duba izinin makirufo."
+    ]
+  },
+  "AM": {
+    "ask": [
+      "ማንኛውንም AI ጠይቅ",
+      "በእንግሊዝኛ በናሙና መረጃ የተቀረጹ እውነተኛ የአሳሽ ቪዲዮዎች። ድምጽ አልባ እና የሚቆሙ ማሳያዎች፤ የAI አቅራቢ ጥሪ የለም።",
+      "አንድ ወይም ከዚያ በላይ AI ይምረጡ ወደ ቀጣዩ AI ይላኩ ምላሾችን አነጻጽር"
+    ],
+    "talk": [
+      "🎤 ተናገር · በቁልፍ ሰሌዳ ድምፅ መጻፍ",
+      "የተመሰለ ንግግር። እውነተኛ ማይክሮፎን ወይም ውጫዊ የAI ጥያቄ የለም።",
+      "የንግግር ማወቂያን ይፍቀዱ። አሳሽዎ ድምፅን ወደ ንግግር አገልግሎቱ ሊልክ ይችላል። የቁልፍ ሰሌዳ ድምፅ ጽሑፍ መቀየሪያ ይጠቀሙ ወይም ይተይቡ። የማይክሮፎን ፈቃድን ያረጋግጡ።"
+    ]
+  }
+}

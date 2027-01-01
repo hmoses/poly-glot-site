@@ -22,13 +22,30 @@ permissions:
   contents: read
 jobs:
   localized-previews:
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
+    runs-on: ubuntu-24.04 # Playwright 1.55 uses Ubuntu 24.04 browser dependencies
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - engine: webkit
+            partition: all
+          - engine: chromium
+            partition: '0'
+          - engine: chromium
+            partition: '1'
+          - engine: chromium
+            partition: '2'
+          - engine: chromium
+            partition: '3'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright@1.55.0
-      - run: npx playwright install --with-deps chromium webkit
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
       - run: node scripts/test-current-ui-preview.cjs
+        env:
+          PG_PREVIEW_ENGINE: ${{ matrix.engine }}
+          PG_PREVIEW_PARTITION: ${{ matrix.partition }}

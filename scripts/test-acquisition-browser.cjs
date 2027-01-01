@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict');
 const {chromium,webkit}=require('playwright');
 const official='https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&ct=pg-product-site&mt=8';
-const base=process.env.PG_TEST_URL||'http://127.0.0.1:8897';
+const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8897').replace(/\/+$/,'');
 (async()=>{
  const browser=await chromium.launch({headless:true});
  try{

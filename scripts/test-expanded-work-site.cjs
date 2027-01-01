@@ -32,6 +32,12 @@ assert(expanded.EN[4][4].includes('formulas'));
 assert(expanded.EN[5][1].includes('Not available yet'));
 const {chromium,webkit}=require('playwright');
 const base=(process.env.PG_TEST_URL||'http://127.0.0.1:8898/').replace(/\/$/,'')+'/';
+async function verifyWorkImage(img,locale){
+ await img.scrollIntoViewIfNeeded();
+ const state=await img.evaluate(async e=>{const src=e.src,end=performance.now()+12000;let last='';while(performance.now()<end){if(e.currentSrc===src&&e.complete&&e.naturalWidth===1280&&e.naturalHeight===720){try{await e.decode();if(e.currentSrc===src&&e.complete&&e.naturalWidth===1280&&e.naturalHeight===720)return {source:src,current:e.currentSrc,width:e.naturalWidth,height:e.naturalHeight};}catch(err){if(err.name!=='EncodingError')throw err;last=err.message;}}await new Promise(r=>setTimeout(r,25));}throw Error('Expected exact 1280x720 screenshot: '+JSON.stringify({src,current:e.currentSrc,complete:e.complete,width:e.naturalWidth,height:e.naturalHeight,loading:e.loading,last}));});
+ assert(state.source.includes('/localized/'+locale+'/'),locale+' exact screenshot locale');
+ assert.equal(state.current,state.source);assert.deepEqual([state.width,state.height],[1280,720]);
+}
 (async()=>{
 for(const [engine,width] of [[chromium,390],[webkit,1280]]){
  const browser=await engine.launch(engine===chromium&&fs.existsSync('/Applications/Google Chrome.app')?{channel:'chrome'}:{});try{
@@ -49,7 +55,7 @@ for(const [engine,width] of [[chromium,390],[webkit,1280]]){
   assert.equal(await p.locator('#web-work-mode video').count(),3,l+' existing media retained');
   assert.equal(await section.locator('video').count(),1,l+' new actual recording');
   assert.equal(await section.locator('figure img').count(),4,l+' actual work screenshots');
-  for(const img of await section.locator('figure img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(e=>e.decode());assert.equal(await img.evaluate(e=>e.naturalWidth),1280);assert.equal(await img.evaluate(e=>e.naturalHeight),720);}
+  for(const img of await section.locator('figure img').all())await verifyWorkImage(img,l);
   const v=section.locator('video');assert.equal(await v.getAttribute('controls'),'');assert((await v.locator('source').getAttribute('src')).endsWith('/localized/'+l+'/'+captured.locales[l].video));
   if(l==='EN'){assert(await v.evaluate(e=>e.canPlayType('video/mp4; codecs="avc1.42E01E"')),engine.name()+' must support H.264 for actual playback');await v.evaluate(e=>{e.preload='metadata';e.load()});await p.waitForFunction(()=>document.querySelector('#expanded-work-preview video').readyState>=1);assert.equal(await v.evaluate(e=>e.videoWidth),1920);assert.equal(await v.evaluate(e=>e.videoHeight),1080);}
 

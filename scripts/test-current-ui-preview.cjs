@@ -1,15 +1,28 @@
 'use strict';
 const fs=require('node:fs'),assert=require('node:assert/strict'),path=require('node:path'),http=require('node:http');
 const {chromium,webkit}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const engineFilter=process.env.PG_PREVIEW_ENGINE;
+if(engineFilter&&!['webkit','chromium'].includes(engineFilter))throw Error('Unknown preview engine: '+engineFilter);
+const engines=engineFilter?[{webkit,chromium}[engineFilter]]:[webkit,chromium];
 const labels=JSON.parse(fs.readFileSync('assets/img/current-ui/labels.json'));
 const workflow=JSON.parse(fs.readFileSync('assets/img/standard-animation/manifest.json')).devices;
 const dims={mac:[1200,850],iphone:[390,844],ipad:[1024,768]},demoSteps=['create-tab','providers','collect','results'];
 const devices=['mac','iphone','ipad'],tabs=['askanyai','templates','magicstudio','howtouse','history'];
+const allPreviewLocales=Object.keys(labels.iphone);
+assert.equal(allPreviewLocales.length,38);
+assert.deepEqual([...Object.keys(workflow.iphone)].sort(),[...allPreviewLocales].sort());
+const partitions=Array.from({length:4},(_,i)=>allPreviewLocales.filter((_,idx)=>idx%4===i));
+assert.equal(partitions.flat().length,38);assert.equal(new Set(partitions.flat()).size,38);
+const partition=process.env.PG_PREVIEW_PARTITION||'all';
+if(!['all','0','1','2','3'].includes(partition))throw Error('Unknown preview partition: '+partition);
+const localeCodes=partition==='all'?allPreviewLocales:partitions[Number(partition)];
+console.log('Preview locale coverage',partition,localeCodes.length,localeCodes.join(','));
+
 for(const device of devices){assert.equal(Object.keys(labels[device]).length,38);for(const [code,names] of Object.entries(labels[device])){assert.equal(names.length,5);for(const tab of tabs)assert(fs.statSync('assets/img/current-ui/'+device+'-'+code+'-'+tab+'.webp').size>1000);}}
 const mime={'.html':'text/html','.js':'application/javascript','.css':'text/css','.json':'application/json','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg'};
 const server=http.createServer((req,res)=>{const f=path.resolve('.','.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));const name=fs.existsSync(f)&&fs.statSync(f).isDirectory()?path.join(f,'index.html'):f;if(!name.startsWith(process.cwd()+path.sep)){res.writeHead(403).end();return;}fs.readFile(name,(e,b)=>{if(e){res.writeHead(404).end();return;}res.writeHead(200,{'Content-Type':mime[path.extname(name)]||'application/octet-stream'});res.end(b);});});
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;
-for(const engine of [webkit,chromium]){const b=await engine.launch();try{
+for(const engine of engines){const b=await engine.launch();try{
  const page=await b.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});await page.route('**/*',r=>r.request().url().startsWith(base+'/')?r.continue():r.abort());
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});await page.waitForFunction(()=>window.PGCurrentPreview?.state.ready&&window._pgI18n);
  // Mac artwork aperture must not become an oversized dark rectangle on
@@ -29,12 +42,12 @@ for(const engine of [webkit,chromium]){const b=await engine.launch();try{
  }
  console.log('PASS',engine.name(),'Mac artwork aperture at 320/390/768/1440 px, English and Arabic, full screen visible');
  await page.setViewportSize({width:390,height:844});await page.evaluate(()=>_pgI18n.setLang('EN',''));
- const n=await page.evaluate(async ({devices,tabs,labels,dims})=>{
+ const n=await page.evaluate(async ({devices,tabs,labels,dims,localeCodes})=>{
  const root=document.getElementById('pg-current-preview'),image=document.getElementById('pg-current-image'),stage=root.querySelector('.pg-current-stage');const disclosure=document.getElementById('screenshots').closest('details');disclosure.open=false;if(root.getClientRects().length)throw Error('dropdown does not hide preview');disclosure.open=true;
  const check=(v,m)=>{if(!v)throw Error(m);};const loaded=img=>new Promise((ok,fail)=>{let n=0;const tick=()=>{if(img.complete&&img.naturalWidth)return ok();if(++n>80)return fail(Error('image not loaded '+img.src));setTimeout(tick,50);};tick();});let count=0;
  check(stage.getBoundingClientRect().height<=540,'compact phone preview');check(document.getElementById('pg-current-hero-img').getBoundingClientRect().height>0&&document.getElementById('pg-current-hero-img').getBoundingClientRect().height<=400,'visible compact iPhone hero');
  root.scrollIntoView({block:'center'});
- for(const code of Object.keys(labels.iphone)){
+ for(const code of localeCodes){
   window._pgI18n.setLang(code,'');
   const hero=document.getElementById('pg-current-hero-img');await loaded(hero);
   check(new URL(hero.src).pathname.endsWith('iphone-'+code+'-hero.webp')&&hero.naturalWidth===430&&hero.naturalHeight===932,code+' localized iPhone hero');
@@ -85,7 +98,8 @@ for(const engine of [webkit,chromium]){const b=await engine.launch();try{
  check([...document.querySelectorAll('.pg-legacy-device-preview')].every(e=>getComputedStyle(e).display==='none'),'legacy hidden');
  disclosure.open=false;document.querySelector('#pg-compact-hero a').click();check(disclosure.open&&PGCurrentPreview.state.device==='iphone','hero opens iPhone preview');
  return count;
- },{devices,tabs,labels,dims});
+ },{devices,tabs,labels,dims,localeCodes});
+ assert.equal(n,localeCodes.length*devices.length*tabs.length*7);
  await page.setViewportSize({width:320,height:640});
  await page.evaluate(()=>{window._pgI18n.setLang('DE','');document.querySelector('button[data-device="ipad"]').click();});
  const narrow=await page.evaluate(()=>{const r=document.querySelector('#pg-current-preview'),d=r.querySelector('.pg-device-display'),b=d.getBoundingClientRect();return {fits:r.scrollWidth<=r.clientWidth+2,tabs:[...d.querySelectorAll('[data-screen]')].every(t=>{const a=t.getBoundingClientRect();return a.left>=b.left-1&&a.right<=b.right+1&&a.bottom<=b.bottom+1}),hero:document.getElementById('pg-current-hero-img').getBoundingClientRect().height};});
@@ -110,10 +124,10 @@ for(const engine of [webkit,chromium]){const b=await engine.launch();try{
  }
  console.log('PASS',engine.name(),'even, thin device bezels at 5 viewport widths');
  await page.waitForFunction(()=>window.PGActualSiteDemo?.state.ready);
- const demoCount=await page.evaluate(async({devices,workflow,dims,demoSteps})=>{
+ const demoCount=await page.evaluate(async({devices,workflow,dims,demoSteps,localeCodes})=>{
  const root=document.getElementById('pg-actual-site-demo');if(root.closest('details'))throw Error('Primary workflow must not be collapsed');
  const image=document.getElementById('pg-actual-demo-image');const loaded=img=>new Promise((ok,fail)=>{let n=0;const tick=()=>{if(img.complete&&img.naturalWidth)return ok();if(++n>80)return fail(Error('image not loaded '+img.src));setTimeout(tick,50);};tick();});let count=0;
- for(const code of Object.keys(workflow.iphone)){
+ for(const code of localeCodes){
   window._pgI18n.setLang(code,'');
   for(const device of devices){root.querySelector('[data-demo-device="'+device+'"]').click();
    const frame=root.querySelector('.pg-demo-screen').getBoundingClientRect();
@@ -128,8 +142,8 @@ for(const engine of [webkit,chromium]){const b=await engine.launch();try{
   }
  }
  return count;
- },{devices,workflow,dims,demoSteps});
- assert.equal(demoCount,456);
+ },{devices,workflow,dims,demoSteps,localeCodes});
+ assert.equal(demoCount,localeCodes.length*devices.length*demoSteps.length);
  console.log('PASS',engine.name(),demoCount,'actual localized workflow frames');
  console.log('PASS',engine.name(),n,'localized screen switches, fixed per-device frame, mobile and desktop geometry',desktop);
  }finally{await b.close();}}
