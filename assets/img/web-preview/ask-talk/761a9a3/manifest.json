@@ -1,0 +1,2248 @@
+{
+  "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+  "localeCount": 38,
+  "entries": {
+    "EN": {
+      "ask": {
+        "locale": "EN",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.36,
+        "videoSHA256": "dcdc508774107460d222f26d0957b956c40a2b26aa354a6d82a082c7ab3452bb",
+        "posterSHA256": "cf983206bdf06ab025f900d76ce945a50e45c368986f93a11375cbf77772d408",
+        "vttSHA256": "08eaa907b1b2e3977fc8d8ba4a3a8e0fcefda52f46b602543ef58c2a23f25345",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "EN-ask.mp4",
+        "poster": "EN-ask.jpg",
+        "captions": "EN-ask.vtt"
+      },
+      "talk": {
+        "locale": "EN",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.8,
+        "videoSHA256": "806913f3a7953b749ed84802dcb76f7f22fe59dab243b0e905a2201aecbd6176",
+        "posterSHA256": "b16bdf5db3391f1800f3461f57b724aa7e4b9ea9505b79775b6a4d24faa08d34",
+        "vttSHA256": "f0e7044bcea97d69305c480fa286d96133e6ba721e0641c05cb388f5a5ce7c29",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Simulated speech. No real microphone or external AI request.",
+        "video": "EN-talk.mp4",
+        "poster": "EN-talk.jpg",
+        "captions": "EN-talk.vtt"
+      }
+    },
+    "EL": {
+      "ask": {
+        "locale": "EL",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.4,
+        "videoSHA256": "ef8d233d437dd10e230b79718157197081d287c5efd7f547e2f402075f01397b",
+        "posterSHA256": "87a1562a14288f64c8524440b6a1a8783d676e990793a157e8ff84ddd0919ae7",
+        "vttSHA256": "10a388d8fb5fba82a2531f9529dc12563e8c65bdf30dc0bdbe36addb9dc59a33",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "EL-ask.mp4",
+        "poster": "EL-ask.jpg",
+        "captions": "EL-ask.vtt"
+      },
+      "talk": {
+        "locale": "EL",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.84,
+        "videoSHA256": "35f57345aba0e5989e2c9bb3f1ae57541ed161b55791e915b0fc99cde24aa727",
+        "posterSHA256": "b5bb2c094ed119227b2a374c23115b54d6cbc7b6c1cdf05dcce7a0b6952c6708",
+        "vttSHA256": "ff036d0154cd68c94f242b4bf96e2aa1c5bb8ba6639c2fdc5f8d459b6d25b1cb",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Προσομοιωμένη ομιλία. Χωρίς πραγματικό μικρόφωνο ή εξωτερικό αίτημα AI.",
+        "video": "EL-talk.mp4",
+        "poster": "EL-talk.jpg",
+        "captions": "EL-talk.vtt"
+      }
+    },
+    "ES": {
+      "ask": {
+        "locale": "ES",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.76,
+        "videoSHA256": "ab29dde13e093e76b11d8aff3292617645ed93c19f36cd36a5414b10839cd902",
+        "posterSHA256": "7963afce47a871f7d0c0a0ce787f92f49a6d9002504870845e63dc08d2dafc61",
+        "vttSHA256": "5fe3df65119859c1050e1b89982e14e7776a15011db55c964e1940e231de864a",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "ES-ask.mp4",
+        "poster": "ES-ask.jpg",
+        "captions": "ES-ask.vtt"
+      },
+      "talk": {
+        "locale": "ES",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.16,
+        "videoSHA256": "902364ad472b819395cb53a2fad005113383658204dccb2fe3079586482cd3ad",
+        "posterSHA256": "0547d4b1c5879568178c9cb26bed6f3086fdef4b1abc43e9db22b69715c0e848",
+        "vttSHA256": "ff7464d0ae9156d9a48943b70720cb3b94dc9abc1c7e3a41df07236de637ae77",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Voz simulada. Sin micrófono real ni solicitudes externas de IA.",
+        "video": "ES-talk.mp4",
+        "poster": "ES-talk.jpg",
+        "captions": "ES-talk.vtt"
+      }
+    },
+    "FR": {
+      "ask": {
+        "locale": "FR",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.4,
+        "videoSHA256": "66ec1afe89b643382e578063d98b84b3a91c4ad1d72d03345fb29a5088041075",
+        "posterSHA256": "d78b35471014cee7ebb78f82657d700305b5fe4313d903e6720af8418a859a53",
+        "vttSHA256": "091b342ca2aa46898ece3595489c4f022f06f617a36321c4c6a9065acf2137cd",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "FR-ask.mp4",
+        "poster": "FR-ask.jpg",
+        "captions": "FR-ask.vtt"
+      },
+      "talk": {
+        "locale": "FR",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.76,
+        "videoSHA256": "c1c2b0ef91055aae72b4a98d095decaa048d2fa4b8cffdd9a24bb2d3fec9c2c8",
+        "posterSHA256": "a922fc0e4b2add78147f78c86a4777a571381ce44226c7ee24f20e066564dd33",
+        "vttSHA256": "6c5a0082a0f78f72eee54086f954025e292c110d96e269e54e439ef3bb809f84",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Parole simulée. Aucun microphone réel ni requête IA externe.",
+        "video": "FR-talk.mp4",
+        "poster": "FR-talk.jpg",
+        "captions": "FR-talk.vtt"
+      }
+    },
+    "DE": {
+      "ask": {
+        "locale": "DE",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.8,
+        "videoSHA256": "ff9ab87bdeb0cae6ea43daaa0ec6dd637c8e720a3b6d469d27ddb86416c94319",
+        "posterSHA256": "d3efb287646cc48ff3aa9b992ad9d35f27b85a5cf600e401939ae5eb69390aa0",
+        "vttSHA256": "6ae3257c1a8072235585c4ca3a5d0e232f14bb6c9eca19dac7b251eea0affc91",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "DE-ask.mp4",
+        "poster": "DE-ask.jpg",
+        "captions": "DE-ask.vtt"
+      },
+      "talk": {
+        "locale": "DE",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.84,
+        "videoSHA256": "dae57c690fd1e6dd4344dcfcec8720febc546620c781ebdbcc784b5aabff90e4",
+        "posterSHA256": "84d82506d088dcf5b0238e71a418d78db33594809af869c82ede0b0d4b466e9d",
+        "vttSHA256": "9a7959fe1cff29c9b5c6dd9fe3212adc1cd6b1d897b22675c4d89d51ebb7faa7",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Simulierte Sprache. Kein echtes Mikrofon und keine externe KI-Anfrage.",
+        "video": "DE-talk.mp4",
+        "poster": "DE-talk.jpg",
+        "captions": "DE-talk.vtt"
+      }
+    },
+    "IT": {
+      "ask": {
+        "locale": "IT",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.76,
+        "videoSHA256": "fb6fe905da6cd450215a166010485bc73da6d525f0f7ffb2141eca5c2cffa4f9",
+        "posterSHA256": "ffd3fee9b002ffba0e499722e37f410f63ddf227f5779a28adf4df06e54c88c2",
+        "vttSHA256": "3f573da0b22d8edf90eddd63bb981a9eaf439257950b0e99255693b7a57af886",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "IT-ask.mp4",
+        "poster": "IT-ask.jpg",
+        "captions": "IT-ask.vtt"
+      },
+      "talk": {
+        "locale": "IT",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.12,
+        "videoSHA256": "e3d3348d7303f3496edf384c0d76067b482cb8b3e6dc875f7e855d905a76bfb5",
+        "posterSHA256": "e8f6c247985f98ffbc80757b0c6cea2bf042eea00cb30b32f1b8bed495fef551",
+        "vttSHA256": "6d4e4bbacd078764ef1e49d8b0c4f4fa224a5c1a04e692009d540aae75850b58",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Voce simulata. Nessun microfono reale o richiesta AI esterna.",
+        "video": "IT-talk.mp4",
+        "poster": "IT-talk.jpg",
+        "captions": "IT-talk.vtt"
+      }
+    },
+    "PT": {
+      "ask": {
+        "locale": "PT",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.72,
+        "videoSHA256": "22ded0d119ac2a297af7c853abd1086e6834c56584ad1f48f01d31f9efd5a408",
+        "posterSHA256": "ffc7204f911fca09ddc85423cfd965d2a3f02815c02802a002201f42f9a6e8b4",
+        "vttSHA256": "9e9ff28349a95339d4c44b20fde67c9b8e6eb6f68e927d915c1e806a1ffe5a4a",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "PT-ask.mp4",
+        "poster": "PT-ask.jpg",
+        "captions": "PT-ask.vtt"
+      },
+      "talk": {
+        "locale": "PT",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.08,
+        "videoSHA256": "d2ffef831ad0eb73f5a89ff1dc35ac25e97967deb9e49c3c7b24e406960aa61f",
+        "posterSHA256": "bd3bd835a954c0b1e9eb85ba5f418c5b664b0704862c7046a9327ba93dd9b3f4",
+        "vttSHA256": "7eec887fb53dcf61ffc9eb957b822229d770a06668330720f818b0bd897a5c68",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Fala simulada. Sem microfone real ou solicitação externa de IA.",
+        "video": "PT-talk.mp4",
+        "poster": "PT-talk.jpg",
+        "captions": "PT-talk.vtt"
+      }
+    },
+    "NL": {
+      "ask": {
+        "locale": "NL",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.76,
+        "videoSHA256": "e7ce809219bacb857711c7f9f471665a957e3dc50e0fc18adf97f64a96ff956b",
+        "posterSHA256": "a3fbab4807d3cf3eef1c02df6263fc2d748bb947e0a5cb353f526e6d00f39194",
+        "vttSHA256": "1e2d5d92956e00112567fe35325fa2c99bf365759fd25b0c572f7cd09579fbcd",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "NL-ask.mp4",
+        "poster": "NL-ask.jpg",
+        "captions": "NL-ask.vtt"
+      },
+      "talk": {
+        "locale": "NL",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.12,
+        "videoSHA256": "8bed6757566051516f24e27604daa9bb945966f6ec68b981ccc5f2f5107cd06c",
+        "posterSHA256": "37fe636b680a8bc69df654a430408d36ecf6de53345d90a193901781cd509f08",
+        "vttSHA256": "8a3400d346218300e706a6a29487be7870221ed26ff95d570f35bcb8ba056db4",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Gesimuleerde spraak. Geen echte microfoon of externe AI-aanvraag.",
+        "video": "NL-talk.mp4",
+        "poster": "NL-talk.jpg",
+        "captions": "NL-talk.vtt"
+      }
+    },
+    "RU": {
+      "ask": {
+        "locale": "RU",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.8,
+        "videoSHA256": "e0b96bb969305c174400dfa004b52ea966fb71c299a45948b13e17fcb0a55469",
+        "posterSHA256": "28329672990d821a67e79484c685409147fe37e6bd0a099e9b2420461b0fc09b",
+        "vttSHA256": "359e8aa4f3322b245004a6dbc06ca892fe7498142bc6b641b7845317080314bb",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "RU-ask.mp4",
+        "poster": "RU-ask.jpg",
+        "captions": "RU-ask.vtt"
+      },
+      "talk": {
+        "locale": "RU",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.8,
+        "videoSHA256": "62c5ad50d46dc2271e36e36a3cc4c3675caafe28bd9acadd7e06fcc077afc8b4",
+        "posterSHA256": "4f3ecbf4118c02547799846918b9b505d16a08cdc05de46a8266b8a7e4f705bf",
+        "vttSHA256": "e19809f0678ffdbb22e07a9d750878e9611246d3180f84f8c7a2ef5c810d3f46",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Имитация речи. Без реального микрофона и внешнего запроса к ИИ.",
+        "video": "RU-talk.mp4",
+        "poster": "RU-talk.jpg",
+        "captions": "RU-talk.vtt"
+      }
+    },
+    "ZH": {
+      "ask": {
+        "locale": "ZH",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.48,
+        "videoSHA256": "c803b160e921fee8af4b0319bd02cecb97e7a7fb5563fd67fa63ec0e4ddd8e06",
+        "posterSHA256": "66370b1fc623958d6bd453ede3e5c58c37783640b7838c3993077a3b0882b058",
+        "vttSHA256": "d119d26b577de3f0c2056182e1dff95b481a4161412362789d35e4400a46bcac",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "ZH-ask.mp4",
+        "poster": "ZH-ask.jpg",
+        "captions": "ZH-ask.vtt"
+      },
+      "talk": {
+        "locale": "ZH",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.12,
+        "videoSHA256": "0a58316865b840bcb0fadcaff19340519cfba7624c042f372505ee323ae7384b",
+        "posterSHA256": "c1b5e3e3538046d439d74c27c74bd429cdd4dc28b454f662d5ab52a495c4a9ee",
+        "vttSHA256": "9b3c56eced462a80a5bd37e49705ef32cc4f08c4c9908d5710209e6d95ee3995",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "模拟语音。未使用真实麦克风或外部 AI 请求。",
+        "video": "ZH-talk.mp4",
+        "poster": "ZH-talk.jpg",
+        "captions": "ZH-talk.vtt"
+      }
+    },
+    "ZH_TW": {
+      "ask": {
+        "locale": "ZH_TW",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.56,
+        "videoSHA256": "67cecd646c084898767f62afd1c6e0dd764da0492d0494dc6a9ec936b6ab394e",
+        "posterSHA256": "8e5e6c34faee40880c14b992d0e4c241f9020aa58343be9903cd29c5b15ffeb1",
+        "vttSHA256": "8be760bba8212e3ccd9ff8a8a5ecc575cf55c5d336814442d7c504bd294be984",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "ZH_TW-ask.mp4",
+        "poster": "ZH_TW-ask.jpg",
+        "captions": "ZH_TW-ask.vtt"
+      },
+      "talk": {
+        "locale": "ZH_TW",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.84,
+        "videoSHA256": "1d94a6f74f7ecb11eca3297d1037f52a61267e413084c80c39d949396ae72b8e",
+        "posterSHA256": "ed8039c65289969918573161f0ef36bc79776f9680d445f0cdb15c9c01b47317",
+        "vttSHA256": "58b9ad9a53e5471696ca0484a932e863c33037860154a93ce1153872871c1132",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "模擬語音。未使用真實麥克風或外部 AI 請求。",
+        "video": "ZH_TW-talk.mp4",
+        "poster": "ZH_TW-talk.jpg",
+        "captions": "ZH_TW-talk.vtt"
+      }
+    },
+    "JA": {
+      "ask": {
+        "locale": "JA",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.44,
+        "videoSHA256": "948c61565c41898cb4a6438a15054a8e018b63a9fa9431783c1958755bc7e4ce",
+        "posterSHA256": "a5f61b7cbc33cdc7dd49b458dab39ca8d582993d3e7691d541bf79594fdb90a3",
+        "vttSHA256": "fd3e995a8768b432ac15f03085701f4a994ff4f8de11c5b62030c3baee212419",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "JA-ask.mp4",
+        "poster": "JA-ask.jpg",
+        "captions": "JA-ask.vtt"
+      },
+      "talk": {
+        "locale": "JA",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.76,
+        "videoSHA256": "bede8e2a4603c2ce1f2b51454226bd130b19a302261e904af2c2f9e041ff6917",
+        "posterSHA256": "0859e4f21bb88b4adeb72a6eba0bb0ad37313228d9da9eeb7d99831003f4768d",
+        "vttSHA256": "2481fb2f037b20bc144619cd953e8b146d7e24523ac88b5def2e31042ed2c059",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "音声はシミュレーションです。実際のマイクや外部 AI リクエストは使用していません。",
+        "video": "JA-talk.mp4",
+        "poster": "JA-talk.jpg",
+        "captions": "JA-talk.vtt"
+      }
+    },
+    "KO": {
+      "ask": {
+        "locale": "KO",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.48,
+        "videoSHA256": "c685ec8835c2285f3590f1a374f58d347c70145eede6435622465fc5b520e6e6",
+        "posterSHA256": "86a94830edbfe7392e064fdd3e8bec63ed8d66a903b31f1b4d04a4f2d6d95f9d",
+        "vttSHA256": "f004a3c9ca5e813294189b9c202ad8603c9ba242a31a9028cd32e5ebfbde0cf6",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "KO-ask.mp4",
+        "poster": "KO-ask.jpg",
+        "captions": "KO-ask.vtt"
+      },
+      "talk": {
+        "locale": "KO",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.12,
+        "videoSHA256": "556d6092f1436279b4c7c36c922ca8112eb3899c3f8dfdc653e60af5ac90da53",
+        "posterSHA256": "abeaf248d921b3665dfa1e7d7b8de531fffcb9f2e69e78b0883f3eda734e5e0f",
+        "vttSHA256": "cd4cffd777e9b1dad789e14a0ee2bc5a87d6010dc65690fbd4ad05795edf744b",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "모의 음성입니다. 실제 마이크나 외부 AI 요청은 사용하지 않았습니다.",
+        "video": "KO-talk.mp4",
+        "poster": "KO-talk.jpg",
+        "captions": "KO-talk.vtt"
+      }
+    },
+    "AR": {
+      "ask": {
+        "locale": "AR",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.52,
+        "videoSHA256": "6912dc20e463617ef710e2b2cb698919e9a90dfa66923f5894356c0a2e5c5f66",
+        "posterSHA256": "179154374ed12c79889924b651733078c303537aabcb4c6f68fb263d8ea79a3e",
+        "vttSHA256": "515e0c959b4174fb6b20a07acd6020aa047954fa1036f399b04533b96579565c",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "AR-ask.mp4",
+        "poster": "AR-ask.jpg",
+        "captions": "AR-ask.vtt"
+      },
+      "talk": {
+        "locale": "AR",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.16,
+        "videoSHA256": "4a8b482cdf4931a40898a0502deb8d431d691b4de3e35f297e7d25b5b09edb08",
+        "posterSHA256": "88ce255ae2e24ebe95cdbc946594e419cb51a63e5cc0286e3bb0c5b199b713fe",
+        "vttSHA256": "056141c52e018615dc6253a57a23169d536631b21d0bd89075b53b712b541862",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "كلام محاكى. لم يُستخدم ميكروفون حقيقي أو طلب ذكاء اصطناعي خارجي.",
+        "video": "AR-talk.mp4",
+        "poster": "AR-talk.jpg",
+        "captions": "AR-talk.vtt"
+      }
+    },
+    "HI": {
+      "ask": {
+        "locale": "HI",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.84,
+        "videoSHA256": "af992ea5d17b612a77afdde1dfafa029453b548c9edf3cfd9fd6d7341b8db87f",
+        "posterSHA256": "3d9519765aa9784bd313a2279d6a570bae982675907d92940d67f6950c7febae",
+        "vttSHA256": "d96afdf40b0f5c9a733d60760b48c2661fe5f84bd9771855e5d53d64c4638d7a",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "HI-ask.mp4",
+        "poster": "HI-ask.jpg",
+        "captions": "HI-ask.vtt"
+      },
+      "talk": {
+        "locale": "HI",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.8,
+        "videoSHA256": "500eb108c52a399927cd61d4693ca1b767fff0e36528dfcb43d8b8acd8fcbe6a",
+        "posterSHA256": "0bb5bc3a53a9b96882034164a213842aed033c30bff2b6e0d1e5569e586fcdda",
+        "vttSHA256": "6ea0f4a43ac14e4548d503cebde3f42e54020f7b44a88b2a034350fad9b81944",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "सिम्युलेट की गई आवाज़। वास्तविक माइक्रोफ़ोन या बाहरी AI अनुरोध नहीं।",
+        "video": "HI-talk.mp4",
+        "poster": "HI-talk.jpg",
+        "captions": "HI-talk.vtt"
+      }
+    },
+    "BN": {
+      "ask": {
+        "locale": "BN",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.48,
+        "videoSHA256": "4854809266a47008fc1e29bffc66473f45c05a2da2046a796a410a891af901dc",
+        "posterSHA256": "27261e00966d219d467fdd30c38e701a7f2513e1e5b856015100068fdad3bca1",
+        "vttSHA256": "91e329879a22de671cca921b7cf8d9a2afd5ad17d9f6976eb9ec2260d2344bf5",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "BN-ask.mp4",
+        "poster": "BN-ask.jpg",
+        "captions": "BN-ask.vtt"
+      },
+      "talk": {
+        "locale": "BN",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.16,
+        "videoSHA256": "958dd617715ecadd8a6c1cc091d19dddc366bc3d4697dd4b2b54d507b2d00084",
+        "posterSHA256": "6685e3099001dcd2c6556da265701bf3427c5e036464ce949244ce8e010432ac",
+        "vttSHA256": "6ee22a6edd19fb9b5d00e0aeddcf189c38114b9194bb9b3b695dce474411e8f3",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "সিমুলেট করা কথন। বাস্তব মাইক্রোফোন বা বাহ্যিক AI অনুরোধ নেই।",
+        "video": "BN-talk.mp4",
+        "poster": "BN-talk.jpg",
+        "captions": "BN-talk.vtt"
+      }
+    },
+    "TR": {
+      "ask": {
+        "locale": "TR",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.8,
+        "videoSHA256": "47ed7478917d14948c0f8d499d106bfbce8cd194ee48b6653330f237987bbec3",
+        "posterSHA256": "5413db6e817135ac6a97ce194e96891a03c7dbe3f11f84ec57dfa47b8f131797",
+        "vttSHA256": "b62c4255848a85103e42ba90497d3e37705b93958543355fa698d7e93f463ded",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "TR-ask.mp4",
+        "poster": "TR-ask.jpg",
+        "captions": "TR-ask.vtt"
+      },
+      "talk": {
+        "locale": "TR",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.16,
+        "videoSHA256": "1b84a991d772fec2523ea2f148c092ee31fdde045f0cfc4f0712c57e35c7ce85",
+        "posterSHA256": "89e61a4d288ab39c12524931e66f1a0829552085f7cab01bd0a52604e28a9bf1",
+        "vttSHA256": "6342694bb74ab8669e25d155841952db6c51b690a02b1d3566c620ce922d3fc6",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Simüle edilmiş konuşma. Gerçek mikrofon veya harici AI isteği yok.",
+        "video": "TR-talk.mp4",
+        "poster": "TR-talk.jpg",
+        "captions": "TR-talk.vtt"
+      }
+    },
+    "PL": {
+      "ask": {
+        "locale": "PL",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.44,
+        "videoSHA256": "202773b9535ab29bbfd5b15e1f50e9b7766548d12fbf52dc04a0bc79f519aeb6",
+        "posterSHA256": "c91af52ec0b1ce9e7ac8e44ae16a404667555542cf8fe8d6a8ac6c04b3d387e3",
+        "vttSHA256": "545e167f51b53259b0f6e5b339617a6269f09dfca7a38d168790c83090de72c0",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "PL-ask.mp4",
+        "poster": "PL-ask.jpg",
+        "captions": "PL-ask.vtt"
+      },
+      "talk": {
+        "locale": "PL",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.8,
+        "videoSHA256": "6471121564903e31a1f75b9898b13b11d5279720142fbb032d2f6a7a096a1607",
+        "posterSHA256": "a6fba95d3509719a8041041dadda0e596f96c81f3e9e867cec95be625c72f4ff",
+        "vttSHA256": "0d372f7408d3ef67b20f60d2d67f306f6142fb9cf6e8dca33ac993b3708a080b",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Symulowana mowa. Bez prawdziwego mikrofonu ani zewnętrznych zapytań AI.",
+        "video": "PL-talk.mp4",
+        "poster": "PL-talk.jpg",
+        "captions": "PL-talk.vtt"
+      }
+    },
+    "SV": {
+      "ask": {
+        "locale": "SV",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.84,
+        "videoSHA256": "237bd31997631380428912f5a3662e4e6b2639a037bc4a35a435d3a54e8d65fc",
+        "posterSHA256": "7293b6980ebeba7c17f27f32f3eaa1f36cca8cd84f134204ce7eb0c7170331db",
+        "vttSHA256": "af86a4236f32c67dfaf8328d5aa20721bbf6390b084463f526c8ae68159ccbba",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "SV-ask.mp4",
+        "poster": "SV-ask.jpg",
+        "captions": "SV-ask.vtt"
+      },
+      "talk": {
+        "locale": "SV",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.16,
+        "videoSHA256": "978972cf36df353b48b5fc0e67e2b50a1fbc8a8453a50d8b4a18b40e8baf4f91",
+        "posterSHA256": "f33f8c30e7c2c24c5e472ab5f20107f4f9f8c27d7cb8ce0cc212978d04473c79",
+        "vttSHA256": "a8547d24599aa9f7d59ba85cdff7f7d70eb4d1c81519e919504747630b595a11",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Simulerat tal. Ingen riktig mikrofon eller extern AI-förfrågan.",
+        "video": "SV-talk.mp4",
+        "poster": "SV-talk.jpg",
+        "captions": "SV-talk.vtt"
+      }
+    },
+    "NO": {
+      "ask": {
+        "locale": "NO",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.44,
+        "videoSHA256": "57f9da0da5102cfb99f978aa41946f8aea8cfedc8746fd62d0d5550a864dd882",
+        "posterSHA256": "1325150a6d4399d328da2d5af5b989cd3b79b96a8a666ba4cac63b5864d8fc91",
+        "vttSHA256": "2c1b53699e719b0114f01879139ce7e1d7897c1f3c11d2bc31153d85b35d4bae",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "NO-ask.mp4",
+        "poster": "NO-ask.jpg",
+        "captions": "NO-ask.vtt"
+      },
+      "talk": {
+        "locale": "NO",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.68,
+        "videoSHA256": "94451eda8160b65bfe4d0a9a8d659ea9893e10f00e98940580e97be0f854baa9",
+        "posterSHA256": "6a1c046f69a3e46e4f07a263290580240d756ec2049b17e174d4299a58f72036",
+        "vttSHA256": "7be84d2ba58502a4f1c2bd2d3cc702f818ec74c67a345404bab41e3b1cbf741d",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Simulert tale. Ingen ekte mikrofon eller ekstern AI-forespørsel.",
+        "video": "NO-talk.mp4",
+        "poster": "NO-talk.jpg",
+        "captions": "NO-talk.vtt"
+      }
+    },
+    "DA": {
+      "ask": {
+        "locale": "DA",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.44,
+        "videoSHA256": "c04b29d64ceb88b731d50e8d66457ee62ef37de25f466f7f0ec1ffb6c22affcd",
+        "posterSHA256": "10a49445ad6b37004e636b50475023abbf0277488542f28117ec84187942e5f8",
+        "vttSHA256": "194104850b336371ccd639be1e299cb6d6e70873b852c959903fb54787074842",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "DA-ask.mp4",
+        "poster": "DA-ask.jpg",
+        "captions": "DA-ask.vtt"
+      },
+      "talk": {
+        "locale": "DA",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.8,
+        "videoSHA256": "84a50531bdbfc4873943e111fef04ba55c0dfd08da03d260f10e8eafbb49c252",
+        "posterSHA256": "a344d075f61f1e3d38ff104654dff9ee2b458f7176090f31e52586fce450e2bb",
+        "vttSHA256": "18da60cdd67ef48cbd48a6f5feabffbc055b853353f56bee571e7be13ca1ed2e",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Simuleret tale. Ingen rigtig mikrofon eller ekstern AI-anmodning.",
+        "video": "DA-talk.mp4",
+        "poster": "DA-talk.jpg",
+        "captions": "DA-talk.vtt"
+      }
+    },
+    "FI": {
+      "ask": {
+        "locale": "FI",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.52,
+        "videoSHA256": "95ae5a8d339b1540245c867c5e8bb35eb2fa3d3737ebe143d1669f753296bf4b",
+        "posterSHA256": "ca67838b22c5e9453f0276ef2bc9f6919b8bc1824321f5a3e21b25b38762c5cf",
+        "vttSHA256": "645eb5b32676c22848a1dcac1dcddd9d53403debdeac4e8bc1bbe6357db563ff",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "FI-ask.mp4",
+        "poster": "FI-ask.jpg",
+        "captions": "FI-ask.vtt"
+      },
+      "talk": {
+        "locale": "FI",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.16,
+        "videoSHA256": "1583a636682e667b4152a794623568cab7694bf11df60b26e4f7eef4981ce662",
+        "posterSHA256": "d47aab015179e6e323699b1842538c1c5eaf287a9d5393a3b90be9bbd07fd69f",
+        "vttSHA256": "08622cf550cabe0424eb566c1b66b28e19e57e141ecebcba550a5f487c32ad01",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Simuloitu puhe. Ei oikeaa mikrofonia eikä ulkoista AI-pyyntöä.",
+        "video": "FI-talk.mp4",
+        "poster": "FI-talk.jpg",
+        "captions": "FI-talk.vtt"
+      }
+    },
+    "HE": {
+      "ask": {
+        "locale": "HE",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.48,
+        "videoSHA256": "97a1694a48722e0e3a57b8f2ce07eb82748231481e6e6eb9c57701ce8f99057a",
+        "posterSHA256": "9890fda558d7057c3ea86fedbf11153362a522f92b6cb502266a1bd0c178df89",
+        "vttSHA256": "0890a66860e4ed490ec8c7f38f8c97e926b0665a9aa8d59a826b6a42290aa1e4",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "HE-ask.mp4",
+        "poster": "HE-ask.jpg",
+        "captions": "HE-ask.vtt"
+      },
+      "talk": {
+        "locale": "HE",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.16,
+        "videoSHA256": "b430146d154e7b0bfb76fce0ac4b7cf82752a5372b27a7588fcb509b39a8a64e",
+        "posterSHA256": "1887119b2f54cb2b90a326996d07c5bb3bf225150624ad06a1b7056cd28de772",
+        "vttSHA256": "92fe5a1cf311fe170726a65860e3012e86663d1fdc2ab9080f0d8a71fb762e1e",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "דיבור מדומה. ללא מיקרופון אמיתי או בקשת AI חיצונית.",
+        "video": "HE-talk.mp4",
+        "poster": "HE-talk.jpg",
+        "captions": "HE-talk.vtt"
+      }
+    },
+    "ID": {
+      "ask": {
+        "locale": "ID",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.48,
+        "videoSHA256": "ca0690ced194e6d77c61cc41c93e39cfc0581cbf2d9135968763e44af503a805",
+        "posterSHA256": "9820d919f816c2c9daa2d5d6c9f55b135dd8ec4a4402e73e696cc4da92c4f67c",
+        "vttSHA256": "e8203fe036c905c38390c224c947f3cedd801593db3768f0d83e2b96deea8a85",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "ID-ask.mp4",
+        "poster": "ID-ask.jpg",
+        "captions": "ID-ask.vtt"
+      },
+      "talk": {
+        "locale": "ID",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.76,
+        "videoSHA256": "160182d510d82693b306096612d3bd4baf1489cbed67fefeb2070cc31e8fe048",
+        "posterSHA256": "32d378cb4fd49f6e370e9813eacc069b619e207b20fefc5f64ce4fdea2328559",
+        "vttSHA256": "c878c1fefe2ab0ceb86356b25b8d451169207764e2086a38f24793eb43d5a51b",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Ucapan simulasi. Tanpa mikrofon nyata atau permintaan AI eksternal.",
+        "video": "ID-talk.mp4",
+        "poster": "ID-talk.jpg",
+        "captions": "ID-talk.vtt"
+      }
+    },
+    "MS": {
+      "ask": {
+        "locale": "MS",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.44,
+        "videoSHA256": "b1b3febac074720af98b0acb74a63bae0bf7816ee3d031d3eb952fee153e3990",
+        "posterSHA256": "ec9f8d21df0f8bb2658cd97bdd779d0df8fa428edb5b580bab6fca313480ce35",
+        "vttSHA256": "57604bb033715423c4cc0306d40684a7a801fcf20d5820bde582299c596dd2ba",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "MS-ask.mp4",
+        "poster": "MS-ask.jpg",
+        "captions": "MS-ask.vtt"
+      },
+      "talk": {
+        "locale": "MS",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.8,
+        "videoSHA256": "0978335c5ba3bc8e8b3d7215cec6744ddc407b8239abf8daeaed3122fdbbf306",
+        "posterSHA256": "1d49ddc6d8cc5e420c5894c437f988b7d805a81b2ac1df5ea94d82a3e6795a72",
+        "vttSHA256": "5192ff40e4f3aa8fa12333771fd8f344f26f5b3d12f2e3add563f97fbba1654e",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Pertuturan simulasi. Tiada mikrofon sebenar atau permintaan AI luaran.",
+        "video": "MS-talk.mp4",
+        "poster": "MS-talk.jpg",
+        "captions": "MS-talk.vtt"
+      }
+    },
+    "TH": {
+      "ask": {
+        "locale": "TH",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.52,
+        "videoSHA256": "4b8812980c6a6fbb6c6ca16c358a65d35d350157e8caff61c9888b50ce66fa25",
+        "posterSHA256": "455e937e4bc2ad2909c0e2bda17821f85de199f20ad859d911fe93d4de226837",
+        "vttSHA256": "d2b5119c1dbd599cd68b8aa96131f84003fca685ec79693213953522c8488591",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "TH-ask.mp4",
+        "poster": "TH-ask.jpg",
+        "captions": "TH-ask.vtt"
+      },
+      "talk": {
+        "locale": "TH",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.12,
+        "videoSHA256": "e1e7e9c942fb49d05cfca327ad6d62ee0df4af0a85c8b31da2da1d59fd2604a1",
+        "posterSHA256": "f6370fc3f59350c836f21d1d423f4021cadf7d7e3618304eed9a9346950f8534",
+        "vttSHA256": "21e88f5e4233f32c308db5ad449063bd2232ebec799ab7738ec52bfca6ce80ed",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "เสียงพูดจำลอง ไม่ใช้ไมโครโฟนจริงหรือคำขอ AI ภายนอก",
+        "video": "TH-talk.mp4",
+        "poster": "TH-talk.jpg",
+        "captions": "TH-talk.vtt"
+      }
+    },
+    "VI": {
+      "ask": {
+        "locale": "VI",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.8,
+        "videoSHA256": "e88987b6cd05aea7bfa2353070ec082f62d3f54a9f9589a371152bc504953fe1",
+        "posterSHA256": "62b26cb6944c2aca623fb494f529a93189f8d3cf1a0b6f17c63d7e996b9424c3",
+        "vttSHA256": "12b14fc214cdc36e5e7498151b8a072efd5aa01d90da1c2aa5014162ff3dd04b",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "VI-ask.mp4",
+        "poster": "VI-ask.jpg",
+        "captions": "VI-ask.vtt"
+      },
+      "talk": {
+        "locale": "VI",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.12,
+        "videoSHA256": "5e5e3313be6bcb39d8be22018e3c0a113c37d14fb8fd5a36c683ab720d358a71",
+        "posterSHA256": "70306fa7734ca8be8539d501200ef35546063cd04b964cca297da75497c98f76",
+        "vttSHA256": "cd24c284a96a877ee13ea05bf579e937fe1d5f2b24059d3d0a674c2f7d97737e",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Giọng nói mô phỏng. Không dùng micrô thật hoặc gửi yêu cầu AI bên ngoài.",
+        "video": "VI-talk.mp4",
+        "poster": "VI-talk.jpg",
+        "captions": "VI-talk.vtt"
+      }
+    },
+    "UK": {
+      "ask": {
+        "locale": "UK",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.44,
+        "videoSHA256": "d0492fa3dff3b252d87d18b913459bf94a7a7bfb278e59c34d7064a9006563b0",
+        "posterSHA256": "4496168a4ef7cf1fb1aa090f3baefee2dafcdb9f7f9ad5a9be359bd7eb6c2c11",
+        "vttSHA256": "310d4743a0db90ec0e1bc4db0277105695c3f384bbbe2091df23476db39a9087",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "UK-ask.mp4",
+        "poster": "UK-ask.jpg",
+        "captions": "UK-ask.vtt"
+      },
+      "talk": {
+        "locale": "UK",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.16,
+        "videoSHA256": "42e0e0c7fd54c041769e19d2993d0b3616f743e1aef1512682a1b1fd0b5699e1",
+        "posterSHA256": "5de05dcf14bfdab6a85c3d0918197bfc2e5a9e5fbc6bb5960ab28e9b6b6e91f0",
+        "vttSHA256": "86acfdce327f2608ffeea9cfac739d0c18d5483bca6418a0f6c2a61010513db9",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Імітація мовлення. Без справжнього мікрофона чи зовнішнього запиту до ШІ.",
+        "video": "UK-talk.mp4",
+        "poster": "UK-talk.jpg",
+        "captions": "UK-talk.vtt"
+      }
+    },
+    "CS": {
+      "ask": {
+        "locale": "CS",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.44,
+        "videoSHA256": "e72a2585385d7bbcd812724142a1349e607ce1de4a6b919d1a6293cb088a4adc",
+        "posterSHA256": "3adb47d6236f1e42a6ca5ee9578b3bf6402d27cc24e643d6ffecbe0d10cf3efd",
+        "vttSHA256": "84ad566b489eba17ccf303593e93802bcbb00c9944e2c2b0bfa86a2cd36f21b7",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "CS-ask.mp4",
+        "poster": "CS-ask.jpg",
+        "captions": "CS-ask.vtt"
+      },
+      "talk": {
+        "locale": "CS",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.16,
+        "videoSHA256": "dfdc8bd8c3ff06974928ca53bd0fcb46071aa403cf08ee97ad52b09ba6ab79ab",
+        "posterSHA256": "31bf5ee9e73f2e335b2a29c6b6c88777bb023634e7e05817e387a44b6a4001f0",
+        "vttSHA256": "edf51b743796aad9911a8b40e323912803b79adb51b11b0cb34a3cb186361b0a",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Simulovaná řeč. Bez skutečného mikrofonu nebo externího požadavku AI.",
+        "video": "CS-talk.mp4",
+        "poster": "CS-talk.jpg",
+        "captions": "CS-talk.vtt"
+      }
+    },
+    "RO": {
+      "ask": {
+        "locale": "RO",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.48,
+        "videoSHA256": "bb7ca4ef3c7371c787bf8bbdd6c620c1aa81198383ba099197161323b210528f",
+        "posterSHA256": "9386ea2edfbe502732d8b5abf148e0125121eed22908ab5cd59a0e4859764e18",
+        "vttSHA256": "0a58c41d73248dc155117a06e8b4b5d02d30843e0d4e577e1ca86c577116ebfd",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "RO-ask.mp4",
+        "poster": "RO-ask.jpg",
+        "captions": "RO-ask.vtt"
+      },
+      "talk": {
+        "locale": "RO",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.84,
+        "videoSHA256": "d033db37d94adf751ae8effc2e768a103d03daf12c8d57fb78af45721720c42a",
+        "posterSHA256": "ec63c9a7c78f9e6ebcc12927d5a0b6ada4e7aa3426b0f880f63212c05aa31d97",
+        "vttSHA256": "a64cf4ca864fa79fb45a9e3c191147b1d5990fcd9873dce458e2c16a484f7235",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Vorbire simulată. Fără microfon real sau solicitare AI externă.",
+        "video": "RO-talk.mp4",
+        "poster": "RO-talk.jpg",
+        "captions": "RO-talk.vtt"
+      }
+    },
+    "HU": {
+      "ask": {
+        "locale": "HU",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.76,
+        "videoSHA256": "0dc8e2904bdb3f71e5f940b73a47579b92e561f4063b2659b7ebcce121c57634",
+        "posterSHA256": "a8fb2c8c0f9b760272132c4898f7b24a2c08742a1138c8831ee045ed318c80b0",
+        "vttSHA256": "829797ff16f64b7e87027a11f2e24f5adc84914c2da9a4b6ffe3d731303fcd79",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "HU-ask.mp4",
+        "poster": "HU-ask.jpg",
+        "captions": "HU-ask.vtt"
+      },
+      "talk": {
+        "locale": "HU",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.76,
+        "videoSHA256": "c9c6bbc2cf20794a45b5ab695f88bc88d903b3aa5eb4cecdc88d5be2442fb564",
+        "posterSHA256": "2f62cc037bf0200d44760e9f4521d4f4c7d0a4d37208b7360fe41a21264a9c30",
+        "vttSHA256": "73ad34e4f1a3f0408fffa5b82fb561100ab6fb57e031c8c1e7be78ea7fe8b4c7",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Szimulált beszéd. Nincs valódi mikrofon vagy külső AI-kérés.",
+        "video": "HU-talk.mp4",
+        "poster": "HU-talk.jpg",
+        "captions": "HU-talk.vtt"
+      }
+    },
+    "SK": {
+      "ask": {
+        "locale": "SK",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.48,
+        "videoSHA256": "b35bc0c10c11abca861fda0568a84be57a677b1da5d3a421c0ab4a22d83fc103",
+        "posterSHA256": "93c5a83433f4ec787e4d029209c21ad957cabce8179cc46b55b708bd4b765562",
+        "vttSHA256": "945aef02ce2ce36d9d95ccc08db9160766f003a739e374b57db64864e4b3caea",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "SK-ask.mp4",
+        "poster": "SK-ask.jpg",
+        "captions": "SK-ask.vtt"
+      },
+      "talk": {
+        "locale": "SK",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.84,
+        "videoSHA256": "cb00e84621e74edc0578f3efeb090d154eba92711e13306e94d0c460a9193275",
+        "posterSHA256": "a197ceb23aafd4a46f8cc97aeac9616578e60034258889b06559e0392b910f8d",
+        "vttSHA256": "5876861a043f01e9a47d019c1b7bee13eb278933480aeef713f6e892e020af22",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Simulovaná reč. Bez skutočného mikrofónu alebo externej požiadavky AI.",
+        "video": "SK-talk.mp4",
+        "poster": "SK-talk.jpg",
+        "captions": "SK-talk.vtt"
+      }
+    },
+    "HR": {
+      "ask": {
+        "locale": "HR",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.48,
+        "videoSHA256": "974c5e3317cfc691a22a664b5d39ec0168814bd03e9ef23f9c5433ecd1dbfe54",
+        "posterSHA256": "2af5ce2867e36e8b099c75c648fd893f0090d37fc33349df989c7cc9f8433d62",
+        "vttSHA256": "08dadd10f7546f2e596b020fa847da29ab3e9552d61afd7a35bc28f9182bfe45",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "HR-ask.mp4",
+        "poster": "HR-ask.jpg",
+        "captions": "HR-ask.vtt"
+      },
+      "talk": {
+        "locale": "HR",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.84,
+        "videoSHA256": "f2f97abc853c2c4a55890d42301b452aa5e2c84b495d98e5b87319d37ebfef08",
+        "posterSHA256": "8642bcfd789c0bd5367898b95d61d0dfdc8d52626927ac4c1e8ca4b6e3a124f1",
+        "vttSHA256": "1ff17effd3ad880afed21656d367d0904feef49d12617cb7aeda08d857d1db6c",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Simulirani govor. Bez pravog mikrofona ili vanjskog AI zahtjeva.",
+        "video": "HR-talk.mp4",
+        "poster": "HR-talk.jpg",
+        "captions": "HR-talk.vtt"
+      }
+    },
+    "CA": {
+      "ask": {
+        "locale": "CA",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.76,
+        "videoSHA256": "b5505cca593c61fc8dd3a3f34a074a1c8910ef7737bcf3c74c1d796e36b9384f",
+        "posterSHA256": "c469142362f5685eb8f6c23744af96d1cf12cd0edbeca9db57fa833f0b185eec",
+        "vttSHA256": "67e67fe1d0e2c54a355c27616ba67238e0eaf139a63ca9262635656968e71222",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "CA-ask.mp4",
+        "poster": "CA-ask.jpg",
+        "captions": "CA-ask.vtt"
+      },
+      "talk": {
+        "locale": "CA",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.16,
+        "videoSHA256": "1373486e1071b0101119ccf3aa56875f7d7f3f164a4f1563e4ce5b1001131e0e",
+        "posterSHA256": "3e5ea64bdecb6b84a13475013c8a9c0bfb5234d84520827eb12d6cbababa5d9c",
+        "vttSHA256": "e76389fe4e24b9d53b62cf08a075b34e6ffb5f63e90b3935449569781b8d1e89",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Veu simulada. Sense micròfon real ni sol·licitud d’IA externa.",
+        "video": "CA-talk.mp4",
+        "poster": "CA-talk.jpg",
+        "captions": "CA-talk.vtt"
+      }
+    },
+    "AF": {
+      "ask": {
+        "locale": "AF",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.48,
+        "videoSHA256": "487d408deac302c321dce725ac11db7b97cf449b99920366eefa0f7b1b25ff5c",
+        "posterSHA256": "b6a49520b787e8cee035bda6629913ca11ee208e568db729a2f6178ebd84b575",
+        "vttSHA256": "a4de3402e93c71d2958cc5298c3b7091e95463745be5d857e9f6ab51b1b6b2cf",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "AF-ask.mp4",
+        "poster": "AF-ask.jpg",
+        "captions": "AF-ask.vtt"
+      },
+      "talk": {
+        "locale": "AF",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.84,
+        "videoSHA256": "240fa25caeea0a26b42e50b7f3923679bde997d2f72b875ea7f2f221072b3113",
+        "posterSHA256": "1c977ac38eec7e0d2492fbe2a3719b88f266fa6c2074bb2daffdd5ae81d7db8c",
+        "vttSHA256": "6d4bf661b68ff611df1e56f995fad2f6ac71e4213e765836f06099be2ac493cd",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Gesimuleerde spraak. Geen regte mikrofoon of eksterne KI-versoek nie.",
+        "video": "AF-talk.mp4",
+        "poster": "AF-talk.jpg",
+        "captions": "AF-talk.vtt"
+      }
+    },
+    "SW": {
+      "ask": {
+        "locale": "SW",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.44,
+        "videoSHA256": "f6857837b400d3ecac20ebdc374dee39b80e23fbf0e9bc6c5581e54b955716b4",
+        "posterSHA256": "91a20e8a79af768f24f5f9b5f9543918b55391a2640c3d20da6ec7e7097d8d2f",
+        "vttSHA256": "2738c3dbddb6a5657ac88d7e19a25b84da9a069e2bf1fdb2363cad4b4a10ffd1",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "SW-ask.mp4",
+        "poster": "SW-ask.jpg",
+        "captions": "SW-ask.vtt"
+      },
+      "talk": {
+        "locale": "SW",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.8,
+        "videoSHA256": "836f1597526ac4850c0dfed403e76fa8a9778ab30804d5dfc7d3fdd4db1e894a",
+        "posterSHA256": "7473169c9d67a129134adb31ba7da8f98bc05f629777c9b25e1d82d15e444674",
+        "vttSHA256": "acccbca3cf807426bef9678223a5c35bc7c959b29de310cd7747c8967ab986e9",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Usemi wa kuigiza. Hakuna maikrofoni halisi au ombi la AI la nje.",
+        "video": "SW-talk.mp4",
+        "poster": "SW-talk.jpg",
+        "captions": "SW-talk.vtt"
+      }
+    },
+    "HA": {
+      "ask": {
+        "locale": "HA",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.48,
+        "videoSHA256": "94eb98e8364d60d5d2e2539b6f8c5c2627fd5d0bfb1a9f0370cb7babdc3ed466",
+        "posterSHA256": "bd0b2301e2e885ee8c0543125537ce803d03bf54355d68b7063098a87f61366e",
+        "vttSHA256": "27f81200c577655abcf24f93490a3e817ccd9b83427ad468bdb48738fb35d3d5",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "HA-ask.mp4",
+        "poster": "HA-ask.jpg",
+        "captions": "HA-ask.vtt"
+      },
+      "talk": {
+        "locale": "HA",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 17.84,
+        "videoSHA256": "1c0a0b527b647f22215083aab2653ff02cda272292a3ba36d49d0eab9bb93ee6",
+        "posterSHA256": "3b356ac4ad9f4d0347610cb6395a78de516a8829de2dad9dedf313744e110ff5",
+        "vttSHA256": "9e4366b5cf71c0666d3f2ad9cd64db9a7bf58300dbbdf7eca9dacf51a249c6f0",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "Magana ta kwaikwayo. Babu makirufo na gaske ko buƙatar AI ta waje.",
+        "video": "HA-talk.mp4",
+        "poster": "HA-talk.jpg",
+        "captions": "HA-talk.vtt"
+      }
+    },
+    "AM": {
+      "ask": {
+        "locale": "AM",
+        "kind": "ask",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": false,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Two explicit selected providers retained, single prompt",
+          "Selected provider actual copy confirmation and return, no automatic provider call",
+          "First illustrative response inserted optionally",
+          "Next selected AI Send retains exact draft",
+          "Compare optional after two illustrative replies, no AI response generated"
+        ],
+        "durationSeconds": 23.48,
+        "videoSHA256": "9bb27f389d038823ebd4f8164851df9784722fcfa0131809e060063683b37049",
+        "posterSHA256": "bf9f82c3494d2e4a1ab7a325aae868ce4c4b1b9ad27451ee691af851fbbbaa20",
+        "vttSHA256": "55eff577adb11fad346bf2e1e99c0979901f9bdf1ab8b473c7eaf29f423fc5a3",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "video": "AM-ask.mp4",
+        "poster": "AM-ask.jpg",
+        "captions": "AM-ask.vtt"
+      },
+      "talk": {
+        "locale": "AM",
+        "kind": "talk",
+        "sourceCommit": "761a9a30627b65a5207bd6751eef875629171aef",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "sampleOnly": true,
+        "externalAIRequests": 0,
+        "simulatedSpeech": true,
+        "externalRequestsBlocked": [],
+        "actualControlAssertions": [
+          "Actual consent before synthetic speech",
+          "Simulated speech inserted, Stop preserved selected field",
+          "Unavailable recovery focuses same field, preserves text, no real mic"
+        ],
+        "durationSeconds": 18.04,
+        "videoSHA256": "6b3253b8c5d805f3e0fdc1bbff99bdf30d50002398dfdb978f2590fe4acd7044",
+        "posterSHA256": "0e21bf2d8c38d473db9979069ab74187ccaae94e39be1bdc81fbba828a24f1d2",
+        "vttSHA256": "5f2c0b94ca8a0f5567bbaae463000609bffdf3a904addbeb7fc326737335205c",
+        "fixtureProtocol": "Exact frozen release candidate; simulated speech and input replies; no external provider network or real microphone",
+        "errors": [],
+        "localizedSimulationNotice": "የተመሰለ ንግግር። እውነተኛ ማይክሮፎን ወይም ውጫዊ የAI ጥያቄ የለም።",
+        "video": "AM-talk.mp4",
+        "poster": "AM-talk.jpg",
+        "captions": "AM-talk.vtt"
+      }
+    }
+  }
+}
