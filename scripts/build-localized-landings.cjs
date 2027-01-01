@@ -33,7 +33,7 @@ function insert(s,start,end,content){const rx=new RegExp('<!-- '+start+' -->[\\s
 let home=read('index.html');home=home.replace(/AI Work — coming soon/g,workActive.EN.title);home=insert(home,'PG_HREFLANG_START','PG_HREFLANG_END',alternates);home=insert(home,'PG_LOCALE_DIRECTORY_START','PG_LOCALE_DIRECTORY_END',homeLinks);home=insert(home,'PG_WEB_PREVIEW_START','PG_WEB_PREVIEW_END',preview.callout('EN'));write('index.html',home);
 for(const {code} of LANGS){if(code==='EN')continue;
  const v=story[code],l=labels[code],c=compact[code],p=policy[code],rtl=['AR','HE'].includes(code),lang=tag(code),url=href(code);
- const desc=v[1]+' '+c[1],back='../../?lang='+code,store='https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&ct=pg-product-site&mt=8';
+ const desc=require('./meta-description-context.cjs').landing(code,v,c),back='../../?lang='+code,store='https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&ct=pg-product-site&mt=8';
  const title=v[1]+' | Poly-Glot';
  const web=webCopy[code],webFaq=[[web.faqDevice,"Windows · Android · Linux · Chromebook. "+web.noApple+" "+web.region],[web.faqPrice,web.terms+" "+web.separate],[web.faqCompare,web.faqManual+" "+web.valueCompare]];
  const tp=chatWindow._pgChatI18n.getTopics(code),guideLinks=['_compare','_templates','_mcpSetup'].map((key,i)=>'<a href="../../'+['compare-ai-tools.html','prompt-templates.html','mcp-integrations.html'][i]+'?lang='+code+'">'+e(tp[key])+'</a>').join(' · ');
