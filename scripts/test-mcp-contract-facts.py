@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def read(p):return (ROOT/p).read_text()
 facts=json.loads(re.search(r'const facts=(.+);',read('assets/js/mcp-contract-facts.js')).group(1))
 v=facts['runtimeVersion'];r=facts['registryVersion']
-assert v!=r, 'Snapshot explicitly distinguishes independent registry and runtime; confirm both before changing'
+assert (v,r)==('1.12.1','1.12.1'), 'Independently verified runtime and latest registry release; both currently match'
 assert facts['toolsCount']==len(set(facts['toolNames']))==17
 assert {'prepare_work','review_work'}<=set(facts['toolNames'])
 assert facts['templateCount']==2075 and facts['languageCount']==38
@@ -35,4 +35,4 @@ for p in ['index.html','connect.html','compare-ai-tools.html','mcp-integrations.
  s=read(p);assert s.index('mcp-contract-facts.js')<s.index('work-mode-docs.js')
 live=read('scripts/test-mcp-live-access.py');assert "health['version']==facts['runtimeVersion']" in live and "registry['version']==facts['registryVersion']" in live
 assert "mode['enum']==[facts['executionMode']['default'],facts['executionMode']['optional']]" in live
-print('PASS offline MCP contract: exact current distinct versions, 76 localized count rows, 38 localized mode summaries, 17 tool IDs, both human/LLM docs and rendering hooks.')
+print('PASS offline MCP contract: exact current independently verified versions, 76 localized count rows, 38 localized mode summaries, 17 tool IDs, both human/LLM docs and rendering hooks.')
