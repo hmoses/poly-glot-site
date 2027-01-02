@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "rész (a meglévő meta címkék után, ~line 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "A szerver ugyanarra a termelési végpontra csatlakoztatható.A menü pontos neve kliensenként változik.",
-  "site:hmoses.github.io/poly-glot-site/": "weboldal:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "weboldal:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "A template. itt van a gyorsaságod:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

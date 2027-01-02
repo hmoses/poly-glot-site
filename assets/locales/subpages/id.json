@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "bagian (sebenarnya setelah tag meta yang ada, ~line 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "Server dapat terhubung ke titik akhir produksi yang sama. nama menu yang tepat bervariasi per klien.",
-  "site:hmoses.github.io/poly-glot-site/": "situs:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "situs:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "Berikut ini adalah langkah Anda:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

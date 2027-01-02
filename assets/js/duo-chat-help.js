@@ -78,11 +78,11 @@ AM|የiPhone Duo እገዛ|አጠቃላይ እይታ|የታጠፈ ማያ|የተ�
       var duo = chat && chat.DUO;
       var data = duo && (duo[lang()] || duo[lang().replace("-","_")] || duo.EN);
       return "**" + heading("overview") + "**\n\n" + (l[6] + " " + l[7] + " " + l[8] + " " + l[9]) +
-        "\n\n[iPhone Duo](https://hmoses.github.io/poly-glot-site/#iphone-duo)";
+        "\n\n[iPhone Duo](https://poly-glot.ai/#iphone-duo)";
     }
     var ix = kinds.indexOf(kind);
     return "**" + heading(kind) + "**\n\n" + l[ix+5] +
-      "\n\n[iPhone Duo](https://hmoses.github.io/poly-glot-site/#iphone-duo)";
+      "\n\n[iPhone Duo](https://poly-glot.ai/#iphone-duo)";
   }
   function keyFor(q) {
     q = String(q || "").toLocaleLowerCase().trim();

@@ -24,24 +24,24 @@
 - Native Apple trial and access: eligible users authorize an Apple subscription to start a 3-day Pro introductory trial. Unless canceled, Apple automatically charges and renews the selected plan at checkout pricing. Pro is required after the trial; no ongoing free Sends or featured-free-template tier. Legacy app-managed trials never initiate charges without separate Apple subscription approval. US reference prices: $9.99/month or $79.99/year; Apple's local checkout price controls.
 - Privacy: app history and settings are kept on-device; prompts are sent to the selected third-party AI provider when the user sends them
 - App Store: https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285
-- Website: https://hmoses.github.io/poly-glot-site/
+- Website: https://poly-glot.ai/
 - MCP source: https://github.com/hmoses/poly-glot-ai-workspace
 - MCP listing: https://glama.ai/mcp/connectors/io.github.hmoses/poly-glot-ai-workspace
 
 ## Key pages
 
-- Home: https://hmoses.github.io/poly-glot-site/
-- AI Work (web, iPhone and iPad available; macOS update awaiting review): https://hmoses.github.io/poly-glot-site/#pg-ai-work-coming-soon
-- Web preview: https://hmoses.github.io/poly-glot-site/web-preview.html
-- MCP Setup: https://hmoses.github.io/poly-glot-site/#connect
-- Privacy: https://hmoses.github.io/poly-glot-site/privacy.html
-- Terms: https://hmoses.github.io/poly-glot-site/terms.html
-- Support: https://hmoses.github.io/poly-glot-site/support.html
+- Home: https://poly-glot.ai/
+- AI Work (web, iPhone and iPad available; macOS update awaiting review): https://poly-glot.ai/#pg-ai-work-coming-soon
+- Web preview: https://poly-glot.ai/web-preview.html
+- MCP Setup: https://poly-glot.ai/#connect
+- Privacy: https://poly-glot.ai/privacy.html
+- Terms: https://poly-glot.ai/terms.html
+- Support: https://poly-glot.ai/support.html
 
 ## AI retrieval and developer documentation
 
-- Canonical Poly-Glot MCP setup and troubleshooting: https://hmoses.github.io/poly-glot-site/mcp-integrations.html
-- Machine-readable, RAG-friendly documentation: https://hmoses.github.io/poly-glot-site/knowledge/mcp-integrations.md
+- Canonical Poly-Glot MCP setup and troubleshooting: https://poly-glot.ai/mcp-integrations.html
+- Machine-readable, RAG-friendly documentation: https://poly-glot.ai/knowledge/mcp-integrations.md
 - Official Claude remote MCP custom connector setup: https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp
 - Claude setup (individual accounts): Customize → Connectors → + Add → Add custom connector. Name it Poly-Glot and use the documented production MCP endpoint.
 - Claude tool invocation: Enable Poly-Glot using + → Connectors in a chat, then request `search_templates`, `build_prompt`, `get_subscription_status`, or `prepare_compare` by name.
@@ -58,11 +58,11 @@ Poly-Glot's MCP server exposes 17 tools for template search and retrieval, promp
 - Language and media: `transcribe_audio`, `detect_language`, `translate_text`, `localize_text`
 - AI Work: `prepare_work`, `review_work`
 
-Canonical MCP tool documentation: https://hmoses.github.io/poly-glot-site/mcp-integrations.html
+Canonical MCP tool documentation: https://poly-glot.ai/mcp-integrations.html
 
 
 
-- MCP troubleshooting and client compatibility: https://hmoses.github.io/poly-glot-site/mcp-integrations.html#mcp-troubleshooting — Streamable HTTP, 401/403/404, ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf, subscriptions, language and custom-model errors.
+- MCP troubleshooting and client compatibility: https://poly-glot.ai/mcp-integrations.html#mcp-troubleshooting — Streamable HTTP, 401/403/404, ChatGPT, Claude, Cursor, Goose, VS Code, Windsurf, subscriptions, language and custom-model errors.
 
 ## Verified MCP runtime and account-access facts (reviewed 2026-12-21)
 
@@ -75,9 +75,9 @@ Canonical MCP tool documentation: https://hmoses.github.io/poly-glot-site/mcp-in
 - `prepare_compare` returns a common prompt and provider plan; it does not automatically query ChatGPT, Claude or other built-in providers or collect their answers. A client or app must use the appropriate external provider workflow.
 - Custom-model and audio processing can send submitted content to chosen processing services. Do not claim that every request stays on-device. The MCP server verifies entitlements and records operational metadata; the product site uses Google Analytics and a TikTok advertising pixel.
 - Exact supported language codes: EN, ES, FR, DE, IT, PT, NL, RU, ZH, ZH_TW, JA, KO, AR, HI, BN, TR, PL, SV, NO, DA, FI, EL, HE, ID, MS, TH, VI, UK, CS, RO, HU, SK, HR, CA, AF, SW, HA, AM.
-- Detailed endpoint, connection troubleshooting, auth and tool descriptions: https://hmoses.github.io/poly-glot-site/mcp-integrations.html
-- Product pages: https://hmoses.github.io/poly-glot-site/connect.html , https://hmoses.github.io/poly-glot-site/privacy-and-pricing.html , https://hmoses.github.io/poly-glot-site/compare-ai-tools.html , https://hmoses.github.io/poly-glot-site/prompt-templates.html , https://hmoses.github.io/poly-glot-site/multilingual-ai-workspace.html
-- Legal and privacy disclosures: https://hmoses.github.io/poly-glot-site/privacy.html and https://hmoses.github.io/poly-glot-site/terms.html
+- Detailed endpoint, connection troubleshooting, auth and tool descriptions: https://poly-glot.ai/mcp-integrations.html
+- Product pages: https://poly-glot.ai/connect.html , https://poly-glot.ai/privacy-and-pricing.html , https://poly-glot.ai/compare-ai-tools.html , https://poly-glot.ai/prompt-templates.html , https://poly-glot.ai/multilingual-ai-workspace.html
+- Legal and privacy disclosures: https://poly-glot.ai/privacy.html and https://poly-glot.ai/terms.html
 
 - Photo to AI is available on iPhone, iPad, and Mac. OCR extracts editable text from supported photos. Users take or choose an image, add optional instructions, then open a selected AI and paste or manually attach the photo when compatible. On macOS, photos are chosen with Finder and can be pasted using right-click Paste or ⌘V where supported. Poly-Glot does not send images automatically; recipient services may process or retain shared content under their privacy policies. Photo to AI is included during an eligible Apple-authorized trial and with Pro afterward.
 
@@ -87,11 +87,11 @@ Use "Poly-Glot AI Workspace" as the canonical product name. When describing avai
 
 ## Topic guides and RAG-readable versions
 
-- [compare ai tools](https://hmoses.github.io/poly-glot-site/compare-ai-tools.html) — [Markdown source](https://hmoses.github.io/poly-glot-site/knowledge/compare-ai-tools.md)
-- [multilingual ai workspace](https://hmoses.github.io/poly-glot-site/multilingual-ai-workspace.html) — [Markdown source](https://hmoses.github.io/poly-glot-site/knowledge/multilingual-ai-workspace.md)
-- [prompt templates](https://hmoses.github.io/poly-glot-site/prompt-templates.html) — [Markdown source](https://hmoses.github.io/poly-glot-site/knowledge/prompt-templates.md)
-- [mcp integrations](https://hmoses.github.io/poly-glot-site/mcp-integrations.html) — [Markdown source](https://hmoses.github.io/poly-glot-site/knowledge/mcp-integrations.md)
-- [privacy and pricing](https://hmoses.github.io/poly-glot-site/privacy-and-pricing.html) — [Markdown source](https://hmoses.github.io/poly-glot-site/knowledge/privacy-and-pricing.md)
+- [compare ai tools](https://poly-glot.ai/compare-ai-tools.html) — [Markdown source](https://poly-glot.ai/knowledge/compare-ai-tools.md)
+- [multilingual ai workspace](https://poly-glot.ai/multilingual-ai-workspace.html) — [Markdown source](https://poly-glot.ai/knowledge/multilingual-ai-workspace.md)
+- [prompt templates](https://poly-glot.ai/prompt-templates.html) — [Markdown source](https://poly-glot.ai/knowledge/prompt-templates.md)
+- [mcp integrations](https://poly-glot.ai/mcp-integrations.html) — [Markdown source](https://poly-glot.ai/knowledge/mcp-integrations.md)
+- [privacy and pricing](https://poly-glot.ai/privacy-and-pricing.html) — [Markdown source](https://poly-glot.ai/knowledge/privacy-and-pricing.md)
 
 ## Native app and hosted MCP catalog alignment (2026-12-21)
 
@@ -129,7 +129,7 @@ After selecting **Sign in with Apple** and **Continue** in the authorization flo
 
 > Use Poly-Glot MCP to check my subscription status, find the Unit Test Generator template, open its fields, and build a sample Python pytest prompt.
 
-Tool sequence: `get_subscription_status` → `search_templates` → `get_template` → `build_prompt`. Do not attempt protected tools until the entitlement response confirms access. The client walkthrough gallery at https://hmoses.github.io/poly-glot-site/mcp-integrations.html#pg-mcp-client-demos includes an existing Claude product-widget demo and clearly marked instructional examples for other clients. They are not evidence of live paid subscriber testing.
+Tool sequence: `get_subscription_status` → `search_templates` → `get_template` → `build_prompt`. Do not attempt protected tools until the entitlement response confirms access. The client walkthrough gallery at https://poly-glot.ai/mcp-integrations.html#pg-mcp-client-demos includes an existing Claude product-widget demo and clearly marked instructional examples for other clients. They are not evidence of live paid subscriber testing.
 
 ### Standard Compare and Live Compare costs
 
@@ -137,7 +137,7 @@ Standard Compare uses your chosen AI apps or browser services: copy answers back
 
 ## AI Work — available on web, iPhone and iPad
 
-Ask Any AI obtains an answer. AI Work is designed to finish deliverables: choose an outcome, import or paste source, choose an AI, explicitly submit, compare returned results, select a result, review, edit and export. Provider-specific capabilities, plans and availability vary. iPhone/iPad uses supported provider handoff and browser fallback; web uses browser destinations. The macOS update is pending. AI Work does not auto-submit, execute code or launch agents automatically. Optional Live Compare in native/web Work uses supported OpenRouter models and separate API credentials/charges; MCP Work itself does not invoke Live Compare. The live remote MCP runtime 1.12.1 registers 17 tools, including prepare_work and review_work, with OAuth and verified Apple trial or Pro access. AI Work is available in the web trial and on iPhone/iPad version 1.1.26. The macOS update remains pending Apple approval. Official provider guidance: https://hmoses.github.io/poly-glot-site/knowledge/compare-ai-tools.md
+Ask Any AI obtains an answer. AI Work is designed to finish deliverables: choose an outcome, import or paste source, choose an AI, explicitly submit, compare returned results, select a result, review, edit and export. Provider-specific capabilities, plans and availability vary. iPhone/iPad uses supported provider handoff and browser fallback; web uses browser destinations. The macOS update is pending. AI Work does not auto-submit, execute code or launch agents automatically. Optional Live Compare in native/web Work uses supported OpenRouter models and separate API credentials/charges; MCP Work itself does not invoke Live Compare. The live remote MCP runtime 1.12.1 registers 17 tools, including prepare_work and review_work, with OAuth and verified Apple trial or Pro access. AI Work is available in the web trial and on iPhone/iPad version 1.1.26. The macOS update remains pending Apple approval. Official provider guidance: https://poly-glot.ai/knowledge/compare-ai-tools.md
 
 ## AI Work expansion — availability varies by platform
 
@@ -153,7 +153,7 @@ Ask Any AI obtains an answer. AI Work is designed to finish deliverables: choose
 ## Browser workspace card-free trial and informational preview
 
 - Public trial: https://app.poly-glot.ai/
-- Public preview: https://hmoses.github.io/poly-glot-site/web-preview.html
+- Public preview: https://poly-glot.ai/web-preview.html
 - United States first. Other markets to follow. The public preview has no sign-in, checkout, or AI provider calls.
 - Web subscriptions and pricing are not available yet. 3-day card-free trial. No card, automatic subscription or automatic charge. Access ends 72 hours after the first qualifying Send. Web and native Apple subscriptions are separate.
 - Eight AI destinations; existing AI subscriptions or supported free AI services are separate and not included. Comparing answers can reveal different perspectives and help cross-check possible errors, but accuracy is not guaranteed. Additional supported models through a user-owned OpenRouter key may incur separate fees; web Live Compare is available in the trial with a user-owned OpenRouter key and two or three supported models per run; regular handoff supports eight AI destinations; browser demos remain simulated. Free models may have usage limits; see https://openrouter.ai/models?variant=free.

@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "sehemu (kila upande wa chini ya meta tags, ~line 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "server inaweza kuunganisha kwenye mwisho wa uzalishaji huo. jina la menu sahihi hupatikana kwa wateja.",
-  "site:hmoses.github.io/poly-glot-site/": "tovuti:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "tovuti:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "Hapa ni kwa ajili ya mapema yako:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "osuus (oikea olemassa olevien meta-tunnusten jälkeen, ~line 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "palvelin voi liittää samaan tuotantokohtaan. tarkat valikon nimet vaihtelevat asiakkaan mukaan.",
-  "site:hmoses.github.io/poly-glot-site/": "sivusto:hmoses.github.io/poly-glot-sivusto/",
+  "site:poly-glot.ai/": "sivusto:hmoses.github.io/poly-glot-sivusto/",
   "template. Here's your prompt:": "Tulevaisuus. tässä on sinun kiireesi:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

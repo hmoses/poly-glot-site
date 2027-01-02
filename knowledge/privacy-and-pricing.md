@@ -1,6 +1,6 @@
 ---
 title: "Poly-Glot Privacy, Free Trial and Pricing"
-canonical: "https://hmoses.github.io/poly-glot-site/privacy-and-pricing.html"
+canonical: "https://poly-glot.ai/privacy-and-pricing.html"
 description: "Direct answers about Poly-Glot AI Workspace privacy, third-party providers, eligible Apple subscription trials and automatic renewal."
 product: "Poly-Glot AI Workspace"
 ---
@@ -25,7 +25,7 @@ Not necessarily. Use existing AI subscriptions or available free provider servic
 
 ## Does optional analytics collect prompts or AI responses?
 
-No. With consent in iOS or macOS Settings, optional PostHog telemetry sends limited usage events but not prompt text or AI responses. Users can disable analytics in Settings. MCP operational metadata logging and website analytics/advertising pixels are separate. See the [Privacy Policy](https://hmoses.github.io/poly-glot-site/privacy.html).
+No. With consent in iOS or macOS Settings, optional PostHog telemetry sends limited usage events but not prompt text or AI responses. Users can disable analytics in Settings. MCP operational metadata logging and website analytics/advertising pixels are separate. See the [Privacy Policy](https://poly-glot.ai/privacy.html).
 
 ## What happens to voice input?
 
@@ -39,9 +39,9 @@ Eligible customers authorize an Apple subscription to begin a 3-day Pro introduc
 An active Pro subscription is required for sends, templates, Compare Mode and other restricted features. The former recurring free-Send and free-template allowance is discontinued. Apple automatically renews authorized subscriptions unless canceled; legacy app-managed trials cannot begin charging without explicit Apple subscription authorization.
 ## Further information
 
-- [Official product site](https://hmoses.github.io/poly-glot-site/)
+- [Official product site](https://poly-glot.ai/)
 - [App Store](https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12)
-- [MCP setup](https://hmoses.github.io/poly-glot-site/#connect)
+- [MCP setup](https://poly-glot.ai/#connect)
 
 ## Does Live Compare cost extra?
 
@@ -50,4 +50,4 @@ Standard Compare uses your chosen AI apps or browser services: copy answers back
 
 ## Browser workspace availability and trial
 
-The Poly-Glot web workspace is available in the United States first at https://app.poly-glot.ai/. Other markets are to follow. Its card-free trial lasts 72 hours from activation and access ends afterward; no automatic subscription or charge. Paid web subscriptions are not currently available. Native Apple introductory trials instead require eligible Apple subscription authorization and renew unless canceled. Standard Compare uses existing AI accounts or supported free browser services with manual handoff; web Live Compare streams two or three supported OpenRouter models using your own API key, with separate fees and limits. See the [web preview](https://hmoses.github.io/poly-glot-site/web-preview.html).
+The Poly-Glot web workspace is available in the United States first at https://app.poly-glot.ai/. Other markets are to follow. Its card-free trial lasts 72 hours from activation and access ends afterward; no automatic subscription or charge. Paid web subscriptions are not currently available. Native Apple introductory trials instead require eligible Apple subscription authorization and renew unless canceled. Standard Compare uses existing AI accounts or supported free browser services with manual handoff; web Live Compare streams two or three supported OpenRouter models using your own API key, with separate fees and limits. See the [web preview](https://poly-glot.ai/web-preview.html).

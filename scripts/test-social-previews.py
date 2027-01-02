@@ -9,7 +9,7 @@ from io import BytesIO
 from PIL import Image
 import argparse,time
 ROOT=Path(__file__).resolve().parents[1]
-BASE='https://hmoses.github.io/poly-glot-site/'
+BASE='https://poly-glot.ai/'
 class Head(HTMLParser):
  def __init__(self):
   super().__init__();self.meta={};self.canonical=[];self.head=False

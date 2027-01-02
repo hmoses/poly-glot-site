@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "phần (tương tự sau các thẻ meta hiện có, ~line 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "máy chủ có thể kết nối đến cùng một điểm kết thúc sản xuất. tên menu chính xác khác nhau theo khách hàng.",
-  "site:hmoses.github.io/poly-glot-site/": "Trang web:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "Trang web:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "Thảo luận: Đây là thập trình của bạn:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

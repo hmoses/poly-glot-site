@@ -1,6 +1,6 @@
 ---
 title: "Multilingual AI Workspace: 38 Languages"
-canonical: "https://hmoses.github.io/poly-glot-site/multilingual-ai-workspace.html"
+canonical: "https://poly-glot.ai/multilingual-ai-workspace.html"
 description: "Learn about Poly-Glot's 38-language interface, output language controls, and right-to-left layouts."
 product: "Poly-Glot AI Workspace"
 ---
@@ -27,6 +27,6 @@ No. The app offers language controls, but response quality and language support 
 
 ## Further information
 
-- [Official product site](https://hmoses.github.io/poly-glot-site/)
+- [Official product site](https://poly-glot.ai/)
 - [App Store](https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12)
-- [MCP setup](https://hmoses.github.io/poly-glot-site/#connect)
+- [MCP setup](https://poly-glot.ai/#connect)

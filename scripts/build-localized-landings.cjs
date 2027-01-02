@@ -19,7 +19,7 @@ vm.runInNewContext(read('assets/js/compact-marketing-copy.js'),{window:w,documen
 const compact=w.PGCompactCopy;
 const policy=JSON.parse(read('assets/js/subscription-funnel-locales-2026.js').match(/^const policy=(\{.*\});$/m)[1]);
 const release=JSON.parse(read('assets/img/current-ui/preview-release.json'));
-const BASE='https://hmoses.github.io/poly-glot-site/';
+const BASE='https://poly-glot.ai/';
 const tag=c=>({ZH:'zh-Hans',ZH_TW:'zh-Hant',NO:'no'}[c]||c.toLowerCase());
 const slug=c=>tag(c).toLowerCase();
 const href=c=>c==='EN'?BASE:BASE+'lang/'+slug(c)+'/';

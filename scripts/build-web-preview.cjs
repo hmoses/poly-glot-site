@@ -1,7 +1,7 @@
 'use strict';
 // Static public informational preview. No app URL, sign-in, checkout, private runtime or offer schema.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm');
-const ROOT=path.resolve(__dirname,'..'),BASE='https://hmoses.github.io/poly-glot-site/',copy=require('../assets/js/web-preview-copy.js'),codes=Object.keys(copy),e=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),tag=c=>({ZH:'zh-Hans',ZH_TW:'zh-Hant'}[c]||c.toLowerCase()),slug=c=>tag(c).toLowerCase(),route=c=>c==='EN'?'web-preview.html':'lang/'+slug(c)+'/web-preview.html',url=c=>BASE+route(c);
+const ROOT=path.resolve(__dirname,'..'),BASE='https://poly-glot.ai/',copy=require('../assets/js/web-preview-copy.js'),codes=Object.keys(copy),e=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),tag=c=>({ZH:'zh-Hans',ZH_TW:'zh-Hant'}[c]||c.toLowerCase()),slug=c=>tag(c).toLowerCase(),route=c=>c==='EN'?'web-preview.html':'lang/'+slug(c)+'/web-preview.html',url=c=>BASE+route(c);
 const work=require('../assets/js/work-mode-docs.js');
 const walk=require('../assets/js/work-walkthrough-preview.json');
 const names=require('../assets/js/ai-work-names.json');

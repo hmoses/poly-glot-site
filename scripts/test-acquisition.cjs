@@ -26,7 +26,7 @@ assert(home.includes('hero-primary-download')&&home.includes('assets/css/acquisi
 assert.equal((home.match(/rel="alternate" hreflang=/g)||[]).length,39);
 const locales=Object.keys(labels).filter(x=>x!=='EN');
 assert.equal(locales.length,37);
-const base='https://hmoses.github.io/poly-glot-site/';
+const base='https://poly-glot.ai/';
 for(const code of locales){
  const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[code]||code.toLowerCase());
  const file=path.join('lang',slug,'index.html'),html=fs.readFileSync(file,'utf8'),url=base+'lang/'+slug+'/';

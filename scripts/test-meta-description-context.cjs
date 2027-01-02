@@ -3,7 +3,7 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('nod
 const {landing,web,length}=require('./meta-description-context.cjs');
 const copy=require('../assets/js/web-preview-copy.js'),story=require('../assets/js/story-copy.json'),w={addEventListener(){}};
 vm.runInNewContext(fs.readFileSync('assets/js/compact-marketing-copy.js','utf8'),{window:w,document:{readyState:'loading',addEventListener(){}}});
-const base='https://hmoses.github.io/poly-glot-site/',slug=l=>({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase()),tag=l=>({ZH:'zh-Hans',ZH_TW:'zh-Hant'}[l]||l.toLowerCase());
+const base='https://poly-glot.ai/',slug=l=>({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase()),tag=l=>({ZH:'zh-Hans',ZH_TW:'zh-Hant'}[l]||l.toLowerCase());
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const paths=[...fs.readFileSync('sitemap.xml','utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
 const found=new Set(),descSet=new Set();assert(paths.length>=84);

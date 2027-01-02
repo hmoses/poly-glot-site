@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "部分(正如現有 meta 標籤之後, ~ 線 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "服務器可以連接到相同的生產終點. 準確的菜單名稱因客戶端而異。",
-  "site:hmoses.github.io/poly-glot-site/": "網站:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "網站:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "此分類上一篇: 你的快點:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

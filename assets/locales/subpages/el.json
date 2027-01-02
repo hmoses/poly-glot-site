@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "τμήμα (ακριβώς μετά τις υπάρχουσες meta tags, ~line 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "Ο διακομιστής μπορεί να συνδεθεί στο ίδιο τελικό σημείο παραγωγής. τα ακριβή ονόματα μενού διαφέρουν ανά πελάτη.",
-  "site:hmoses.github.io/poly-glot-site/": "site:hmoses.github.io/πολι-γλυτ-σελίδα/",
+  "site:poly-glot.ai/": "site:hmoses.github.io/πολι-γλυτ-σελίδα/",
   "template. Here's your prompt:": "Εδώ είναι το πρότυπο σας:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

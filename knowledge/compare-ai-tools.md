@@ -1,6 +1,6 @@
 ---
 title: "Compare AI Tools with Poly-Glot"
-canonical: "https://hmoses.github.io/poly-glot-site/compare-ai-tools.html"
+canonical: "https://poly-glot.ai/compare-ai-tools.html"
 description: "Compare responses from supported AI assistants in Poly-Glot AI Workspace, including ChatGPT, Claude and Gemini."
 product: "Poly-Glot AI Workspace"
 ---
@@ -44,9 +44,9 @@ Eligible customers can use Compare Mode during an Apple-authorized 3-day Pro int
 
 ## Further information
 
-- [Official product site](https://hmoses.github.io/poly-glot-site/)
+- [Official product site](https://poly-glot.ai/)
 - [App Store](https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12)
-- [MCP setup](https://hmoses.github.io/poly-glot-site/#connect)
+- [MCP setup](https://poly-glot.ai/#connect)
 
 ## How do I collect or clear individual AI responses?
 
@@ -89,4 +89,4 @@ These provider features are not included in Poly-Glot subscriptions and may requ
 
 ## Browser workspace availability and trial
 
-The Poly-Glot web workspace is available in the United States first at https://app.poly-glot.ai/. Other markets are to follow. Its card-free trial lasts 72 hours from the first qualifying Send and access ends afterward; no automatic subscription or charge. Paid web subscriptions are not currently available. Native Apple introductory trials instead require eligible Apple subscription authorization and renew unless canceled. Standard Compare uses existing AI accounts or supported free browser services with manual handoff; web Live Compare streams two or three supported OpenRouter models using your own API key, with separate fees and limits. See the [web preview](https://hmoses.github.io/poly-glot-site/web-preview.html).
+The Poly-Glot web workspace is available in the United States first at https://app.poly-glot.ai/. Other markets are to follow. Its card-free trial lasts 72 hours from the first qualifying Send and access ends afterward; no automatic subscription or charge. Paid web subscriptions are not currently available. Native Apple introductory trials instead require eligible Apple subscription authorization and renew unless canceled. Standard Compare uses existing AI accounts or supported free browser services with manual handoff; web Live Compare streams two or three supported OpenRouter models using your own API key, with separate fees and limits. See the [web preview](https://poly-glot.ai/web-preview.html).

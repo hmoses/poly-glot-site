@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "sektion (rätta efter de befintliga meta-taggarna, ~linje 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "Serveren kan ansluta till samma produktionsändpunkt. exakta menynamn varierar per klient.",
-  "site:hmoses.github.io/poly-glot-site/": "webbplats:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "webbplats:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "HÄR är din snabbhet:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "סעיף (שלישית אחרי תגיות המטא קיימות, ~קו 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "שרת יכול להתחבר לאותו נקודת סיום ייצור.שם המנה המדויק משתנה לפי לקוח.",
-  "site:hmoses.github.io/poly-glot-site/": "אתר:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "אתר:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "תגיות: הנה המצב שלך:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "sekce (přímě po stávajících meta tagů, ~line 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "server může připojit k stejné výrobní koncovému bodu. přesné názvy menu se liší podle klienta.",
-  "site:hmoses.github.io/poly-glot-site/": "webová stránka:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "webová stránka:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "Tady je váš moment:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",
