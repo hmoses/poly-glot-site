@@ -54,7 +54,7 @@ ${alternates}
 ${preview.callout(code,"../../")}
 <section class="pg-locale-story"><h2>${e(v[2])}</h2><p>${e(v[3])}</p><h3>${e(l[2])}</h3><ul>${c.slice(2,5).map(v=>'<li>'+e(v)+'</li>').join('')}</ul></section>
 <section class="pg-locale-story"><h2>${e(v[4])}</h2><p>${e(v[5])}</p><a href="${back}#pricing">${e(ctx.EXPORT.gt("navPrice1",code))}</a></section><section class="pg-premium-faq"><h2>${e(premium[code][5])}</h2><details><summary>${e(v[6])}</summary><p>${e(v[3])}</p></details><details><summary>${e(v[7])}</summary><p>${e(c[2])}</p><p>${e(c[3])}</p><p>${e(c[4])}</p></details><details><summary>${e(premium[code][2])}</summary><p>${e(c[4])}</p><a href="${back}#apps">Live Compare</a></details><details><summary>${e(premium[code][3])}</summary><p>${e(c[2])}</p><p>${e(c[3])}</p><p>${e(c[1])}</p></details><details><summary>${e(premium[code][4])}</summary><p>${e(p.slice(0,4).join(" "))}</p><a href="${back}#pricing">${e(l[1])}</a></details><div id="web-faq">${webFaq.map(([q,a])=>"<details><summary>"+e(q)+"</summary><p>"+e(a)+"</p></details>").join("")}</div></section>${guideBlock}<footer><a href="${back}">Poly-Glot AI Workspace</a> · <a href="${back}#pricing">${e(ctx.EXPORT.gt('navPrice1',code)===ctx.EXPORT.gt('navPrice1','EN')?'App Store':ctx.EXPORT.gt('navPrice1',code))}</a>
-<h2>${e(l[4])}</h2>${dir(code,'../../')}</footer></main>
+<h2>${e(l[4])}</h2>${dir(code,'../../')}<p class="pg-developer-credit" lang="en" dir="ltr" data-no-translate>Developed by Harold Moses II</p></footer></main>
 <script defer src="../../assets/js/web-preview-copy.js?v=20261230-input-availability"></script><script defer src="../../assets/js/discovery-analytics.js?v=20261225-campaign"></script></body></html>`;
  write('lang/'+slug(code)+'/index.html',html);
 }
