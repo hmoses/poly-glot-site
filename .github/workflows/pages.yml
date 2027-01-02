@@ -93,7 +93,10 @@ jobs:
           PG_TEST_URL=http://127.0.0.1:8897/ node scripts/test-ai-work-naming.cjs
   localized-preview-gate:
     runs-on: ubuntu-24.04 # Playwright 1.55 uses Ubuntu 24.04 browser dependencies
-    timeout-minutes: 25
+    # WebKit covers every locale in one job; apt/browser setup can itself take
+    # 18 minutes. Preserve the complete browser matrix and give WebKit a
+    # bounded setup-and-test budget without weakening any assertions.
+    timeout-minutes: ${{ matrix.engine == 'webkit' && 45 || 25 }}
     strategy:
       fail-fast: false
       matrix:
