@@ -40,6 +40,12 @@ for(const code of locales){
  assert(!html.includes('http-equiv="refresh"'),code);
  if(['AR','HE'].includes(code))assert(html.includes('dir="rtl"'),code);
 }
+const credit='<p class="pg-developer-credit" lang="en" dir="ltr" data-no-translate>Developed by Harold Moses II</p>';
+for(const filename of ['index.html','web-preview.html',...locales.flatMap(code=>{const slug=({ZH:'zh-hans',ZH_TW:'zh-hant'}[code]||code.toLowerCase());return ['lang/'+slug+'/index.html','lang/'+slug+'/web-preview.html']})]){
+ const html=fs.readFileSync(filename,'utf8'),footer=html.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/);
+ assert(footer&&footer[0].includes(credit),filename+' visible attribution');
+ assert.equal(html.split(credit).length-1,1,filename+' exactly once');
+}
 const campaigns=JSON.parse(fs.readFileSync('store-campaigns.json','utf8'));
 assert.equal(campaigns.appStoreId,'6804499285');
 const official='https://apps.apple.com/app/apple-store/id6804499285?pt=128126578&ct=pg-product-site&mt=8';
