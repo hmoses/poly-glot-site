@@ -111,7 +111,7 @@ with sync_playwright() as p:
         page.goto(base+"/connect.html?lang="+code,wait_until="domcontentloaded")
         page.wait_for_function("(t)=>document.querySelector('[data-mcp-widget-followup]')?.textContent===t",arg=expected_note,timeout=12000)
         page.wait_for_function("(t)=>document.querySelector('[data-mcp-exact-catalog]')?.textContent===t",arg=expected_count,timeout=12000)
-        assert re.search(r"2[,.]075",expected_count) and "15" in expected_count and "38" in expected_count,code
+        assert (re.search(r"(?<!\d)2[,.]075(?!\d)",expected_count) and re.search(r"(?<!\d)17(?!\d)",expected_count) and re.search(r"(?<!\d)38(?!\d)",expected_count) and not re.search(r"(?<!\d)15(?!\d)",expected_count)),code
     print("BROWSER ERRORS",errors[:12],flush=True)
     print("FAILURES",json.dumps(failures,ensure_ascii=False)[:12000],flush=True)
     browser.close()

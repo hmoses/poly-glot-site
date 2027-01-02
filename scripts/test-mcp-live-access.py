@@ -31,7 +31,13 @@ health=get(base+'/')
 assert (health['status'],health['tools'],health['templates'],health['supportedLanguages'],health['freeTemplates'])==('ok',facts['toolsCount'],facts['templateCount'],facts['languageCount'],0)
 assert health['trial']['requiresApplePurchaseAuthorization'] and health['trial']['renewsAutomaticallyUnlessCanceled']
 assert health['pricing']['dailyFreeSends']==0
-registry=get('https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest')['server']
+registry_response=get('https://registry.modelcontextprotocol.io/v0.1/servers/io.github.hmoses%2Fpoly-glot-ai-workspace/versions/latest')
+registry=registry_response['server']
+registry_status=registry_response['_meta']['io.modelcontextprotocol.registry/official']
+assert registry_status['status']=='active' and registry_status['isLatest'] is True
+registry_facts=registry['_meta']['io.modelcontextprotocol.registry/publisher-provided']['polyglot']
+assert (registry_facts['mcpToolCount'],registry_facts['templateCount'],registry_facts['supportedLanguages'])==(facts['toolsCount'],facts['templateCount'],facts['languageCount'])
+assert len(registry_facts['mcpTools'])==17 and set(registry_facts['mcpTools'])==set(facts['toolNames'])
 assert registry['remotes'][0]['url']==url and registry['remotes'][0]['type']=='streamable-http'
 assert f"Official MCP Registry · v{registry['version']}" in (ROOT/'mcp-integrations.html').read_text()
 assert health['version']==facts['runtimeVersion'] and registry['version']==facts['registryVersion'],('registry/runtime version',registry['version'],health['version'])
@@ -47,7 +53,8 @@ assert init['serverInfo']['version']==health['version'],('initialize/registry ve
 headers['MCP-Protocol-Version']=init['protocolVersion']
 rpc('notifications/initialized')
 tools=rpc('tools/list',{},2)['tools']
-assert {t['name'] for t in tools}==set(facts['toolNames'])
+assert {t['name'] for t in tools}==set(facts['toolNames'])==set(registry_facts['mcpTools'])
+assert all(all(isinstance(t.get('annotations',{}).get(k),bool) for k in ('readOnlyHint','openWorldHint','destructiveHint')) for t in tools)
 mode=next(t for t in tools if t['name']=='prepare_work')['inputSchema']['properties']['executionMode']
 assert mode['enum']==[facts['executionMode']['default'],facts['executionMode']['optional']]
 assert len(tools)==17 and len({t['name'] for t in tools})==17
