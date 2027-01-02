@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "القسم (بعد العلامات الميتا الحالية، ~الخط 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "يمكن للخادم الاتصال بنفس نقطة الإنتاج.تختلف أسماء القائمة الدقيقة حسب العميل.",
-  "site:hmoses.github.io/poly-glot-site/": "موقع:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "موقع:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "أضف تعليقًا: هنا هو عجلة:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

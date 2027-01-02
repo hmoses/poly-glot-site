@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "secció (dret després de les etiquetes de meta existents, ~línea 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "El servidor pot connectar-se al mateix punt de producció. els noms de menú exactes varien per client.",
-  "site:hmoses.github.io/poly-glot-site/": "lloc:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "lloc:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "I aquí és el teu moment:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

@@ -1,6 +1,6 @@
 # Poly-Glot Product Site — Deployment Guide
 
-> For AI assistants (ChatGPT, Goose, etc.) updating https://hmoses.github.io/poly-glot-site/
+> For AI assistants (ChatGPT, Goose, etc.) updating https://poly-glot.ai/
 
 ## How Deployment Works
 
@@ -30,8 +30,8 @@ The custom workflow failure is **expected and harmless**. Ignore it.
 ## Verification:
 
 ```bash
-curl -sI "https://hmoses.github.io/poly-glot-site/" | grep last-modified
-curl -s "https://hmoses.github.io/poly-glot-site/?cb=$(date +%s)" | grep "YOUR_CHANGE"
+curl -sI "https://poly-glot.ai/" | grep last-modified
+curl -s "https://poly-glot.ai/?cb=$(date +%s)" | grep "YOUR_CHANGE"
 ```
 
 ## Current Subscription Model (Do Not Revert)

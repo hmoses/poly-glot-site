@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "секция (право после существующих мет-тег, ~ линия 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "Сервер может подключиться к той же производственной конточке. точные имена меню варьируются в зависимости от клиента.",
-  "site:hmoses.github.io/poly-glot-site/": "Сайт:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "Сайт:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "Шаблон: Вот ваш шаблон:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

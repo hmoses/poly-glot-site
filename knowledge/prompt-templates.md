@@ -1,6 +1,6 @@
 ---
 title: "AI Prompt Templates, Trial and Pro Access"
-canonical: "https://hmoses.github.io/poly-glot-site/prompt-templates.html"
+canonical: "https://poly-glot.ai/prompt-templates.html"
 description: "Understand Poly-Glot's 2,000+ prompt templates, Apple-authorized introductory trial and continued Pro access."
 product: "Poly-Glot AI Workspace"
 ---
@@ -27,8 +27,8 @@ Yes. Eligible customers can start a 3-day trial by authorizing an Apple subscrip
 
 ## Further information
 
-- [Official product site](https://hmoses.github.io/poly-glot-site/)
+- [Official product site](https://poly-glot.ai/)
 - [App Store](https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12)
-- [MCP setup](https://hmoses.github.io/poly-glot-site/#connect)
+- [MCP setup](https://poly-glot.ai/#connect)
 
 The hosted MCP shares the corrected native catalog: the current production endpoint advertises 2,075 unique templates, with access controlled by verified subscription entitlement.

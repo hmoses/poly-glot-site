@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "ส่วน (ตรงหลังกับแท็ก meta ที่อยู่ ~เส้น 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "เซิร์ฟเวอร์สามารถเชื่อมต่อไปยังจุดสิ้นสุดการผลิตเดียวกัน ชื่อเมนูที่ถูกต้องแตกต่างกันตามลูกค้า",
-  "site:hmoses.github.io/poly-glot-site/": "เว็บไซต์:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "เว็บไซต์:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "template. นี่คือการกระตุ้นของคุณ:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

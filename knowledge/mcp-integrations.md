@@ -1,6 +1,6 @@
 ---
 title: "Poly-Glot MCP Integrations for AI Clients"
-canonical: "https://hmoses.github.io/poly-glot-site/mcp-integrations.html"
+canonical: "https://poly-glot.ai/mcp-integrations.html"
 description: "What Poly-Glot MCP does, its tools, setup documentation and compatible client requirements."
 product: "Poly-Glot AI Workspace"
 ---
@@ -23,7 +23,7 @@ The current MCP server code registers 17 tools: seven core tools, four BYOM tool
 - AI Work: `prepare_work`, `review_work`
 - Language and media: `transcribe_audio`, `detect_language`, `translate_text`, `localize_text`
 
-Canonical MCP tool documentation: https://hmoses.github.io/poly-glot-site/mcp-integrations.html
+Canonical MCP tool documentation: https://poly-glot.ai/mcp-integrations.html
 
 
 ## Subscription and three-day Pro introductory offer
@@ -62,15 +62,15 @@ Claude can choose eligible connected MCP tools from a natural-language conversat
 
 ## Further information
 
-- [Official product site](https://hmoses.github.io/poly-glot-site/)
+- [Official product site](https://poly-glot.ai/)
 - [App Store](https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285?mt=12)
-- [MCP setup](https://hmoses.github.io/poly-glot-site/#connect)
+- [MCP setup](https://poly-glot.ai/#connect)
 
 
 ## Troubleshooting Poly-Glot MCP integrations
 
 **Troubleshooting and health endpoints reviewed:** 2026-11-28 (client-specific UI steps last reviewed 2026-10-10)
-**Canonical guide:** https://hmoses.github.io/poly-glot-site/mcp-integrations.html#mcp-troubleshooting
+**Canonical guide:** https://poly-glot.ai/mcp-integrations.html#mcp-troubleshooting
 **Remote transport:** Streamable HTTP
 **Production MCP URL:** `https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp`
 **Supported clients:** any compatible remote Streamable HTTP MCP client, including supported configurations of ChatGPT, Claude/Claude Desktop, Cursor, Goose, VS Code and Windsurf. Feature availability is controlled by each client and its plan/workspace settings. Directory listings are discovery surfaces—not alternative MCP endpoints.
@@ -118,7 +118,7 @@ A healthy endpoint returns `ok`. This confirms service liveness, not a completed
 - **Bring Your Own Model:** `get_custom_model_capabilities`, `validate_custom_model`, `run_custom_model`, `prepare_custom_compare`
 - **Language / media:** `transcribe_audio`, `detect_language`, `translate_text`, `localize_text`
 
-When reporting a problem, include the client, transport, tool name, HTTP/error code and approximate time. Do not send passwords, API tokens, private prompts or purchase receipts in public reports. Support: https://hmoses.github.io/poly-glot-site/support.html
+When reporting a problem, include the client, transport, tool name, HTTP/error code and approximate time. Do not send passwords, API tokens, private prompts or purchase receipts in public reports. Support: https://poly-glot.ai/support.html
 
 ### Verified tool behavior and account requirements
 
@@ -175,7 +175,7 @@ After selecting **Sign in with Apple** and **Continue** in the authorization flo
 
 > Use Poly-Glot MCP to check my subscription status, find the Unit Test Generator template, open its fields, and build a sample Python pytest prompt.
 
-Tool sequence: `get_subscription_status` → `search_templates` → `get_template` → `build_prompt`. Do not attempt protected tools until the entitlement response confirms access. The client walkthrough gallery at https://hmoses.github.io/poly-glot-site/mcp-integrations.html#pg-mcp-client-demos includes an existing Claude product-widget demo and clearly marked instructional examples for other clients. They are not evidence of live paid subscriber testing.
+Tool sequence: `get_subscription_status` → `search_templates` → `get_template` → `build_prompt`. Do not attempt protected tools until the entitlement response confirms access. The client walkthrough gallery at https://poly-glot.ai/mcp-integrations.html#pg-mcp-client-demos includes an existing Claude product-widget demo and clearly marked instructional examples for other clients. They are not evidence of live paid subscriber testing.
 
 ## AI Work in MCP (live remote runtime 1.12.1; web and iPhone/iPad available)
 

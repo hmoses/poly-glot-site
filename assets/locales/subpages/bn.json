@@ -405,7 +405,7 @@
   "search_templates": "search_templates",
   "section (right after the existing meta tags, ~line 25)": "বিভাগ (অন্যস্তা মেটা ট্যাগের পর ড্রাইভ, ~ লাইন 25)",
   "server can connect to the same production endpoint. The exact menu names vary by client.": "সার্ভার একই উৎপাদন শেষ পয়েন্টে সংযোগ করতে পারে. সঠিক মেনু নামগুলি গ্রাহক দ্বারা ভিন্ন।",
-  "site:hmoses.github.io/poly-glot-site/": "ওয়েবসাইট:hmoses.github.io/poly-glot-site/",
+  "site:poly-glot.ai/": "ওয়েবসাইট:hmoses.github.io/poly-glot-site/",
   "template. Here's your prompt:": "এখানে আপনার দ্রুত পদ্ধতি:",
   "transcribe_audio": "transcribe_audio",
   "translate_text": "translate_text",

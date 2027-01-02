@@ -10,8 +10,8 @@ from html.parser import HTMLParser
 from html import escape
 import re
 ROOT=Path(__file__).resolve().parents[1]
-BASE='https://hmoses.github.io/poly-glot-site/'
-WORKSPACE='assets/img/polyglot-linkedin-mcp-parrot-2026-v8.jpg'
+BASE='https://poly-glot.ai/'
+WORKSPACE='assets/img/polyglot-linkedin-mcp-parrot-2027-v9.jpg'
 LIVE='assets/img/polyglot-live-social-20261225.jpg'
 WORKSPACE_ALT='Poly-Glot official parrot icon, compare 8 AIs, 38 languages, 2,000+ templates and MCP on iPhone, iPad and Mac'
 LIVE_ALT='Poly-Glot AI Live — live conversation translation on iPhone, iPad and Mac'

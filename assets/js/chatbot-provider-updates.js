@@ -32,8 +32,8 @@ function lookup(q,l){l=key(l);q=normalize(q);if(!q)return null;
  return null;
 }
 function answerTopic(topic,l,answer){l=key(l);const f=w.PGProductFacts?.facts,dict=w._pgI18n?.dictionary?.[l]||{},r=provider(l);
- if(topic==='web trial'){const v=w.PGWebPreviewCopy?.[l];if(v)return join('**'+v.status+'**',v.region,v.terms,v.valueSubscriptions,v.valueModelFees,'['+v.launchCTA+'](https://app.poly-glot.ai/)', '['+v.cta+'](https://hmoses.github.io/poly-glot-site/'+(l==='EN'?'':'lang/'+({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase())+'/')+'web-preview.html)');}
- if(topic==='web inputs'){const v=w.PGWebPreviewCopy?.[l];if(v)return join(v.inputVoiceStart,v.inputVoiceConsent,v.inputVoiceFallback,v.inputPhotoTitle,v.inputPhotoInstructions,v.inputPhotoManual,v.inputPhotoPrivacy,v.inputIDEChoose,v.inputIDEGuide,'['+v.cta+'](https://hmoses.github.io/poly-glot-site/'+(l==='EN'?'':'lang/'+({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase())+'/')+'web-preview.html)');}
+ if(topic==='web trial'){const v=w.PGWebPreviewCopy?.[l];if(v)return join('**'+v.status+'**',v.region,v.terms,v.valueSubscriptions,v.valueModelFees,'['+v.launchCTA+'](https://app.poly-glot.ai/)', '['+v.cta+'](https://poly-glot.ai/'+(l==='EN'?'':'lang/'+({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase())+'/')+'web-preview.html)');}
+ if(topic==='web inputs'){const v=w.PGWebPreviewCopy?.[l];if(v)return join(v.inputVoiceStart,v.inputVoiceConsent,v.inputVoiceFallback,v.inputPhotoTitle,v.inputPhotoInstructions,v.inputPhotoManual,v.inputPhotoPrivacy,v.inputIDEChoose,v.inputIDEGuide,'['+v.cta+'](https://poly-glot.ai/'+(l==='EN'?'':'lang/'+({ZH:'zh-hans',ZH_TW:'zh-hant'}[l]||l.toLowerCase())+'/')+'web-preview.html)');}
  if(topic==='work mode'&&w.PGWorkModeDocs)return w.PGWorkModeDocs.answer(l);
  if(topic==='ai security'&&w.PGAISecurityCopy?.[l])return join('**'+w.PGAISecurityCopy[l][0]+'**',w.PGAISecurityCopy[l][1]);
  if(topic==='live compare'&&w.PGProductFacts?.liveAnswer)return join(w.PGProductFacts.liveAnswer(l),w.PGProductFacts.pricingMarkdown(l));
