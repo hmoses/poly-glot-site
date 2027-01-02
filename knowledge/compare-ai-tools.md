@@ -9,6 +9,19 @@ product: "Poly-Glot AI Workspace"
 
 Compare responses from supported AI assistants in Poly-Glot AI Workspace, including ChatGPT, Claude and Gemini.
 
+## Which comparison workflow should I use?
+
+| Workflow | How it works | Access |
+|---|---|---|
+| Manual Compare (Apple and web) | Choose up to eight supported AI destinations, send the prompt to each explicitly, return and paste the replies. | No provider API key required; provider accounts and limits remain separate. |
+| Web Live Compare | Stream two or three supported OpenRouter models per run. | Bring your own OpenRouter API key; free models have limits, paid models may incur separate charges. |
+| MCP preparation | `prepare_compare` returns a prompt and provider plan, not answers. It does not send requests to the selected providers. | Verified Apple trial or Pro entitlement for protected tools. |
+
+## Which trial applies?
+
+- **Web (United States first):** start on the first qualifying Send. The 72-hour trial needs no credit card, creates no automatic subscription or charge, and locks access at expiry. Paid web subscriptions are not currently available. [Open the web workspace](https://app.poly-glot.ai/).
+- **Apple:** eligible users authorize a 3-day Pro introductory subscription; Apple charges and renews the selected plan unless canceled. Apple's local checkout controls price and eligibility. Native and web subscriptions are separate.
+
 ## How does Poly-Glot compare ChatGPT and Claude?
 
 Poly-Glot prepares one consistent prompt for the providers you select. The app supports comparing their separate responses where the external services and client workflow allow it. The MCP `prepare_compare` tool stages prompts and provider instructions; it does not automatically invoke models or collect responses.
@@ -25,7 +38,7 @@ Yes. Use supported installed AI apps on iPhone or iPad, or supported AI services
 
 No. You choose which AI providers to use. In an MCP client, `prepare_compare` generates a comparison plan rather than executing provider requests. Sending, displaying, and comparing actual answers depend on the chosen app or client and each provider.
 
-## Is Compare Mode included in the Pro trial?
+## Is native Compare Mode included in the Apple Pro trial?
 
 Eligible customers can use Compare Mode during an Apple-authorized 3-day Pro introductory trial. Unless canceled, Apple automatically charges and renews the selected subscription at its displayed checkout price. After the trial, continued access requires Pro; there is no ongoing free-Send tier.
 
@@ -76,4 +89,4 @@ These provider features are not included in Poly-Glot subscriptions and may requ
 
 ## Browser workspace availability and trial
 
-The Poly-Glot web workspace is available in the United States first at https://app.poly-glot.ai/. Other markets are to follow. Its card-free trial lasts 72 hours from activation and access ends afterward; no automatic subscription or charge. Paid web subscriptions are not currently available. Native Apple introductory trials instead require eligible Apple subscription authorization and renew unless canceled. Standard Compare uses existing AI accounts or supported free browser services with manual handoff; web Live Compare streams two or three supported OpenRouter models using your own API key, with separate fees and limits. See the [web preview](https://hmoses.github.io/poly-glot-site/web-preview.html).
+The Poly-Glot web workspace is available in the United States first at https://app.poly-glot.ai/. Other markets are to follow. Its card-free trial lasts 72 hours from the first qualifying Send and access ends afterward; no automatic subscription or charge. Paid web subscriptions are not currently available. Native Apple introductory trials instead require eligible Apple subscription authorization and renew unless canceled. Standard Compare uses existing AI accounts or supported free browser services with manual handoff; web Live Compare streams two or three supported OpenRouter models using your own API key, with separate fees and limits. See the [web preview](https://hmoses.github.io/poly-glot-site/web-preview.html).

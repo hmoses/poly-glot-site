@@ -1,0 +1,36 @@
+name: Verify public comparison retrieval facts
+on:
+  pull_request:
+    paths:
+      - 'llms.txt'
+      - 'knowledge/compare-ai-tools.md'
+      - 'compare-ai-tools.html'
+      - 'web-preview.html'
+      - 'assets/js/web-preview-copy.js'
+      - 'scripts/test-compare-retrieval-facts.py'
+      - 'scripts/test-seo-web-faq.cjs'
+      - '.github/workflows/compare-retrieval-facts.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'llms.txt'
+      - 'knowledge/compare-ai-tools.md'
+      - 'compare-ai-tools.html'
+      - 'web-preview.html'
+      - 'assets/js/web-preview-copy.js'
+      - 'scripts/test-compare-retrieval-facts.py'
+      - 'scripts/test-seo-web-faq.cjs'
+      - '.github/workflows/compare-retrieval-facts.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-retrieval-facts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify public retrieval documents and visible HTML facts
+        run: |
+          python3 scripts/test-compare-retrieval-facts.py
+          node scripts/test-seo-web-faq.cjs

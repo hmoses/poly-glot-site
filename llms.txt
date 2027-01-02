@@ -1,19 +1,27 @@
 # Poly-Glot AI Workspace
 
-> Poly-Glot AI Workspace is a multilingual AI productivity app for iPhone, iPad, and Mac. It lets users ask one question, choose supported AI assistants, and compare responses from one workflow.
+> Poly-Glot AI Workspace is a multilingual AI productivity workspace for iPhone, iPad, Mac and the web (United States first). It lets users prepare one prompt, choose supported AI destinations, and compare their returned answers.
+
+## Compare workflows and access by platform
+
+- **Manual Compare (Apple and web):** choose up to eight supported AI destinations, explicitly send the same prompt to each selected AI, then return and paste its reply into Poly-Glot. No provider API key is required for manual handoff; provider accounts, free limits and subscriptions remain separate. Poly-Glot does not automatically collect external replies.
+- **Web Live Compare:** streams two or three supported OpenRouter models per run using the user's own OpenRouter API key. Free models have limits; paid models can incur separate API charges. It is distinct from the eight-destination manual workflow.
+- **Web trial (United States first):** starts on the first qualifying Send and lasts 72 hours, with no credit card, no automatic subscription and no automatic charge. Access locks at expiry; paid web subscriptions are not currently available. Open https://app.poly-glot.ai/.
+- **Apple introductory trial:** eligible users authorize an Apple subscription for a 3-day Pro trial. Apple renews and charges the selected plan at checkout pricing unless canceled. Native Apple billing and web access are separate.
+- **MCP:** `prepare_compare` prepares a prompt and provider plan; it never sends to the providers or retrieves their replies automatically. Protected MCP tools require verified Apple trial or Pro entitlement.
 
 ## Canonical product facts
 
 - Product: Poly-Glot AI Workspace
 - Category: AI productivity / AI comparison workspace
-- Platforms: iPhone, iPad, Mac
+- Platforms: iPhone, iPad, Mac; web at https://app.poly-glot.ai/ (United States first)
 - AI providers: ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, HuggingChat, DuckDuckGo AI
 - AI provider access: use existing accounts and subscriptions in supported installed apps on iPhone/iPad, or supported browser-based services on iPhone, iPad and Mac. Free provider services are subject to availability and limits; Poly-Glot Pro is separate and required after the eligible trial.
 - Prompt library: 2,075 unique templates
 - Languages: 38 (full UI localization and output)
 - Core feature: Compare Mode for comparing responses from multiple AI assistants
 - Input: type, paste, import, scan (OCR where supported), dictate, and Photo to AI. On iPhone/iPad, take or choose a photo; on macOS, choose a photo via Finder. Users paste or attach photos into supported AI chats; images are not automatically sent.
-- Trial and access: eligible users authorize an Apple subscription to start a 3-day Pro introductory trial. Unless canceled, Apple automatically charges and renews the selected plan at checkout pricing. Pro is required after the trial; no ongoing free Sends or featured-free-template tier. Legacy app-managed trials never initiate charges without separate Apple subscription approval. US reference prices: $9.99/month or $79.99/year; Apple's local checkout price controls.
+- Native Apple trial and access: eligible users authorize an Apple subscription to start a 3-day Pro introductory trial. Unless canceled, Apple automatically charges and renews the selected plan at checkout pricing. Pro is required after the trial; no ongoing free Sends or featured-free-template tier. Legacy app-managed trials never initiate charges without separate Apple subscription approval. US reference prices: $9.99/month or $79.99/year; Apple's local checkout price controls.
 - Privacy: app history and settings are kept on-device; prompts are sent to the selected third-party AI provider when the user sends them
 - App Store: https://apps.apple.com/us/app/poly-glot-ai-workspace/id6804499285
 - Website: https://hmoses.github.io/poly-glot-site/
@@ -147,7 +155,7 @@ Ask Any AI obtains an answer. AI Work is designed to finish deliverables: choose
 - Public trial: https://app.poly-glot.ai/
 - Public preview: https://hmoses.github.io/poly-glot-site/web-preview.html
 - United States first. Other markets to follow. The public preview has no sign-in, checkout, or AI provider calls.
-- Web subscriptions and pricing are not available yet. 3-day card-free trial. No card, automatic subscription or automatic charge. Access ends after 72 hours. Web and native Apple subscriptions are separate.
+- Web subscriptions and pricing are not available yet. 3-day card-free trial. No card, automatic subscription or automatic charge. Access ends 72 hours after the first qualifying Send. Web and native Apple subscriptions are separate.
 - Eight AI destinations; existing AI subscriptions or supported free AI services are separate and not included. Comparing answers can reveal different perspectives and help cross-check possible errors, but accuracy is not guaranteed. Additional supported models through a user-owned OpenRouter key may incur separate fees; web Live Compare is available in the trial with a user-owned OpenRouter key and two or three supported models per run; regular handoff supports eight AI destinations; browser demos remain simulated. Free models may have usage limits; see https://openrouter.ai/models?variant=free.
 - Web input supports browser speech recognition with consent and fallback to keyboard dictation/typing, manual photo copy/save plus provider attachment, and saved IDE text/code file import with picker/drag-and-drop fallback. Availability depends on browser/device; no live IDE sync.
 - The recordings show actual browser template, prompt, manual comparison, simulated Live Compare and local creative workflows using illustrative sample data. They are not native-app recordings or live AI-provider results.
